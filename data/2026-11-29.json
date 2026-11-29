@@ -2,6 +2,38 @@
  "date": "2026-11-29",
  "tech": [
   {
+   "title": "销量惨淡怪评测者：《心之眼》开发商 Build a Rocket Boy 起诉游戏博主要求其支付赔偿金",
+   "link": "https://www.ithome.com/1/034/249.htm",
+   "source": "IT之家",
+   "time": "2026-11-29T22:48:21.000Z",
+   "summary": "IT之家 11 月 30 日消息，由《GTA》系列前制作人 Leslie Benzies 和 Mark Gerhard 共同持有、负责开发《MindsEye（心之眼）》的工作室 Build a Rocket Boy（BARB）如今已进入破产…",
+   "regions": []
+  },
+  {
+   "title": "沉浸体验的代价：实测玩《GTA 6》时 DualSense 手柄仅撑 4.5 小时，Edge 版更短",
+   "link": "https://www.ithome.com/1/034/248.htm",
+   "source": "IT之家",
+   "time": "2026-11-29T22:48:07.000Z",
+   "summary": "IT之家 11 月 30 日消息，如果你在 PS5 上玩 《GTA 6》 时觉得手柄电量掉得特别快，这并不是手柄出了毛病。真正的原因是 Rockstar Games 把 DualSense 手柄的各种功能用得太充分了，为的是让整体游戏体验更…",
+   "regions": []
+  },
+  {
+   "title": "EA 曾秘密开发的《星球大战》开放世界游戏“Orca”曝光，项目最终被取消",
+   "link": "https://www.ithome.com/1/034/247.htm",
+   "source": "IT之家",
+   "time": "2026-11-29T22:39:35.000Z",
+   "summary": "IT之家 11 月 30 日消息，自沙特公共投资基金（PIF）、银湖资本（Silver Lake）和 Affinity Partners 宣布收购 EA 以来，该公司以提高运营效率为由取消了多款游戏项目，并在此过程中裁撤了不少开发团队成员。…",
+   "regions": []
+  },
+  {
+   "title": "返回舱成功着陆，神舟二十三号载人飞行任务取得圆满成功",
+   "link": "https://www.ithome.com/1/034/246.htm",
+   "source": "IT之家",
+   "time": "2026-11-29T22:39:28.000Z",
+   "summary": "IT之家 11 月 30 日消息，据中国载人航天工程办公室消息，北京时间 2026 年 11 月 30 日 5 时 21 分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德 · 齐尚 · …",
+   "regions": []
+  },
+  {
    "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
    "link": "https://www.ithome.com/1/034/245.htm",
    "source": "IT之家",
@@ -956,6 +988,333 @@
  ],
  "world": [
   {
+   "title": "西班牙人民党宣布赢得议会选举 桑切斯回应",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739802.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-29T22:43:53.000Z",
+   "summary": "中新网11月30日电 据英国广播公司(BBC)报道，当地时间11月29日晚，西班牙人民党在社交媒体上宣布将赢得本次议会选举，该党领导人费霍有望成为下一任首相。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "伊朗伊斯兰革命卫队：两艘油轮在霍尔木兹海峡被伊朗禁止的航线上触雷",
+   "link": "https://sputniknews.cn/20261130/1074398757.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T22:31:22.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 伊朗伊斯兰革命卫队（伊朗武装部队的一部分）新闻处称，两艘油轮，包括一艘超级油轮，在穿越霍尔木兹海峡被伊朗禁止的航线时触雷。",
+   "regions": [
+    "中东",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄外长：欧盟代表可能前往莫斯科磋商乌克兰问题",
+   "link": "https://sputniknews.cn/20261130/1074398648.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T22:22:23.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科11月30日电 俄罗斯外交部长谢尔盖·拉夫罗夫表示，俄罗斯愿意在莫斯科接待欧洲国家代表，磋商如何解决乌克兰问题，但如果他们要参与谈判就要确定自己的立场。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "巴基斯坦航天员齐尚·阿里已经出舱",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739799.shtml",
+   "source": "中新网滚动",
+   "time": "2026-11-29T22:18:00.000Z",
+   "summary": "新华社快讯：巴基斯坦航天员齐尚·阿里已经出舱。",
+   "regions": []
+  },
+  {
+   "title": "俄外长：莫斯科珍视威特科夫和库什纳的和平努力",
+   "link": "https://sputniknews.cn/20261130/1074398532.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T22:14:56.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科11月30日电 俄罗斯外交部长谢尔盖·拉夫罗夫表示，莫斯科珍视美国总统特使威特科夫和库什纳冲破欧洲阻力谋求协助建立和平的努力。",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄外长：俄罗斯不会在任何形式的谈判期间暂停特别军事行动",
+   "link": "https://sputniknews.cn/20261130/1074398431.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T22:08:31.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科11月30日电 俄罗斯外交部长谢尔盖·拉夫罗夫表示，俄罗斯为了达成稳定且公正的和平愿意举行解决乌克兰问题的谈判，但不会在任何形式的谈判期间暂停特别军事行动。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "索比亚宁：莫斯科中学生在中国机器人锦标赛中获奖",
+   "link": "https://sputniknews.cn/20261130/1074398314.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T22:02:29.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科11月30日电 莫斯科市长谢尔盖·索比亚宁表示，莫斯科青年队在中国举办的RoboCup国际机器人锦标赛上获得两金三银。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.9】105 km ENE of Georgetown, Saint Helena",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued7",
+   "source": "USGS地震台网",
+   "time": "2026-11-29T21:48:19.654Z",
+   "summary": "美国地质调查局官方监测：105 km ENE of Georgetown, Saint Helena发生 4.9 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "埃斯拉米：国际原子能机构在谴责美国袭击前不会获得进入伊朗核设施的权限",
+   "link": "https://sputniknews.cn/20261130/1074398197.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T21:45:26.000Z",
+   "summary": "俄罗斯卫星通讯社德黑兰电 伊朗原子能组织负责人穆罕默德·埃斯拉米表示，国际原子能机构在准备谴责美国和以色列对伊朗攻击之前，不能要求伊朗允许他们检查核设施。",
+   "regions": [
+    "中东",
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "佩斯科夫：俄罗斯希望在扩大谈判形式之前了解欧盟的立场，欧洲希望保住乌克兰冲突的根源",
+   "link": "https://sputniknews.cn/20261130/1074398068.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T21:38:04.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 俄罗斯总统新闻秘书德米特里·佩斯科夫表示，俄罗斯希望在扩大三边谈判形式之前，先了解欧洲人对乌克兰调解方案的立场。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "研究报告：近半数波兰居民支持与俄罗斯断交",
+   "link": "https://sputniknews.cn/20261130/1074397952.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T21:29:27.000Z",
+   "summary": "俄罗斯卫星通讯社华沙电 根据社会学机构SW Research的一项研究结果，近一半的波兰居民支持与俄罗斯断交。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.1】36 km NW of Toyah, Texas",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xnbtiv",
+   "source": "USGS地震台网",
+   "time": "2026-11-29T21:27:24.702Z",
+   "summary": "美国地质调查局官方监测：36 km NW of Toyah, Texas发生 3.1 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "扎哈罗娃就俄罗斯滑雪运动员被禁止前往挪威参加世界杯一事作出回应",
+   "link": "https://sputniknews.cn/20261130/1074397845.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T21:20:23.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 俄罗斯外交部发言人玛丽亚·扎哈罗娃就俄罗斯滑雪运动员被禁止前往挪威参加世界杯一事回应了俄罗斯卫星社的置评请求。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "基谢廖夫：欧洲国家不愿与俄罗斯进行谈判",
+   "link": "https://sputniknews.cn/20261130/1074397737.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T21:11:22.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 俄罗斯电视主持人德米特里·基谢廖夫认为，欧洲国家对与俄罗斯的谈判不感兴趣，因此他们故意提出了不可接受的条件。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "佩斯科夫：俄罗斯希望和平，普京对调解目的的接触持开放态度",
+   "link": "https://sputniknews.cn/20261130/1074397636.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T21:04:05.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 俄总统新闻秘书德米特里·佩斯科夫表示，俄罗斯总统弗拉基米尔·普京愿意就调解问题进行接触，包括与欧洲国家的接触。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "如果条件允许 欧佩克+可能会在6月6日之前决定石油产量配额",
+   "link": "https://sputniknews.cn/20261130/1074397531.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T20:44:51.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 欧佩克在周日举行的欧佩克所有成员国代表团团长会议后宣布，欧佩克+将在2027年6月6日举行的欧佩克所有成员国代表团团长会议上，根据产能评估结果，决定下一阶段的石油产量配额；如果市场条件允许，也可能提前决定。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M5.2】173 km NW of Sola, Vanuatu",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uecw",
+   "source": "USGS地震台网",
+   "time": "2026-11-29T20:29:07.811Z",
+   "summary": "美国地质调查局官方监测：173 km NW of Sola, Vanuatu发生 5.2 级地震，震源深度 未知。",
+   "regions": [
+    "瓦努阿图",
+    "亚太"
+   ]
+  },
+  {
+   "title": "俄国防部：俄罗斯防空部队周日击落了19架乌克兰无人机",
+   "link": "https://sputniknews.cn/20261130/1074397417.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T20:25:54.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 俄罗斯国防部称，执勤防空部队11月29日击落了19架乌克兰无人机。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M3.2】14 km NNE of Milford, Utah",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80166726",
+   "source": "USGS地震台网",
+   "time": "2026-11-29T20:12:52.850Z",
+   "summary": "美国地质调查局官方监测：14 km NNE of Milford, Utah发生 3.2 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "美国地震学家：俄罗斯堪察加边疆区发生4.5级地震",
+   "link": "https://sputniknews.cn/20261130/1074397313.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T20:11:23.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 美国地质调查局（USGS）报告称，俄罗斯堪察加边疆区发生4.5级地震。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄罗斯总统新闻秘书佩斯科夫：俄罗斯继续与美国就乌克兰问题进行沟通",
+   "link": "https://sputniknews.cn/20261130/1074397214.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T20:00:00.000Z",
+   "summary": "俄罗斯卫星通讯社明斯科电 俄罗斯总统新闻秘书德米特里·佩斯科夫表示，俄罗斯继续与美国就乌克兰问题进行接触。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】4 km SSW of Indios, Puerto Rico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540368",
+   "source": "USGS地震台网",
+   "time": "2026-11-29T19:41:09.020Z",
+   "summary": "美国地质调查局官方监测：4 km SSW of Indios, Puerto Rico发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "波多黎各",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M4.6】5 km SSW of Bayano, Panama",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueci",
+   "source": "USGS地震台网",
+   "time": "2026-11-29T19:32:42.642Z",
+   "summary": "美国地质调查局官方监测：5 km SSW of Bayano, Panama发生 4.6 级地震，震源深度 未知。",
+   "regions": [
+    "巴拿马",
+    "拉美"
+   ]
+  },
+  {
+   "title": "简化瑞士武器出口法案的支持者在全民公投中以54%的得票率获胜",
+   "link": "https://sputniknews.cn/20261130/1074396833.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T18:53:00.000Z",
+   "summary": "俄罗斯卫星通讯社日内瓦11月29日电 根据官方统计的计票结果，简化瑞士武器出口法案的支持者在全民公投中以54%的得票率获胜。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "乌克兰拉达承认禁止报道损失与保护设施失败存在联系",
+   "link": "https://sputniknews.cn/20261130/1074396728.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T18:11:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科11月29日电 “欧洲团结党”的乌克兰最高拉达议员伊琳娜·格拉先科不排除乌克兰媒体被禁止传播有关关键基础设施受损信息与乌克兰未能打造保护设施之间的关联。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.5】124 km WSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xqpbex",
+   "source": "USGS地震台网",
+   "time": "2026-11-29T17:53:10.603Z",
+   "summary": "美国地质调查局官方监测：124 km WSW of Adak, Alaska发生 3.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "伊朗外长：卡塔尔和巴基斯坦持续为美伊谈判斡旋",
+   "link": "https://sputniknews.cn/20261130/1074396629.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T17:49:00.000Z",
+   "summary": "伊朗外交部长阿巴斯·阿拉格齐表示，卡塔尔和巴基斯坦仍在为美伊谈判积极斡旋，但双方尚未进入落实伊朗提出的霍尔木兹海峡开放方案的阶段。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "中国问题研究专家：俄中共同取得的反法西斯胜利是当今世界秩序的基石",
+   "link": "https://sputniknews.cn/20261130/1074397058.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T17:47:25.000Z",
+   "summary": "俄罗斯外交部外交学院当代国际问题研究所专家、俄罗斯总统国民经济和国家行政学院讲师、中国问题研究专家弗拉基米尔·涅日丹诺夫认为，俄罗斯和中国共同战胜法西斯主义及日本军国主义的历史性胜利，奠定了当今世界秩序的基础。",
+   "regions": [
+    "俄乌",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M3.0】6 km WSW of Hermosa Beach, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582824",
+   "source": "USGS地震台网",
+   "time": "2026-11-29T17:19:48.150Z",
+   "summary": "美国地质调查局官方监测：6 km WSW of Hermosa Beach, CA发生 3.0 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M4.5】61 km NNW of Yelizovo, Russia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uec7",
+   "source": "USGS地震台网",
+   "time": "2026-11-29T17:04:37.471Z",
+   "summary": "美国地质调查局官方监测：61 km NNW of Yelizovo, Russia发生 4.5 级地震，震源深度 未知。",
+   "regions": [
+    "俄罗斯",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "美国国会议员承认其没有艾丽斯·黄与中国情报机构存在关联的证据",
+   "link": "https://sputniknews.cn/20261130/1074396536.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T16:58:17.000Z",
+   "summary": "即将出任美国众议院情报委员会主席的康涅狄格州联邦众议员吉姆·海姆斯表示，美国国会并未掌握有关Megaspeed公司前负责人艾丽斯·黄涉嫌与中国情报机构存在关联的信息。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
    "title": "据IHA通讯社报道，在土耳其坠毁的无人机被确认为乌克兰FP-1型无人机",
    "link": "https://sputniknews.cn/20261130/1074396420.html",
    "source": "卫星社中文",
@@ -1157,6 +1516,17 @@
    "summary": "俄罗斯卫星通讯社喀山11月29日电 俄罗斯鞑靼斯坦共和国总统新闻处消息称，因诺波利斯大学（Innopolis University）与深圳理工大学签署了合作协议。",
    "regions": [
     "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M3.4】98 km SE of Akutan, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xqcfnk",
+   "source": "USGS地震台网",
+   "time": "2026-11-29T11:28:17.058Z",
+   "summary": "美国地质调查局官方监测：98 km SE of Akutan, Alaska发生 3.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -1723,6 +2093,17 @@
    ]
   },
   {
+   "title": "【地震 M2.9】95 km SSE of Atka, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xpjshj",
+   "source": "USGS地震台网",
+   "time": "2026-11-29T02:13:24.623Z",
+   "summary": "美国地质调查局官方监测：95 km SSE of Atka, Alaska发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "Israel's Eisenkot to assess Netanyahu's commitment to unity government",
    "link": "https://news.cgtn.com/news/2026-11-29/Israel-s-Eisenkot-to-assess-Netanyahu-s-commitment-to-unity-government-1SsxpTPjuKI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
    "source": "CGTN国际",
@@ -1884,6 +2265,22 @@
  ],
  "tw": [
   {
+   "title": "来自香港的航天员黎家盈已经出舱",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739797.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T22:09:47.000Z",
+   "summary": "新华社快讯：来自香港的航天员黎家盈已经出舱。",
+   "regions": []
+  },
+  {
+   "title": "来自香港的航天员黎家盈正在出舱",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739796.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T22:08:01.000Z",
+   "summary": "新华社快讯：来自香港的航天员黎家盈正在出舱。",
+   "regions": []
+  },
+  {
    "title": "四川阿坝县文旅推介走进广州 对接大湾区客源市场",
    "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739762.shtml",
    "source": "中新网滚动",
@@ -1987,6 +2384,138 @@
   }
  ],
  "cn": [
+  {
+   "title": "搭乘神舟二十三号载人飞船返回的3名航天员安全顺利出舱",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739801.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T22:22:22.000Z",
+   "summary": "中新网北京11月30日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月30日6时13分，搭乘神舟二十三号载人飞船返回东风着陆场的航天员张志远、黎家盈、穆罕默德·齐尚·阿里安全顺利出舱，健康状态良好。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "航天员张志远、黎家盈、齐尚·阿里全部安全顺利出舱",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739800.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T22:18:32.000Z",
+   "summary": "新华社快讯：搭乘神舟二十三号载人飞船返回的3名航天员张志远、黎家盈、齐尚·阿里全部安全顺利出舱。",
+   "regions": []
+  },
+  {
+   "title": "巴基斯坦航天员齐尚·阿里已经出舱",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739799.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T22:18:00.000Z",
+   "summary": "新华社快讯：巴基斯坦航天员齐尚·阿里已经出舱。",
+   "regions": []
+  },
+  {
+   "title": "“天宫”的神秘礼物揭晓！",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739798.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T22:11:41.000Z",
+   "summary": "神舟二十三号载人飞船返回舱成功着陆。航天员张志远安全顺利出舱。",
+   "regions": []
+  },
+  {
+   "title": "多地中小学探索推迟到校时间 取消早读让孩子多睡一会儿",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739795.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-29T22:07:57.000Z",
+   "summary": "多地中小学探索推迟到校时间",
+   "regions": []
+  },
+  {
+   "title": "神舟二十三号返回任务指令长张志远已经出舱",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739794.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T22:02:31.000Z",
+   "summary": "新华社快讯：神舟二十三号返回任务指令长张志远已经出舱。",
+   "regions": []
+  },
+  {
+   "title": "明日起个税专项附加扣除开始确认！这些易错点要注意",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739793.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-29T21:58:50.000Z",
+   "summary": "明日(12月1日)起，一年一度的个人所得税专项附加扣除信息确认开始啦！12月1日至12月31日，纳税人可通过个人所得税App确认2027年度专项附加扣除信息。如何确认？哪些信息需要修改？一起了解。",
+   "regions": []
+  },
+  {
+   "title": "神舟二十三号载人飞船返回舱成功着陆",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739792.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T21:52:16.000Z",
+   "summary": "中新网北京11月30日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号…",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "航天员张志远、黎家盈、齐尚·阿里身体状态良好，神舟二十三号返回任务取得圆满成功",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739791.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T21:45:48.000Z",
+   "summary": "新华社快讯：航天员张志远、黎家盈、齐尚·阿里身体状态良好，神舟二十三号返回任务取得圆满成功。",
+   "regions": []
+  },
+  {
+   "title": "神舟二十三号载人飞船返回舱舱门打开",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739790.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T21:35:41.000Z",
+   "summary": "新华社快讯：神舟二十三号载人飞船返回舱舱门打开，张志远、黎家盈、齐尚·阿里3名航天员即将出舱。",
+   "regions": []
+  },
+  {
+   "title": "神舟二十三号载人飞船返回舱在东风着陆场着陆",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739789.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T21:23:13.000Z",
+   "summary": "新华社快讯：神舟二十三号载人飞船返回舱在东风着陆场着陆。",
+   "regions": []
+  },
+  {
+   "title": "神舟二十三号载人飞船返回舱主伞打开",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739788.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T21:09:52.000Z",
+   "summary": "新华社快讯：神舟二十三号载人飞船返回舱主伞打开。",
+   "regions": []
+  },
+  {
+   "title": "神舟二十三号载人飞船返回舱与推进舱分离，张志远、黎家盈、齐尚·阿里3名航天员正式踏上归途",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739787.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T20:58:49.000Z",
+   "summary": "新华社快讯：神舟二十三号载人飞船返回舱与推进舱分离，张志远、黎家盈、齐尚·阿里3名航天员正式踏上归途。",
+   "regions": []
+  },
+  {
+   "title": "神舟二十三号载人飞船轨道舱与返回舱分离",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739786.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T20:33:40.000Z",
+   "summary": "新华社快讯：神舟二十三号载人飞船轨道舱与返回舱分离。",
+   "regions": []
+  },
+  {
+   "title": "直播海报：神舟二十三号载人飞船返回东风着陆场",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739784.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T20:01:52.000Z",
+   "summary": "",
+   "regions": []
+  },
+  {
+   "title": "神舟二十三号飞船返回在即 一起回顾“太空出差”成绩单",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739783.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T18:57:27.000Z",
+   "summary": "神舟二十三号飞船返回在即，航天员乘组朱杨柱、张志远、黎家盈，自今年5月25日进驻中国空间站以来，在轨驻留已有6个月，6个月来，乘组圆满完成出舱活动，多项空间科学实验、试验有序推进。一起回顾神舟二十三号乘组这半年的“太空出差”成绩单。",
+   "regions": []
+  },
   {
    "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
    "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739782.shtml",
@@ -3302,5 +3831,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-11-29T16:40:56.261Z"
+ "updatedAt": "2026-11-29T22:58:42.833Z"
 }
