@@ -2,6 +2,14 @@
  "date": "2026-11-29",
  "tech": [
   {
+   "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+   "link": "https://sspai.com/post/119766",
+   "source": "少数派",
+   "time": "2026-11-29T23:29:35.000Z",
+   "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简…",
+   "regions": []
+  },
+  {
    "title": "销量惨淡怪评测者：《心之眼》开发商 Build a Rocket Boy 起诉游戏博主要求其支付赔偿金",
    "link": "https://www.ithome.com/1/034/249.htm",
    "source": "IT之家",
@@ -31,6 +39,22 @@
    "source": "IT之家",
    "time": "2026-11-29T22:39:28.000Z",
    "summary": "IT之家 11 月 30 日消息，据中国载人航天工程办公室消息，北京时间 2026 年 11 月 30 日 5 时 21 分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德 · 齐尚 · …",
+   "regions": []
+  },
+  {
+   "title": "Termexo v0.18.1 与 Fleet v0.1.1 发布，支持桌面悬浮监控和多机编排",
+   "link": "https://www.oschina.net/news/503887",
+   "source": "开源中国",
+   "time": "2026-11-29T16:35:57.000Z",
+   "summary": "Termexo 是一款采用 MIT 许可证的本地编程 Agent 工作台，用真实终端组织 Claude Code、Codex、OpenCode 等会话。Termexo v0.18.1 已发布，独立的多机编排工具 Termexo Fleet …",
+   "regions": []
+  },
+  {
+   "title": "XXL-AI v1.8.0 发布｜AI 应用开发平台（可观测、定时任务、长期记忆强化）",
+   "link": "https://www.oschina.net/news/503886",
+   "source": "开源中国",
+   "time": "2026-11-29T16:05:06.000Z",
+   "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【观测】可观测性增强：观测面板 新增「会话信息」Tab，集中展示会话设置、会话统计、Token 用量、上下文已用及会话摘要等；会话观测面板同时支持观测会话消息与模型通讯，便于调…",
    "regions": []
   },
   {
@@ -487,6 +511,14 @@
    "source": "IT之家",
    "time": "2026-11-29T07:56:34.000Z",
    "summary": "IT之家 11 月 29 日消息，据路透社 11 月 29 日报道，印度政府称大众汽车关于竞争对手同样以低关税进口零部件的说法“ 具有误导性 ”，所依据的数据“片面且不完整”。 印度税务部门在 2024 年指控大众将奥迪、斯柯达与大众品牌车…",
+   "regions": []
+  },
+  {
+   "title": "开源终端 uniTerm 2.0 发布：界面焕新五端支持，30+ 协议，30+ 数据库，内置 AI Agent",
+   "link": "https://www.oschina.net/news/503885",
+   "source": "开源中国",
+   "time": "2026-11-29T07:54:52.000Z",
+   "summary": "🎉 2.0：全新浮岛式界面 2.0 对软件界面做了整体重构，视觉更现代、更清爽： 浮岛式视觉：各功能面板改为悬浮卡片式呈现，层次分明、留白通透，界面更美观清爽 可停靠边栏：三个停靠边栏，所有面板均可拖动、停靠或隐藏，自由搭配你的工作区 窄…",
    "regions": []
   },
   {
@@ -988,6 +1020,86 @@
  ],
  "world": [
   {
+   "title": "中国海警位中国黄岩岛领海及周边区域执法巡查",
+   "link": "https://sputniknews.cn/20261130/1074399598.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T23:51:06.000Z",
+   "summary": "据“中国海警”微信公众号消息，11月29日，中国海警位中国黄岩岛领海及周边区域开展执法巡查。",
+   "regions": [
+    "南海"
+   ]
+  },
+  {
+   "title": "西班牙首相桑切斯承认败选 特朗普、马克龙、梅洛尼发声",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739813.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-29T23:37:48.000Z",
+   "summary": "中新网11月30日电 综合外媒报道，当地时间11月29日，西班牙举行议会选举，初步计票结果显示，中右翼政党人民党获得众议院最多席位，西班牙首相桑切斯已致电人民党领导人费霍，向他表示祝贺并承认败选。美国总统特朗普、法国总统马克龙和意大利总理梅…",
+   "regions": [
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.3】81 km W of Petrolia, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471581",
+   "source": "USGS地震台网",
+   "time": "2026-11-29T23:37:46.500Z",
+   "summary": "美国地质调查局官方监测：81 km W of Petrolia, CA发生 3.3 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "调查：贝加尔湖是俄罗斯人最喜爱的冬季度假目的地之一",
+   "link": "https://sputniknews.cn/20261130/1074399485.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T23:34:59.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 据“Avito工作”和“Avito旅行”向卫星通讯社表示，贝加尔湖、索契、阿尔泰和卡累利阿已成为俄罗斯人最喜爱的冬季度假目的地。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "神舟二十三号载人飞船返回舱成功着陆，飞行任务取得圆满成功",
+   "link": "https://sputniknews.cn/20261130/1074399267.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T23:28:26.000Z",
+   "summary": "据中国载人航天工程办公室消息，北京时间2026年11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中…",
+   "regions": []
+  },
+  {
+   "title": "研究：近20%俄罗斯人在过去一年中更换住所或迁居其他城市",
+   "link": "https://sputniknews.cn/20261130/1074398968.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T23:17:12.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 根据金融市场平台Vyberu.ru和Eurocredit.ru联合发布的一项研究，近五分之一的俄罗斯人在过去一年中更换住所或迁居其他城市，其中超过40%的人搬进了自己的房子。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "也门胡塞武装宣布打击沙特多个目标",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739804.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-29T23:09:16.000Z",
+   "summary": "中新网11月30日电 据土耳其阿纳多卢通讯社阿拉伯语频道报道，当地时间29日，也门胡塞武装发表声明称，该组织针对沙特目标实施了五次军事行动。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "俄外长称西方关于疑似俄罗斯威胁的说辞完全丧失理智",
+   "link": "https://sputniknews.cn/20261130/1074398856.html",
+   "source": "卫星社中文",
+   "time": "2026-11-29T23:07:42.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科11月30日电 俄罗斯外交部长谢尔盖·拉夫罗夫表示，西方领导人关于疑似俄罗斯威胁的说辞和北约国家随之加强军事化是完全丧失理智的表现。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
    "title": "西班牙人民党宣布赢得议会选举 桑切斯回应",
    "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739802.shtml",
    "source": "中新网国际",
@@ -995,6 +1107,17 @@
    "summary": "中新网11月30日电 据英国广播公司(BBC)报道，当地时间11月29日晚，西班牙人民党在社交媒体上宣布将赢得本次议会选举，该党领导人费霍有望成为下一任首相。",
    "regions": [
     "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.5】35 km NE of Miches, Dominican Republic",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026333000",
+   "source": "USGS地震台网",
+   "time": "2026-11-29T22:36:13.190Z",
+   "summary": "美国地质调查局官方监测：35 km NE of Miches, Dominican Republic发生 3.5 级地震，震源深度 未知。",
+   "regions": [
+    "多米尼加",
+    "拉美"
    ]
   },
   {
@@ -1093,6 +1216,22 @@
    ]
   },
   {
+   "title": "South Sudan opens candidate registration ahead of elections",
+   "link": "https://newsaf.cgtn.com/news/2026-11-30/South-Sudan-opens-candidate-registration-ahead-of-elections-1SsZA9X0qVW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-29T21:36:34.000Z",
+   "summary": "Under the revised electoral calendar, prospective candidates from registered political parties and independent aspirants…",
+   "regions": []
+  },
+  {
+   "title": "Botswana wins 2026 World Athletics Member Federation Award",
+   "link": "https://newsaf.cgtn.com/news/2026-11-30/Botswana-wins-2026-World-Athletics-Member-Federation-Award-1SsTXijPila/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-29T21:31:59.000Z",
+   "summary": "Botswana has won the 2026 World Athletics Member Federation Award, the global governing body for the sport said on Satur…",
+   "regions": []
+  },
+  {
    "title": "研究报告：近半数波兰居民支持与俄罗斯断交",
    "link": "https://sputniknews.cn/20261130/1074397952.html",
    "source": "卫星社中文",
@@ -1112,6 +1251,14 @@
    "regions": [
     "国际"
    ]
+  },
+  {
+   "title": "Two Shenzhou-23 crew and Pakistani astronaut return to Earth",
+   "link": "https://newsus.cgtn.com/news/2026-11-30/Two-Shenzhou-23-crew-and-Pakistani-astronaut-return-to-Earth-1StSznR3lo4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-29T21:23:47.000Z",
+   "summary": "Two Shenzhou-23 crew and Pakistani astronaut return to Earth",
+   "regions": []
   },
   {
    "title": "扎哈罗娃就俄罗斯滑雪运动员被禁止前往挪威参加世界杯一事作出回应",
@@ -1284,6 +1431,14 @@
    ]
   },
   {
+   "title": "The Impossible Garden brings art, nature together in Cape Town",
+   "link": "https://newsaf.cgtn.com/news/2026-11-30/The-Impossible-Garden-brings-art-nature-together-in-Cape-Town-1StgM1Mp4KQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-29T17:46:04.000Z",
+   "summary": "An unexpected blend of nature, architecture and creative expression is taking shape at Zeitz Museum of Contemporary Art …",
+   "regions": []
+  },
+  {
    "title": "【地震 M3.0】6 km WSW of Hermosa Beach, CA",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582824",
    "source": "USGS地震台网",
@@ -1377,6 +1532,14 @@
     "中东",
     "欧洲"
    ]
+  },
+  {
+   "title": "Nobel laureate Michael Levitt: Global health cooperation inevitable",
+   "link": "https://news.cgtn.com/news/2026-11-29/Nobel-laureate-Michael-Levitt-Global-health-cooperation-inevitable-1Stror61xx6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-29T14:56:39.000Z",
+   "summary": "Nobel laureate Michael Levitt: Global health cooperation inevitable",
+   "regions": []
   },
   {
    "title": "【地震 M3.0】34 km E of Denali National Park, Alaska",
@@ -1475,6 +1638,22 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "Pakistan sends troops to Saudi Arabia for deeper defense cooperation",
+   "link": "https://news.cgtn.com/news/2026-11-29/Pakistan-sends-troops-to-Saudi-Arabia-for-deeper-defense-cooperation-1Ste8K9d23m/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-29T12:51:39.000Z",
+   "summary": "Pakistan has sent a contingent of army troops to Saudi Arabia under the framework of bilateral defense cooperation, reaf…",
+   "regions": []
+  },
+  {
+   "title": "Lasting China-Africa ties lie in mutual respect, shared development",
+   "link": "https://news.cgtn.com/news/2026-11-29/Lasting-China-Africa-ties-lie-in-mutual-respect-shared-development-1StbKtcsw24/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-29T12:48:36.000Z",
+   "summary": "From infrastructure development and market opening to people-to-people exchanges, China-Africa cooperation reflects a co…",
+   "regions": []
   },
   {
    "title": "【地震 M3.2】76 km NNE of Suárez, Puerto Rico",
@@ -1705,6 +1884,14 @@
    ]
   },
   {
+   "title": "Voting begins in Spain's general election",
+   "link": "https://news.cgtn.com/news/2026-11-29/news-1SsYAghofa8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-29T08:00:27.000Z",
+   "summary": "Voting began at 9 a.m. local time (0800 GMT) on Sunday in Spain's early general election, with more than 38.6 million pe…",
+   "regions": []
+  },
+  {
    "title": "马斯克指责美国国际开发署在乌克兰洗钱美国资金",
    "link": "https://sputniknews.cn/20261129/1074394499.html",
    "source": "卫星社中文",
@@ -1742,6 +1929,14 @@
    "regions": []
   },
   {
+   "title": "From Karakoram to Arabian Sea, Ep. 12: Gwadar and Beyond",
+   "link": "https://news.cgtn.com/news/2026-11-29/From-Karakoram-to-Arabian-Sea-Ep-12-Gwadar-and-Beyond-1SsTYM9D4qc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-29T07:23:49.000Z",
+   "summary": "From Karakoram to Arabian Sea, Ep. 12: Gwadar and Beyond",
+   "regions": []
+  },
+  {
    "title": "乌武装部队一天内袭击别尔哥罗德州125次",
    "link": "https://sputniknews.cn/20261129/1074394304.html",
    "source": "卫星社中文",
@@ -1768,6 +1963,14 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "Japanese media report alleged illegal political donations to Takaichi",
+   "link": "https://news.cgtn.com/news/2026-11-29/Japanese-media-report-alleged-illegal-political-donations-to-Takaichi-1SsS1hNp4iI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-29T07:00:26.000Z",
+   "summary": "A political branch of Japan's ruling Liberal Democratic Party (LDP), headed by Prime Minister Sanae Takaichi, received a…",
+   "regions": []
   },
   {
    "title": "特朗普：美国将强制使用“超级智能”一词",
@@ -1812,6 +2015,14 @@
    ]
   },
   {
+   "title": "Dialogue on China's governance and world development held in Sri Lanka",
+   "link": "https://news.cgtn.com/news/2026-11-29/Dialogue-on-China-s-governance-and-world-development-held-in-Sri-Lanka-1SsMB0unir6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-29T06:36:36.000Z",
+   "summary": "China's Governance and Worldwide Development Global Dialogue was held in Colombo, Sri Lanka, on Friday, enabling partici…",
+   "regions": []
+  },
+  {
    "title": "广东徐闻地震 官方：原震区近日发生4级以上地震可能性不大",
    "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739578.shtml",
    "source": "中新网滚动",
@@ -1843,6 +2054,14 @@
    ]
   },
   {
+   "title": "Teenage skater Zhang Zixia sparks China's double bronze in Shanghai",
+   "link": "https://news.cgtn.com/news/2026-11-29/Teenage-skater-Zhang-Zixia-sparks-China-s-double-bronze-in-Shanghai-1SsCGGVvn7q/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-29T05:57:09.000Z",
+   "summary": "Teenage skater Zhang Zixia sparks China's double bronze in Shanghai",
+   "regions": []
+  },
+  {
    "title": "利比亚外长：就乌军袭击班加西港向联合国提出控告",
    "link": "https://sputniknews.cn/20261129/1074393737.html",
    "source": "卫星社中文",
@@ -1851,6 +2070,14 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "New evidence on Japan's chemical warfare during WWII unveiled",
+   "link": "https://news.cgtn.com/news/2026-11-29/New-evidence-on-Japan-s-chemical-warfare-during-WWII-unveiled-1SsK4fdleYU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-29T05:24:57.000Z",
+   "summary": "New evidence on Japan's chemical warfare during WWII unveiled",
+   "regions": []
   },
   {
    "title": "日本前首相为日本侵略历史道歉",
@@ -2011,6 +2238,22 @@
    "regions": [
     "美洲"
    ]
+  },
+  {
+   "title": "Belgium welcomes giant panda Ran Ran from China",
+   "link": "https://news.cgtn.com/news/2026-11-29/Belgium-welcomes-giant-panda-Ran-Ran-from-China-1SsBa0o9YJO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-29T03:40:29.000Z",
+   "summary": "Belgium welcomes giant panda Ran Ran from China",
+   "regions": []
+  },
+  {
+   "title": "Iran vows new military operations to drive US out of West Asia",
+   "link": "https://news.cgtn.com/news/2026-11-29/Iran-vows-new-military-operations-to-drive-US-out-of-West-Asia-1SsDOMOLyNO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-29T03:37:29.000Z",
+   "summary": "Iran has vowed to launch multiple military operations aimed at driving US forces out of West Asia as tensions with Washi…",
+   "regions": []
   },
   {
    "title": "俄外交部：爱沙尼亚关闭边境暴露其恐俄的荒谬程度",
@@ -2312,6 +2555,17 @@
    ]
   },
   {
+   "title": "Experts: Peace, exchanges remain mainstream in Taiwan",
+   "link": "https://news.cgtn.com/news/2026-11-29/Experts-Peace-exchanges-remain-mainstream-in-Taiwan-1SsRUWUzR6g/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T07:37:45.000Z",
+   "summary": "Experts: Peace, exchanges remain mainstream in Taiwan",
+   "regions": [
+    "台湾",
+    "台海"
+   ]
+  },
+  {
    "title": "“童话边城”对接大湾区 新疆布尔津县赴穗招商引资推介",
    "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739577.shtml",
    "source": "中新网滚动",
@@ -2384,6 +2638,66 @@
   }
  ],
  "cn": [
+  {
+   "title": "拿什么捆住恶意差评的“黑手”",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739817.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-29T23:59:47.000Z",
+   "summary": "◆网络评价本是供消费者参考、商家接受监督的信用标尺，某些情况下却异化为可以“判店死刑”的工具。恶意差评背后，暗藏着职业差评黑产与不正当竞争的影子。",
+   "regions": []
+  },
+  {
+   "title": "打乱节奏、形成“路障”、诱发“路怒”——“龟速车” 应规束",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739815.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-29T23:50:53.000Z",
+   "summary": "清晨，城市快速路的早高峰车流如织。道路监控画面里，一辆白色轿车以明显低于其他车辆的速度在最左侧车道行驶。后方车流被迫向右变道，刹车灯交替闪烁……",
+   "regions": []
+  },
+  {
+   "title": "私改电动自行车，为何屡禁不止",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739812.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-29T23:38:30.000Z",
+   "summary": "照明灯强光刺眼、改装后严重超速——",
+   "regions": []
+  },
+  {
+   "title": "休息日5小时不回工作消息被开除，“在线待命”的边界在哪？",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739811.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-29T23:32:32.000Z",
+   "summary": "“休息日定时查看工作消息”写进员工手册、下班微信秒回不算加班……",
+   "regions": []
+  },
+  {
+   "title": "神二十三飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739808.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-29T23:26:59.000Z",
+   "summary": "中新社北京11月30日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号…",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "“10元快剪”走红，“小生意”何以越做越大？",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739810.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-29T23:26:45.000Z",
+   "summary": "“每天能剪130多单，农历二月二当天还超过200单。”11月26日，在北京市丰台区某大型超市旁，一家10元快剪店的生意颇为红火，有很多人在排队等待剪发。店员告诉记者，剪发直接扫码即可，10元一位，差不多10分钟就可以剪好。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "AI正悄悄“接管”作业，家长“管不管”？",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739807.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-29T23:21:37.000Z",
+   "summary": "AI正悄悄“接管”作业，家长“管不管”？",
+   "regions": []
+  },
   {
    "title": "搭乘神舟二十三号载人飞船返回的3名航天员安全顺利出舱",
    "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739801.shtml",
@@ -2469,6 +2783,17 @@
    "regions": []
   },
   {
+   "title": "Two Shenzhou-23 crew and Pakistani astronaut return to Earth",
+   "link": "https://newsus.cgtn.com/news/2026-11-30/Two-Shenzhou-23-crew-and-Pakistani-astronaut-return-to-Earth-1StSznR3lo4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T21:23:47.000Z",
+   "summary": "Two Shenzhou-23 crew and Pakistani astronaut return to Earth",
+   "regions": [
+    "巴基斯坦",
+    "亚太"
+   ]
+  },
+  {
    "title": "神舟二十三号载人飞船返回舱在东风着陆场着陆",
    "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739789.shtml",
    "source": "中新网中国",
@@ -2527,6 +2852,34 @@
    ]
   },
   {
+   "title": "Nobel laureate Michael Levitt: Global health cooperation inevitable",
+   "link": "https://news.cgtn.com/news/2026-11-29/Nobel-laureate-Michael-Levitt-Global-health-cooperation-inevitable-1Stror61xx6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T14:56:39.000Z",
+   "summary": "Nobel laureate Michael Levitt: Global health cooperation inevitable",
+   "regions": []
+  },
+  {
+   "title": "China, Myanmar mark 70 years of border friendship",
+   "link": "https://news.cgtn.com/news/2026-11-29/China-Myanmar-mark-70-years-of-border-friendship-1StpEio8rFC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T14:47:53.000Z",
+   "summary": "A gathering of border residents from China and Myanmar was held in Mangshi, southwest China's Yunnan Province, on Sunday…",
+   "regions": [
+    "缅甸",
+    "亚太",
+    "中国"
+   ]
+  },
+  {
+   "title": "Dongfeng Landing Site prepared for astronauts' return",
+   "link": "https://news.cgtn.com/news/2026-11-29/Dongfeng-Landing-Site-prepared-for-astronauts-return-1StaX6hAzDi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T14:33:57.000Z",
+   "summary": "Dongfeng Landing Site prepared for astronauts' return",
+   "regions": []
+  },
+  {
    "title": "奥运冠军侯志慧：精神的力量能够推动人突破自我",
    "link": "https://www.chinanews.com.cn/ty/2026/11-29/10739776.shtml",
    "source": "中新网滚动",
@@ -2535,6 +2888,22 @@
    "regions": [
     "北京"
    ]
+  },
+  {
+   "title": "How does it feel to ride in a Shenzhou spaceship?",
+   "link": "https://news.cgtn.com/news/2026-11-29/How-does-it-feel-to-ride-in-a-Shenzhou-spaceship--1StcfXMPuNy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T14:30:58.000Z",
+   "summary": "How does it feel to ride in a Shenzhou spaceship?",
+   "regions": []
+  },
+  {
+   "title": "The first words awaiting astronauts back on Earth",
+   "link": "https://news.cgtn.com/news/2026-11-29/The-first-words-awaiting-astronauts-back-on-Earth-1StbCvzawrS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T14:21:17.000Z",
+   "summary": "The first words awaiting astronauts back on Earth",
+   "regions": []
   },
   {
    "title": "广西第十一届残运会暨第六届特奥会首金诞生",
@@ -2573,6 +2942,17 @@
    "summary": "中新网漳州11月29日电 (张金川 林昕蓉 杨婉真)11月29日，以“数智技术驱动中医药研究范式变革”为主题的第四届“中医药前沿交叉技术”博士后学术交流活动在福建漳州开幕。",
    "regions": [
     "福建"
+   ]
+  },
+  {
+   "title": "China to launch weeklong publicity campaign on Constitution",
+   "link": "https://news.cgtn.com/news/2026-11-29/China-to-launch-weeklong-publicity-campaign-on-Constitution-1StjQlTEUKI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T13:52:42.000Z",
+   "summary": "China will begin its weeklong campaign to improve public knowledge of the Constitution on December 1, known as \"Constitu…",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -2828,6 +3208,17 @@
    ]
   },
   {
+   "title": "China conducts military, law-enforcement patrols around Huangyan Dao",
+   "link": "https://news.cgtn.com/news/2026-11-29/China-conducts-military-law-enforcement-patrols-around-Huangyan-Dao-1StaAMKpO8M/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T11:38:03.000Z",
+   "summary": "The Chinese military and the China Coast Guard (CCG) conducted combat readiness patrols and law-enforcement patrols, res…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "中国核电领域首个自主可控三维工厂设计软件“核枢龙宸”发布",
    "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739672.shtml",
    "source": "中新网中国",
@@ -3043,6 +3434,17 @@
    ]
   },
   {
+   "title": "Medical journey to China: Eva's fight for a brighter childhood",
+   "link": "https://news.cgtn.com/news/2026-11-29/Why-are-more-overseas-patients-coming-to-China-for-treatment--1SsOUapsju0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T09:30:58.000Z",
+   "summary": "Medical journey to China: Eva's fight for a brighter childhood",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "广西谋划五年新局：五个关键词勾勒八桂未来",
    "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739647.shtml",
    "source": "中新网中国",
@@ -3085,6 +3487,14 @@
    ]
   },
   {
+   "title": "Nanputuo Temple: A blend of heritage and scenery in Xiamen",
+   "link": "https://news.cgtn.com/news/2026-11-29/Nanputuo-Temple-A-blend-of-heritage-and-scenery-in-Xiamen-1SsY7rp4rkI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T08:18:33.000Z",
+   "summary": "First established during the Tang Dynasty (618-907), Nanputuo Temple is a renowned Buddhist temple and a popular destina…",
+   "regions": []
+  },
+  {
    "title": "广西融水苗族芦笙斗马节开幕 民族风情引客至",
    "link": "https://www.chinanews.com.cn/tp/2026/11-29/10739617.shtml",
    "source": "中新网滚动",
@@ -3103,6 +3513,14 @@
    "regions": [
     "佛山"
    ]
+  },
+  {
+   "title": "From Karakoram to Arabian Sea, Ep. 12: Gwadar and Beyond",
+   "link": "https://news.cgtn.com/news/2026-11-29/From-Karakoram-to-Arabian-Sea-Ep-12-Gwadar-and-Beyond-1SsTYM9D4qc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T07:23:49.000Z",
+   "summary": "From Karakoram to Arabian Sea, Ep. 12: Gwadar and Beyond",
+   "regions": []
   },
   {
    "title": "宁夏银川冬日骑行渐“热” 环湖绿道串起一城湖色",
@@ -3201,6 +3619,26 @@
    ]
   },
   {
+   "title": "Expert: Defeating cancer depends heavily on cross-border collaboration",
+   "link": "https://news.cgtn.com/news/2026-11-29/Expert-Defeating-cancer-depends-heavily-on-cross-border-collaboration-1SsNiuNd3SU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T06:45:57.000Z",
+   "summary": "Expert: Defeating cancer depends heavily on cross-border collaboration",
+   "regions": []
+  },
+  {
+   "title": "Dialogue on China's governance and world development held in Sri Lanka",
+   "link": "https://news.cgtn.com/news/2026-11-29/Dialogue-on-China-s-governance-and-world-development-held-in-Sri-Lanka-1SsMB0unir6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T06:36:36.000Z",
+   "summary": "China's Governance and Worldwide Development Global Dialogue was held in Colombo, Sri Lanka, on Friday, enabling partici…",
+   "regions": [
+    "中国",
+    "亚太",
+    "斯里兰卡"
+   ]
+  },
+  {
    "title": "甘肃丝路游兴起“火星之旅”",
    "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739586.shtml",
    "source": "中新网社会",
@@ -3265,6 +3703,17 @@
    ]
   },
   {
+   "title": "Teenage skater Zhang Zixia sparks China's double bronze in Shanghai",
+   "link": "https://news.cgtn.com/news/2026-11-29/Teenage-skater-Zhang-Zixia-sparks-China-s-double-bronze-in-Shanghai-1SsCGGVvn7q/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T05:57:09.000Z",
+   "summary": "Teenage skater Zhang Zixia sparks China's double bronze in Shanghai",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "中国天基云技术验证双星成功发射 在轨验证天基信息服务体系建设",
    "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739564.shtml",
    "source": "中新网中国",
@@ -3273,6 +3722,28 @@
    "regions": [
     "北京",
     "太原"
+   ]
+  },
+  {
+   "title": "New evidence on Japan's chemical warfare during WWII unveiled",
+   "link": "https://news.cgtn.com/news/2026-11-29/New-evidence-on-Japan-s-chemical-warfare-during-WWII-unveiled-1SsK4fdleYU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T05:24:57.000Z",
+   "summary": "New evidence on Japan's chemical warfare during WWII unveiled",
+   "regions": [
+    "日本",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Explainer: The 1992 Consensus and the one-China principle",
+   "link": "https://news.cgtn.com/news/2026-11-29/Explainer-The-1992-Consensus-and-the-one-China-principle-1SsBiio1KW4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T04:45:44.000Z",
+   "summary": "CGTN explains what the 1992 Consensus is and why it is significant for cross-Strait relations, based on official stateme…",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -3334,6 +3805,19 @@
    "regions": [
     "临沧",
     "云南"
+   ]
+  },
+  {
+   "title": "Belgium welcomes giant panda Ran Ran from China",
+   "link": "https://news.cgtn.com/news/2026-11-29/Belgium-welcomes-giant-panda-Ran-Ran-from-China-1SsBa0o9YJO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T03:40:29.000Z",
+   "summary": "Belgium welcomes giant panda Ran Ran from China",
+   "regions": [
+    "中国",
+    "亚太",
+    "比利时",
+    "欧洲"
    ]
   },
   {
@@ -3607,6 +4091,17 @@
    ]
   },
   {
+   "title": "Lasting China-Africa ties lie in mutual respect, shared development",
+   "link": "https://news.cgtn.com/news/2026-11-29/Lasting-China-Africa-ties-lie-in-mutual-respect-shared-development-1StbKtcsw24/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-29T12:48:36.000Z",
+   "summary": "From infrastructure development and market opening to people-to-people exchanges, China-Africa cooperation reflects a co…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "财经调查丨饮水工程糊涂账 四个部门竟有四种说法",
    "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739742.shtml",
    "source": "中新网社会",
@@ -3831,5 +4326,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-11-29T22:58:42.833Z"
+ "updatedAt": "2026-11-30T04:02:54.281Z"
 }

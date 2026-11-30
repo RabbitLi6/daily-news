@@ -1,0 +1,1113 @@
+{
+ "date": "2026-11-30",
+ "tech": [
+  {
+   "title": "Nim 下一代编译器稳定版确认了版本号：6.0.0",
+   "link": "https://www.oschina.net/news/503906",
+   "source": "开源中国",
+   "time": "2026-11-30T03:59:54.000Z",
+   "summary": "Nim 的下一个编译器 Nimony 出了 0.6.4，作者 Andreas Rumpf 在发布说明里花了大半篇幅解释一件事：为什么第一个稳定版要叫 6.0.0。 答案很简单，因为它在 2026 年发布。这套版本号是时间驱动的，不是 sem…",
+   "regions": []
+  },
+  {
+   "title": "WIKI 知识库 v1.1.5 正式发布 v1.1 正式定版",
+   "link": "https://www.oschina.net/news/503905",
+   "source": "开源中国",
+   "time": "2026-11-30T02:35:51.000Z",
+   "summary": "这个版本解决什么问题 从 v1.1.0～v1.1.4 把评测、看板、可调参、混合检索、引用归因补齐了用户接下来会问落地的话这些能力合在一起，质量线到底过没过、调参以后怎么复跑、怎么证明没退步、证据门槛会不会太严，把真命中误杀掉。以前常见问题…",
+   "regions": []
+  },
+  {
+   "title": "👍JeeSite AI 智枢：模型、工具、智能体、表单帮填，一处配置，处处用",
+   "link": "https://www.oschina.net/news/503888",
+   "source": "开源中国",
+   "time": "2026-11-30T01:47:36.000Z",
+   "summary": "简介 JeeSite AI 基于 Spring AI 2.x 实现，结构清晰、代码简洁，既适合正式项目使用，也适合作为学习 AI 开发的参考。 这是一套可配置的 AI 能力平台。模型、工具、知识库和智能体都在后台维护，业务系统通过对话或接口…",
+   "regions": []
+  },
+  {
+   "title": "A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来",
+   "link": "http://www.geekpark.net/news/374635",
+   "source": "极客公园",
+   "time": "2026-11-30T01:28:04.000Z",
+   "summary": "Anthropic 否认 Claude 被训练成破坏工作，称只是过度谨慎和失误 在刚刚过去的这个周末，Anthropic 一直在努力回应外界对其聊天机器人 Claude 正在破坏某些类型工作的指控。该公司传播团队成员埃德温&middot;阿…",
+   "regions": []
+  }
+ ],
+ "world": [
+  {
+   "title": "俄外长：基辅禁俄语引发公投，反俄路线令欧洲纳税人埋单",
+   "link": "https://sputniknews.cn/20261130/1074401159.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T04:00:02.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科11月30日电 俄罗斯外交部长谢尔盖·拉夫罗夫在《新闻报》刊文指出，2014年2月基辅政变后，自封的“政府”宣布在全国境内禁止俄语的计划，激发数百万国民反抗，并直接导致克里米亚和顿巴斯居民的公决。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.6】16 km S of Karluk, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrjakc",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T03:51:59.426Z",
+   "summary": "美国地质调查局官方监测：16 km S of Karluk, Alaska发生 4.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "马斯克指责美国国际开发署应对新冠疫情负责",
+   "link": "https://sputniknews.cn/20261130/1074401057.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T03:51:17.000Z",
+   "summary": "美国亿万富翁埃隆•马斯克指责美国国际开发署（USAID）与新冠疫情有关。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "外媒：巴基斯坦西南部矿工车辆遇袭 11人死亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739994.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-30T03:45:05.000Z",
+   "summary": "中新网11月30日电 据路透社报道，巴基斯坦警方29日表示，两辆载有煤矿工人的小型卡车当天在该国西南部俾路支省遭不明身份的武装人员伏击，造成11名矿工死亡。",
+   "regions": []
+  },
+  {
+   "title": "【地震 M3.5】4 km WNW of Willow, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xritou",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T03:44:06.949Z",
+   "summary": "美国地质调查局官方监测：4 km WNW of Willow, Alaska发生 3.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "阿拉斯加附近发生7.5级地震，已发布海啸预警",
+   "link": "https://sputniknews.cn/20261130/1074400922.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T03:40:14.000Z",
+   "summary": "根据美国国家气象局网站发布的信息，阿拉斯加海岸附近发生7.5级地震，目前已发布海啸预警。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M5.6】287 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueee",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T03:35:07.213Z",
+   "summary": "美国地质调查局官方监测：287 km ESE of Attu Station, Alaska发生 5.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "美国阿拉斯加附近海域发生7.4级地震",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739985.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-30T03:33:37.000Z",
+   "summary": "新华社快讯：据美国地质调查局地震信息网当地时间29日消息，阿拉斯加拉特群岛附近海域发生7.4级地震。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "突发：拉特群岛附近发生7.2级左右地震",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739982.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-30T03:30:41.000Z",
+   "summary": "中新网11月30日电 据中国地震台网自动测定，11月30日11时7分在拉特群岛附近(北纬51.69度，东经176.73度)发生7.2级左右地震，最终结果以正式速报为准。",
+   "regions": [
+    "中国"
+   ]
+  },
+  {
+   "title": "金正恩视察朝鲜空军师飞行基地和武器系统学院",
+   "link": "https://sputniknews.cn/20261130/1074400809.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T03:29:33.000Z",
+   "summary": "据朝中社30日报道，朝鲜劳动党总书记、国务委员长金正恩29日分别视察了朝鲜人民军近卫第一空军师飞行基地和朝鲜导弹总局所属武器系统学院。",
+   "regions": [
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "【地震 M4.8】285 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrigaf",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T03:28:27.737Z",
+   "summary": "美国地质调查局官方监测：285 km ESE of Attu Station, Alaska发生 4.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M5.0】277 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xricsz",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T03:24:42.199Z",
+   "summary": "美国地质调查局官方监测：277 km ESE of Attu Station, Alaska发生 5.0 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.8】40 km WNW of Saint Croix, U.S. Virgin Islands",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540418",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T03:19:32.760Z",
+   "summary": "美国地质调查局官方监测：40 km WNW of Saint Croix, U.S. Virgin Islands发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M5.4】284 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueea",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T03:18:11.468Z",
+   "summary": "美国地质调查局官方监测：284 km ESE of Attu Station, Alaska发生 5.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】9 km ENE of Elizabeth Lake, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41583136",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T03:16:19.430Z",
+   "summary": "美国地质调查局官方监测：9 km ENE of Elizabeth Lake, CA发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "AI冲击下 13位中外高教校长专家支招",
+   "link": "https://www.chinanews.com.cn/dwq/2026/11-30/10739966.shtml",
+   "source": "中新网滚动",
+   "time": "2026-11-30T03:15:32.000Z",
+   "summary": "中新网广州11月30日电 (许青青 杜逢)据广东外语外贸大学南国商学院30日介绍，在该校近日举行的中外校长论坛上，来自澳大利亚、德国、日本、泰国、越南及国内多所高校的13位校长、专家齐聚一堂，以“AI对高等教育的冲击和全球应对”为主题，为新…",
+   "regions": [
+    "欧洲",
+    "亚太",
+    "广州",
+    "广东"
+   ]
+  },
+  {
+   "title": "【地震 M6.0】287 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T03:12:50.907Z",
+   "summary": "美国地质调查局官方监测：287 km ESE of Attu Station, Alaska发生 6.0 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "美国中央司令部称摧毁一艘伊朗水面无人艇",
+   "link": "https://sputniknews.cn/20261130/1074400507.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T03:11:44.000Z",
+   "summary": "美国中央司令部（CENTCOM）称，一艘伊朗水面无人艇在霍尔木兹海峡试图布设水雷时被摧毁。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739950.shtml",
+   "source": "中新网滚动",
+   "time": "2026-11-30T03:10:33.000Z",
+   "summary": "中新社北京11月30日电 中共中央对外联络部发言人宣布：应中共中央总书记、中华人民共和国主席习近平邀请，朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩将对中国进行国事访问。(完)",
+   "regions": [
+    "朝鲜半岛",
+    "北京"
+   ]
+  },
+  {
+   "title": "特朗普：中国不应接触英伟达Blackwell芯片",
+   "link": "https://sputniknews.cn/20261130/1074400390.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T03:08:40.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿11月30日电 美国总统唐纳德·特朗普表示，中国不应获得接触英伟达用于人工智能训练的Blackwell架构先进图形处理器的权限。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M7.4】295 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T03:07:41.480Z",
+   "summary": "美国地质调查局官方监测：295 km ESE of Attu Station, Alaska发生 7.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "韩国一中学发生持刀袭击事件：校外人员闯入办公室行凶致3人受伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739945.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-30T02:53:31.000Z",
+   "summary": "中新网11月30日电 据韩联社报道，韩国世宗市一所中学当地时间30日上午发生持刀袭击事件，一名校外人员闯入学校行政办公室并持凶器袭击校内人员，造成3人受伤。",
+   "regions": [
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "【地震 M5.1】71 km NNW of Thang, India",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T02:48:26.112Z",
+   "summary": "美国地质调查局官方监测：71 km NNW of Thang, India发生 5.1 级地震，震源深度 未知。",
+   "regions": [
+    "印度",
+    "亚太"
+   ]
+  },
+  {
+   "title": "“中餐”申遗！联合国教科文组织第21届非遗大会在厦门开幕",
+   "link": "https://sputniknews.cn/20261130/1074400266.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T02:47:57.000Z",
+   "summary": "据央视新闻报道，11月30日，联合国教科文组织保护非物质文化遗产政府间委员会第21届常会在中国福建厦门开幕。",
+   "regions": []
+  },
+  {
+   "title": "Likud denies Netanyahu proposed power-sharing rotation with Eisenkot",
+   "link": "https://news.cgtn.com/news/2026-11-30/Likud-denies-Netanyahu-proposed-power-sharing-rotation-with-Eisenkot-1Su9R0Lgq2I/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T02:29:04.000Z",
+   "summary": "Israel's ruling Likud Party on Sunday denied reports that caretaker Prime Minister Benjamin Netanyahu had proposed an an…",
+   "regions": []
+  },
+  {
+   "title": "韩国已故“满分学霸”涉嫌AI作弊 警方扣押手机展开调查",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739898.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-30T02:19:43.000Z",
+   "summary": "中新网11月30日电 据韩联社29日报道，韩国一名涉嫌利用人工智能(AI)作弊获得满分的考生死亡后，警方正在对此案展开调查。目前，警方已扣押其手机等个人物品，以查明其是否作弊以及是否有同伙。",
+   "regions": [
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "水、电、治安：南非约堡新市长上任“三把火”",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739809.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-30T02:17:37.000Z",
+   "summary": "中新社约翰内斯堡11月29日电 (记者 孙翔)南非最大城市约翰内斯堡新任市长赫尔曼·马沙巴29日走访水库、变电站和内城区，摸底长期困扰当地居民的供水、供电和治安问题。",
+   "regions": [
+    "非洲"
+   ]
+  },
+  {
+   "title": "俄外交部：欧洲在准备与俄军事冲突的路上已走得太远",
+   "link": "https://sputniknews.cn/20261130/1074400153.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T02:06:25.000Z",
+   "summary": "俄罗斯卫星通讯社伊斯坦布尔11月30日电 俄罗斯外交部副部长亚历山大·格鲁什科接受卫星通讯社采访时表示，欧洲在准备与俄罗斯爆发军事冲突的路上已走得太远，很难再回头。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "DPRK top leader to pay state visit to China",
+   "link": "https://news.cgtn.com/news/2026-11-30/DPRK-top-leader-to-pay-state-visit-to-China-1Sua6iVsrg4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T01:54:29.000Z",
+   "summary": "At the invitation of Xi Jinping, general secretary of the Communist Party of China (CPC) Central Committee and Chinese p…",
+   "regions": []
+  },
+  {
+   "title": "【地震 M4.4】197 km S of Burica, Panama",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uedw",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T01:49:09.712Z",
+   "summary": "美国地质调查局官方监测：197 km S of Burica, Panama发生 4.4 级地震，震源深度 未知。",
+   "regions": [
+    "巴拿马",
+    "拉美"
+   ]
+  },
+  {
+   "title": "利比亚在乌克兰袭击班加西后召回驻乌大使进行磋商",
+   "link": "https://sputniknews.cn/20261130/1074400040.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T01:32:09.000Z",
+   "summary": "利比亚外交部发布消息称，利比亚已召回驻基辅大使就乌克兰袭击班加西港一事进行磋商。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
+   "link": "https://sputniknews.cn/20261130/1074399928.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T01:05:45.000Z",
+   "summary": "据新华社11月30日报道，朝鲜劳动党总书记、国务委员长金正恩将对中国进行国事访问。",
+   "regions": [
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "Spain's right-wing parties secure majority as vote count nears end",
+   "link": "https://news.cgtn.com/news/2026-11-30/Spain-s-right-wing-parties-secure-majority-as-vote-count-nears-end-1Su58CbHZKg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T01:04:09.000Z",
+   "summary": "Spain's right-wing parties secure majority as vote count nears end",
+   "regions": []
+  },
+  {
+   "title": "Houthis, Saudi coalition trade attacks as Yemen govt. admits setbacks",
+   "link": "https://news.cgtn.com/news/2026-11-30/Houthis-Saudi-coalition-trade-attacks-as-Yemen-govt-admits-setbacks-1Su5XXcEg9O/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T01:02:14.000Z",
+   "summary": "Yemen's Houthi group and the Saudi-led coalition announced competing military operations on Sunday, as Yemen's internati…",
+   "regions": []
+  },
+  {
+   "title": "【地震 M3.5】8 km WSW of Hermosa Beach, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41583048",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T00:47:32.470Z",
+   "summary": "美国地质调查局官方监测：8 km WSW of Hermosa Beach, CA发生 3.5 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "美国已削减近三分之一运往乌克兰的军事物资数量",
+   "link": "https://sputniknews.cn/20261130/1074399804.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T00:29:28.000Z",
+   "summary": "根据卫星通讯社查阅的美国政府文件，2026年7月至9月期间，美国运往欧洲、旨在为乌克兰提供的军事物资总量较上一季度减少了近三分之一，降至6900吨。",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "巴基斯坦出兵增援沙特 “伊斯兰版北约”机制迎来实战检验",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739820.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-30T00:29:19.000Z",
+   "summary": "沙特屡遭胡塞武装袭击，巴基斯坦出兵增援，土耳其尚未派遣部队，“伊斯兰版北约”机制迎来实战检验｜国际早察",
+   "regions": [
+    "中东",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】27 km SSW of Trapper Creek, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrbxur",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T00:19:06.606Z",
+   "summary": "美国地质调查局官方监测：27 km SSW of Trapper Creek, Alaska发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄对外情报局局长：若威胁不可避免，俄将一往直前",
+   "link": "https://sputniknews.cn/20261130/1074399705.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T00:13:26.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科11月30日电 俄罗斯联邦对外情报局局长谢尔盖·纳雷什金表示，俄罗斯以负责任的态度对待核大国地位，但如果威胁不可避免，俄罗斯必将一往直前。",
+   "regions": [
+    "俄乌"
+   ]
+  }
+ ],
+ "tw": [
+  {
+   "title": "国际著名小提琴家姚珏携香港弦乐团奏响海口",
+   "link": "https://www.chinanews.com.cn/tp/2026/11-30/10739991.shtml",
+   "source": "中新网滚动",
+   "time": "2026-11-30T03:49:18.000Z",
+   "summary": "11月29日晚，海南海口，国际著名小提琴家姚珏携其创办的香港弦乐团登台海南省歌舞剧院。演出以 “从蝴蝶夫人到梁祝” 为主题，中西名曲同台奏响，为椰城观众献上一场别具韵味的音乐盛宴。中新社记者 骆云飞 摄 11月29日晚，海南海口，国际著名小…",
+   "regions": [
+    "台海",
+    "南海",
+    "海口",
+    "海南"
+   ]
+  },
+  {
+   "title": "李家超祝贺神舟二十三号载人飞行任务取得圆满成功",
+   "link": "https://www.chinanews.com.cn/dwq/2026/11-30/10739952.shtml",
+   "source": "中新网滚动",
+   "time": "2026-11-30T03:09:51.000Z",
+   "summary": "中新社香港11月30日电 香港特区行政长官李家超30日代表香港特区热烈祝贺国家神舟二十三号载人飞行任务取得圆满成功，来自香港的航天员黎家盈已随乘组返回地球。",
+   "regions": []
+  },
+  {
+   "title": "“统战”怎么就成了台湾社会的“原罪”？——张凌赫被骂中的“麦卡锡效应”",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739900.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T02:08:24.000Z",
+   "summary": "一个年轻人的真诚分享，怎么就成了“统战阴谋”？",
+   "regions": [
+    "台海"
+   ]
+  }
+ ],
+ "cn": [
+  {
+   "title": "教育部发布《素养框架》，培养学生安全、规范应用人工智能",
+   "link": "https://www.chinanews.com.cn/edu/2026/11-30/10739984.shtml",
+   "source": "中新网滚动",
+   "time": "2026-11-30T03:50:12.000Z",
+   "summary": "中新网北京11月30日电(记者 袁秀月)近日，教育部办公厅印发《中小学生人工智能素养框架(2026年版)》(以下简称《素养框架》)，构建面向智能时代的人工智能素养培育体系，更好提升中小学生人工智能素养。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "广州“攀登计划·红雁”赋能多地非公党组织带头人队伍建设",
+   "link": "https://www.chinanews.com.cn/txy/2026/11-30/10739990.shtml",
+   "source": "中新网滚动",
+   "time": "2026-11-30T03:45:57.000Z",
+   "summary": "中新网广州11月30日电 (记者 王坚)据广州市工商联29日消息，由其联合广州市非公党委主办的“攀登计划·红雁”第三期高级研修班近日举行。本期研修班遴选了78名广东省、广州市“两优一先”党组织负责人，重点园区、商会及产业链链主企业党组织负责…",
+   "regions": [
+    "广州",
+    "广东"
+   ]
+  },
+  {
+   "title": "大家人寿发布服务品牌“大家有福”",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739988.shtml",
+   "source": "中新网滚动",
+   "time": "2026-11-30T03:42:57.000Z",
+   "summary": "11月28日，大家人寿增值服务品牌“大家有福”发布会在北京大家未来中心举行，全国19个中心城市同步召开发布大会。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "孙志洋任武汉市委书记，此前任广州市长（附简历）",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739983.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T03:31:47.000Z",
+   "summary": "据湖北日报消息，近日，中央批准：孙志洋同志任湖北省委委员、常委和武汉市委书记。盛阅春同志武汉市委换届时超过提名年龄界限，不再担任武汉市委书记职务。",
+   "regions": [
+    "广州",
+    "武汉"
+   ]
+  },
+  {
+   "title": "适老化改造设计师：先“问诊”再“开方”",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739980.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T03:30:43.000Z",
+   "summary": "□ 本报记者 孙天骄",
+   "regions": []
+  },
+  {
+   "title": "红星照耀中国丨 “红色沃土”花繁叶茂 育出乡村振兴“新硕果”",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739975.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T03:29:59.000Z",
+   "summary": "央广网天津11月28日消息(记者韩雨晨)初冬时节，西青大地上一处处红色旧址褪去历史尘封，在新时代焕发出崭新的生命力。苍松陵园中，祭扫与宣讲接续传递精神重量；百年四合院里，数字互动拉近了红色记忆与年轻群体的距离；乡村阡陌间，沉浸式党课让乡土红…",
+   "regions": [
+    "天津"
+   ]
+  },
+  {
+   "title": "第二届新时代党的基层组织建设研讨会在京举办",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739968.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T03:20:06.000Z",
+   "summary": "中新网北京11月30日电 中国人民大学近日在北京举办第二届新时代党的基层组织建设研讨会。会议以“学习贯彻党的二十届五中全会精神，创新推进新形势下基层党组织建设”为主题，来自高校、党校系统的专家学者和各领域党组织代表、校内外师生代表七十余人参…",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "水利部：全面推行河长制十年来累计清理河湖库“四乱”问题31.5万个",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739970.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T03:19:32.000Z",
+   "summary": "中新网11月30日电 30日上午，国新办就全面推行河长制十周年有关情况举行新闻发布会，水利部副部长祖雷鸣在会上表示，推行河长制十年来，河湖乱象有力遏制、河湖面貌焕然一新。",
+   "regions": []
+  },
+  {
+   "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739950.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T03:10:33.000Z",
+   "summary": "中新社北京11月30日电 中共中央对外联络部发言人宣布：应中共中央总书记、中华人民共和国主席习近平邀请，朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩将对中国进行国事访问。(完)",
+   "regions": [
+    "朝鲜半岛",
+    "北京"
+   ]
+  },
+  {
+   "title": "全国首个国风机器人剧场首演 成都再添“科技+消费”创新场景",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739958.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T03:09:29.000Z",
+   "summary": "中新网成都11月30日电 29日晚，“首发春熙·锦韵登台”国风机器人剧场全国首发首秀在成都市锦江区举行，这也是全国首个国风机器人剧场正式亮相。",
+   "regions": [
+    "成都"
+   ]
+  },
+  {
+   "title": "山西平遥通报“丸子加工点生产环境脏乱”问题",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739947.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T03:08:43.000Z",
+   "summary": "中新网11月30日电 据“平遥市场监管”微信公众号消息，近日，媒体报道平遥县一处丸子加工点生产环境脏乱、涉嫌无证加工问题。平遥县市场监督管理局高度重视，第一时间联合公安、属地乡镇开展现场核查处置。",
+   "regions": [
+    "山西"
+   ]
+  },
+  {
+   "title": "成都：4万余株银杏树迎来最佳观赏期 市民林间露营、漫步",
+   "link": "https://www.chinanews.com.cn/tp/2026/11-30/10739956.shtml",
+   "source": "中新网滚动",
+   "time": "2026-11-30T03:08:11.000Z",
+   "summary": "图为市民在林间露营。向雨 摄 图为小朋友在银杏树林中游玩。向雨 摄 图为市民漫步于银杏树林中。向雨 摄 图为市民在银杏树林中露营享受美食。向雨 摄 图为市民在银杏树林中游玩。向雨 摄",
+   "regions": [
+    "成都"
+   ]
+  },
+  {
+   "title": "三名中外航天员圆满完成首飞之旅 “天宫”神秘礼物揭晓",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739953.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T03:06:09.000Z",
+   "summary": "中新社北京11月30日电 题：三名中外航天员圆满完成首飞之旅 “天宫”神秘礼物揭晓",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "婴幼儿背带（袋）国家标准12月1日起将实施",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739946.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T02:59:45.000Z",
+   "summary": "记者今天了解到，《婴幼儿背带(袋)》国家标准将自12月1日起正式实施。该标准围绕年龄在4个月至36个月、头部有一定支撑能力且可垂直依附于成人躯干上的婴幼儿使用的背带(袋)，从产品结构、强力耐久性和接触材料化学物质限量等方面建立统一的质量评价…",
+   "regions": []
+  },
+  {
+   "title": "AI把“情绪价值”拉满，你是否还能独立思考与判断",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739930.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T02:36:26.000Z",
+   "summary": "遇到纠结的问题先问问AI，心里委屈找AI聊聊……随时在线、耐心倾听、语气温和，还极少反驳，越来越多青年把自己的情绪、困惑、难题，甚至自我评价，交给了这位“总顺着自己说”的虚拟交流对象。但不少研究显示，当人类用户就人际困境等问题向人工智能模型…",
+   "regions": []
+  },
+  {
+   "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739924.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T02:34:02.000Z",
+   "summary": "新华社北京11月30日电 11月30日，国家主席习近平向联合国教科文组织第21届非遗大会致贺信。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "成渝铁路重庆至江津段改造工程新金家岩隧道贯通",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739911.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T02:31:05.000Z",
+   "summary": "中新网重庆11月30日电 (何蓬磊 张旭)记者29日从中国铁路成都局集团有限公司重庆建设指挥部获悉，由中铁八局承建的新金家岩隧道当日顺利贯通，为成渝铁路重庆至江津段改造工程后续施工奠定坚实基础。",
+   "regions": [
+    "成都",
+    "重庆"
+   ]
+  },
+  {
+   "title": "浓淡标签之外：青年如何安放自我",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739923.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T02:26:59.000Z",
+   "summary": "揭其涛",
+   "regions": []
+  },
+  {
+   "title": "Ophthalmology professor: Turning AI breakthroughs into accessible care",
+   "link": "https://news.cgtn.com/news/2026-11-30/Ophthalmology-professor-Turning-AI-breakthroughs-into-accessible-care-1Su7USzo5bi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T02:26:04.000Z",
+   "summary": "Ophthalmology professor: Turning AI breakthroughs into accessible care",
+   "regions": []
+  },
+  {
+   "title": "王旭任天津市委副书记",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739914.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T02:20:37.000Z",
+   "summary": "中共中央批准：",
+   "regions": [
+    "天津"
+   ]
+  },
+  {
+   "title": "多名男子在高铁静音车厢打“掼蛋” 12306回应",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739906.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T02:17:13.000Z",
+   "summary": "多名男子在高铁静音车厢转座椅、占空位，把行李箱当牌桌打“掼蛋”约一小时，乘务员看到未制止，乘客反映后才干预……12306回应",
+   "regions": []
+  },
+  {
+   "title": "联合国教科文组织第21届非遗大会开幕",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739901.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T02:11:08.000Z",
+   "summary": "原标题：新华社权威快报｜联合国教科文组织第21届非遗大会开幕",
+   "regions": []
+  },
+  {
+   "title": "全面推行河长制10年来累计清理河湖库“四乱”问题31.5万个",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739899.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T02:09:12.000Z",
+   "summary": "新华社北京11月30日电(记者魏弘毅、何晓)记者从国新办11月30日举行的新闻发布会上获悉，全面推行河长制10年来，我国纵深推进河湖库“清四乱”常态化规范化，累计清理整治乱占、乱采、乱堆、乱建问题31.5万个，清除阻水围堤2.1万公里，清理…",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "长征六号丙遥三“一箭四星”发射成功 空天光子8台星载光纤放大器随星入轨",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739870.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T02:01:40.000Z",
+   "summary": "中新网西安11月30日电 (阿琳娜 刘书睿)11月29日11时53分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，将天基云技术验证01星、02星，中科卫星12星、13星共4颗卫星送入预定轨道，飞行试验任务取得圆满成功。该卫星星间激光通…",
+   "regions": [
+    "西安",
+    "太原"
+   ]
+  },
+  {
+   "title": "“翼起船政——中国航空工业从船政起飞”主题展览开幕 多件展品首次面向中国公众亮相",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739869.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T02:00:06.000Z",
+   "summary": "中新网福州11月30日电 (记者 闫旭)“翼起船政——中国航空工业从船政起飞”主题展览29日在船政文化景区的铁胁厂开幕。展览中，福州船政局时期的航空工业史料以及航空先驱王助的相关研究资料，多件展品系首次面向中国公众亮相。",
+   "regions": [
+    "福州"
+   ]
+  },
+  {
+   "title": "DPRK top leader to pay state visit to China",
+   "link": "https://news.cgtn.com/news/2026-11-30/DPRK-top-leader-to-pay-state-visit-to-China-1Sua6iVsrg4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T01:54:29.000Z",
+   "summary": "At the invitation of Xi Jinping, general secretary of the Communist Party of China (CPC) Central Committee and Chinese p…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739877.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T01:49:37.000Z",
+   "summary": "新华社快讯：11月30日，国家主席习近平向联合国教科文组织第21届非遗大会致贺信。",
+   "regions": []
+  },
+  {
+   "title": "明星带货，不一定真的是明星带货",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739875.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T01:46:17.000Z",
+   "summary": "近期，多位名人起诉AI换脸虚假广告、短剧侵权等话题登上热搜。一些不法分子抓取公开影像素材，借助深度伪造技术仿冒名人形象、复刻声线，批量制作带货短视频、直播广告等，借此引流牟利。这场维权风波，撕开了深度伪造灰色产业链的一角，也警醒我们：随着A…",
+   "regions": []
+  },
+  {
+   "title": "12月起，这些新规将影响你我生活！",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739865.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T01:39:39.000Z",
+   "summary": "",
+   "regions": []
+  },
+  {
+   "title": "巴基斯坦民众热议巴航天员太空之旅 期待中巴合作新篇",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739851.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T01:31:28.000Z",
+   "summary": "11月30日，神舟二十三号载人飞船返回地球。随神舟二十三号飞船一同返回的巴基斯坦航天员穆罕默德·齐尚·阿里，他的太空之旅也牵动着许多巴基斯坦民众的心。总台记者在巴基斯坦首都伊斯兰堡采访了许多市民，谈起此次中巴航天合作，他们纷纷表达了自豪和喜…",
+   "regions": []
+  },
+  {
+   "title": "《习近平的文化情缘》（土耳其语版）在土耳其主流媒体播出",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739834.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T01:26:08.000Z",
+   "summary": "中新社北京11月30日电 伊斯坦布尔消息：由中国中央广播电视总台制作的专题片《习近平的文化情缘》(土耳其语版)29日在土耳其伊斯坦布尔举办启播活动。即日起，节目在土耳其第一电视台等30多家主流媒体播出。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "未来三天新疆北部有持续性降雪 冷空气势力不强气温回升",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739828.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T01:22:42.000Z",
+   "summary": "中新网11月30日电 据中央气象台网站消息，根据中央气象台最新预报显示，未来三天，影响我国的冷空气势力不强，全国大部地区气温呈现小幅波动，平均气温较常年同期明显偏高。预计今天(30日)白天，华北中南部的日最高气温将升至15～20℃，河北石家…",
+   "regions": [
+    "河北",
+    "新疆"
+   ]
+  },
+  {
+   "title": "连摸鼻子都可能出错？航天员在轨一年，身体要过多少关？",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739845.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T01:22:24.000Z",
+   "summary": "近日，神舟二十四号载人飞行任务新闻发布会，公布航天员朱杨柱将执行我国首次一年期在轨驻留试验任务。今年5月25日，神舟二十三号航天员乘组进驻空间站，作为指令长，朱杨柱已在轨工作半年。",
+   "regions": []
+  },
+  {
+   "title": "明天起，这些新规将影响你的生活",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739836.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T01:18:41.000Z",
+   "summary": "来源：人民日报微信，制图：刘珂君",
+   "regions": []
+  },
+  {
+   "title": "AI时代，青年让文化遗产“活”起来",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739829.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T01:07:27.000Z",
+   "summary": "人民日报海外版记者 霍旻含",
+   "regions": []
+  },
+  {
+   "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739827.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T01:06:29.000Z",
+   "summary": "新华社北京11月30日电 中共中央对外联络部发言人宣布：应中共中央总书记、中华人民共和国主席习近平邀请，朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩将对中国进行国事访问。",
+   "regions": [
+    "朝鲜半岛",
+    "北京"
+   ]
+  },
+  {
+   "title": "微短剧，老年人也需“防沉迷”",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739822.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T00:39:29.000Z",
+   "summary": "微短剧，老年人也需“防沉迷”(社会杂谈)",
+   "regions": []
+  },
+  {
+   "title": "全国大部天气晴朗干燥 南方多地将挑战12月最暖纪录",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739821.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T00:34:47.000Z",
+   "summary": "中国天气网讯 今天(11月30日)，全国大部晴朗天气居多，空气干燥，而新疆北部等地仍有雨雪。未来一周冷空气实力不强，大江南北气温普遍处于较常年同期偏高的状态，南方暖热突出，12月初贵州、重庆、湖北、安徽、湖南、江西一带不少地方最高气温将突破…",
+   "regions": [
+    "重庆",
+    "安徽"
+   ]
+  },
+  {
+   "title": "公安部网安局发布依法严厉打击黑客犯罪10起典型案例",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739819.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T00:06:54.000Z",
+   "summary": "中新网11月30日电 据公安部网安局微信公众号消息，公安机关网安部门持续推进“净网—2026”专项行动，依法严厉打击黑客犯罪。今日，公布10起典型案例。",
+   "regions": []
+  }
+ ],
+ "econ": [
+  {
+   "title": "A股午评：近4800只个股飘红，三大指数集体大涨，科创综指大涨超5%",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739995.shtml",
+   "source": "中新网滚动",
+   "time": "2026-11-30T03:51:16.000Z",
+   "summary": "A股午评：近4800只个股飘红，三大指数集体大涨，科创综指大涨超5%；物理AI、半导体板块爆发，电脑硬件、通信设备上涨；煤炭下跌",
+   "regions": []
+  },
+  {
+   "title": "汽车之家广州车展超级直播周观察：见证中国品牌向上，服务用户购车决策",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739993.shtml",
+   "source": "中新网滚动",
+   "time": "2026-11-30T03:48:20.000Z",
+   "summary": "作为国内车市的年度收官大戏，2026广州车展如期拉开帷幕。本届广州车展以“新科技·新生活”为主题，汇集海内外多款重磅新车，也是观察国内新能源汽车技术迭代、消费市场风向最重要的窗口。",
+   "regions": [
+    "广州"
+   ]
+  },
+  {
+   "title": "中国—东盟自贸区3.0版如何赋能区域数字经济增长？",
+   "link": "https://www.chinanews.com.cn/aseaninfo/2026/11-30/10739989.shtml",
+   "source": "中新网滚动",
+   "time": "2026-11-30T03:45:05.000Z",
+   "summary": "中新网11月30日电 中国－东盟自贸区3.0版升级议定书将于今年12月1日正式生效实施。其中，数字经济规则作为3.0版升级议定书的新增领域，代表了中国与东盟各自缔约实践的最高水平，将为区域数字经济增长注入强劲动力，并为全球数字贸易治理提供有…",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "大家人寿发布服务品牌“大家有福”",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739988.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T03:42:57.000Z",
+   "summary": "11月28日，大家人寿增值服务品牌“大家有福”发布会在北京大家未来中心举行，全国19个中心城市同步召开发布大会。",
+   "regions": []
+  },
+  {
+   "title": "第四届“嘉庚论坛”在上海举行",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739987.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T03:41:55.000Z",
+   "summary": "2026年11月26日，第四届“嘉庚论坛”在上海交通大学召开举行。中国科学院副院长、党组成员，陈嘉庚科学奖基金会副理事长汪克强，中国科学院院士、上海交通大学校长丁奎岭，中国银行党委委员、副行长黄学玲，上海市教育委员会副主任张娣芳，上海市闵行…",
+   "regions": []
+  },
+  {
+   "title": "金融滴灌算力 “中国芯”：宁波银行贴息贷款护航国产芯片企业攻坚创新",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739986.shtml",
+   "source": "中新网滚动",
+   "time": "2026-11-30T03:41:27.000Z",
+   "summary": "在深圳这片科创热土上，众多深耕硬科技赛道的企业，正以自主研发与持续创新，成为新质生产力版图中不可或缺的力量。BY科技股份有限公司(以下简称“BY科技”)便是国产算力芯片硬科技企业中的代表。该企业产品广泛应用于 AI智算、云计算等前沿领域，下…",
+   "regions": [
+    "深圳",
+    "宁波"
+   ]
+  },
+  {
+   "title": "各界人士在沪共探AI赋能新材料 助力产业链自主可控",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739979.shtml",
+   "source": "中新网滚动",
+   "time": "2026-11-30T03:40:43.000Z",
+   "summary": "中新网上海11月30日电 (记者 许婧)新材料是培育新质生产力、保障我国产业链供应链安全稳定的战略性基础性产业。由中国国际经济技术合作促进会主办的“智启新程·创领国兴”新质生产力·AI+新材料智能创新发展大会29日在上海召开，科研院所、行业…",
+   "regions": [
+    "上海"
+   ]
+  },
+  {
+   "title": "工信部：10月户均流量25.28GB创新高",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739971.shtml",
+   "source": "中新网滚动",
+   "time": "2026-11-30T03:27:10.000Z",
+   "summary": "中新网11月30日电 据“工信微报”微信公众号消息，工业和信息化部30日发布2026年前10个月通信业经济运行情况。前10个月，通信业运行基本平稳。电信业务总量稳步增长，移动互联网接入流量延续较快增势，5G、千兆、物联网等新型基础设施建设持…",
+   "regions": []
+  },
+  {
+   "title": "银价回撤近七成，幅度近黄金两倍，为何超跌？",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739972.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T03:18:20.000Z",
+   "summary": "作者：齐琦",
+   "regions": []
+  },
+  {
+   "title": "交通运输部：1—10月新能源重卡市场渗透率达39.8%",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739962.shtml",
+   "source": "中新网滚动",
+   "time": "2026-11-30T03:17:14.000Z",
+   "summary": "中新网11月30日电 交通运输部综合规划司副司长刘东30日表示，今年1—10月，新能源重卡市场渗透率已达39.8%，其中10月单月的渗透率已达57%。",
+   "regions": []
+  },
+  {
+   "title": "首届机器人数智交互竞技邀请赛福州落幕",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739955.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T03:07:51.000Z",
+   "summary": "中新网福州11月30日电 (郑江洛)在城市真实场景设题，用前沿AI技术作答，经过12天的实景试炼与激烈角逐，首届机器人数智交互竞技邀请赛(GIRIC2026)29日在福州新区(长乐区)落下帷幕。在决赛中，入围团队各显身手，国际媒体全程见证，…",
+   "regions": []
+  },
+  {
+   "title": "机构与中长期资金年内净买入A股近8500亿元",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739959.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T03:06:11.000Z",
+   "summary": "记者从中国证监会了解到，今年以来，公募基金、券商自营、各类养老金、保险资金等机构投资者和中长期资金积极入市，合计净买入A股近8500亿元。10月初以来，相关资金逆势净买入约2800亿元，在市场波动期间持续发挥稳定作用。",
+   "regions": []
+  },
+  {
+   "title": "前10月我国完成营业性货运量480.1亿吨 同比增长2.2%",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739937.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T02:39:10.000Z",
+   "summary": "中新网11月30日电 交通运输部综合规划司副司长刘东30日表示，1—10月，交通运输经济运行总体平稳，完成营业性货运量480.1亿吨，同比增长2.2%。",
+   "regions": []
+  },
+  {
+   "title": "金价直线拉升 现货黄金一度站上3700美元",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739922.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T02:26:01.000Z",
+   "summary": "金价直线拉升",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "金观平：中国经济优势正被重新定义",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739902.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T02:23:47.000Z",
+   "summary": "临近年底，关于中国经济的讨论多了起来。有人看到“热”的一面，关注高技术制造业和出口结构的变化；有人看到“冷”的一面，关注投资增速和房地产的调整。不同视角结论不尽相同，背后是一个更基础的问题：今天支撑中国经济的动力和优势，究竟是什么？",
+   "regions": []
+  },
+  {
+   "title": "11月份中国制造业采购经理指数为49.4%",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739889.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T02:18:01.000Z",
+   "summary": "中新网11月30日电 据国家统计局网站消息，11月30日，国家统计局发布2026年11月中国采购经理指数运行情况。",
+   "regions": []
+  },
+  {
+   "title": "142家公司现金分红总额近200亿元",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739897.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T02:08:08.000Z",
+   "summary": "记者 李子莘",
+   "regions": []
+  },
+  {
+   "title": "只报单价不讲总价、低价引流诱单……中消协：警惕上门维修计价陷阱",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739895.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T02:05:44.000Z",
+   "summary": "近年来，上门维修领域消费纠纷呈上升趋势，其中计价环节成为消费纠纷最集中的环节，“只报单价不报总价”“低价引流后按量加价”等不规范经营行为问题突出，侵害了消费者的知情权与公平交易权。",
+   "regions": []
+  },
+  {
+   "title": "大额存单降门槛背后的三重逻辑",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739893.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T02:03:22.000Z",
+   "summary": "刘 琪",
+   "regions": []
+  },
+  {
+   "title": "A股三大指数翻绿又火速翻红，超3500只个股上涨",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739892.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T02:01:22.000Z",
+   "summary": "30日早间，A股三大指数开盘涨跌不一，盘中一度集体翻绿，随后探底回升集体翻红。截至发稿，沪指涨0.10%，深成指涨0.38%，创业板指涨0.03%。全市超3500只个股上涨。",
+   "regions": []
+  },
+  {
+   "title": "央行连发两部新规 利率市场化更深入规则更统一",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739891.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T02:00:56.000Z",
+   "summary": "记者 于典",
+   "regions": []
+  },
+  {
+   "title": "226支队伍获奖 2026EDA精英挑战赛全国总决赛收官",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739863.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T01:58:34.000Z",
+   "summary": "中新网长沙11月30日电 (邓霞 侯艺珍 段珊)11月29日，“长沙银行杯”2026中国研究生创“芯”大赛·EDA精英挑战赛全国总决赛在长沙收官，226支队伍斩获各大奖项，一批瞄准国产EDA产业痛点的青年创新成果亮相赛场。",
+   "regions": []
+  },
+  {
+   "title": "多地出台实施细则 房企融资渠道进一步拓宽",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739888.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T01:57:56.000Z",
+   "summary": "“828”房地产新政落地满三个月",
+   "regions": []
+  },
+  {
+   "title": "国常会释放鲜明信号 资本市场稳市机制再升级",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739886.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T01:56:04.000Z",
+   "summary": "记者 吴黎华",
+   "regions": []
+  },
+  {
+   "title": "直线拉升！黄金，大涨→",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739884.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T01:54:17.000Z",
+   "summary": "11月30日亚洲早盘交易时段，国际黄金现货价格一度突破每盎司3700美元，日内涨近1.4%，这也是现货金价近两周来首次站上这一整数关口。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "今日起A股融资保证金比例下限降至80%",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739883.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T01:53:59.000Z",
+   "summary": "本报记者 毛艺融",
+   "regions": []
+  },
+  {
+   "title": "美国通胀的火，烧到黄金身上",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739841.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T01:46:07.000Z",
+   "summary": "2026年，市场最惊心动魄的投资品种，除了股票，恐怕要数黄金。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "“量能负担” 落到实处 个税收入实现高速增长",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739874.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T01:43:47.000Z",
+   "summary": "财政部最新发布的今年前10个月财政收支数据中，个人所得税的表现醒目：全国个税收入16428亿元，同比增长22.9%，不仅远超整体税收增速，也已超过2025年全年个税收入规模。个税高增长的动力来自哪里，对不同收入群体意味着什么？这些受到广泛关…",
+   "regions": []
+  },
+  {
+   "title": "11月30日央行开展10835亿元隔夜逆回购操作",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739850.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T01:41:51.000Z",
+   "summary": "中新网11月30日电 2026年11月30日中国人民银行以固定利率、数量招标方式开展了10835亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+   "regions": []
+  },
+  {
+   "title": "A股周一开盘：超3200只个股飘红，沪指低开，深指高开",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739868.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T01:40:05.000Z",
+   "summary": "A股周一开盘：超3200只个股飘红，沪指低开，深指高开；半导体、通信设备、能源设备上涨；农业、石油天然气、银行下跌",
+   "regions": []
+  },
+  {
+   "title": "11月份中国制造业PMI为49.4% 景气水平略有回升",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739864.shtml",
+   "source": "中新网财经",
+   "time": "2026-11-30T01:39:29.000Z",
+   "summary": "中新网11月30日电 据国家统计局网站消息，2026年11月30日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读。",
+   "regions": []
+  },
+  {
+   "title": "外媒关注中国粮食丰收与农业科技创新——中国“粮”方惠及世界",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739831.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T01:12:39.000Z",
+   "summary": "人民日报海外版记者 王慧琼",
+   "regions": []
+  }
+ ],
+ "updatedAt": "2026-11-30T04:02:54.276Z"
+}
