@@ -2,6 +2,14 @@
  "date": "2026-11-30",
  "tech": [
   {
+   "title": "英特尔官宣 CES 2027 主题演讲定档当地时间 1 月 5 日 15:00",
+   "link": "https://www.ithome.com/1/034/757.htm",
+   "source": "IT之家",
+   "time": "2026-11-30T20:12:18.000Z",
+   "summary": "IT之家 12 月 1 日消息，Intel（英特尔）当地时间 11 月 30 日宣布， 将在明年 1 月上旬的 CES 2027 消费电子展上举行主题演讲、技术展示、专题会议 ，探索从硅芯片到系统的创新如何释放从数字体验到物理世界的各种形式…",
+   "regions": []
+  },
+  {
    "title": "新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元",
    "link": "https://www.ithome.com/1/034/733.htm",
    "source": "IT之家",
@@ -135,6 +143,38 @@
    "source": "IT之家",
    "time": "2026-11-30T13:45:53.000Z",
    "summary": "IT之家 11 月 30 日消息，今日宜休旗下应用程序 ISHO 现已推出鸿蒙版，并在华为应用市场 App Gallery 上架。 据官方介绍，ISHO 是一款帮助你理解睡眠和精力状态的 App，它会基于 ISHO 硬件的数据洞察分析你每天…",
+   "regions": []
+  },
+  {
+   "title": "QuotaPanel v0.3.0 升级不用再去官网下载安装包",
+   "link": "https://www.oschina.net/news/503935",
+   "source": "开源中国",
+   "time": "2026-11-30T13:44:18.000Z",
+   "summary": "QuotaPanel 0.3.0：应用内升级、额度长图分享、第 17 个来源 OpenDesign。 QuotaPanel 是一个桌面面板，把 Claude、Codex、Cursor、DeepSeek 等 17 家 AI 服务的额度收进一张…",
+   "regions": []
+  },
+  {
+   "title": "LinkAndroid v2.6.0 多台手机一起控制，投屏快捷键可自定义",
+   "link": "https://www.oschina.net/news/503934",
+   "source": "开源中国",
+   "time": "2026-11-30T13:43:41.000Z",
+   "summary": "这一版把「控制手机」的 AI 从一台扩到多台，也给投屏加了一套可自定义的快捷键；任务失败会自动修复，并留下能回滚的历史。 LinkAndroid 用 adb 把 Android 手机接到电脑上，投屏、文件、Shell、Python 任务都在…",
+   "regions": []
+  },
+  {
+   "title": "AIGCPanel v2.8.0 批量下载不再漏文件，任务列表打开和切换更快",
+   "link": "https://www.oschina.net/news/503933",
+   "source": "开源中国",
+   "time": "2026-11-30T13:43:15.000Z",
+   "summary": "同一批任务里重名的文件，现在各落一份，条数对得上。 v2.8.0 没有新页面。它修的是三件每天都会碰到、但一直忍着的事：批量下载会漏文件，任务列表越用越慢，模型权重会在你开机时自己开下。这一版还往模型市场放了五个本地运行包。AIGCPane…",
+   "regions": []
+  },
+  {
+   "title": "ModStart 框架Laravel 5.1 v12.1.0 新窗口打开、验证码体验升级",
+   "link": "https://www.oschina.net/news/503932",
+   "source": "开源中国",
+   "time": "2026-11-30T13:42:57.000Z",
+   "summary": "ModStart 是基于 Laravel 的模块化建站框架。业务能力以模块形式提供，后台可以安装、启用、禁用、卸载，也可以从模块市场安装现成应用。 当前发行版运行在 Laravel 5.1 上，底座是 ModStart 6.0.0 基础库，…",
    "regions": []
   },
   {
@@ -652,6 +692,683 @@
  ],
  "world": [
   {
+   "title": "【地震 M4.2】275 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uepe",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T23:55:40.615Z",
+   "summary": "美国地质调查局官方监测：275 km ESE of Attu Station, Alaska发生 4.2 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "联合国安理会第十轮投票未选出秘书长候选人",
+   "link": "https://sputniknews.cn/20261201/1074413173.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T23:46:40.000Z",
+   "summary": "据联合国安理会成员向俄罗斯卫星通讯社透露的投票结果，联合国安理会第十轮意向性投票未能确定可推荐担任联合国秘书长的人选。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.4】268 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uep7",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T23:39:56.734Z",
+   "summary": "美国地质调查局官方监测：268 km ESE of Attu Station, Alaska发生 4.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.9】121 km ESE of Pangai, Tonga",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueny",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T23:29:37.093Z",
+   "summary": "美国地质调查局官方监测：121 km ESE of Pangai, Tonga发生 4.9 级地震，震源深度 未知。",
+   "regions": [
+    "汤加",
+    "亚太"
+   ]
+  },
+  {
+   "title": "金正恩昨晚携妻乘专列启程赴华",
+   "link": "https://sputniknews.cn/20261201/1074413072.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T23:29:29.000Z",
+   "summary": "据朝中社1日报道，朝鲜国务委员会委员长金正恩前一晚乘坐专列从平壤启程赴华。",
+   "regions": [
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "以军在加沙地带南部开火，已致2死17伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740361.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-30T23:23:16.000Z",
+   "summary": "中新网12月1日电 据巴勒斯坦通讯社WAFA报道，当地时间11月30日，以色列国防军在加沙地带南部汗尤尼斯的以军控制区以外区域开火。根据汗尤尼斯市纳赛尔医疗中心公布的最新伤亡人数，此次袭击已造成2名巴勒斯坦人死亡。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "涉嫌非法接受竞选资助 法国前总统萨科齐二审被判5年",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740360.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-30T23:20:37.000Z",
+   "summary": "中新网12月1日电 综合美国有线电视新闻网(CNN)、英国广播公司(BBC)报道，当地时间11月30日，法国巴黎上诉法院就法国前总统萨科齐涉嫌非法接受竞选资助一案宣布二审判决，维持一审5年监禁的判决。",
+   "regions": [
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄原子能集团：预计自12月5日起停火维修扎波罗热核电站输电线路",
+   "link": "https://sputniknews.cn/20261201/1074412793.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T23:17:21.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月1日电 俄罗斯国家原子能集团公司总经理利哈乔夫表示，预计自12月5日起将进入静默状态，以维修扎波罗热核电站“铁合金-1”输电线路。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "特朗普祝贺西班牙人民党胜选，再批桑切斯政府",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740359.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-30T23:11:47.000Z",
+   "summary": "中新网12月1日电 综合报道，美国总统特朗普当地时间11月29日在社交媒体平台发文，祝贺西班牙人民党领导人费霍在西班牙大选中获胜，并批评首相桑切斯领导的政府。",
+   "regions": [
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄原子能集团：将在30年代初建造月球核电站陆上模式堆",
+   "link": "https://sputniknews.cn/20261201/1074412688.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T23:11:24.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月1日电 俄罗斯国家原子能集团公司总经理利哈乔夫表示，俄罗斯将在21世纪30年代初建造月球核电站陆上模式堆。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "Meet a mystery creator behind Iran’s viral Lego-style videos",
+   "link": "https://newsus.cgtn.com/news/2026-12-01/Meet-a-mystery-creator-behind-Iran-s-viral-Lego-style-videos-1SvGrdUGY36/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T23:10:35.000Z",
+   "summary": "Who is behind Iran’s viral Lego-style videos?",
+   "regions": []
+  },
+  {
+   "title": "俄原子能集团：将打造5座浮动核电站组成的核电船队",
+   "link": "https://sputniknews.cn/20261201/1074412592.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T23:03:11.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月1日电 俄罗斯国家原子能集团公司总经理利哈乔夫表示，俄罗斯将打造5座浮动核电站组成的核电船队。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "伊朗恰巴哈尔发生恐怖袭击事件",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740356.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-30T22:54:46.000Z",
+   "summary": "中新网12月1日电 据伊朗媒体报道，当地时间11月30日，伊朗东南部恰巴哈尔警方表示，该地区发生了一起简易爆炸装置引发的爆炸事件。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "中欧绿碳科学发展与科学普及研讨会在德国慕尼黑开幕",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740354.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-30T22:54:00.000Z",
+   "summary": "中新社柏林11月30日电 当地时间11月30日，中欧绿碳科学发展与科学普及研讨会在德国慕尼黑开幕。来自中国与德国、英国、法国、西班牙等9个欧洲国家的近百名受邀报告人和代表，在为期两天的时间内将围绕“绿色生物制造”与“绿色化学催化”方向开展学…",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "德国民众镜头里的中国：从亲身体验到融入日常",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740353.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-30T22:50:18.000Z",
+   "summary": "中新社柏林11月30日电 (记者 马秀秀)“中国早已不再遥远，而是融入我们的日常生活之中。”......",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄原子能集团：北方海路2026年货运量计划达到4400万吨",
+   "link": "https://sputniknews.cn/20261201/1074412437.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T22:49:04.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月1日电 俄罗斯国家原子能集团公司总经理利哈乔夫表示，北方海路2026年货运量计划达到4400万吨。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄原子能集团总经理：2026年公开营收将达3.3万亿卢布，境外项目营收将达157亿美元",
+   "link": "https://sputniknews.cn/20261201/1074412310.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T22:41:08.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月1日电 俄罗斯国家原子能集团公司总经理利哈乔夫表示，该集团2026年公开营收将达3.3万亿卢布，不计国家国防订单。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "特朗普认为以色列组建新政府前不应打击伊朗",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740355.shtml",
+   "source": "中新网国际",
+   "time": "2026-11-30T22:38:19.000Z",
+   "summary": "据美国方面11月30日消息，美国总统特朗普认为，以色列在组建新政府之前不应对伊朗发动新的打击。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】23 km ESE of Eagle Village, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uen0",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T22:32:44.458Z",
+   "summary": "美国地质调查局官方监测：23 km ESE of Eagle Village, Alaska发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "Iran’s rial falls to record low",
+   "link": "https://newsus.cgtn.com/news/2026-12-01/Iran-s-rial-falls-to-record-low-1SvCTbXbgyc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T22:23:11.000Z",
+   "summary": "Iran’s rial falls to record low",
+   "regions": []
+  },
+  {
+   "title": "获普京总统赦免的博主列尔切克计划1月份在中国开始接受CAR-T治疗",
+   "link": "https://sputniknews.cn/20261201/1074411969.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T22:19:42.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 患有胃癌四期的博主列尔切克（瓦列里娅·切卡林娜）表示，暂定于明年一月份开始在中国接受CAR-T疗法。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "胡塞武装对沙特阿拉伯南部一座加油站发动无人机袭击",
+   "link": "https://sputniknews.cn/20261201/1074411675.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T21:59:48.000Z",
+   "summary": "俄罗斯卫星通讯社多哈12月1日电 负责打击胡塞武装由沙特阿拉伯主导的多国联军发言人图尔基·马利基11月30日在X社交平台上表示，控制也门北部的胡塞武装对沙特阿拉伯南部的一处天然气设施发动了无人机袭击。",
+   "regions": [
+    "中东",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M3.8】13 km WSW of San Rafael del Yuma, Dominican Republic",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026334000",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T21:52:40.900Z",
+   "summary": "美国地质调查局官方监测：13 km WSW of San Rafael del Yuma, Dominican Republic发生 3.8 级地震，震源深度 未知。",
+   "regions": [
+    "多米尼加",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M5.0】South Sandwich Islands region",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uemg",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T21:52:37.421Z",
+   "summary": "美国地质调查局官方监测：South Sandwich Islands region发生 5.0 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M3.5】298 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uenr",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T21:46:29.370Z",
+   "summary": "美国地质调查局官方监测：298 km ESE of Attu Station, Alaska发生 3.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "媒体：中情局多年来一直在隐瞒肯尼迪遇刺案信息",
+   "link": "https://sputniknews.cn/20261201/1074411377.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T21:42:13.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿电 《卫报》援引美国众议院监督委员会的报告报道，美国中央情报局数十年来一直在隐瞒与约翰·肯尼迪总统遇刺案有关的信息。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "在 “莫斯科-中国”电子游戏马拉松大赛上， 20支队伍踊跃制作太空主题游戏",
+   "link": "https://sputniknews.cn/20261201/1074411076.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T21:21:49.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 莫斯科创意产业署对俄新社表示，来自俄罗斯和中国的20支队伍在“莫斯科-中国”国际马拉松上踊跃制作太空主题电子游戏，游戏项目多数取材于两国太空探索历史、科学发现和文化传统。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "伊朗媒体：伊朗恰巴哈尔市发生恐怖袭击未遂事件造成爆炸，现场有爆炸装置被引爆",
+   "link": "https://sputniknews.cn/20261201/1074410965.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T21:11:03.000Z",
+   "summary": "俄罗斯卫星通讯社德黑兰电 据伊朗伊斯兰共和国广播电视台援引当地政府部门的消息报道，伊朗东南部城市恰巴哈尔发生一起恐怖袭击未遂事件，现场有爆炸装置被引爆，但没有平民受伤。",
+   "regions": [
+    "中东",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "媒体：伊朗的月酒精中毒死亡人数超过50人",
+   "link": "https://sputniknews.cn/20261201/1074410859.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T21:04:59.000Z",
+   "summary": "俄罗斯卫星通讯社德黑兰电 伊朗SNN电视台报道，过去一个月，伊朗有50多人死于酒精中毒，超过一千人酒精中毒。",
+   "regions": [
+    "中东",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄教育部长：超4.7万名俄罗斯中小学生正在学习中文，俄中两国愿在人工智能在教育领域的应用方面分享经验",
+   "link": "https://sputniknews.cn/20261201/1074410730.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T20:56:22.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 俄罗斯教育部长谢尔盖·克拉夫佐夫向俄罗斯卫星通讯社表示，俄罗斯超4.7万名2-11年级的学生正在学习中文。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "普京签署2027年至2029年联邦预算法律文件",
+   "link": "https://sputniknews.cn/20261201/1074410453.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T20:42:35.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科1电 俄罗斯总统普京签署了2027年联邦预算及2028年和2029年预算规划期的法律文件，该文件已发布在官方法律信息门户网站上。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "欧盟委员会主席呼吁加快在欧盟国防和航天领域推广人工智能，承认欧洲在开发先进人工智能模型方面落后",
+   "link": "https://sputniknews.cn/20261201/1074409927.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T20:29:50.000Z",
+   "summary": "俄罗斯卫星通讯社布鲁塞尔电 欧盟委员会主席乌尔苏拉∙冯德莱恩呼吁加快在欧洲经济战略行业推广人工智能，包括国防和航天等优先领域。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.8】Rat Islands, Aleutian Islands, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsqgtl",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T20:28:44.837Z",
+   "summary": "美国地质调查局官方监测：Rat Islands, Aleutian Islands, Alaska发生 3.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M5.2】269 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueli",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T20:24:18.219Z",
+   "summary": "美国地质调查局官方监测：269 km ESE of Attu Station, Alaska发生 5.2 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.3】299 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsppcv",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T20:08:18.656Z",
+   "summary": "美国地质调查局官方监测：299 km ESE of Attu Station, Alaska发生 4.3 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "克宫：俄总统普京与巴基斯坦总理将于12月1日讨论合作问题和国际议程",
+   "link": "https://sputniknews.cn/20261201/1074409832.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T20:00:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 据克宫新闻局消息，俄罗斯总统普京与巴基斯坦总理谢里夫将于12月1日举行会谈，讨论双边合作以及国际议程迫切问题。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.1】292 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsosfy",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T19:42:08.969Z",
+   "summary": "美国地质调查局官方监测：292 km ESE of Attu Station, Alaska发生 4.1 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.2】284 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsoptq",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T19:39:20.230Z",
+   "summary": "美国地质调查局官方监测：284 km ESE of Attu Station, Alaska发生 4.2 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.0】42 km S of Mākena, Hawaii",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75078357",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T19:21:47.860Z",
+   "summary": "美国地质调查局官方监测：42 km S of Mākena, Hawaii发生 3.0 级地震，震源深度 未知。",
+   "regions": [
+    "美国夏威夷",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.7】273 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueky",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T19:17:38.723Z",
+   "summary": "美国地质调查局官方监测：273 km ESE of Attu Station, Alaska发生 4.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.0】294 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsnuop",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T19:14:50.258Z",
+   "summary": "美国地质调查局官方监测：294 km ESE of Attu Station, Alaska发生 4.0 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.1】274 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsnslo",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T19:12:27.795Z",
+   "summary": "美国地质调查局官方监测：274 km ESE of Attu Station, Alaska发生 4.1 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄罗斯医生解释偶尔一夜不睡也可能带来的健康风险",
+   "link": "https://sputniknews.cn/20261201/1074409714.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T18:56:00.000Z",
+   "summary": "俄罗斯神经科医生伊戈尔·马措金表示，即使只经历一夜不睡，也可能导致人难以集中注意力、记住新信息，以及对周围发生的事情作出迅速反应。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.2】274 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsmlap",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T18:33:50.284Z",
+   "summary": "美国地质调查局官方监测：274 km ESE of Attu Station, Alaska发生 4.2 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "媒体：古生物学家对富人们追求恐龙化石的风气感到担忧",
+   "link": "https://sputniknews.cn/20261201/1074409485.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T18:27:00.000Z",
+   "summary": "《旁观者》（Spectator）杂志写道，恐龙化石已成为亿万富翁和好莱坞明星的新身份象征，这令专业古生物学家们感到担忧。",
+   "regions": []
+  },
+  {
+   "title": "【地震 M4.4】51 km SSE of Jurm, Afghanistan",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uekg",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T18:16:07.254Z",
+   "summary": "美国地质调查局官方监测：51 km SSE of Jurm, Afghanistan发生 4.4 级地震，震源深度 未知。",
+   "regions": [
+    "阿富汗",
+    "中东"
+   ]
+  },
+  {
+   "title": "俄罗斯劳动部：人工智能或改变全球约四分之一就业人员的工作任务",
+   "link": "https://sputniknews.cn/20261201/1074409051.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T18:02:00.000Z",
+   "summary": "俄罗斯劳动和社会保障部副部长德米特里·普拉蒂金表示，全球约四分之一的就业岗位涉及的工作任务可能因生成式人工智能的应用而发生变化，但这并不意味着人工智能将取代从业人员。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.4】18 km SE of Silver Springs, Nevada",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T18:01:30.621Z",
+   "summary": "美国地质调查局官方监测：18 km SE of Silver Springs, Nevada发生 4.4 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "Is ICE overpaying for detention facilities to avoid regulation?",
+   "link": "https://newsus.cgtn.com/news/2026-12-01/Is-ICE-overpaying-for-detention-facilities-to-avoid-regulation--1SvjbOPTKV2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T17:56:09.000Z",
+   "summary": "Is ICE overpaying for detention facilities to avoid regulation?",
+   "regions": []
+  },
+  {
+   "title": "【地震 M2.9】74 km WNW of Petersville, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsldgx",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T17:54:55.390Z",
+   "summary": "美国地质调查局官方监测：74 km WNW of Petersville, Alaska发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "Colombian president opens new mega-prison",
+   "link": "https://newsus.cgtn.com/news/2026-12-01/Colombian-president-opens-new-mega-prison-1Svj42Kcwgw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T17:47:03.000Z",
+   "summary": "Colombian president opens new mega-prison",
+   "regions": []
+  },
+  {
+   "title": "土耳其外长与阿拉伯国家大使举行闭门会谈",
+   "link": "https://sputniknews.cn/20261201/1074409270.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T17:43:37.000Z",
+   "summary": "俄罗斯卫星通讯社安卡拉11月30日电 土耳其外交部表示，土耳其外长菲丹与阿拉伯国家联盟成员国大使举行了闭门会谈。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.9】98 km SE of Perryville, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xskmsd",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T17:35:52.236Z",
+   "summary": "美国地质调查局官方监测：98 km SE of Perryville, Alaska发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "法律：俄罗斯将对矿业冶金企业的超额利润征税 该政策自2027年起生效",
+   "link": "https://sputniknews.cn/20261201/1074409161.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T17:33:38.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科11月30日电 俄罗斯总统普京签署了一项法律，规定自2027年1月1日起对矿业冶金企业的超额收入征税，相关文件已发布在法律法规官方公布网站上。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "韩国邮政发生数据泄露事件涉及73万名用户",
+   "link": "https://sputniknews.cn/20261201/1074408919.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T17:26:00.000Z",
+   "summary": "韩联社援引韩国邮政（Korea Post）发布的声明报道称，韩国邮政在线服务平台遭到黑客攻击，导致约73万名用户的数据泄露。",
+   "regions": [
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "俄联邦委员会成员：西班牙右翼政党在选举中获胜反映欧盟的趋势",
+   "link": "https://sputniknews.cn/20261201/1074408782.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T17:01:00.000Z",
+   "summary": "俄罗斯联邦委员会国际委员会第一副主席叶莲娜·佩尔米诺娃表示，西班牙右翼势力的胜利反映了欧洲的整体趋势；政治焦点可能从援助乌克兰转向解决国内问题。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.8】271 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsjary",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T16:51:49.262Z",
+   "summary": "美国地质调查局官方监测：271 km ESE of Attu Station, Alaska发生 3.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄罗斯驻菲律宾大使：俄罗斯曾多次向菲律宾人民伸出援手",
+   "link": "https://sputniknews.cn/20261201/1074408456.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T16:37:00.000Z",
+   "summary": "俄罗斯驻菲律宾大使马拉特·帕夫洛夫表示，俄罗斯曾多次向菲律宾人民提供援助，尤其是在2026年全球能源市场动荡的背景下向菲律宾供应能源。",
+   "regions": [
+    "俄乌",
+    "南海"
+   ]
+  },
+  {
+   "title": "【地震 M3.7】269 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsifvw",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T16:27:52.290Z",
+   "summary": "美国地质调查局官方监测：269 km ESE of Attu Station, Alaska发生 3.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄罗斯将与巴基斯坦签署和平利用太空合作政府间协议",
+   "link": "https://sputniknews.cn/20261201/1074408358.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T16:27:39.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科11月30日电 俄罗斯总理米舒斯京已批准与巴基斯坦签署一项政府间协议，旨在开展和平利用外层空间及相关探索活动的合作，法律文件官方网站已发布相关命令。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "埃及总统：埃及希望俄罗斯游客数量增加",
+   "link": "https://sputniknews.cn/20261201/1074408235.html",
+   "source": "卫星社中文",
+   "time": "2026-11-30T16:06:26.000Z",
+   "summary": "埃及总统阿卜杜勒·法塔赫·塞西周一表示，埃及希望前往埃及度假胜地的俄罗斯的游客数量增加。",
+   "regions": [
+    "俄乌",
+    "非洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.4】288 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xshfgw",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T15:57:17.249Z",
+   "summary": "美国地质调查局官方监测：288 km ESE of Attu Station, Alaska发生 4.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.7】26 km WSW of Tiquisate, Guatemala",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uej0",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T15:50:25.277Z",
+   "summary": "美国地质调查局官方监测：26 km WSW of Tiquisate, Guatemala发生 4.7 级地震，震源深度 未知。",
+   "regions": [
+    "危地马拉",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M3.7】298 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsgvod",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T15:46:04.031Z",
+   "summary": "美国地质调查局官方监测：298 km ESE of Attu Station, Alaska发生 3.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.9】289 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsgvfa",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T15:45:04.377Z",
+   "summary": "美国地质调查局官方监测：289 km ESE of Attu Station, Alaska发生 3.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "伊朗伊斯兰革命卫队：美国在中东的军事存在已降至最低水平",
    "link": "https://sputniknews.cn/20261130/1074408011.html",
    "source": "卫星社中文",
@@ -659,6 +1376,17 @@
    "summary": "伊朗伊斯兰革命卫队发言人侯赛因·穆赫比称，美国已将其在中东地区的军事力量部署缩减至最低水平。",
    "regions": [
     "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.8】Rat Islands, Aleutian Islands, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsglmq",
+   "source": "USGS地震台网",
+   "time": "2026-11-30T15:34:31.512Z",
+   "summary": "美国地质调查局官方监测：Rat Islands, Aleutian Islands, Alaska发生 3.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
     "美洲"
    ]
   },
@@ -671,6 +1399,14 @@
    "regions": [
     "南海"
    ]
+  },
+  {
+   "title": "Zambia boosts local fertilizer production through Chinese investment",
+   "link": "https://newsaf.cgtn.com/news/2026-11-30/Zambia-boosts-local-fertilizer-production-through-Chinese-investment--1SuYrdzwwrC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T15:13:42.000Z",
+   "summary": "Global conflicts and trade disruptions have driven up fertilizer prices and delayed shipments, exposing Zambia's relianc…",
+   "regions": []
   },
   {
    "title": "美国国务院：鲁比奥将于12月2日赴布鲁塞尔出席北约外长会议",
@@ -821,6 +1557,14 @@
    ]
   },
   {
+   "title": "Peng Liyuan calls for active actions to end AIDS",
+   "link": "https://news.cgtn.com/news/2026-11-30/Peng-Liyuan-calls-for-active-actions-to-end-AIDS-1SuZLkdY2u4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T13:51:24.000Z",
+   "summary": "Peng Liyuan, wife of Chinese President Xi Jinping and also the World Health Organization (WHO) goodwill ambassador for t…",
+   "regions": []
+  },
+  {
    "title": "【地震 M2.6】42 km NE of Chase, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsczwr",
    "source": "USGS地震台网",
@@ -842,6 +1586,14 @@
     "欧洲",
     "美洲"
    ]
+  },
+  {
+   "title": "CENC: M6.8 earthquake hits Mexico",
+   "link": "https://news.cgtn.com/news/2026-11-30/news-1Sv1YhTzjB6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T13:43:04.000Z",
+   "summary": "CENC: M6.8 earthquake hits Mexico",
+   "regions": []
   },
   {
    "title": "韩媒：韩国邮局网站遭黑客攻击 超73万用户信息被泄露",
@@ -881,6 +1633,14 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "China outlines arrangements for DPRK leader's upcoming state visit",
+   "link": "https://news.cgtn.com/news/2026-11-30/China-outlines-arrangements-for-DPRK-leader-s-upcoming-state-visit-1SuKHgLI8bC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T13:16:07.000Z",
+   "summary": "China's Foreign Ministry on Monday outlined arrangements for the upcoming state visit to China by Kim Jong Un, general s…",
+   "regions": []
   },
   {
    "title": "莫斯科创意产业署开始与中国在电子游戏领域开展系统性合作",
@@ -944,6 +1704,14 @@
     "美国阿拉斯加",
     "美洲"
    ]
+  },
+  {
+   "title": "Pakistan's PM congratulates astronauts on historic space mission",
+   "link": "https://news.cgtn.com/news/2026-11-30/Pakistan-s-PM-congratulates-astronauts-on-historic-space-mission-1SuWqDp0aEU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T12:41:41.000Z",
+   "summary": "Pakistani Prime Minister Shehbaz Sharif on Monday congratulated Pakistani astronaut Muhammad Zeeshan Ali and his Chinese…",
+   "regions": []
   },
   {
    "title": "【地震 M2.5】1 km WNW of Hermosa Beach, CA",
@@ -1019,6 +1787,14 @@
    ]
   },
   {
+   "title": "Flying taxis and smart hangars: The future of flight",
+   "link": "https://news.cgtn.com/news/2026-11-30/Flying-taxis-and-smart-hangars-The-future-of-flight-1SuNXPyuFOM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T11:55:57.000Z",
+   "summary": "Flying taxis and smart hangars: The future of flight",
+   "regions": []
+  },
+  {
    "title": "菲律宾前总统杜特尔特不承认犯有危害人类罪",
    "link": "https://sputniknews.cn/20261130/1074406036.html",
    "source": "卫星社中文",
@@ -1028,6 +1804,14 @@
     "俄乌",
     "南海"
    ]
+  },
+  {
+   "title": "China extends anti-dumping duties on PPS imports from four countries",
+   "link": "https://news.cgtn.com/news/2026-11-30/China-extends-anti-dumping-duties-on-PPS-imports-from-four-countries-1SuRK0xH7qw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T11:48:50.000Z",
+   "summary": "China will continue imposing anti-dumping duties on imports of polyphenylene sulfide (PPS) originating in Japan, the Uni…",
+   "regions": []
   },
   {
    "title": "5名乌克兰人在波兰因在纪念碑上涂写美化乌克兰起义军的标语被拘留",
@@ -1074,6 +1858,14 @@
    ]
   },
   {
+   "title": "Ghana reaffirms commitment to hosting 2027 U-20 Africa Cup of Nations",
+   "link": "https://newsaf.cgtn.com/news/2026-11-30/Ghana-reaffirms-commitment-to-hosting-2027-U-20-Africa-Cup-of-Nations-1SuObBRqdry/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T11:17:06.000Z",
+   "summary": "Ghana has reiterated its readiness to host the 2027 Under-20 Africa Cup of Nations, despite concerns about preparations …",
+   "regions": []
+  },
+  {
    "title": "媒体：西班牙代理首相桑切斯辞去工人社会党总书记职务",
    "link": "https://sputniknews.cn/20261130/1074405357.html",
    "source": "卫星社中文",
@@ -1083,6 +1875,14 @@
     "俄乌",
     "欧洲"
    ]
+  },
+  {
+   "title": "Zimbabwe's EV sector gains momentum amid pricing concerns",
+   "link": "https://newsaf.cgtn.com/news/2026-11-30/Zimbabwe-s-EV-sector-gains-momentum-amid-pricing-concerns-1SuBbH79VDy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T11:06:02.000Z",
+   "summary": "Zimbabwe is seeing growing interest in electric vehicles (EVs), driven by rising fuel costs, environmental awareness and…",
+   "regions": []
   },
   {
    "title": "【地震 M3.0】57 km N of Isabela, Puerto Rico",
@@ -1124,6 +1924,14 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "Somalia targets 1.4 million children in polio drive",
+   "link": "https://newsaf.cgtn.com/news/2026-11-30/Somalia-targets-1-4-million-children-in-polio-drive-1SuzfteaASI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T10:48:59.000Z",
+   "summary": "Somalia has launched a five-day polio vaccination campaign aimed at immunizing approximately 1.4 million children under …",
+   "regions": []
   },
   {
    "title": "媒体：巴基斯坦向沙特派出部队",
@@ -1168,6 +1976,14 @@
    ]
   },
   {
+   "title": "Spain's Sanchez quits as Socialist Party leader after election defeat",
+   "link": "https://news.cgtn.com/news/2026-11-30/news-1SuOnQZ3cJO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T10:32:55.000Z",
+   "summary": "Spain's caretaker Prime Minister Pedro Sanchez stepped down on Monday as secretary-general of his Socialist Party and as…",
+   "regions": []
+  },
+  {
    "title": "【地震 M5.0】63 km NNE of Isangel, Vanuatu",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehf",
    "source": "USGS地震台网",
@@ -1209,6 +2025,14 @@
    ]
   },
   {
+   "title": "CMG documentary on Xi's cultural heritage commitment debuts in Türkiye",
+   "link": "https://news.cgtn.com/news/2026-11-30/CMG-documentary-on-Xi-s-cultural-heritage-commitment-debuts-in-T-rkiye-1SuKwG2ajL2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T10:11:19.000Z",
+   "summary": "The Turkish-language version of China Media Group (CMG)'s documentary The Heritage Guardian premiered in Istanbul, Türki…",
+   "regions": []
+  },
+  {
    "title": "克宫：爱沙尼亚决定关闭与俄罗斯边境将损害边境地区居民的利益",
    "link": "https://sputniknews.cn/20261130/1074404216.html",
    "source": "卫星社中文",
@@ -1230,6 +2054,14 @@
    ]
   },
   {
+   "title": "China sends good wishes to the ongoing UNESCO meeting held in Xiamen",
+   "link": "https://news.cgtn.com/news/2026-11-30/China-sends-good-wishes-to-the-ongoing-UNESCO-meeting-held-in-Xiamen-1SuHqSKgxsk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T09:46:18.000Z",
+   "summary": "China sends good wishes to the ongoing UNESCO meeting held in Xiamen",
+   "regions": []
+  },
+  {
    "title": "俄罗斯推出赴华科技游",
    "link": "https://sputniknews.cn/20261130/1074403924.html",
    "source": "卫星社中文",
@@ -1249,6 +2081,14 @@
     "美国阿拉斯加",
     "美洲"
    ]
+  },
+  {
+   "title": "Former Philippine President Duterte pleads not guilty at ICC trial",
+   "link": "https://news.cgtn.com/news/2026-11-30/news-1SuILGJ5Mxq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T09:14:20.000Z",
+   "summary": "Former Philippine President Rodrigo Duterte pleaded not guilty to crimes against humanity charges as his trial opened on…",
+   "regions": []
   },
   {
    "title": "伊朗最高国家安全委员会：伊朗已开始采用克服美国经济封锁的手段",
@@ -1530,6 +2370,14 @@
    ]
   },
   {
+   "title": "2026 World Life Science Conference: Guangzhou welcomes global guests",
+   "link": "https://news.cgtn.com/news/2026-11-30/2026-World-Life-Science-Conference-Guangzhou-welcomes-global-guests--1Suj1QdV4Na/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T06:56:41.000Z",
+   "summary": "2026 World Life Science Conference: Guangzhou welcomes global guests",
+   "regions": []
+  },
+  {
    "title": "【地震 M4.4】Rat Islands, Aleutian Islands, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrpdmn",
    "source": "USGS地震台网",
@@ -1775,6 +2623,14 @@
    ]
   },
   {
+   "title": "Xi sends congratulatory letter to UNESCO meeting on cultural heritage",
+   "link": "https://news.cgtn.com/news/2026-11-30/Xi-sends-congratulatory-letter-to-UNESCO-meeting-on-cultural-heritage-1Sueq6kzobe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T05:07:35.000Z",
+   "summary": "Xi sends congratulatory letter to UNESCO meeting on cultural heritage",
+   "regions": []
+  },
+  {
    "title": "【地震 M4.2】Rat Islands, Aleutian Islands, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uef9",
    "source": "USGS地震台网",
@@ -2012,6 +2868,14 @@
    "regions": [
     "国际"
    ]
+  },
+  {
+   "title": "US issues tsunami warning after M7.4 earthquake strikes near Alaska",
+   "link": "https://news.cgtn.com/news/2026-11-30/news-1Sujagjm3Mk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-11-30T03:16:03.000Z",
+   "summary": "US issues tsunami warning after M7.4 earthquake strikes near Alaska",
+   "regions": []
   },
   {
    "title": "AI冲击下 13位中外高教校长专家支招",
@@ -2319,6 +3183,19 @@
    ]
   },
   {
+   "title": "China Coast Guard patrols waters east of Taiwan Island",
+   "link": "https://news.cgtn.com/news/2026-11-30/China-Coast-Guard-patrols-waters-east-of-Taiwan-Island-1SuBJUYZcOs/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T09:17:07.000Z",
+   "summary": "The China Coast Guard (CCG) on Monday conducted routine law-enforcement patrols in the waters east of China's Taiwan Isl…",
+   "regions": [
+    "台湾",
+    "台海",
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "国际著名小提琴家姚珏携香港弦乐团奏响海口",
    "link": "https://www.chinanews.com.cn/tp/2026/11-30/10739991.shtml",
    "source": "中新网滚动",
@@ -2351,6 +3228,44 @@
   }
  ],
  "cn": [
+  {
+   "title": "人这一辈子，一定要寻着苏东坡足迹游惠州！",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740371.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T23:59:00.000Z",
+   "summary": "“一自坡公谪南海，天下不敢小惠州。”",
+   "regions": [
+    "南海",
+    "惠州"
+   ]
+  },
+  {
+   "title": "习言道｜对群众反映强烈的网络乱象，要敢于亮剑、重拳出击",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740358.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T23:41:33.000Z",
+   "summary": "12月1日出版的《求是》杂志发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》。这是习近平总书记2025年11月28日在二十届中央政治局第二十三次集体学习时的讲话。",
+   "regions": []
+  },
+  {
+   "title": "直-20F、歼-35A、运-20B……多种硬核装备集结珠海，本届中国航展看点满满",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740364.shtml",
+   "source": "中新网中国",
+   "time": "2026-11-30T23:37:46.000Z",
+   "summary": "11月30日，海军直-20J、直-8C舰载直升机，以及空军八一飞行表演队等多型战机先后飞抵广东珠海，将参加12月7日至13日举办的第十六届中国国际航空航天博览会(即中国航展)。",
+   "regions": [
+    "珠海",
+    "广东"
+   ]
+  },
+  {
+   "title": "帮别人买高铁票 线上也能代开发票了！新规今起施行",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740362.shtml",
+   "source": "中新网社会",
+   "time": "2026-11-30T23:28:38.000Z",
+   "summary": "视频丨帮别人买高铁票 线上也能代开发票了！新规今起施行",
+   "regions": []
+  },
   {
    "title": "发展新质生产力地方实践 | 研用一体，湖北育才与兴业双向奔赴",
    "link": "http://www.chinanews.com.cn/cj/shipin/2026/11-30/news1076436.shtml",
@@ -2569,6 +3484,14 @@
    ]
   },
   {
+   "title": "Chinese, ROK professors on collaborative research, health governance",
+   "link": "https://news.cgtn.com/news/2026-11-30/Chinese-ROK-professors-on-collaborative-research-health-governance-1SuY1toO8Du/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T14:19:16.000Z",
+   "summary": "Challenges including population aging and climate change know no borders. What role should international basic life scie…",
+   "regions": []
+  },
+  {
    "title": "宋涛会见中国国民党副主席张荣恭一行",
    "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740313.shtml",
    "source": "中新网中国",
@@ -2577,6 +3500,14 @@
    "regions": [
     "北京"
    ]
+  },
+  {
+   "title": "Study outline on Xi Jinping Thought on the Rule of Law out in English",
+   "link": "https://news.cgtn.com/news/2026-11-30/Study-outline-on-Xi-Jinping-Thought-on-the-Rule-of-Law-out-in-English-1SuSL6mSeXe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T13:48:46.000Z",
+   "summary": "The English version of the 2025 edition of the study outline on Xi Jinping Thought on the Rule of Law has been published…",
+   "regions": []
   },
   {
    "title": "17.7万名外卖骑手成食品安全监督员 8.4万个问题线索被核查处置",
@@ -2662,6 +3593,17 @@
    ]
   },
   {
+   "title": "China outlines arrangements for DPRK leader's upcoming state visit",
+   "link": "https://news.cgtn.com/news/2026-11-30/China-outlines-arrangements-for-DPRK-leader-s-upcoming-state-visit-1SuKHgLI8bC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T13:16:07.000Z",
+   "summary": "China's Foreign Ministry on Monday outlined arrangements for the upcoming state visit to China by Kim Jong Un, general s…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "第五届“闽港澳台侨社会责任推广大使”颁授典礼在福州举行",
    "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740272.shtml",
    "source": "中新网社会",
@@ -2682,6 +3624,17 @@
    "regions": [
     "广州",
     "广东"
+   ]
+  },
+  {
+   "title": "Xi urges advancing rule of law to a higher level in China",
+   "link": "https://news.cgtn.com/news/2026-11-30/Xi-urges-advancing-rule-of-law-to-a-higher-level-in-China-1SuL9q7uafS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T13:10:22.000Z",
+   "summary": "Chinese President Xi Jinping has underscored efforts to advance the building of a socialist country under the rule of la…",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -2807,6 +3760,17 @@
    ]
   },
   {
+   "title": "Pakistan's PM congratulates astronauts on historic space mission",
+   "link": "https://news.cgtn.com/news/2026-11-30/Pakistan-s-PM-congratulates-astronauts-on-historic-space-mission-1SuWqDp0aEU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T12:41:41.000Z",
+   "summary": "Pakistani Prime Minister Shehbaz Sharif on Monday congratulated Pakistani astronaut Muhammad Zeeshan Ali and his Chinese…",
+   "regions": [
+    "巴基斯坦",
+    "亚太"
+   ]
+  },
+  {
    "title": "王沪宁主持召开全国政协主席会议",
    "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740248.shtml",
    "source": "中新网中国",
@@ -2825,6 +3789,55 @@
    "regions": [
     "银川",
     "宁夏"
+   ]
+  },
+  {
+   "title": "Judy’s Ping-Pong Diplomacy journey",
+   "link": "https://news.cgtn.com/news/2026-11-30/Judy-s-Ping-Pong-Diplomacy-journey--1SuTpoJCmSQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T12:08:25.000Z",
+   "summary": "Judy’s Ping-Pong Diplomacy journey",
+   "regions": []
+  },
+  {
+   "title": "Flying taxis and smart hangars: The future of flight",
+   "link": "https://news.cgtn.com/news/2026-11-30/Flying-taxis-and-smart-hangars-The-future-of-flight-1SuNXPyuFOM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T11:55:57.000Z",
+   "summary": "Flying taxis and smart hangars: The future of flight",
+   "regions": []
+  },
+  {
+   "title": "China-US business exchanges see strong momentum in 2026",
+   "link": "https://news.cgtn.com/news/2026-11-30/China-US-business-exchanges-see-strong-momentum-in-2026-1SuDTRTFhWE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T11:48:23.000Z",
+   "summary": "China-US business exchanges see strong momentum in 2026",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "China expands AI applications in transport sector",
+   "link": "https://news.cgtn.com/news/2026-11-30/China-expands-AI-applications-in-transport-sector-1SuMEX2woO4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T11:48:03.000Z",
+   "summary": "China expands AI applications in transport sector",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Double the joy! Two baby elephants born into one wild herd in China",
+   "link": "https://news.cgtn.com/news/2026-11-30/Double-the-joy-Two-baby-elephants-born-into-one-wild-herd-in-China-1SuP5uMB1Xq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T11:46:00.000Z",
+   "summary": "Double the joy! Two baby elephants born into one wild herd in China",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -2899,6 +3912,28 @@
    ]
   },
   {
+   "title": "Cultural event marking 55 years of China-Türkiye ties held in Istanbul",
+   "link": "https://news.cgtn.com/news/2026-11-30/Cultural-event-marking-55-years-of-China-T-rkiye-ties-held-in-Istanbul-1SuHQt5gxMI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T10:12:22.000Z",
+   "summary": "A cultural exchange event celebrating the 55th anniversary of China-Türkiye diplomatic ties has been held in Istanbul.",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "CMG documentary on Xi's cultural heritage commitment debuts in Türkiye",
+   "link": "https://news.cgtn.com/news/2026-11-30/CMG-documentary-on-Xi-s-cultural-heritage-commitment-debuts-in-T-rkiye-1SuKwG2ajL2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T10:11:19.000Z",
+   "summary": "The Turkish-language version of China Media Group (CMG)'s documentary The Heritage Guardian premiered in Istanbul, Türki…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "亚太地区非遗国际培训中心活动已惠及45个国家和地区",
    "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740178.shtml",
    "source": "中新网中国",
@@ -2929,6 +3964,141 @@
     "厦门",
     "福建"
    ]
+  },
+  {
+   "title": "Longjing prawns, a taste of Hangzhou",
+   "link": "https://news.cgtn.com/news/2026-11-30/Longjing-prawns-a-taste-of-Hangzhou-1SuF0DUvfvq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T09:57:15.000Z",
+   "summary": "In Zhejiang cuisine, one Hangzhou classic transforms a cup of the region's famous green tea into a dish – Longjing prawn…",
+   "regions": []
+  },
+  {
+   "title": "A dog, a door and a thousand-year-old temple: Erliang's story",
+   "link": "https://news.cgtn.com/news/2026-11-30/A-dog-a-door-and-a-thousand-year-old-temple-Erliang-s-story-1SuEbcxRlGo/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T09:55:11.000Z",
+   "summary": "Most people who travel to Foguang Temple in north China's Shanxi make the trip for its iconic Tang-era wooden hall. But …",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Fujian Tulou: A tradition of communal living and harmony",
+   "link": "https://news.cgtn.com/news/2026-11-30/Fujian-Tulou-A-tradition-of-communal-living-and-harmony-1SuA6IqcxLq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T09:47:28.000Z",
+   "summary": "Deep in the mountains of southeast China's Fujian Province, remarkable earthen buildings stand like giant circles agains…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Migratory birds and spotted seals create a stunning scene in NE China",
+   "link": "https://news.cgtn.com/news/2026-11-30/Migratory-birds-and-spotted-seals-create-a-stunning-scene-in-NE-China-1SuBIL16xck/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T09:47:27.000Z",
+   "summary": "Migratory birds and spotted seals create a stunning scene in NE China",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "China sends good wishes to the ongoing UNESCO meeting held in Xiamen",
+   "link": "https://news.cgtn.com/news/2026-11-30/China-sends-good-wishes-to-the-ongoing-UNESCO-meeting-held-in-Xiamen-1SuHqSKgxsk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T09:46:18.000Z",
+   "summary": "China sends good wishes to the ongoing UNESCO meeting held in Xiamen",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Astronauts aboard Shenzhou-23 back to Earth",
+   "link": "https://news.cgtn.com/news/2026-11-30/Astronauts-aboard-Shenzhou-23-back-to-Earth-1SujkbPEPle/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T09:41:51.000Z",
+   "summary": "Astronauts aboard Shenzhou-23 back to Earth",
+   "regions": []
+  },
+  {
+   "title": "HKSAR chief executive extends congratulations on Shenzhou-23 success",
+   "link": "https://news.cgtn.com/news/2026-11-30/HKSAR-chief-executive-extends-congratulations-on-Shenzhou-23-success-1SuzeaKBCsE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T09:23:05.000Z",
+   "summary": "HKSAR chief executive extends congratulations on Shenzhou-23 success",
+   "regions": []
+  },
+  {
+   "title": "Xi's article on cyberspace governance to be published",
+   "link": "https://news.cgtn.com/news/2026-11-30/Xi-s-article-on-cyberspace-governance-to-be-published-1SuBSCRL0li/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T09:19:45.000Z",
+   "summary": "An article on cyberspace governance by Xi Jinping, general secretary of the Communist Party of China (CPC) Central Commi…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Star combat jets and cutting-edge gear roll in for Zhuhai Airshow",
+   "link": "https://news.cgtn.com/news/2026-11-30/Star-combat-jets-and-cutting-edge-gear-roll-in-for-Zhuhai-Airshow-1SupaK3NIf6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T09:14:34.000Z",
+   "summary": "Star combat jets and cutting-edge gear roll in for Zhuhai Airshow",
+   "regions": []
+  },
+  {
+   "title": "PLA cadets attend English competition to enhance international vision",
+   "link": "https://news.cgtn.com/news/2026-11-30/PLA-cadets-attend-English-competition-to-enhance-international-vision-1SudxEk6gG4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T07:33:39.000Z",
+   "summary": "PLA cadets attend English competition to enhance international vision",
+   "regions": []
+  },
+  {
+   "title": "Persimmons and birds: A gentle glimpse of harmony in nature",
+   "link": "https://news.cgtn.com/news/2026-11-30/Persimmons-and-birds-A-gentle-glimpse-of-harmony-in-nature-1SuzCYKYkyQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T07:19:38.000Z",
+   "summary": "Under the soft winter sun, birds perch in a persimmon tree and feed on its ripe fruit.",
+   "regions": []
+  },
+  {
+   "title": "Georg Northoff: Science is borderless",
+   "link": "https://news.cgtn.com/news/2026-11-30/Georg-Northoff-Science-is-borderless-1Suxm7brrMY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T06:57:55.000Z",
+   "summary": "Georg Northoff: Science is borderless",
+   "regions": []
+  },
+  {
+   "title": "2026 World Life Science Conference: Guangzhou welcomes global guests",
+   "link": "https://news.cgtn.com/news/2026-11-30/2026-World-Life-Science-Conference-Guangzhou-welcomes-global-guests--1Suj1QdV4Na/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T06:56:41.000Z",
+   "summary": "2026 World Life Science Conference: Guangzhou welcomes global guests",
+   "regions": []
+  },
+  {
+   "title": "Family commemoration held to honor Nanjing Massacre victims",
+   "link": "https://news.cgtn.com/news/2026-11-30/Family-commemoration-held-to-honor-Nanjing-Massacre-victims-1StfYgkEni8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T06:17:50.000Z",
+   "summary": "Family commemoration held to honor Nanjing Massacre victims",
+   "regions": []
+  },
+  {
+   "title": "Xi sends congratulatory letter to UNESCO meeting on cultural heritage",
+   "link": "https://news.cgtn.com/news/2026-11-30/Xi-sends-congratulatory-letter-to-UNESCO-meeting-on-cultural-heritage-1Sueq6kzobe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T05:07:35.000Z",
+   "summary": "Xi sends congratulatory letter to UNESCO meeting on cultural heritage",
+   "regions": []
   },
   {
    "title": "教育部发布《素养框架》，培养学生安全、规范应用人工智能",
@@ -3381,6 +4551,14 @@
    "regions": []
   },
   {
+   "title": "Peng Liyuan calls for active actions to end AIDS",
+   "link": "https://news.cgtn.com/news/2026-11-30/Peng-Liyuan-calls-for-active-actions-to-end-AIDS-1SuZLkdY2u4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T13:51:24.000Z",
+   "summary": "Peng Liyuan, wife of Chinese President Xi Jinping and also the World Health Organization (WHO) goodwill ambassador for t…",
+   "regions": []
+  },
+  {
    "title": "《2026贸易与发展报告》：全球贸易呈“选择性碎片化”趋势",
    "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740309.shtml",
    "source": "中新网财经",
@@ -3595,6 +4773,18 @@
    "regions": []
   },
   {
+   "title": "China extends anti-dumping duties on PPS imports from four countries",
+   "link": "https://news.cgtn.com/news/2026-11-30/China-extends-anti-dumping-duties-on-PPS-imports-from-four-countries-1SuRK0xH7qw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T11:48:50.000Z",
+   "summary": "China will continue imposing anti-dumping duties on imports of polyphenylene sulfide (PPS) originating in Japan, the Uni…",
+   "regions": [
+    "日本",
+    "亚太",
+    "中国"
+   ]
+  },
+  {
    "title": "10月中国新能源重卡市场渗透率达57%",
    "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740216.shtml",
    "source": "中新网财经",
@@ -3633,6 +4823,17 @@
    "time": "2026-11-30T10:41:46.000Z",
    "summary": "中新网昆明11月30日电 (记者 陈静)云南省发改委党组书记、主任陈明30日称，云南将培育打造千亿级工业企业、千亿级园区、千亿级产业，推动工业集聚发展，为该省经济总量迈上4万亿元新台阶贡献力量。",
    "regions": []
+  },
+  {
+   "title": "All three astronauts return safely, bringing back space-grown plants",
+   "link": "https://news.cgtn.com/news/2026-11-30/All-three-astronauts-return-safely-bringing-back-space-grown-plants-1SubDIr5yik/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-11-30T05:13:07.000Z",
+   "summary": "Chinese astronauts Zhang Zhiyuan and Li Jiaying (or Lai Ka-ying in Cantonese), along with Pakistani astronaut Muhammad Z…",
+   "regions": [
+    "巴基斯坦",
+    "亚太"
+   ]
   },
   {
    "title": "A股午评：近4800只个股飘红，三大指数集体大涨，科创综指大涨超5%",
@@ -3906,5 +5107,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-11-30T15:56:22.745Z"
+ "updatedAt": "2026-12-01T06:25:05.627Z"
 }
