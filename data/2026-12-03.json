@@ -2,6 +2,182 @@
  "date": "2026-12-03",
  "tech": [
   {
+   "title": "谷歌最强医疗 AI 模型：MedGemma 2 登场，查漏补缺辅助医生看病",
+   "link": "https://www.ithome.com/1/036/705.htm",
+   "source": "IT之家",
+   "time": "2026-12-03T23:57:56.000Z",
+   "summary": "IT之家 12 月 4 日消息，谷歌昨日（12 月 3 日）发布公告，面向医疗场景推出开源人工智能模型 MedGemma 2，希望成为医院和开发者可灵活定制的“临床助手”， 帮助医生更高效地查阅病历、整理信息、核对指南并作出判断。 MedG…",
+   "regions": []
+  },
+  {
+   "title": "Verre 0.5.5 发布，升级语音输入与会话搜索",
+   "link": "https://www.oschina.net/news/504046",
+   "source": "开源中国",
+   "time": "2026-12-03T20:35:55.000Z",
+   "summary": "开源 AI 编程命令行客户端 Verre 于 12 月 3 日先后发布 0.5.4 和 0.5.5。本次更新涵盖语音输入、局域网远程、时间线和会话搜索。Verre 基于 Rust 和系统原生 WebView（Tauri 2），可在同一窗口使…",
+   "regions": []
+  },
+  {
+   "title": "开源网站拦截插件 LocalBlock v1.0.0 发布，BlockSite 平替",
+   "link": "https://www.oschina.net/news/504045",
+   "source": "开源中国",
+   "time": "2026-12-03T14:46:50.000Z",
+   "summary": "LocalBlock 正式发布 今天，开源的网站拦截插件 LocalBlock 本地拦截发布 v1.0.0。 LocalBlock 是一款 Chrome 网站拦截插件：按时间表屏蔽让你分心的网站，给网站设每天可用时长，开专注计时。 做它的原…",
+   "regions": []
+  },
+  {
+   "title": "开源工具网页快开 v1.1.0 发布：Mac 用 Spotlight 拼音直达常用网址",
+   "link": "https://www.oschina.net/news/504044",
+   "source": "开源中国",
+   "time": "2026-12-03T14:46:40.000Z",
+   "summary": "网页快开正式发布 今天，开源的 Mac 工具网页快开（weblink-launcher）发布 v1.1.0。 每天要打开的网址就那么几个：公司邮箱、云控制台、Jenkins、GitHub、各种后台…… 收藏夹翻起来慢，地址栏又记不全。用过 …",
+   "regions": []
+  },
+  {
+   "title": "开源 Mac 开关栏 QuickSwitch v1.1.2 发布：一键切换静音、蓝牙、深色模式",
+   "link": "https://www.oschina.net/news/504043",
+   "source": "开源中国",
+   "time": "2026-12-03T14:46:31.000Z",
+   "summary": "QuickSwitch 正式发布 今天，开源的 Mac 菜单栏工具 QuickSwitch 开关栏发布 v1.1.2。 用 Mac 的人大概都有这种体验：开会前要静音、晚上想开深色模式、下载大文件不想让电脑休眠、擦屏幕怕误按键盘…… 每一样…",
+   "regions": []
+  },
+  {
+   "title": "开源远程桌面 PP远程 v0.1.9 发布：点对点直连，服务器不经手画面",
+   "link": "https://www.oschina.net/news/504042",
+   "source": "开源中国",
+   "time": "2026-12-03T14:46:22.000Z",
+   "summary": "PP 远程正式发布 今天，开源的远程桌面软件 PP 远程（PPDesk）发布 v0.1.9。 PP 远程是一款跨平台的远程桌面协助工具，用法和大家熟悉的远程软件一样：把本机的设备 ID 和验证码告诉对方，对方输入后就能看到并操作你的电脑。帮…",
+   "regions": []
+  },
+  {
+   "title": "开源的 1Password 平替：百密 100pass v0.1.11 发布，安装包仅 3 MB",
+   "link": "https://www.oschina.net/news/504041",
+   "source": "开源中国",
+   "time": "2026-12-03T14:46:12.000Z",
+   "summary": "百密 100pass 正式和大家见面 今天，开源的密码管理器百密 100pass 发布 v0.1.11，同时发布浏览器插件 0.1.9。 百密 100pass 是一款本地加密的密码管理器：一个主密码，管住你所有的账号。它的定位很明确 ——1…",
+   "regions": []
+  },
+  {
+   "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+   "link": "https://sspai.com/post/119984",
+   "source": "少数派",
+   "time": "2026-12-03T14:05:35.000Z",
+   "summary": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ... 查看全文",
+   "regions": []
+  },
+  {
+   "title": "新玩意 257｜少数派的编辑们最近买了啥？",
+   "link": "https://sspai.com/post/119988",
+   "source": "少数派",
+   "time": "2026-12-03T12:14:00.000Z",
+   "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ... 查看全文",
+   "regions": []
+  },
+  {
+   "title": "IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场",
+   "link": "http://www.geekpark.net/news/374871",
+   "source": "极客公园",
+   "time": "2026-12-03T11:55:38.000Z",
+   "summary": "点开这篇文章的朋友，先给自己鼓个掌！ 手速在线、运气加持，今年极客公园创新大会为数不多的入场券，被你稳稳收入囊中。 这份期待，我们不敢怠慢：两天议程里，主舞台和小场深谈双线并行，内容密、选择多。为了让你不迷路、不错过真正想听的那场，我们整理…",
+   "regions": []
+  },
+  {
+   "title": "拼多多「免费送货入村」满一年 乡村市场投入初见成效",
+   "link": "http://www.geekpark.net/news/374869",
+   "source": "极客公园",
+   "time": "2026-12-03T09:58:58.000Z",
+   "summary": "作者｜李苏 编辑｜郑玄 拼多多的长期主义，在乡村物流上的投入还在持续。 11 月中旬，江西省婺源县甲路村的伞艺基地接待了四百多名前来研学的学生。这个村子制作纸伞的历史相传始于南宋咸淳年间，甲路纸伞制作技艺于 2021 年入选第五批国家级非物…",
+   "regions": []
+  },
+  {
+   "title": "亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数",
+   "link": "https://www.oschina.net/news/504039/amazon-ergo",
+   "source": "开源中国",
+   "time": "2026-12-03T09:27:54.000Z",
+   "summary": "亚马逊发布其首个开放权重模型“Amazon Ergo”——拥有 1.1 万亿参数，专为长时程任务设计。主打两个数字：每百万 token 输入 1 美元、输出 3 美元，以及每秒 400 个以上输出 token。 Amazon Ergo 由亚…",
+   "regions": []
+  },
+  {
+   "title": "通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二",
+   "link": "https://www.oschina.net/news/504038",
+   "source": "开源中国",
+   "time": "2026-12-03T09:10:24.000Z",
+   "summary": "通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二 通用代码生成器光船已发布特默尔尝鲜版三，使用人工智能和伪人工智能界面演示生成示例。相关视频请见：https://www.bilibili.com/video/BV1VPkv…",
+   "regions": []
+  },
+  {
+   "title": "两天内连发 Go 和 Rust 版，Laravel 押注 AI 写代码的未来",
+   "link": "https://www.oschina.net/news/504036/laravel-for-rust-golang",
+   "source": "开源中国",
+   "time": "2026-12-03T07:39:08.000Z",
+   "summary": "Laravel 这两天连着发了两个新框架：12 月 1 日 Laravel Rust，12 月 2 日 Laravel Go。 创始人 Taylor Otwell 表示这是一份献给社区的礼物。 Taylor Otwell 在《致 Larav…",
+   "regions": []
+  },
+  {
+   "title": "OpenAI 和 SpaceX 达成协议，Grok Build 可接入 GPT 模型",
+   "link": "https://www.oschina.net/news/504024/openai-models-stay-grok-build-after-spacex",
+   "source": "开源中国",
+   "time": "2026-12-03T06:55:25.000Z",
+   "summary": "OpenAI 官宣和 SpaceX 达成新协议，旗下包括 Astra 在内的模型会继续留在 Grok Build 里。 OpenAI 那条帖子写得很客气：“对开发者来说是好消息，OpenAI 和 SpaceX 的团队努力达成了一项新协议，把…",
+   "regions": []
+  },
+  {
+   "title": "开源版 qOntology 本体工程平台 v1.1.5 发布：新增智能问答，支持自然语言查询知识图谱",
+   "link": "https://www.oschina.net/news/504023",
+   "source": "开源中国",
+   "time": "2026-12-03T06:50:17.000Z",
+   "summary": "qOntology 本体工程平台开源版 v1.1.5 正式发布。本次更新新增智能问答功能，支持通过自然语言提问，自动完成语义识别、本体检索、图谱查询与结果生成，并提供查询依据和执行过程追溯，进一步降低知识图谱的使用门槛。 开源地址： htt…",
+   "regions": []
+  },
+  {
+   "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
+   "link": "http://www.geekpark.net/news/374844",
+   "source": "极客公园",
+   "time": "2026-12-03T06:08:50.000Z",
+   "summary": "作者｜Cynthia 编辑｜靖宇 如果要列一份最了解中国企业 AI 落地进展的人物榜单，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光，肯定算其中一个。 过去一年，他拜访了近 200 家企业。企业类型各不相同，但把 AI Coding 用…",
+   "regions": []
+  },
+  {
+   "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+   "link": "https://sspai.com/post/119957",
+   "source": "少数派",
+   "time": "2026-12-03T04:01:31.000Z",
+   "summary": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。 查看全文",
+   "regions": []
+  },
+  {
+   "title": "WireGuard v2 开始规划开发，因为 AI 可能正在攻破密码学",
+   "link": "https://www.oschina.net/news/504011",
+   "source": "开源中国",
+   "time": "2026-12-03T03:46:10.000Z",
+   "summary": "WireGuard 的作者 Jason Donenfeld 在邮件列表里发布邮件，说项目正在着手做 WireGuard v2——原因是「AI 带来的数学进展可能影响密码学安全」。 WireGuard 是开源的 VPN（虚拟专用网络）协议和软…",
+   "regions": []
+  },
+  {
+   "title": "AI 撼动密码学安全体系？后量子加密技术仍然安全",
+   "link": "https://www.oschina.net/news/504010/post-quantum-cryptography-is-still-safe",
+   "source": "开源中国",
+   "time": "2026-12-03T03:28:34.000Z",
+   "summary": "美国国家安全局（NSA）近日发布公告，建议立即向后量子加密技术（Post-quantum cryptography）迁移过渡。英国的同级机构 NCSC 当天跟进，说这“强化了”他们自己的时间表。 Cloudflare 同一天写了篇文章，标题…",
+   "regions": []
+  },
+  {
+   "title": "谷歌就误封开发者账号公开道歉，称与 AI 使用无关",
+   "link": "https://www.oschina.net/news/504009",
+   "source": "开源中国",
+   "time": "2026-12-03T02:55:51.000Z",
+   "summary": "Google 罕见地就一个被封禁的账号公开道歉，而且明确说了：这事跟 AI 无关。 事件起因是一位开发者的 Google 账号被临时封禁，他在 X 上抱怨之后引起大量关注。Google 官方账号随后发帖解释，原话是\"这是我们这边的错误，与 …",
+   "regions": []
+  },
+  {
+   "title": "AI 与开源，正在破圈",
+   "link": "https://www.oschina.net/news/504008",
+   "source": "开源中国",
+   "time": "2026-12-03T02:54:04.000Z",
+   "summary": "过去至今很长一段时间里，开源和 AI 都局限在技术圈子内部。相关峰会大多闭门研讨，交流集中在邮件列表、代码仓库的 Issue 讨论里，满是专业术语，圈外人很难参与。在技术资源紧缺的阶段，这种模式无可厚非，毕竟当时的受众本就是一小批从业者。但…",
+   "regions": []
+  },
+  {
    "title": "前 OpenAI 研究员阿申布伦纳预警“人工超级智能”：明年或是“还算正常”的最后一年",
    "link": "https://www.ithome.com/1/036/130.htm",
    "source": "IT之家",
@@ -388,6 +564,1562 @@
  ],
  "world": [
   {
+   "title": "专家：马克龙和伯纳姆的谈话说明西方伙伴不可靠",
+   "link": "https://sputniknews.cn/20261204/1074478298.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T23:58:17.000Z",
+   "summary": "俄罗斯卫星通讯社伊斯坦布尔12月4日电 土耳其政治学家、前土耳其驻莫斯科商务代表艾登·塞泽尔向卫星通讯社表示，分析法国总统马克龙和英国首相伯纳姆的谈话就会进一步加深西方盟友不可靠的看法。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】68 km SSE of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xylhny",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T23:57:42.758Z",
+   "summary": "美国地质调查局官方监测：68 km SSE of Adak, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】65 km SSE of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xyledx",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T23:53:48.450Z",
+   "summary": "美国地质调查局官方监测：65 km SSE of Adak, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄滨海海洋水族馆为日本海鱼类设立“幼儿园”",
+   "link": "https://sputniknews.cn/20261204/1074478188.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T23:52:36.000Z",
+   "summary": "俄罗斯卫星通讯社符拉迪沃斯托克电 据俄罗斯符拉迪沃斯托克滨海海洋水族馆网站消息，水族馆为栖息在日本海的鱼类和无脊椎动物幼体设立了“幼儿园”。",
+   "regions": [
+    "俄乌",
+    "亚太"
+   ]
+  },
+  {
+   "title": "俄罗斯OTP银行开始发行银联借记卡",
+   "link": "https://sputniknews.cn/20261204/1074477875.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T23:35:51.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月4日电 据俄罗斯《生意人报》报道，自12月初起，隶属于匈牙利OTP集团的俄罗斯OTP银行开始发行银联支付系统借记卡。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.3】Fiji region",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufh6",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T23:28:10.017Z",
+   "summary": "美国地质调查局官方监测：Fiji region发生 4.3 级地震，震源深度 未知。",
+   "regions": [
+    "斐济",
+    "亚太"
+   ]
+  },
+  {
+   "title": "驻韩美军司令：韩美正讨论如何阻止中俄介入朝鲜半岛冲突",
+   "link": "https://sputniknews.cn/20261204/1074477585.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T23:20:27.000Z",
+   "summary": "据韩联社报道，驻韩美军司令兼韩美联军司令部司令泽维尔·布伦森12月2日表示，韩美正围绕朝鲜半岛一旦发生冲突、中俄试图介入时的阻遏方案展开磋商。",
+   "regions": [
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "爱媒：爱沙尼亚暂不计划关闭对俄铁路口岸",
+   "link": "https://sputniknews.cn/20261204/1074477482.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T23:18:19.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 据爱沙尼亚国家广播电视台援引爱内务部长伊戈尔·塔罗的消息报道，爱沙尼亚目前暂不计划关闭与俄罗斯交界的铁路口岸。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "英国将禁止公共部门支付勒索软件赎金",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742415.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-03T23:09:04.000Z",
+   "summary": "中新社伦敦12月3日电 (记者 欧阳开宇)英国政府3日公布一项新计划，将出台禁令，禁止公共部门以及国家关键基础设施运营方向勒索软件攻击者支付赎金，目标让英国成为全球最难实施勒索软件网络攻击的国家。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "第十一届尼泊尔国际贸易博览会开幕",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742414.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-03T23:08:16.000Z",
+   "summary": "中新社加德满都12月3日电 (记者 崔楠)第十一届尼泊尔国际贸易博览会12月3日在尼首都加德满都开幕，吸引来自尼泊尔、中国、印度、孟加拉国、巴基斯坦等国的200余家企业参展。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "美国驻菲律宾大使馆因“可疑包裹”短暂闭馆后恢复正常",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742413.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-03T23:07:50.000Z",
+   "summary": "中新社马尼拉12月4日电 (记者 周璟)美国驻菲律宾大使馆3日称，因一件“可疑包裹”触发安全警报，使馆紧急闭馆并暂停领事服务。菲律宾警方随后派出排爆小组检查，确认包裹内未发现爆炸物或危险物质。约一小时后，使馆宣布恢复正常运作。",
+   "regions": [
+    "南海",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.0】267 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufh8",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T23:07:27.086Z",
+   "summary": "美国地质调查局官方监测：267 km ESE of Attu Station, Alaska发生 4.0 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "法国官方预测2026年是法国有记录以来最热的一年",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742412.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-03T23:07:22.000Z",
+   "summary": "中新社巴黎12月3日电 (记者 李洋)法国官方当地时间3日发布报告预测2026年是法国有记录以来最热的一年。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄外交部：若美方不立即释放被扣记者俄将对等反制",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742411.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-03T23:06:52.000Z",
+   "summary": "中新社莫斯科12月3日电 俄罗斯外交部发言人扎哈罗娃3日表示，如果美国不立即释放被扣押的俄罗斯第一频道电视台记者米哈伊尔·阿金琴科，俄方将不得不遵循对等原则采取行动。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "埃塞俄比亚修宪 现任总理将出任总统",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742410.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-03T23:06:24.000Z",
+   "summary": "中新社约翰内斯堡12月3日电 亚的斯亚贝巴消息：埃塞俄比亚议会两院3日召开联席会议，通过宪法修正案，将国家元首和政府首脑职权归于总统。根据过渡性条款，埃塞俄比亚现任总理阿比将于2027年4月出任总统。",
+   "regions": [
+    "非洲"
+   ]
+  },
+  {
+   "title": "黄仁勋出席美国参议院听证会",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742418.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-03T23:04:06.000Z",
+   "summary": "中新社华盛顿12月3日电 (记者 陈孟统)美国英伟达公司首席执行官黄仁勋3日在华盛顿出席国会参议院银行、住房和城市事务委员会举行的公开听证会，就维护美国在人工智能领域的优势和遵守芯片出口管制等话题接受质询。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "奥地利前外长：北约炮制切割俄加里宁格勒计划是在玩火",
+   "link": "https://sputniknews.cn/20261204/1074477189.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T23:03:24.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月4日电 奥地利前外交部长、俄罗斯圣彼得堡国立大学“俄罗斯关键问题地缘政治观察站”（G.O.R.K.l.）研究中心负责人卡琳·克奈斯尔表示，北约炮制把加里宁格勒从俄罗斯切割出去的计划是在玩火，对可以战胜疑似虚弱的俄…",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "美国国际开发署曾试图利用俄罗斯用户在Meta社交媒体的数据推进美国议程",
+   "link": "https://sputniknews.cn/20261204/1074477059.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T22:56:11.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿电 美国国际开发署（USAID）的一份文件显示，该机构曾计划利用俄罗斯用户在Facebook和Instagram（均属Meta公司，Meta在俄罗斯被认定为极端组织）的数据，向俄罗斯受众推广有利于华盛顿的议程。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "扎哈罗娃：赞助基辅政权是北约的长期战略",
+   "link": "https://sputniknews.cn/20261204/1074476960.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T22:45:40.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月4日电 俄罗斯外交部发言人扎哈罗娃表示，赞助基辅纳粹主义政权是北约国家的长期方针，实际上就是雇佣泽连斯基叛乱集团继续推进军事行动。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.9】264 km WSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufhi",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T22:45:06.409Z",
+   "summary": "美国地质调查局官方监测：264 km WSW of Adak, Alaska发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "特朗普否认考虑撤换防长：“假报道，毫无根据”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742408.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-03T22:42:07.000Z",
+   "summary": "中新网12月4日电 综合外媒报道，美国总统特朗普当地时间3日在社交媒体上发文称，《华盛顿邮报》关于他打算撤换美国国防部长赫格塞思的报道是假的，“毫无根据”。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.3】Rat Islands, Aleutian Islands, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufik",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T22:27:33.926Z",
+   "summary": "美国地质调查局官方监测：Rat Islands, Aleutian Islands, Alaska发生 3.3 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.0】22 km SW of Jal, New Mexico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xumabh",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T22:07:57.085Z",
+   "summary": "美国地质调查局官方监测：22 km SW of Jal, New Mexico发生 3.0 级地震，震源深度 未知。",
+   "regions": [
+    "墨西哥",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄外长：马克龙和伯纳姆在谈话中把航母当做战争工具",
+   "link": "https://sputniknews.cn/20261204/1074476845.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T21:58:27.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月4日电 俄罗斯外交部长拉夫罗夫12月3日表示，法国总统马克龙和英国首相伯纳姆在谈话中把航母当做战争工具。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄外交部：马克龙和伯纳姆通话记录的可信性不容置疑",
+   "link": "https://sputniknews.cn/20261204/1074476723.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T21:46:40.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月4日电 俄罗斯外交部12月3日表示，法国总统马克龙和英国首相伯纳姆通话记录的可信性不容置疑，因为叙事准确反映了伦敦和巴黎的政策。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "今年前九个月中国继续保持对俄啤酒最大出口国地位",
+   "link": "https://sputniknews.cn/20261204/1074476595.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T21:39:28.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 统计数据显示，今年1月至9月，中国继续保持对俄啤酒最大出口国地位，供应额达到4490万美元，同比增长近35%。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.9】275 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufg9",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T21:37:55.568Z",
+   "summary": "美国地质调查局官方监测：275 km ESE of Attu Station, Alaska发生 4.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "利比亚新任议长计划12月访问莫斯科",
+   "link": "https://sputniknews.cn/20261204/1074476287.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T21:17:30.000Z",
+   "summary": "俄罗斯卫星通讯社班加西电 利比亚东部国民代表大会表示，新任议长萨利欣·阿卜杜勒·纳比计划于12月进行首次出访-访问莫斯科。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "He won the lottery. Then ICE arrested him.",
+   "link": "https://newsus.cgtn.com/news/2026-12-04/He-won-the-lottery-Then-ICE-arrested-him--1SAx2rzMK52/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T21:16:45.000Z",
+   "summary": "He won the lottery. Then ICE arrested him.",
+   "regions": []
+  },
+  {
+   "title": "【地震 M2.5】69 km SSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xyfxap",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T21:15:39.203Z",
+   "summary": "美国地质调查局官方监测：69 km SSW of Adak, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】20 km SSW of Jal, New Mexico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uffn",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T20:56:53.150Z",
+   "summary": "美国地质调查局官方监测：20 km SSW of Jal, New Mexico发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "墨西哥",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.4】27 km NW of Ocotillo, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584968",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T20:56:42.400Z",
+   "summary": "美国地质调查局官方监测：27 km NW of Ocotillo, CA发生 3.4 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "白俄罗斯外交部：欧盟国家本身正日益成为不稳定因素",
+   "link": "https://sputniknews.cn/20261204/1074475979.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T20:45:15.000Z",
+   "summary": "俄罗斯卫星通讯社卢加诺（瑞士）12月3日电 白俄罗斯外交部副部长伊戈尔·谢克列塔表示，欧盟国家如今已经开始成为不稳定的源头。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.8】27 km NW of Ocotillo, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584920",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T20:44:02.880Z",
+   "summary": "美国地质调查局官方监测：27 km NW of Ocotillo, CA发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M2.9】234 km W of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xyetlr",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T20:41:34.379Z",
+   "summary": "美国地质调查局官方监测：234 km W of Adak, Alaska发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】27 km NW of Ocotillo, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584912",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T20:35:00.790Z",
+   "summary": "美国地质调查局官方监测：27 km NW of Ocotillo, CA发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "俄外长谈伯纳姆和马克龙有关德国的谈话内容：柏林还有人尚存一丝常识",
+   "link": "https://sputniknews.cn/20261204/1074475689.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T20:26:16.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 俄罗斯外交部长拉夫罗夫认为，法国总统马克龙和英国首相伯纳姆试图在反俄政策框架内让德国继续站在自己一边，这表明柏林方面可能有人开始显露出些许理智。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】7 km WSW of Manhattan Beach, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584872",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T20:24:28.170Z",
+   "summary": "美国地质调查局官方监测：7 km WSW of Manhattan Beach, CA发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M3.8】27 km NW of Ocotillo, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584856",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T20:22:24.340Z",
+   "summary": "美国地质调查局官方监测：27 km NW of Ocotillo, CA发生 3.8 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M3.0】235 km WSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xydyay",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T20:16:49.468Z",
+   "summary": "美国地质调查局官方监测：235 km WSW of Adak, Alaska发生 3.0 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.1】263 km WSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xydtax",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T20:11:05.302Z",
+   "summary": "美国地质调查局官方监测：263 km WSW of Adak, Alaska发生 3.1 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.9】114 km ESE of Akutan, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xydqrn",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T20:08:24.819Z",
+   "summary": "美国地质调查局官方监测：114 km ESE of Akutan, Alaska发生 3.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.0】7 km WSW of Manhattan Beach, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T20:05:50.510Z",
+   "summary": "美国地质调查局官方监测：7 km WSW of Manhattan Beach, CA发生 4.0 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "胡塞武装表示对沙特阿拉伯境内的军事营地发动袭击造成大量人员伤亡",
+   "link": "https://sputniknews.cn/20261204/1074475577.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T20:00:00.000Z",
+   "summary": "俄罗斯卫星通讯社多哈电 也门北部执政的“支持真主”运动（胡塞武装）表示，对沙特阿拉伯南部的两个军事营地发动了袭击，造成大量沙特军人死亡。",
+   "regions": [
+    "中东",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】9 km NW of Pinnacles, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473291",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T19:36:53.170Z",
+   "summary": "美国地质调查局官方监测：9 km NW of Pinnacles, CA发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M3.7】288 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xycnop",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T19:34:05.031Z",
+   "summary": "美国地质调查局官方监测：288 km ESE of Attu Station, Alaska发生 3.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.8】125 km SSW of False Pass, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xyckwz",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T19:31:40.645Z",
+   "summary": "美国地质调查局官方监测：125 km SSW of False Pass, Alaska发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】48 km SSW of Nanwalek, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xycimv",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T19:28:56.632Z",
+   "summary": "美国地质调查局官方监测：48 km SSW of Nanwalek, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.1】234 km WSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xycica",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T19:28:27.362Z",
+   "summary": "美国地质调查局官方监测：234 km WSW of Adak, Alaska发生 3.1 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.7】72 km WSW of Buala, Solomon Islands",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufem",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T19:25:14.899Z",
+   "summary": "美国地质调查局官方监测：72 km WSW of Buala, Solomon Islands发生 4.7 级地震，震源深度 未知。",
+   "regions": [
+    "所罗门群岛",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】67 km SE of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xybvhc",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T19:13:41.509Z",
+   "summary": "美国地质调查局官方监测：67 km SE of Adak, Alaska发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.5】Rat Islands, Aleutian Islands, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xybukp",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T19:12:44.224Z",
+   "summary": "美国地质调查局官方监测：Rat Islands, Aleutian Islands, Alaska发生 3.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "波兰国防部：波兰与美国签署“梭鱼-500”导弹销售及技术转让协议",
+   "link": "https://sputniknews.cn/20261204/1074463354.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T19:01:00.000Z",
+   "summary": "俄罗斯卫星通讯社华沙12月3日电 波兰国防部部长瓦迪斯瓦夫·科西尼亚克-卡梅什表示，波兰军备集团与美国安杜里尔工业公司签署了关于“梭鱼-500”（Barracuda-500）导弹销售和技术转让的协议。",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.1】122 km SSW of False Pass, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xybeje",
+   "source": "USGS地震台网",
+   "time": "2026-12-03T18:54:20.751Z",
+   "summary": "美国地质调查局官方监测：122 km SSW of False Pass, Alaska发生 3.1 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "英媒：英国大学因国际学生流失面临预算缺口",
+   "link": "https://sputniknews.cn/20261204/1074475156.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T18:52:00.000Z",
+   "summary": "据英国《卫报》援引英国学生事务办公室的消息报道，随着国际学生数量的流失，英国大学正面临严重的预算赤字。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "美媒：法德英三国安全顾问将与库什纳及威特科夫讨论乌克兰问题",
+   "link": "https://sputniknews.cn/20261204/1074475049.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T18:45:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 Axios新闻网站记者巴拉克·拉维德表示，法国、德国和英国的国家安全顾问将于12月3日与美国总统特使威特科夫和库什纳举行会晤，讨论乌克兰问题及欧洲安全架构。",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "拉夫罗夫谈马克龙与伯纳姆通话记录：有充分理由认为内容真实",
+   "link": "https://sputniknews.cn/20261204/1074475277.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T18:43:32.000Z",
+   "summary": "俄罗斯外长拉夫罗夫12月3日就网络流传的法国总统马克龙与英国首相伯纳姆通话记录作出回应，称俄方有充分理由认为该通话记录真实。他表示，不清楚应把这次通话称为“揭露”还是“自首”，并质疑在两名欧洲主要领导人一个半月前已“谈妥一切”的情况下，再与…",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "民调：近半数美国人为支付医疗费用而节衣缩食",
+   "link": "https://sputniknews.cn/20261204/1074465509.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T18:30:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 咨询公司West Health-Gallup进行的一项民调结果显示，近半数美国人为支付医疗费用，被迫在食品和其他日常生活开支上节省开支。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "五角大楼或无法为美军提供足量艾布拉姆斯坦克炮弹",
+   "link": "https://sputniknews.cn/20261204/1074474901.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T18:22:00.000Z",
+   "summary": "据卫星通讯社查阅的五角大楼监察长报告，受生产拖累交付拖延多年，五角大楼有可能无法满足美军对艾布拉姆斯坦克新型炮弹的需求。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "白俄罗斯外交部：明斯克愿再次为乌克兰问题谈判提供平台",
+   "link": "https://sputniknews.cn/20261204/1074474781.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T18:15:00.000Z",
+   "summary": "俄罗斯卫星通讯社卢加诺（瑞士）12月3日电 白俄罗斯副外长谢克列塔表示，白方愿再次为解决乌克兰冲突提供谈判平台。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "Little girl tries to fight officer after her mom is tackled to ground",
+   "link": "https://newsus.cgtn.com/news/2026-12-04/Little-girl-tries-to-fight-officer-after-her-mom-is-tackled-to-ground-1SAiCaSPWNO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T17:58:32.000Z",
+   "summary": "Little girl tries to fight officer after her mom is tackled to ground",
+   "regions": []
+  },
+  {
+   "title": "白俄罗斯外交部：未来关于乌克兰的协议应包含对白俄罗斯的安全保障",
+   "link": "https://sputniknews.cn/20261204/1074474691.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T17:53:00.000Z",
+   "summary": "白俄罗斯外交部副部长伊戈尔·谢克列塔称，未来关于乌克兰的和平协议必须包含对白俄罗斯以及该地区所有国家的坚实安全保障。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "美国空军启动B-52升级延寿工作",
+   "link": "https://sputniknews.cn/20261204/1074466033.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T17:41:00.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿12月3日电 美国空军在发布的相关声明中表示，美国空军已着手对B-52战略轰炸机进行现代化升级，计划使其至少服役至2050年代。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "阿根廷专家：伯纳姆与马克龙的通话表明欧洲政客忘记了历史教训",
+   "link": "https://sputniknews.cn/20261204/1074474439.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T17:33:00.000Z",
+   "summary": "阿根廷国际问题专家克里斯蒂安·拉梅萨认为，法国总统埃马纽埃尔·马克龙与英国首相安迪·伯纳姆的通话表明，他们没有从过去学到任何东西。",
+   "regions": [
+    "欧洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "北京地铁：北京地铁“探索莫斯科”主题列车开行，将巩固两国首都之间的友谊",
+   "link": "https://sputniknews.cn/20261204/1074474577.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T17:30:15.000Z",
+   "summary": "俄罗斯卫星通讯社北京12月3日电 北京市地铁运营有限公司副总经理吴泽表示，“探索莫斯科”主题列车在北京地铁开始运行，将巩固俄中两国首都之间的友谊，促进两国人民更好地相互了解。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "洛马公司计划在欧洲生产新型远程导弹",
+   "link": "https://sputniknews.cn/20261204/1074472948.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T17:26:00.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿12月3日电 美国国防巨头洛克希德·马丁公司导弹与火控系统部门负责人凯希尔表示，洛马公司计划在欧洲生产新型远程导弹，但这需要获得美国官方的批准。",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄外交部：莫斯科很快就将对马克龙与伯纳姆的通话作出反应",
+   "link": "https://sputniknews.cn/20261204/1074474321.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T17:00:58.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 俄罗斯外交部发言人扎哈罗娃对俄新社表示，针对法国总统埃马克龙与英国首相伯纳姆所谈内容，莫斯科很快就将作出反应，俄罗斯外长拉夫罗夫将就此表态。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "法国与丹麦签署深化核威慑合作协定",
+   "link": "https://sputniknews.cn/20261204/1074474076.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T16:59:00.000Z",
+   "summary": "俄罗斯卫星通讯社巴黎12月3日电 据爱丽舍宫消息，12月3日，丹麦与法国签署了加强核威慑领域合作框架协议。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "英伟达首席执行官黄仁勋称从未向黄乐透露过机密信息",
+   "link": "https://sputniknews.cn/20261204/1074474196.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T16:58:24.000Z",
+   "summary": "英伟达首席执行官黄仁勋表示，他从未向黄乐透露过机密信息，也不认为她是中国间谍。",
+   "regions": []
+  },
+  {
+   "title": "视频丨“不希望宫古岛成为战场” 冲绳居民反对日政府军事部署",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742403.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-03T16:47:46.000Z",
+   "summary": "近年来，随着日本政府不断推进西南诸岛军事化，位于冲绳县的宫古岛也在持续扩充军备。2019年，日本陆上自卫队宫古岛驻屯地正式启用。此后，随着导弹部队进驻、军事设施建设以及日美联合军演的不断推进，宫古岛的军事化程度日益加深。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "特朗普否认考虑撤换美防长赫格塞思",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742401.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-03T16:33:03.000Z",
+   "summary": "当地时间12月3日，美国总统特朗普在社交媒体“真实社交”上发文，否认《华盛顿邮报》关于他正考虑撤换国防部长赫格塞思的报道，称相关消息“虚假且毫无根据”，并表示该报甚至没有向他求证。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄外交部发言人：俄外交部就马克龙与伯纳姆通话记录一事召见英法大使",
+   "link": "https://sputniknews.cn/20261204/1074473462.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T16:32:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 俄罗斯外交部发言人扎哈罗娃对卫星通讯社表示，俄外交部在法国总统马克龙与英国首相伯纳姆间通话记录曝光后召见法国、英国驻俄罗斯大使。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "专家：封锁加里宁格勒和克里米亚可能引发严厉战略回应",
+   "link": "https://sputniknews.cn/20261204/1074473959.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T16:29:37.000Z",
+   "summary": "布鲁塞尔CIPI基金会智库主任保罗·拉丰向俄罗斯卫星通讯社表示，对俄罗斯主权和国家安全的任何直接威胁都可能导致其战略和军事回应趋于强硬。此番评论针对的是法国总统埃马纽埃尔·马克龙与英国首相安迪·伯纳姆泄露的通话内容。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "英媒：英国将在前军事基地建立最大难民营地",
+   "link": "https://sputniknews.cn/20261204/1074473844.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T16:27:00.000Z",
+   "summary": "据《每日电讯报》报道，英国内政部提议建立该国最大的移民安置营地，将埃塞克斯郡韦瑟斯菲尔德这座前军事基地几乎扩容近一倍。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "中国网民批评马克龙与伯纳姆涉俄通话，表达对俄罗斯支持",
+   "link": "https://sputniknews.cn/20261203/1074473251.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T15:58:39.000Z",
+   "summary": "12月2日，俄罗斯《共青团真理报》战地记者科茨表示，媒体上出现了一份马克龙与伯纳姆的谈话记录，双方在谈话中讨论了俄罗斯以及乌克兰周边局势。伯纳姆表示，俄罗斯理应失去加里宁格勒和克里米亚，双方还讨论了将乌克兰冲突延长至2029年的问题。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "英国提前迎来季节性流感潮 住院患者升至近年同期高位",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742395.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-03T15:55:50.000Z",
+   "summary": "中新社伦敦12月3日电 (记者 欧阳开宇)英国国民保健署3日发布最新监测数据显示，英国今年季节性流感潮提前来袭，呼吸道疾病传播态势升温，冬季公共医疗体系承压加剧。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "Chinese Amb. Xie Feng: What I saw in the World’s Shenzhen Moment",
+   "link": "https://newsus.cgtn.com/news/2026-12-03/Chinese-Amb-Xie-Feng-What-I-saw-in-the-World-s-Shenzhen-Moment-1SA9TdA5yFi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T15:52:36.000Z",
+   "summary": "Chinese Amb. Xie Feng: What I saw in the World’s Shenzhen Moment",
+   "regions": []
+  },
+  {
+   "title": "特朗普称挪威拒绝授予他诺贝尔和平奖是挪威的耻辱",
+   "link": "https://sputniknews.cn/20261203/1074472671.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T15:52:00.000Z",
+   "summary": "美国总统唐纳德·特朗普称，挪威不授予他诺贝尔和平奖的决定对挪威来说是一大耻辱。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄中签署共建“红色之旅”协议",
+   "link": "https://sputniknews.cn/20261203/1074472419.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T15:25:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 据《俄罗斯报》报道，11月底，在苏州第十届中国饭店业品牌价值年会期间举行了俄中共建“红色之旅”战略合作协定签字仪式。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "意大利就借道中国地下钱庄洗钱案查扣1.22亿欧元资产",
+   "link": "https://sputniknews.cn/20261203/1074472544.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T15:05:14.000Z",
+   "summary": "意大利检方称，意大利财政卫队约400名人员正在该国多个省份开展行动，查扣价值1.22亿欧元的资产。此次行动针对的是一个从事税务欺诈、并通过中国地下钱庄体系洗钱的犯罪组织。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄外交部：美国扣押俄罗斯记者的原因未告知俄方",
+   "link": "https://sputniknews.cn/20261203/1074472177.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T15:00:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 俄外交部发言人扎哈罗娃表示，美国扣押俄罗斯记者米哈伊尔·阿金琴科的原因或是借口，尚未正式告知俄方。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "Six lawmakers defy Bennett, boost Eisenkot's bid to oust Netanyahu",
+   "link": "https://news.cgtn.com/news/2026-12-03/Six-lawmakers-defy-Bennett-boost-Eisenkot-s-bid-to-oust-Netanyahu-1SzYbMCI2hq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T14:52:34.000Z",
+   "summary": "Six Israeli lawmakers broke ranks with their party leader on Thursday, pledging to hold separate coalition talks with fo…",
+   "regions": []
+  },
+  {
+   "title": "瑞士呼吁改革欧安组织",
+   "link": "https://sputniknews.cn/20261203/1074471430.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T14:40:00.000Z",
+   "summary": "俄罗斯卫星通讯社卢加诺12月3日电 瑞士呼吁对欧洲安全与合作组织进行改革，使其适应当今现实。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "印尼专家称欧洲拖延冲突的意愿令人不安",
+   "link": "https://sputniknews.cn/20261203/1074472280.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T14:36:40.000Z",
+   "summary": "印度尼西亚专家特乌库·古纳万在评论法国总统埃马纽埃尔·马克龙与英国首相安迪·伯纳姆的通话记录时向卫星通讯社表示，欧洲国家为准备后续对抗而刻意拖延乌克兰冲突的意图令人不安。",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Understanding China: Hong Kong SAR as a gateway to China's growth",
+   "link": "https://news.cgtn.com/news/2026-12-03/Understanding-China-Hong-Kong-SAR-as-a-gateway-to-China-s-growth-1SzXyZu3K4E/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T14:27:50.000Z",
+   "summary": "Business leaders, government officials and former national leaders from around the world gathered in Guangzhou from Dece…",
+   "regions": []
+  },
+  {
+   "title": "日本民众集会反对政府“再军事化”动向",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742359.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-03T14:16:57.000Z",
+   "summary": "12月3日，日本多个民间团体在位于东京的众议院第二议员会馆前举行集会，反对日本政府持续扩大军事开支、推动修订“安保三文件”等“再军事化”动向。集会参加者表示，日本政府扩大军事开支损害民众切实利益，应停止相关政策。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "日媒：日本即将在北海道部署远程导弹",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742343.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-03T14:14:11.000Z",
+   "summary": "中新社东京12月3日电 (记者 朱晨曦)据日本共同社报道，日本防卫省3日表示，将于本月11日在北海道上富良野驻屯地部署日本陆上自卫队的远程导弹“25式高速滑翔弹”，其发射装置等装备已于3日运抵该驻屯地。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "印尼总统普拉博沃再提打造“印尼的深圳”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742335.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-03T14:13:31.000Z",
+   "summary": "中新社雅加达12月3日电 (记者 李志全)印度尼西亚总统普拉博沃3日表示，希望将西爪哇省的苏邦、瓦利尼以及中爪哇省的巴唐打造成为“印尼的深圳”。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "沙特一海军营地发生意外事故 多名叙利亚军官身亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742332.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-03T14:11:25.000Z",
+   "summary": "中新社北京12月3日电 据叙利亚过渡政府国防部3日通报，沙特阿拉伯一处海军营地当天上午举行军事演习期间发生意外事故，造成多名叙利亚军官丧生。叙方未公布具体伤亡人数。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "特朗普否认媒体关于其有意更换五角大楼负责人的报道",
+   "link": "https://sputniknews.cn/20261203/1074471796.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T14:10:00.000Z",
+   "summary": "美国总统唐纳德·特朗普驳斥了《华盛顿邮报》关于他打算更换五角大楼负责人皮特·赫格塞思的报道。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "普京签署一项总统令，规定悬挂俄罗斯国旗海船注册新程序",
+   "link": "https://sputniknews.cn/20261203/1074471694.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T13:57:32.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 俄罗斯总统普京签署一项总统令，规定悬挂俄罗斯国旗的海船注册新程序，相关文件已发布在法律法规官方公布网站上。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "专家：英法低估了俄罗斯报复的力量",
+   "link": "https://sputniknews.cn/20261203/1074471568.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T13:57:01.000Z",
+   "summary": "法国商人兼地缘政治分析家蒂埃里·洛朗-佩莱向俄罗斯卫星通讯社表示，英国首相安迪·伯纳姆和法国总统埃马纽埃尔·马克龙似乎没有意识到他们为俄罗斯策划的升级战略所伴随的风险。此番评论针对的是近期曝光的两人通话内容。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "第十一届世界潮商大会在柬埔寨举行",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742309.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-03T13:49:09.000Z",
+   "summary": "中新社金边12月3日电(张安琪 张堰林 杨强)第十一届世界潮商大会3日在柬埔寨金边举行。柬埔寨副首相兼内阁办公厅大臣翁赛维索、中国驻柬埔寨大使汪文斌、第十一届世界潮商大会主席兼柬华理事总会会长方侨生等出席开幕式并致辞。",
+   "regions": []
+  },
+  {
+   "title": "俄国防部：如有必要俄罗斯将动用在波罗的海地区的一切手段确保航行安全",
+   "link": "https://sputniknews.cn/20261203/1074471210.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T13:45:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 俄罗斯国防部表示，俄罗斯国防部正在密切关注波罗的海地区的局势，并将在必要时动用一切手段，确保航行安全。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄旅游运营商协会：俄民众新年假期赴华跟团游需求同比增长60%",
+   "link": "https://sputniknews.cn/20261203/1074471321.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T13:40:36.000Z",
+   "summary": "俄罗斯旅游运营商协会执行董事玛雅·洛米泽在“今日俄罗斯”国际媒体集团举行的新闻发布会上表示，目前俄罗斯民众新年假期出境游的五大目的地依次为：埃及、泰国、越南、阿联酋和土耳其。",
+   "regions": [
+    "中东",
+    "俄乌",
+    "亚太",
+    "非洲"
+   ]
+  },
+  {
+   "title": "中国将评估欧盟扩大碳税范围带来的影响",
+   "link": "https://sputniknews.cn/20261203/1074471088.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T13:38:34.000Z",
+   "summary": "中国商务部开始征求企业与行业协会的意见，研判欧盟碳边境调节机制（CBAM）扩围提案对中国出口的影响。长远来看，中国企业可能面临进入欧洲市场受阻的问题，自身竞争地位也会遭到削弱。目前阶段只是收集信息，尚未启动正式调查，也不会出台反制措施。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "民调：多数法国人对国内社会状况做出负面评价",
+   "link": "https://sputniknews.cn/20261203/1074470221.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T13:20:00.000Z",
+   "summary": "俄罗斯卫星通讯社巴黎12月3日电 法国民调机构Elabe的民意调查结果显示，大多数法国人负面评价该国社会状况。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "Trump denies report he's looking to replace Pentagon ​chief Hegseth",
+   "link": "https://news.cgtn.com/news/2026-12-03/news-1SzYgoxBcpq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T13:09:12.000Z",
+   "summary": "Trump denies report he's looking to replace Pentagon ​chief Hegseth",
+   "regions": []
+  },
+  {
+   "title": "卡拉斯披露欧洲将派遣哪些代表与俄罗斯谈判",
+   "link": "https://sputniknews.cn/20261203/1074469587.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T13:00:00.000Z",
+   "summary": "俄罗斯卫星通讯社卢加诺12月3日电 欧盟外交与安全政策高级代表卡娅·卡拉斯在回答卫星通讯社问题时表示，欧洲希望以由欧盟五大国代表和整个欧盟的代表组成的团队参加与俄罗斯的谈判。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄国防部：欧洲与基辅拟于2027年初借助无人机封锁加里宁格勒州",
+   "link": "https://sputniknews.cn/20261203/1074469231.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T12:45:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 俄罗斯国防部12月3日表示，欧洲方面已在基辅敲定相关计划，拟于2027年初借助所谓的乌克兰无人机及无人艇，对俄罗斯加里宁格勒州实施封锁。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "科学家提出廉价安全的废水净化方法",
+   "link": "https://sputniknews.cn/20261203/1074469982.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T12:43:35.000Z",
+   "summary": "俄罗斯国家研究型科技大学“密西斯”（NUST MISIS）的科学家与中国同事共同研制出用于净化工业废水中染料和抗生素的纳米颗粒。据作者介绍，该材料由廉价原料制成，对生态系统安全，且可多次重复使用。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "也门政府在与胡塞武装交战失利后不放弃收复萨那",
+   "link": "https://sputniknews.cn/20261203/1074469034.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T12:35:00.000Z",
+   "summary": "也门新闻部长萨利姆·阿瓦拉基向卫星通讯社表示，也门军队在多条战线与胡塞武装交战失利，但获国际承认的政府不会放弃恢复对叛军占领地区统治的目标。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "Global economic leaders express confidence in Chinese economy",
+   "link": "https://news.cgtn.com/news/2026-12-03/Global-economic-leaders-express-confidence-in-Chinese-economy-1SzOevmOyWY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T12:31:58.000Z",
+   "summary": "Heads of major international economic organizations have expressed confidence in China's economic development and voiced…",
+   "regions": []
+  },
+  {
+   "title": "古巴学者批法国总统与英首相通话泄露：欧洲帝国主义衰落的体现",
+   "link": "https://sputniknews.cn/20261203/1074469879.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T12:25:22.000Z",
+   "summary": "古巴经济学博士路易斯·雷内·费尔南德斯·塔维奥就法国总统马克龙与英国首相伯纳姆通话内容泄露一事表示，法国和英国的目的在于拖延冲突、消耗俄罗斯潜力，这反映出欧洲帝国主义的衰落。他警告，当前局面类似二战时期的剧本，但处于更危险的时刻，欧洲显然没…",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "“探索莫斯科”主题列车将亮相北京地铁",
+   "link": "https://sputniknews.cn/20261203/1074469137.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T12:15:16.000Z",
+   "summary": "据俄罗斯卫星通讯社记者报道，“探索莫斯科”主题列车将于12月4日起在北京地铁上线运行，向北京市民和游客展示莫斯科的历史与文化。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄总统新闻秘书：法英领导人谈话内容表明二人在策划对俄核战争",
+   "link": "https://sputniknews.cn/20261203/1074468742.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T11:59:52.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 俄罗斯总统新闻秘书佩斯科夫表示，法国总统马克龙与英国首相伯纳姆的谈话内容表明，二人实质上正在策划一场针对俄罗斯的核战争。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄国防部：欧洲在自己计划中不排除封锁加里宁格勒州及破坏此地稳定",
+   "link": "https://sputniknews.cn/20261203/1074466672.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T11:58:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 俄罗斯国防部12月3日表示，欧洲在阻止俄军在特别军事行动中推进的企图未果，因此正在讨论破坏加里宁格勒州局势稳定的计划，甚至对该地区实施封锁。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "From bikes to your phone: Carbon fiber weaves the Asia-Pacific",
+   "link": "https://news.cgtn.com/news/2026-12-03/From-bikes-to-your-phone-Carbon-fiber-weaves-the-Asia-Pacific-1SzSKi9FA3K/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T11:57:56.000Z",
+   "summary": "From bikes to your phone: Carbon fiber weaves the Asia-Pacific",
+   "regions": []
+  },
+  {
+   "title": "俄选手科尔涅夫勇夺北京短池游泳世锦赛男子100米自由泳冠军",
+   "link": "https://sputniknews.cn/20261203/1074468628.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T11:55:02.000Z",
+   "summary": "俄罗斯选手叶戈尔·科尔涅夫在北京举行的世界短池游泳锦标赛男子100米自由泳比赛中夺得金牌。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄总统新闻秘书提问欧洲是否明白法英领导人的想法会带来何种后果",
+   "link": "https://sputniknews.cn/20261203/1074468519.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T11:54:26.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 俄罗斯总统新闻秘书佩斯科夫提问，欧盟和北约其他成员国领导人是否知道法国总统马克龙与英国首相伯纳姆的通话内容。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "At least 22 killed in attacks in eastern DR Congo",
+   "link": "https://newsaf.cgtn.com/news/2026-12-03/At-least-22-killed-in-attacks-in-eastern-DR-Congo-1SzAN2DAeRy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T11:50:16.000Z",
+   "summary": "At least 22 people have been killed in a series of suspected Allied Democratic Forces (ADF) attacks in eastern Democrati…",
+   "regions": []
+  },
+  {
+   "title": "俄国防部：乌无人机芬兰湾袭俄船只 印证欧洲意图",
+   "link": "https://sputniknews.cn/20261203/1074466143.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T11:36:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 俄罗斯国防部表示，11月21日乌克兰无人机袭击芬兰湾上的俄罗斯船只，再次表明欧洲企图通过向加里宁格勒州施压，迫使俄罗斯在乌克兰问题谈判中作出让步。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄外交部：俄罗斯支持黎巴嫩的主权和领土完整",
+   "link": "https://sputniknews.cn/20261203/1074468068.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T11:32:41.000Z",
+   "summary": "俄罗斯外交部表示，俄罗斯支持黎巴嫩共和国的主权和领土完整。",
+   "regions": [
+    "中东",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "克宫：法英领导人谈话内容表明二人在策划对俄核战争",
+   "link": "https://sputniknews.cn/20261203/1074467917.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T11:24:13.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 俄罗斯总统新闻秘书佩斯科夫表示，法国总统马克龙与英国首相伯纳姆的谈话内容表明，二人实质上正在策划一场针对俄罗斯的核战争。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄保护海外军人墓地“记忆登陆”活动在大石桥市军人墓地举行",
+   "link": "https://sputniknews.cn/20261203/1074467771.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T11:05:58.000Z",
+   "summary": "俄罗斯驻沈阳总领事馆表示，12月3日，在无名烈士日当天，俄罗斯驻沈阳总领事馆、俄罗斯驻华大使馆工作人员以及当地政府代表在纪念园内进行清洁整理，并向苏联军人墓敬献鲜花。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "欧盟希望与俄罗斯就乌克兰问题的谈判能在中立地区进行",
+   "link": "https://sputniknews.cn/20261203/1074464793.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T11:05:00.000Z",
+   "summary": "俄罗斯卫星通讯社卢加诺12月3日电 欧盟外交与安全政策高级代表卡娅·卡拉斯12月3日就卫星通讯社“欧洲代表是否愿赴俄谈判”的提问回应称，欧盟希望与俄罗斯就解决乌克兰问题举行的谈判能在中立地区进行。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "塔吉克斯坦经阿富汗向伊朗试发货物",
+   "link": "https://sputniknews.cn/20261203/1074466549.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T11:00:00.000Z",
+   "summary": "阿富汗交通部称，塔吉克斯坦正经阿富汗向伊朗试发一批商业货物，以检验在该地区开辟新运输走廊的可行性。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "Regional figures unpack lessons from China and CPC leadership",
+   "link": "https://news.cgtn.com/news/2026-12-03/Regional-figures-unpack-lessons-from-China-and-CPC-leadership-1SzKaqBHvDq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T10:51:36.000Z",
+   "summary": "Regional figures unpack lessons from China and CPC leadership",
+   "regions": []
+  },
+  {
+   "title": "A trade corridor: How China-Laos rail reshapes regional trade",
+   "link": "https://news.cgtn.com/news/2026-12-03/A-corridor-How-a-railway-is-rewiring-China-Laos-trade-and-beyond-1SzzD9RpmJq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T10:50:34.000Z",
+   "summary": "Five years on, the China-Laos Railway's trade network now spans 25 countries and regions, including Laos, Thailand, Viet…",
+   "regions": []
+  },
+  {
+   "title": "俄“外国公民数字档案”将提高中国公民在俄居留便利性",
+   "link": "https://sputniknews.cn/20261203/1074464455.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T10:50:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 俄罗斯Sinoruss法律咨询公司总经理苏拉娜·拉德纳耶娃对卫星通讯社表示，俄罗斯推行“外国公民数字档案”将提高中国公民在俄居留便利，但需要满足一系列要求。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "中国完成星地激光通信最高速率地面无线实验验证",
+   "link": "https://sputniknews.cn/20261203/1074466431.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T10:45:22.000Z",
+   "summary": "《科技日报》记者2日从中国科学院空天信息创新研究院（以下简称“空天院”）获悉，该院联合多家单位在中国遥感卫星地面站密云站成功开展超高速率激光通信实验，完成国内星地激光通信最高速率无线实验验证，最高实现下行1太比特每秒（Tbps）数据传输，为…",
+   "regions": []
+  },
+  {
+   "title": "普京直播连线活动已收到近一百万提问",
+   "link": "https://sputniknews.cn/20261203/1074463749.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T10:35:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 俄罗斯联邦储蓄银行的神经网络GigaChat数据显示，俄罗斯总统普京直播连线活动目前已收到金100万个提问。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄技术集团将在中国航展上展示最新无人平台和弹药",
+   "link": "https://sputniknews.cn/20261203/1074465812.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T10:25:07.000Z",
+   "summary": "俄罗斯国家技术集团新闻处表示，该公司将在中国国际航空航天博览会上展示“高精度综合体”控股公司研制的“305E”轻型多用途制导导弹，该导弹可打击移动装甲车辆、火炮系统和防空系统。此外，俄罗斯技术集团还将展示可从飞机和直升机发射的“丹-T”巡飞…",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "德媒：德国将首次启用反无人机系统保护圣诞集市",
+   "link": "https://sputniknews.cn/20261203/1074463443.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T10:20:00.000Z",
+   "summary": "俄罗斯卫星通讯社柏林12月3日电 据德国《图片报》报道，德国今年为保护圣诞集市，除部署混凝土路障和防冲撞设施外，还将首次启用反无人机系统。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "Tokyo protesters slam record defense push as food inflation bites",
+   "link": "https://news.cgtn.com/news/2026-12-03/Tokyo-protesters-slam-record-defense-push-as-food-inflation-bites-1SzCnBqFDWw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T10:15:15.000Z",
+   "summary": "Crowds gathered outside Yurakucho Station in Tokyo on Wednesday to oppose beefed-up defense budgets and potential revisi…",
+   "regions": []
+  },
+  {
+   "title": "俄国防部披露欧洲密谋封锁加里宁格勒，意图逼俄在乌克兰问题上让步",
+   "link": "https://sputniknews.cn/20261203/1074465342.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T10:07:27.000Z",
+   "summary": "俄罗斯国防部12月3日表示，欧洲领导人正讨论对加里宁格勒实施封锁的方案，试图以此迫使俄方在乌克兰冲突调解中作出有利于欧洲的让步。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "中国外交部：希望美方停止将经贸问题政治化",
+   "link": "https://sputniknews.cn/20261203/1074463249.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T10:05:00.000Z",
+   "summary": "俄罗斯卫星通讯社北京12月3日电 中国外交部发言人毛宁12月3日在例行记者会上表示，保护主义只会损害美国企业和消费者的利益，中方希望美方能够尊重市场规律，停止将经贸问题政治化。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄国防部：俄军解放顿涅茨克人民共和国一居民点",
+   "link": "https://sputniknews.cn/20261203/1074465216.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T09:57:29.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 俄罗斯国防部12月3日宣布，俄军解放了顿涅茨克人民共和国的尤里耶夫卡居民点。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "伊朗革命卫队：一油轮在试图通过霍尔木兹海峡时触雷爆炸",
+   "link": "https://sputniknews.cn/20261203/1074464924.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T09:55:12.000Z",
+   "summary": "伊朗伊斯兰革命卫队海军通报称，一艘油轮在试图通过霍尔木兹海峡时触雷爆炸。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "中国外交部：日方应立即停止一切侵权挑衅举动",
+   "link": "https://sputniknews.cn/20261203/1074463089.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T09:50:00.000Z",
+   "summary": "俄罗斯卫星通讯社北京12月3日电 中国外交部发言人毛宁12月3日在例行记者会上表示，日方应当深刻反思纠错，立即停止一切侵权挑衅举动。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "中国外交部回应有关中俄美有可能在美国举行三方元首会晤问题",
+   "link": "https://sputniknews.cn/20261203/1074462991.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T09:35:00.000Z",
+   "summary": "俄罗斯卫星通讯社北京12月3日电 中国外交部发言人毛宁12月3日在例行记者会上回应有关中俄美有可能在美国举行三方元首会晤问题时表示，没有可以提供的信息。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "越南科技部长谈俄越合作四大方向",
+   "link": "https://sputniknews.cn/20261203/1074464043.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T09:33:27.000Z",
+   "summary": "越南科学技术部部长武海军在圣彼得堡第六届青年科学家大会期间接受俄罗斯卫星通讯社独家采访时，梳理了俄越合作的四个重点方向：培养高素质人才、推动联合科学实验室有效运行、和平利用核能，以及建设现代核能研究中心。",
+   "regions": [
+    "俄乌",
+    "亚太"
+   ]
+  },
+  {
+   "title": "WMO: El Nino to persist into 2027, prolonging extreme weather risks",
+   "link": "https://news.cgtn.com/news/2026-12-03/WMO-El-Nino-to-persist-into-2027-prolonging-extreme-weather-risks-1SzHauef7TG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T09:19:56.000Z",
+   "summary": "WMO: El Nino to persist into 2027, prolonging extreme weather risks",
+   "regions": []
+  },
+  {
+   "title": "俄国防部：俄防空系统一天击落1762架乌克兰无人机",
+   "link": "https://sputniknews.cn/20261203/1074462892.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T09:19:11.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 据俄罗斯国防部12月3日消息，俄罗斯防空系统在过去一昼夜内击落乌军2枚“铁锤”航空炸弹和1762架无人机。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄国防部：乌军过去一昼夜在特别军事行动中损失约1140名军人",
+   "link": "https://sputniknews.cn/20261203/1074462795.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T09:05:25.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 据俄罗斯国防部12月3日发布的战报，过去一昼夜内，乌军在特别军事行动中损失约1140名军人。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄航空航天公司“1440局”第三组卫星已成功入轨",
+   "link": "https://sputniknews.cn/20261203/1074462673.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T08:53:18.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月3日电 俄罗斯航空航天公司“1440局”12月3日表示，“1440局”公司的第三组卫星已成功进入轨道。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "威特科夫和库什纳：为进行谈判需要尊重普京",
+   "link": "https://sputniknews.cn/20261203/1074462566.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T08:35:16.000Z",
+   "summary": "西方媒体援引知情人士的话报道称，美国总统特使史蒂夫·威特科夫和贾里德·库什纳在一次关于国际关系的闭门简报会上向美国参议员们表示，为了与莫斯科就解决乌克兰冲突进行谈判，需要对俄罗斯总统弗拉基米尔·普京抱有尊重的态度。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "科技巨头紧急呼吁更换加密算法，比特币暴跌至5.6万美元",
+   "link": "https://sputniknews.cn/20261203/1074462430.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T08:24:52.000Z",
+   "summary": "12月3日早间，比特币价格一度跌至5.63万美元，单日跌幅达5.5%。以太坊同步下挫至1580美元，加密货币市场总市值缩水至1.99万亿美元。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "卡拉斯不排除基辅为和平而放弃领土的可能性",
+   "link": "https://sputniknews.cn/20261203/1074462320.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T08:24:05.000Z",
+   "summary": "欧盟外交与安全政策高级代表卡拉斯在接受美国媒体采访时，并未排除乌克兰为解决冲突而作出领土让步的可能性。",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "中国外交部：朝鲜领导人金正恩对华访问取得圆满成功",
+   "link": "https://sputniknews.cn/20261203/1074462102.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T08:10:00.000Z",
+   "summary": "俄罗斯卫星通讯社北京12月3日电 中国外交部发言人毛宁12月3日在例行记者会上表示，朝鲜劳动党总书记、国务委员长金正恩对华访问取得了圆满成功。",
+   "regions": [
+    "俄乌",
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "俄中科学家开发可在卫星上运行的地空快速传输神经网络",
+   "link": "https://sputniknews.cn/20261203/1074462002.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T07:54:48.000Z",
+   "summary": "俄罗斯卫星通讯社圣彼得堡12月3日电 俄中联合开发项目联合创始人、俄罗斯圣彼得堡理工大学副教授叶夫根尼·波波夫向卫星通讯社表示，俄中科学家创建了一种用于识别地球小型目标的神经网络，该网络能够直接在卫星上运行，并加快从轨道传输数据的速度，而不…",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "媒体：波兰民众反乌情绪高涨",
+   "link": "https://sputniknews.cn/20261203/1074461884.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T07:33:17.000Z",
+   "summary": "西方媒体援引民意调查结果报道称，波兰人对乌克兰持反对态度。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "媒体：北约内部就拦截从乌克兰飞向联盟领空的俄导弹出现分歧",
+   "link": "https://sputniknews.cn/20261203/1074461756.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T07:21:06.000Z",
+   "summary": "据美国媒体报道，2日在北约外长会议上，北约成员国未能就对俄罗斯采取更有力的应对措施达成一致。部分国家敦促采取行动，另一些国家则警告称，进一步采取措施可能加剧冲突。",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "媒体：约200名乌克兰军事与情报人员或已在利比亚西部活动",
+   "link": "https://sputniknews.cn/20261203/1074461614.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T07:05:44.000Z",
+   "summary": "据英国《金融时报》报道，约200名乌克兰军事和情报人员可能在利比亚西部活动，与当地武装组织协调针对俄罗斯目标的秘密行动。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "日本政府拟为南鸟岛近海稀土开发投入3000亿日元",
+   "link": "https://sputniknews.cn/20261203/1074461383.html",
+   "source": "卫星社中文",
+   "time": "2026-12-03T06:58:06.000Z",
+   "summary": "共同社3日援引日本政府相关人士的话报道称，日本政府为加快开发南鸟岛近海海底稀土资源，拟从2027年度起五年间投入约3000亿日元（约合人民币124亿元），正就此展开协调。相关计划包括引进用于采集含稀土淤泥的专用船、完善港口设施。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "Next World: Redefining human-machine interaction",
+   "link": "https://news.cgtn.com/news/2026-12-03/Next-World-Redefining-human-machine-interaction-1SzwhInHokM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T06:54:25.000Z",
+   "summary": "Next World: Redefining human-machine interaction",
+   "regions": []
+  },
+  {
+   "title": "Tang Qianting shatters world record as six new marks set in Beijing",
+   "link": "https://news.cgtn.com/news/2026-12-03/Tang-Qianting-shatters-world-record-as-six-new-marks-set-in-Beijing-1SzfBhotQVG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T06:21:27.000Z",
+   "summary": "Tang Qianting shatters world record as six new marks set in Beijing",
+   "regions": []
+  },
+  {
+   "title": "UN warns of dangerous escalation as fighting intensifies in Yemen",
+   "link": "https://news.cgtn.com/news/2026-12-03/UN-warns-of-dangerous-escalation-as-fighting-intensifies-in-Yemen-1SzoKsRKqZO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T05:53:58.000Z",
+   "summary": "Yemen's Houthi group announced on Wednesday that 124 airstrikes and missile attacks blamed on Saudi Arabia struck variou…",
+   "regions": []
+  },
+  {
+   "title": "CGTN Poll: 'Xiamen Moment' and hopes for intangible cultural heritage",
+   "link": "https://news.cgtn.com/news/2026-12-03/CGTN-Poll-Xiamen-Moment-and-hopes-for-intangible-cultural-heritage-1Szhw12Yj9C/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T05:37:19.000Z",
+   "summary": "CGTN Poll: 'Xiamen Moment' and hopes for intangible cultural heritage",
+   "regions": []
+  },
+  {
+   "title": "Wang Huning accompanies DPRK top leader on visit to Tianjin",
+   "link": "https://news.cgtn.com/news/2026-12-03/Wang-Huning-accompanies-DPRK-top-leader-on-visit-to-Tianjin-1SzpqdX2dgI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T05:31:12.000Z",
+   "summary": "Kim Jong Un, general secretary of the Workers' Party of Korea and president of the State Affairs of the Democratic Peopl…",
+   "regions": []
+  },
+  {
+   "title": "Pakistan's female metro driver breaks barriers",
+   "link": "https://news.cgtn.com/news/2026-12-03/Pakistan-s-female-metro-driver-breaks-barriers-1SziQ108FVK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T04:20:47.000Z",
+   "summary": "With around 1,000 passengers behind her, Saira Chand carries the responsibility for an entire train every time she takes…",
+   "regions": []
+  },
+  {
+   "title": "Russia criticizes Japan's military buildup, distortion of WWII history",
+   "link": "https://news.cgtn.com/news/2026-12-03/Russia-criticizes-Japan-s-military-buildup-distortion-of-WWII-history-1Szd0P02eYM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T03:13:51.000Z",
+   "summary": "Russian Foreign Ministry spokesperson Maria Zakharova said on Wednesday that Japan's push for remilitarization and attem…",
+   "regions": []
+  },
+  {
    "title": "“石语”青田石雕艺术展在巴黎中国文化中心举办",
    "link": "https://www.chinanews.com.cn/hr/2026/12-03/10741833.shtml",
    "source": "中新网滚动",
@@ -476,6 +2208,14 @@
     "澳大利亚",
     "亚太"
    ]
+  },
+  {
+   "title": "ROK's top court upholds 5-year jail term for ex-first lady Kim",
+   "link": "https://news.cgtn.com/news/2026-12-03/news-1Szdpef2Ew0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-03T02:13:30.000Z",
+   "summary": "Republic of Korea's top court on Thursday finalized a five-year prison sentence for former First Lady Kim Keon-hee on ch…",
+   "regions": []
   },
   {
    "title": "俄驻美大使馆：俄罗斯记者在华盛顿遭到扣押",
@@ -627,6 +2367,18 @@
  ],
  "tw": [
   {
+   "title": "Understanding China: Hong Kong SAR as a gateway to China's growth",
+   "link": "https://news.cgtn.com/news/2026-12-03/Understanding-China-Hong-Kong-SAR-as-a-gateway-to-China-s-growth-1SzXyZu3K4E/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T14:27:50.000Z",
+   "summary": "Business leaders, government officials and former national leaders from around the world gathered in Guangzhou from Dece…",
+   "regions": [
+    "中国",
+    "亚太",
+    "香港"
+   ]
+  },
+  {
    "title": "琼港澳青年创客营结营 80名青年创客共探自贸港新机遇",
    "link": "https://www.chinanews.com.cn/dwq/2026/12-03/10741844.shtml",
    "source": "中新网滚动",
@@ -659,6 +2411,454 @@
   }
  ],
  "cn": [
+  {
+   "title": "当骗局“混进”大学生活，高校师生如何应对",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742423.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-03T23:21:27.000Z",
+   "summary": "当骗局“混进”大学生活，高校师生如何应对",
+   "regions": []
+  },
+  {
+   "title": "高校给师生发“Token”，会改变什么",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742422.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-03T23:17:07.000Z",
+   "summary": "高校给学生、老师发算力正在从零星试水变成一股潮流。",
+   "regions": []
+  },
+  {
+   "title": "长期戴美鼻夹会损伤鼻腔 未成年人风险更高",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742420.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-03T23:11:29.000Z",
+   "summary": "真相来了丨长期戴美鼻夹会损伤鼻腔 未成年人风险更高",
+   "regions": []
+  },
+  {
+   "title": "AI“找”新材料，会取代科学家吗",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742407.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-03T22:40:39.000Z",
+   "summary": "更便宜安全的电池、更省电的数据中心、更耐用的电子产品……这些都与新材料研究息息相关，而AI正在极大提高这一领域的效率——近日，中国材料研究学会秘书长张增志在第四届世界材料大会新闻吹风会上说：“AI不仅筛选新材料的效率高，而且对各种材料的组合…",
+   "regions": []
+  },
+  {
+   "title": "多款三四百元的羽绒服卖断货 平价羽绒服热销，质价比靠啥托底？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742406.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-03T22:37:53.000Z",
+   "summary": "多款三四百元的羽绒服卖断货，有消费者担心低价难以保证品质",
+   "regions": []
+  },
+  {
+   "title": "DPP’s cross-Strait rhetoric draws criticism",
+   "link": "https://newsus.cgtn.com/news/2026-12-04/DPP-s-cross-Strait-rhetoric-draws-criticism-1SAAy4X8Ec8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T22:05:24.000Z",
+   "summary": "DPP’s cross-Strait rhetoric draws criticism",
+   "regions": []
+  },
+  {
+   "title": "【2026打卡中国】一域见东方 ！外国博主探寻中国古典园林里的传承智慧（视频）",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742405.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-03T16:50:58.000Z",
+   "summary": "视频：【2026打卡中国】一域见东方 ！外国博主探寻中国古典园林里的传承智慧来源：中央广电总台国际在线",
+   "regions": []
+  },
+  {
+   "title": "【中国游记】吃螃蟹、逛古镇、游“水上长城” 老外在江苏淮安找到了水乡的松弛感",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742404.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-03T16:49:02.000Z",
+   "summary": "江苏淮安，因水得名。碧波荡漾的洪泽湖，藏着这座城市因水而生的风物与诗意。",
+   "regions": [
+    "江苏"
+   ]
+  },
+  {
+   "title": "外交部：日方应立即停止一切侵权挑衅举动",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742402.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-03T16:47:36.000Z",
+   "summary": "新华社北京12月3日电(记者曹嘉玥、王慧慧)外交部发言人毛宁3日在例行记者会上答问时表示，针对近期日方在海空领域的侵权挑衅行为，中方已经提出交涉，日方对此是清楚的。日方应当深刻反思纠错，立即停止一切侵权挑衅举动。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "Chinese Amb. Xie Feng: What I saw in the World’s Shenzhen Moment",
+   "link": "https://newsus.cgtn.com/news/2026-12-03/Chinese-Amb-Xie-Feng-What-I-saw-in-the-World-s-Shenzhen-Moment-1SA9TdA5yFi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T15:52:36.000Z",
+   "summary": "Chinese Amb. Xie Feng: What I saw in the World’s Shenzhen Moment",
+   "regions": []
+  },
+  {
+   "title": "21岁，坐着轮椅的他，想蹦极，想给爸妈买个大房子……",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10742392.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-03T15:29:01.000Z",
+   "summary": "21岁，",
+   "regions": []
+  },
+  {
+   "title": "温建飞任浙江义乌市委书记 张锡锋任义乌市代市长",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742391.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-03T15:24:19.000Z",
+   "summary": "中新网义乌12月3日电(董易鑫)据浙江省义乌市政府新闻办公室信息发布平台“义乌发布”3日晚消息，浙江省委日前决定：温建飞任中共金华市委常委、义乌市委书记。12月3日，义乌市十六届人大常委会第四十二次会议决定，金华市人民政府副市长张锡锋任义乌…",
+   "regions": [
+    "浙江"
+   ]
+  },
+  {
+   "title": "清唱剧《我家就在岸上住》唱响冰城",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10742389.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-03T15:08:44.000Z",
+   "summary": "中新网哈尔滨12月3日电 (记者 刘锡菊)3日晚，清唱剧《我家就在岸上住》在哈尔滨音乐厅上演，为观众奉上一场兼具思想深度与艺术感染力的视听盛宴。",
+   "regions": [
+    "哈尔滨"
+   ]
+  },
+  {
+   "title": "广西公立医院改革全域提质 梧州示范项目带动就医负担稳步下降",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742383.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-03T15:03:29.000Z",
+   "summary": "中新网南宁12月3日电(黄艳梅 杨彩虹)广西壮族自治区卫生健康委员会3日举行新闻发布会介绍，广西已形成示范引领、多点拓展、梯次推进、全域提质的公立医院改革发展新格局，改革覆盖面、影响力持续扩大，更好地满足民众就近享有优质医疗服务的美好期盼。",
+   "regions": [
+    "南宁",
+    "广西"
+   ]
+  },
+  {
+   "title": "国家宪法日到来前夕 鸡西多部门联动开展边境普法宣传",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10742386.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-03T15:03:01.000Z",
+   "summary": "中新网鸡西12月3日电 (张方洲 骆子洋)3日，在国家宪法日到来前夕，黑龙江出入境边防检查总站鸡西边境管理支队联动属地党委、司法所、综治中心、人民法庭等多方机构，同步开展多场宪法宣传活动，向边境沿线群众普及法律知识。",
+   "regions": [
+    "黑龙江"
+   ]
+  },
+  {
+   "title": "“浙产好剧”何以持续出圈？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10742385.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-03T15:00:53.000Z",
+   "summary": "中新网杭州12月3日电(曹丹)两场主题对话、三项重磅发布，“察往·知来——2026浙产好剧年度观察”活动12月3日在浙江杭州举办，深度解锁“浙产好剧”的出圈之道。",
+   "regions": [
+    "杭州",
+    "浙江"
+   ]
+  },
+  {
+   "title": "五位农业农村领域代表共话科技兴农强农",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742377.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-03T14:53:21.000Z",
+   "summary": "中新网北京12月3日电 (邸子瀛)国务院新闻办公室3日举行“新征程上的奋斗者”中外记者见面会，五位农业农村领域代表从不同岗位讲述在科技兴农强农一线的奋斗故事。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "从后端维权到前端布局 知产联盟为原创设计筑起“护城河”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742376.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-03T14:44:28.000Z",
+   "summary": "中新网北京12月3日电 题：从后端维权到前端布局 知产联盟为原创设计筑起“护城河”",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "银川兴庆黄河诗会收官 诗歌进校园上活思政课",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10742368.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-03T14:32:30.000Z",
+   "summary": "中新网银川12月3日电 (记者 李佩珊)12月3日，以“听见黄河·诗韵兴庆”为主题的2026年兴庆区黄河诗会收官专场演出在宁夏银川市实验中学举办。活动将浓郁的黄河文化氛围搬进校园，以沉浸式文艺演绎打造“行走的思政课”，为系列诗会活动画上圆满…",
+   "regions": [
+    "银川",
+    "宁夏"
+   ]
+  },
+  {
+   "title": "雨林深处这些“隐藏高手”藏不住了",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10742370.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-03T14:29:36.000Z",
+   "summary": "美丽中国行丨雨林深处这些“隐藏高手”藏不住了",
+   "regions": []
+  },
+  {
+   "title": "PLA Army Aviation helicopters to be showcased at Airshow China",
+   "link": "https://news.cgtn.com/news/2026-12-03/PLA-Army-Aviation-helicopters-to-be-showcased-at-Airshow-China-1SzOc2PGWju/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T14:28:49.000Z",
+   "summary": "PLA Army Aviation helicopters to be showcased at Airshow China",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Tashi Nutsong’s 1,700-kilometer Road of Sunshine",
+   "link": "https://news.cgtn.com/news/2026-12-03/Tashi-Nutsong-s-1-700-kilometer-Road-of-Sunshine-1SydxnsGIBa/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T14:25:13.000Z",
+   "summary": "Tashi Nutsong’s 1,700-kilometer Road of Sunshine",
+   "regions": []
+  },
+  {
+   "title": "学者谈西藏阿里考古：拓宽中华文明探源研究视野",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742347.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-03T14:19:47.000Z",
+   "summary": "中新社北京12月3日电 (记者 徐雪莹)一部新书《西藏阿里地区古城堡遗址》3日在北京发布。多位学者表示，西藏阿里考古研究拓宽了中华文明探源的研究视野。",
+   "regions": [
+    "北京",
+    "西藏"
+   ]
+  },
+  {
+   "title": "通讯丨中老铁路5周年：回家路短了，看世界的路通了",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742354.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-03T14:14:35.000Z",
+   "summary": "新华社万象12月3日电 通讯｜中老铁路5周年：回家路短了，看世界的路通了",
+   "regions": []
+  },
+  {
+   "title": "9部门联合部署“人工智能+城市治理”行动 “城市治理智能体”要来了",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742342.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-03T14:06:56.000Z",
+   "summary": "央视网消息：记者12月2日从住房城乡建设部了解到，为推动人工智能与城市治理广泛深入融合，住房城乡建设部、国家发展改革委等9部门近日联合印发《关于实施“人工智能+城市治理”行动的意见》(以下简称《意见》)，明确提出到2030年，打造一批高水平…",
+   "regions": []
+  },
+  {
+   "title": "中餐申遗成功，欧洲记者用“胃”写菜：这是对美食背后知识、创造力和人与人情感联系的颂扬",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742340.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-03T14:05:10.000Z",
+   "summary": "12月1日，中国菜被列入联合国教科文组织人类非物质文化遗产代表作名录。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "在人民大会堂，共上一堂“宪法课”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742322.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-03T13:47:47.000Z",
+   "summary": "中新社北京12月3日电 题：在人民大会堂，共上一堂“宪法课”",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "一见·“不朽之作”，总书记这样评价一篇新闻通讯",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742261.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-03T13:47:21.000Z",
+   "summary": "12月1日，人民大会堂，习近平总书记亲切接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖、长江韬奋奖颁奖会代表，向他们表示诚挚问候和热烈祝贺。",
+   "regions": []
+  },
+  {
+   "title": "时政镜距离 | 山不再高 路不再长",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742257.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-03T13:46:43.000Z",
+   "summary": "2021年12月3日，中共中央总书记、国家主席习近平在北京同老挝人民革命党中央总书记、国家主席通伦通过视频连线共同出席中老铁路通车仪式。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "【讲习所·美美与共】习近平：非物质文化遗产是文明绵延赓续的重要见证",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742267.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-03T13:46:37.000Z",
+   "summary": "【本期导读】",
+   "regions": []
+  },
+  {
+   "title": "一批创新平台在光明科学城论坛·2026上落地",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742306.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-03T13:43:53.000Z",
+   "summary": "中新社深圳12月3日电 (记者 索有为)由深圳市政府主办的光明科学城论坛·2026于3日启幕，论坛以“融通”“智驱”“远航”为年度主题词，汇聚海内外院士专家、科研与产业代表，共商科创合作新路径。",
+   "regions": [
+    "深圳"
+   ]
+  },
+  {
+   "title": "From bikes to your phone: Carbon fiber weaves the Asia-Pacific",
+   "link": "https://news.cgtn.com/news/2026-12-03/From-bikes-to-your-phone-Carbon-fiber-weaves-the-Asia-Pacific-1SzSKi9FA3K/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T11:57:56.000Z",
+   "summary": "From bikes to your phone: Carbon fiber weaves the Asia-Pacific",
+   "regions": [
+    "太平洋",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Wang Yi says China-Luxembourg cooperation has been solidly promoted",
+   "link": "https://news.cgtn.com/news/2026-12-03/Wang-Yi-says-China-Luxembourg-cooperation-has-been-solidly-promoted-1SzKgbJ4kHS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T11:49:53.000Z",
+   "summary": "Wang Yi says China-Luxembourg cooperation has been solidly promoted",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "China's Kuaizhou-11 rocket launches space experiment complex",
+   "link": "https://news.cgtn.com/news/2026-12-03/China-s-Kuaizhou-11-rocket-launches-space-experiment-complex-1SzO5VU35CM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T11:18:25.000Z",
+   "summary": "China's Kuaizhou-11 rocket launches space experiment complex",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Regional figures unpack lessons from China and CPC leadership",
+   "link": "https://news.cgtn.com/news/2026-12-03/Regional-figures-unpack-lessons-from-China-and-CPC-leadership-1SzKaqBHvDq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T10:51:36.000Z",
+   "summary": "Regional figures unpack lessons from China and CPC leadership",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "China unveils first fully autonomous AI fish-finding unmanned boat",
+   "link": "https://news.cgtn.com/news/2026-12-03/China-unveils-first-fully-autonomous-AI-fish-finding-unmanned-boat-1SzJ8eO9VUQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T10:51:15.000Z",
+   "summary": "China unveils first fully autonomous AI fish-finding unmanned boat",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Wang Huning accompanies DPRK top leader on visit to Tianjin",
+   "link": "https://news.cgtn.com/news/2026-12-03/Wang-Huning-accompanies-DPRK-top-leader-on-visit-to-Tianjin-1SzF6ftyZLa/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T10:44:33.000Z",
+   "summary": "Wang Huning accompanies DPRK top leader on visit to Tianjin",
+   "regions": []
+  },
+  {
+   "title": "A bite of China: China's Eight Great Cuisines",
+   "link": "https://news.cgtn.com/news/2026-12-03/A-bite-of-China-China-s-Eight-Great-Cuisines-1SzBSOVNNPq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T10:20:49.000Z",
+   "summary": "Chinese food is more than just nourishment; it is an art that has been refined over millennia. Confucius taught that foo…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Unseasonably warm weather to hit parts of southern China",
+   "link": "https://news.cgtn.com/news/2026-12-03/Unseasonably-warm-weather-to-hit-parts-of-southern-China-1SzIUNaPiBq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T10:14:52.000Z",
+   "summary": "Unseasonably warm weather to hit parts of southern China",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "China's top diplomat holds talks with deputy PM of Luxembourg",
+   "link": "https://news.cgtn.com/news/2026-12-03/China-s-top-diplomat-holds-talks-with-deputy-PM-of-Luxembourg-1SzGGzCk0GQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T09:19:22.000Z",
+   "summary": "Chinese Foreign Minister Wang Yi held talks with Luxembourg's Deputy Prime Minister and Minister for Foreign Affairs and…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "The Sun Within: Finding light beyond sight",
+   "link": "https://news.cgtn.com/news/2026-12-03/The-Sun-Within-Finding-light-beyond-sight-1Szsq5O2UxO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T07:15:42.000Z",
+   "summary": "The Sun Within: Finding light beyond sight",
+   "regions": []
+  },
+  {
+   "title": "Next World: Redefining human-machine interaction",
+   "link": "https://news.cgtn.com/news/2026-12-03/Next-World-Redefining-human-machine-interaction-1SzwhInHokM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T06:54:25.000Z",
+   "summary": "Next World: Redefining human-machine interaction",
+   "regions": []
+  },
+  {
+   "title": "Tang Qianting shatters world record as six new marks set in Beijing",
+   "link": "https://news.cgtn.com/news/2026-12-03/Tang-Qianting-shatters-world-record-as-six-new-marks-set-in-Beijing-1SzfBhotQVG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T06:21:27.000Z",
+   "summary": "Tang Qianting shatters world record as six new marks set in Beijing",
+   "regions": []
+  },
+  {
+   "title": "Another Nanjing Massacre survivor dies, only 19 remain",
+   "link": "https://news.cgtn.com/news/2026-12-03/Another-Nanjing-Massacre-survivor-dies-only-19-remain-1SzqgAQhWso/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T05:39:14.000Z",
+   "summary": "Another survivor of the Nanjing Massacre died on Thursday morning, reducing the number of registered living survivors to…",
+   "regions": []
+  },
+  {
+   "title": "CGTN Poll: 'Xiamen Moment' and hopes for intangible cultural heritage",
+   "link": "https://news.cgtn.com/news/2026-12-03/CGTN-Poll-Xiamen-Moment-and-hopes-for-intangible-cultural-heritage-1Szhw12Yj9C/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T05:37:19.000Z",
+   "summary": "CGTN Poll: 'Xiamen Moment' and hopes for intangible cultural heritage",
+   "regions": []
+  },
+  {
+   "title": "Wang Huning accompanies DPRK top leader on visit to Tianjin",
+   "link": "https://news.cgtn.com/news/2026-12-03/Wang-Huning-accompanies-DPRK-top-leader-on-visit-to-Tianjin-1SzpqdX2dgI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T05:31:12.000Z",
+   "summary": "Kim Jong Un, general secretary of the Workers' Party of Korea and president of the State Affairs of the Democratic Peopl…",
+   "regions": []
+  },
+  {
+   "title": "After being cut off, Huawei's HarmonyOS hits 1.48 billion IoT devices",
+   "link": "https://news.cgtn.com/news/2026-12-03/After-being-cut-off-Huawei-s-HarmonyOS-hits-1-48-billion-IoT-devices-1SyoAMj06Nq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T04:05:12.000Z",
+   "summary": "After being cut off, Huawei's HarmonyOS hits 1.48 billion IoT devices",
+   "regions": []
+  },
+  {
+   "title": "Heavy burdens, long journeys: Why cultural work takes resolve",
+   "link": "https://news.cgtn.com/news/2026-12-03/Heavy-burdens-long-journeys-Why-cultural-work-takes-resolve-1SxTay9zYti/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T03:42:52.000Z",
+   "summary": "\"A scholar must be broad-minded and resolute, for his burden is heavy and his journey is long.\" In China's cultural work…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
   {
    "title": "民政部：进一步做好岁末年初困难群众兜底保障工作",
    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741837.shtml",
@@ -959,6 +3159,59 @@
  ],
  "econ": [
   {
+   "title": "理财产品被强制赎回损失近7万元，银行该担责吗？法院判了",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742400.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-03T16:32:19.000Z",
+   "summary": "12月3日，北京市西城区人民法院发布《涉互联网金融审判白皮书》，披露一起线上理财纠纷案：李先生通过手机银行认购理财产品60万元，之后因为产品设置了止损线，被强制赎回，损失了近7万元。他起诉银行索赔，理由是根本不知道“止损线”是怎么回事。他的…",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "河北唐山多点搭建平台助残障人士就业",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10742382.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-03T15:06:04.000Z",
+   "summary": "中新网唐山12月3日电 (王夏菲 徐文云)12月3日是“国际残疾人日”。走进河北省唐山市开平区博玉职业技能培训学校，一件件骨质瓷放置在长桌上，听障青年小宁在瓷盘上勾勒出花叶纹样。",
+   "regions": [
+    "唐山",
+    "河北"
+   ]
+  },
+  {
+   "title": "从“2026年十大流行语”看中国经济新动能",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742325.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-03T13:53:18.000Z",
+   "summary": "语言是时代的传感器。12月1日，《咬文嚼字》编辑部发布“2026年十大流行语”，其中词元、中国购物开箱(China Haul)、一人公司等流行语反映出中国经济发展的新变化、新特点、新动能。",
+   "regions": []
+  },
+  {
+   "title": "Global economic leaders express confidence in Chinese economy",
+   "link": "https://news.cgtn.com/news/2026-12-03/Global-economic-leaders-express-confidence-in-Chinese-economy-1SzOevmOyWY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T12:31:58.000Z",
+   "summary": "Heads of major international economic organizations have expressed confidence in China's economic development and voiced…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "A trade corridor: How China-Laos rail reshapes regional trade",
+   "link": "https://news.cgtn.com/news/2026-12-03/A-corridor-How-a-railway-is-rewiring-China-Laos-trade-and-beyond-1SzzD9RpmJq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-03T10:50:34.000Z",
+   "summary": "Five years on, the China-Laos Railway's trade network now spans 25 countries and regions, including Laos, Thailand, Viet…",
+   "regions": [
+    "泰国",
+    "亚太",
+    "中国",
+    "老挝"
+   ]
+  },
+  {
    "title": "探访成都太升法庭：以穿透式审判助推金融市场有序发展",
    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741836.shtml",
    "source": "中新网滚动",
@@ -1136,5 +3389,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-03T02:52:20.348Z"
+ "updatedAt": "2026-12-04T03:51:06.773Z"
 }
