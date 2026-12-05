@@ -1,0 +1,942 @@
+{
+ "date": "2026-12-05",
+ "tech": [
+  {
+   "title": "台积电回应“对美投资追加 1000 亿美元”：未新增投资承诺",
+   "link": "https://www.ithome.com/1/037/373.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T02:55:52.000Z",
+   "summary": "IT之家 12 月 5 日消息，路透社今天（12 月 5 日）发布博文，报道称台积电回应“对美投资追加 1,000 亿美元 （IT之家注：现汇率约合 6,680.6 亿元人民币） ”消息， 表示目前官方公布的在美投资总额仍为 2,650 亿…",
+   "regions": []
+  },
+  {
+   "title": "“人生第一辆宝马”BMW Baby Racer 童车亮相：新世代设计加持，动力靠双腿蹬地",
+   "link": "https://www.ithome.com/1/037/371.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T02:53:49.000Z",
+   "summary": "IT之家 12 月 5 日消息，宝马正逐步将 Neue Klasse 新世代设计语言应用于旗下更多车型，从 i3、iX3、iX4 到 2027 款 X5 SUV 均采用了这套设计，幼儿玩具车也不例外。 今年圣诞及元旦期间的“假日购物季”中，…",
+   "regions": []
+  },
+  {
+   "title": "“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦想 Win11 待办应用”",
+   "link": "https://www.ithome.com/1/037/370.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T02:38:26.000Z",
+   "summary": "IT之家 12 月 5 日消息，科技媒体 Windows Latest 昨日（12 月 4 日）发布博文，报道称在接受记者乔安娜 · 斯特恩（Joanna Stern）采访时， 微软首席执行官萨蒂亚 · 纳德拉（Satya Nadella）…",
+   "regions": []
+  },
+  {
+   "title": "英伟达 CEO 黄仁勋披露公司交易决策机制：每年评估 50 至 100 家公司",
+   "link": "https://www.ithome.com/1/037/369.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T02:36:15.000Z",
+   "summary": "IT之家 12 月 5 日消息，据彭博社报道，英伟达 CEO 黄仁勋进一步介绍了公司的交易决策机制，并透露自己经常亲自参与其中。 根据当地时间 4 日公布的会议记录，黄仁勋在接受美国众议院两个委员会闭门问询时披露，英伟达每年会 评估大约 5…",
+   "regions": []
+  },
+  {
+   "title": "最高涨 9.1%：苹果美国调整部分 Mac 的 AppleCare+ 订阅费用",
+   "link": "https://www.ithome.com/1/037/368.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T02:21:58.000Z",
+   "summary": "IT之家 12 月 5 日消息，科技媒体 MacRumors 昨日（12 月 4 日）发布博文，报道称苹果在美国上调 AppleCare+ for Mac 服务价格，大部分每月增加 0.50 美元、每年增加 5 美元，不过部分旧款机型的固定…",
+   "regions": []
+  },
+  {
+   "title": "韩企最大海外收购即将诞生？曝三星拟 150 亿美元收购美散热巨头 Modexus",
+   "link": "https://www.ithome.com/1/037/367.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T02:18:24.000Z",
+   "summary": "IT之家 12 月 5 日消息，据彭博社今天（5 日）凌晨援引知情人士消息称，三星电子正就收购美国冷却系统制造商 Modexus 与对方展开深入谈判，交易金额约 150 亿美元 （IT之家注：现汇率约合 1,002.09 亿元人民币） 。 …",
+   "regions": []
+  },
+  {
+   "title": "谷歌安卓 18 首个 Beta 版新功能汇总：增强锁屏快捷方式、优化数字通知角标",
+   "link": "https://www.ithome.com/1/037/365.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T02:09:40.000Z",
+   "summary": "IT之家 12 月 5 日消息，科技媒体 Android Authority 昨日（12 月 4 日）发布博文，报道称在安卓 18 Beta 1 更新中， 谷歌为锁屏应用快捷方式新增“Add new”入口，支持用户更直接地选择要添加的应用。…",
+   "regions": []
+  },
+  {
+   "title": "华为鸿蒙一亿感恩有礼实体纪念章领取活动开启报名",
+   "link": "https://www.ithome.com/1/037/364.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T02:01:00.000Z",
+   "summary": "IT之家 12 月 5 日消息，华为鸿蒙一亿感恩有礼实体纪念章领取活动于今天 10:00 开启报名，用户可以在“我的华为”App 首页入口处跳转。 用户在报名成功后，可以在 12 月 31 日 20:00 前，前往报名门店，在活动页完成签到…",
+   "regions": []
+  },
+  {
+   "title": "特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”",
+   "link": "https://www.ithome.com/1/037/363.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T01:51:13.000Z",
+   "summary": "IT之家 12 月 5 日消息，据《商业内幕》报道，特斯拉股东大会上，Cybertruck 俨然成为了一头身披不锈钢外壳的“巨象”，是全场无法回避的话题。 投资者急切等待特斯拉与 SpaceX 潜在合并事宜的更多消息，以及 Optimus …",
+   "regions": []
+  },
+  {
+   "title": "苏姿丰当场向魏哲家要晶圆，AMD 承诺协助台积电美国新厂满产",
+   "link": "https://www.ithome.com/1/037/362.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T01:49:32.000Z",
+   "summary": "IT之家 12 月 5 日消息，CNBC 今天（12 月 5 日）发布博文，报道称在台积电亚利桑那州新厂奠基仪式上，AMD 首席执行官苏姿丰公开向台积电董事长魏哲家争取更多晶圆， 并承诺 AMD 将协助新厂尽快实现满产。 魏哲家开场就表明公…",
+   "regions": []
+  },
+  {
+   "title": "今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户",
+   "link": "https://www.ithome.com/1/037/361.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T01:38:48.000Z",
+   "summary": "IT之家 12 月 5 日消息，CNBC 今天（12 月 5 日）发布博文，报道称在台积电亚利桑那州新厂奠基仪式上，苹果董事会执行主席蒂姆 · 库克（Tim Cook）表示， 苹果是台积电美国工厂的首个也是最大客户。 在奠基仪式上，库克表示…",
+   "regions": []
+  },
+  {
+   "title": "比尔 · 盖茨警告美国国会：AI 或使大规模生物恐怖袭击成为可能",
+   "link": "https://www.ithome.com/1/037/359.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T01:30:58.000Z",
+   "summary": "IT之家 12 月 5 日消息，据《商业内幕》报道，比尔 · 盖茨向美国第 120 届国会的连任议员和新任议员提出建议。 当地时间 3 日，盖茨发布了致国会的公开信，建议新一届国会在履职后的前 100 天推动一项“跨党派 AI 议程”。 议…",
+   "regions": []
+  },
+  {
+   "title": "“美国史上最大的单笔工业投资”：台积电美国第五座芯片厂动工",
+   "link": "https://www.ithome.com/1/037/358.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T01:25:12.000Z",
+   "summary": "IT之家 12 月 5 日消息，科技媒体 The Verge 今天（12 月 5 日）发布博文， 报道称台积电在美国亚利桑那州凤凰城开始动工建设第五座芯片工厂，标志着台积电进一步扩大美国制造布局。 报道称在本次工厂奠基仪式中，美国总统特朗普…",
+   "regions": []
+  },
+  {
+   "title": "国际领先！全球最快的中国高铁列车 CR450 完成设计定型",
+   "link": "https://www.ithome.com/1/037/357.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T01:17:24.000Z",
+   "summary": "IT之家 12 月 5 日消息，据央视新闻今天（5 日）上午报道，国家“十四五”规划重大工程项目之一的 CR450 动车组经全面评审，近日，CR450 动车组完成设计定型。 动车组设计定型是国铁集团装备研制工作程序，是指按规定对动车组产品的…",
+   "regions": []
+  },
+  {
+   "title": "目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器",
+   "link": "https://www.ithome.com/1/037/356.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T01:10:45.000Z",
+   "summary": "IT之家 12 月 5 日消息，科技媒体 Android Headline 昨日（12 月 4 日）发布博文，报道称高通有望在明年 3 月召开的世界移动通信大会（MWC 2027）上，面向手机和平板电脑推出专用 AI 协处理器。 IT之家援…",
+   "regions": []
+  },
+  {
+   "title": "戴尔创始人迈克尔 · 戴尔：从业 40 年，马斯克是我遇到过最难搞的客户",
+   "link": "https://www.ithome.com/1/037/355.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T01:08:30.000Z",
+   "summary": "IT之家 12 月 5 日消息，据《商业内幕》报道，在科技行业打拼了 40 年，戴尔科技创始人兼 CEO 迈克尔 · 戴尔见过形形色色的客户，但他坦言，没有谁能像埃隆 · 马斯克一样 对供应商提出如此苛刻的要求 。 在当地时间 3 日播出的…",
+   "regions": []
+  },
+  {
+   "title": "采埃孚加热安全带启动量产：挂挡后即可自动升温至 36-40℃",
+   "link": "https://www.ithome.com/1/037/353.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T00:59:49.000Z",
+   "summary": "IT之家 12 月 5 日消息，当地时间 4 日，据外媒 motor1 报道，采埃孚 LIFETEC 的加热安全带 Heat Belt 正式实现了首次量产，并已开始向一家未具名欧洲车企供货，让此前停留在概念设计阶段的舒适性配置真正进入汽车。…",
+   "regions": []
+  },
+  {
+   "title": "美国得州退休教师巧用苹果 AirTag 追踪，协助警方破获捐赠物资盗窃案",
+   "link": "https://www.ithome.com/1/037/352.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T00:58:31.000Z",
+   "summary": "IT之家 12 月 5 日消息，据外媒 WFAA 报道，美国得克萨斯州北部一名退休教师利用藏在毛绒玩具中的苹果 AirTag，帮助警方抓获了涉嫌盗窃儿童衣物捐赠品的嫌疑人。 据报道，Kelvin Dilks 是一名已经退休的教师，目前担任 …",
+   "regions": []
+  },
+  {
+   "title": "瑞银报告：2026 全球亿万富豪首破 3000 人，财富飙升至 19.7 万亿美元创新高",
+   "link": "https://www.ithome.com/1/037/351.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T00:57:57.000Z",
+   "summary": "IT之家 12 月 5 日消息，瑞银集团（UBS）于 12 月 3 日发布 2026 年《亿万富翁雄心报告》（第 12 期）， 显示今年全球亿万富翁人数首次突破 3,000 人，总财富接近 20 万亿美元（IT之家注：现汇率约合 133.6…",
+   "regions": []
+  },
+  {
+   "title": "《绝地求生》创始人 Brendan Greene 工作室 PlayerUnknown 申请破产，去年亏损超千万欧元",
+   "link": "https://www.ithome.com/1/037/350.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T00:53:52.000Z",
+   "summary": "IT之家 12 月 5 日消息，《绝地求生》（PUBG）最初创作者 Brendan Greene 于 2019 年宣布成立新游戏工作室 PlayerUnknown Productions。 该工作室于 2024 年推出首款游戏《Prefac…",
+   "regions": []
+  },
+  {
+   "title": "马斯克确认将为特斯拉引入车载投屏功能，暂不为汽车推出独立 App 应用商店",
+   "link": "https://www.ithome.com/1/037/349.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T00:46:51.000Z",
+   "summary": "IT之家 12 月 5 日消息，特斯拉 CEO 埃隆 · 马斯克在当地时间周四举行的 2026 年年度股东大会上承诺，公司将推进特斯拉汽车集成车载投屏功能，用户后续能够轻松地把笔记本电脑或手机屏幕投射到汽车中控屏幕上。 事实上，早在一年前就…",
+   "regions": []
+  },
+  {
+   "title": "28 → 22 个月：曝台积电 1 纳米研发提速，周期将缩短 6 个月",
+   "link": "https://www.ithome.com/1/037/347.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T00:40:03.000Z",
+   "summary": "IT之家 12 月 5 日消息，科技媒体 Wccftech 昨日（12 月 4 日）发布博文，报道称台积电通过重新设计先进工艺研发模式， 下一代 1 纳米制程的研发周期将缩短 6 个月，从最初预计的 28 个月压缩至 22 个月。 报道称台…",
+   "regions": []
+  },
+  {
+   "title": "HTC 代工版本谷歌 Pixel 2 XL 原型工程机曝光，采用与标准版一致的后摄设计",
+   "link": "https://www.ithome.com/1/037/346.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T00:34:34.000Z",
+   "summary": "IT之家 12 月 5 日消息，一位爱好者 LCDMura 在 Reddit 论坛分享了几张尚未正式发布的 Pixel 2 XL 工程样机照片。与最终上市的版本不同，这款原型机由 HTC 负责制造，除了机身尺寸更大之外，其内部配置和外观设计…",
+   "regions": []
+  },
+  {
+   "title": "因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查",
+   "link": "https://www.ithome.com/1/037/345.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T00:31:06.000Z",
+   "summary": "IT之家 12 月 5 日消息，据彭博社今天（5 日）凌晨报道，Anthropic 和 OpenAI 披露的夏季安全事件引起欧盟关注。由于两家公司的 AI 智能体曾 攻破测试环境并实施网络攻击 ，欧盟准备展开正式调查。 据知情人士透露，欧盟…",
+   "regions": []
+  },
+  {
+   "title": "微软承认 Teams 应用因代码错误导致部分用户无法正常加入会议，将部署更新解决",
+   "link": "https://www.ithome.com/1/037/344.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T00:27:55.000Z",
+   "summary": "IT之家 12 月 5 日消息，据外媒 neowin 报道，微软承认旗下 Teams 应用近期的一次更新出现代码错误，导致部分用户无法正常加入会议。 微软目前已通过 Microsoft 365 管理中心中的服务事件编号 TM1578723 …",
+   "regions": []
+  },
+  {
+   "title": "第三方 PC 版《GTA 6》项目更新，重点应对 16GB 内存机型崩溃问题",
+   "link": "https://www.ithome.com/1/037/343.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T00:21:27.000Z",
+   "summary": "IT之家 12 月 5 日消息，让《GTA 6》在 PC 上跑起来是一回事，不让游戏耗尽全部可用内存则是另一回事。非官方 Xbox 兼容项目 cool_fox（又名 VIctory）的最新更新，瞄准的正是后一个问题。 据外媒 Noteboo…",
+   "regions": []
+  },
+  {
+   "title": "曝英特尔 Nova Lake-S 单 Tile 处理器明年 2 月集中发布，覆盖 6~28 核型号",
+   "link": "https://www.ithome.com/1/037/342.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T00:19:36.000Z",
+   "summary": "IT之家 12 月 5 日消息，消息源 @jaykihn0 昨日（12 月 4 日）在 X 平台发布推文， 爆料称英特尔有望将于 2027 年 2 月集中发布单 Tile 桌面处理器 Nova Lake-S，覆盖 6 核至 28 核型号。 …",
+   "regions": []
+  },
+  {
+   "title": "Linux 发行版 VoidStation 公布：专为客厅娱乐打造，采用磁贴风格界面",
+   "link": "https://www.ithome.com/1/037/341.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T00:16:27.000Z",
+   "summary": "IT之家 12 月 5 日消息，据外媒 linuxiac 报道，近期市面上出现一款名为 VoidStation 的独立 Linux 发行版，其号称专为客厅娱乐设备使用者打造，旨在帮助用户构建完整的家庭娱乐中心，实现便捷电影播放、欣赏音乐、网…",
+   "regions": []
+  },
+  {
+   "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
+   "link": "http://www.geekpark.net/news/374930",
+   "source": "极客公园",
+   "time": "2026-12-05T00:10:10.000Z",
+   "summary": "特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本 12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已…",
+   "regions": []
+  },
+  {
+   "title": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成",
+   "link": "https://www.ithome.com/1/037/340.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T00:08:32.000Z",
+   "summary": "IT之家 12 月 5 日消息，当地时间 4 日，YouTube 通过官方博客宣布，完全由 AI 生成的音乐将 无法获得 YouTube Premium 订阅收入分成 ，上传这些歌曲的用户也因此无法从中获利。 AI 音乐上传者或仍能通过 Y…",
+   "regions": []
+  },
+  {
+   "title": "第三方《GTA 6》服装数据库网站 GTAFits 上线，玩家可查全部服饰与获取位置",
+   "link": "https://www.ithome.com/1/037/339.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T00:06:50.000Z",
+   "summary": "IT之家 12 月 5 日消息，《GTA 6》提供了丰富的角色服装自定义选项。近日便有游戏社区就此推出了一个名为 GTAFits 的网站（ 点此访问 ），专门收录游戏中的各类服饰、发型、纹身及化妆选项，并标注了相应物品的获取位置。 除了提供…",
+   "regions": []
+  },
+  {
+   "title": "Anthropic 回应 OpenAI“AI 限速”倡议：仍难以遏制前沿 AI 风险",
+   "link": "https://www.ithome.com/1/037/338.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T00:00:51.000Z",
+   "summary": "IT之家 12 月 5 日消息，当地时间 4 日，Anthropic 联合创始人兼首席科学官贾里德 · 卡普兰公开了 Claude 历代预训练损失曲线，回应 OpenAI 首席科学家雅库布 · 帕乔茨基近期提出的倡议。 帕乔茨基此前呼吁将预…",
+   "regions": []
+  },
+  {
+   "title": "告别 Pixel 独占：谷歌向小米 18 Pro 系列、OPPO Find X10 系列等手机开放“轻触分享”",
+   "link": "https://www.ithome.com/1/037/337.htm",
+   "source": "IT之家",
+   "time": "2026-12-05T00:00:29.000Z",
+   "summary": "IT之家 12 月 5 日消息，科技媒体 Android Central 昨日（12 月 4 日）发布博文，报道称在 12 月推送的 Android Drop 功能更新中，谷歌进一步推广“轻触分享”（Tap to Share）功能，告别 P…",
+   "regions": []
+  }
+ ],
+ "world": [
+  {
+   "title": "乌克兰首都遇袭已致2死 多方促俄确定和谈日期",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743203.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-05T03:03:17.000Z",
+   "summary": "中新社北京12月5日电 综合消息：乌克兰首都基辅当地时间4日遭弹道导弹和无人机袭击，造成至少2人死亡、12人受伤。欧盟、北约、乌克兰及五个欧洲国家的代表4日发表联合声明，呼吁俄罗斯尽快确定和平谈判的日期。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.0】12 km NNW of Wai‘ōhinu, Hawaii",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75080437",
+   "source": "USGS地震台网",
+   "time": "2026-12-05T03:02:51.850Z",
+   "summary": "美国地质调查局官方监测：12 km NNW of Wai‘ōhinu, Hawaii发生 3.0 级地震，震源深度 未知。",
+   "regions": [
+    "美国夏威夷",
+    "美洲"
+   ]
+  },
+  {
+   "title": "美军一架F-16战机在霍尔木兹海峡附近坠毁",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743201.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-05T03:02:23.000Z",
+   "summary": "中新社华盛顿12月4日电 多家美国媒体4日晚报道称，美军一架F-16战斗机当天在霍尔木兹海峡附近坠毁，飞行员已获救。美国总统特朗普随后向媒体证实了这一消息。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "秦腔剧目《昭君行》亮相第十届巴黎中国戏曲节",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743189.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-05T03:01:47.000Z",
+   "summary": "中新网巴黎12月5日电 西安易俗社的秦腔剧目《昭君行》当地时间3日在法国吉美国立亚洲艺术博物馆剧场精彩上演。该剧作为第十届巴黎中国戏曲节的重要演出之一，为法国观众带来了一场具有鲜明中国西北地域特色的戏曲艺术盛宴。",
+   "regions": [
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "沈海高速一隧道发生事故 致22人遇难",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743206.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-05T03:00:17.000Z",
+   "summary": "中新网宁德12月5日电 (记者 吕巧琴 叶茂)福建省宁德福鼎市应急管理局5日发布通报称，沈海高速一隧道发生事故，导致22人遇难。",
+   "regions": [
+    "福建"
+   ]
+  },
+  {
+   "title": "强对流天气蓝色预警：河南安徽江苏湖北等局地有雷暴大风或冰雹",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743204.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-05T02:51:27.000Z",
+   "summary": "中国天气网讯 中央气象台12月5日10时继续发布强对流天气蓝色预警：",
+   "regions": [
+    "江苏",
+    "安徽"
+   ]
+  },
+  {
+   "title": "中使馆：法方涉我外交人员间谍言论纯属无中生有",
+   "link": "https://sputniknews.cn/20261205/1074497955.html",
+   "source": "卫星社中文",
+   "time": "2026-12-05T02:45:52.000Z",
+   "summary": "中国驻法国使馆发言人12月4日就法国媒体散布涉我外交人员错误言论事答记者问时表示，相关言论纯属无中生有、恶意诽谤，中方对此坚决反对，予以强烈谴责。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "约旦专家：法英领导人泄露通话威胁全球和平，俄须坚定回应",
+   "link": "https://sputniknews.cn/20261205/1074497839.html",
+   "source": "卫星社中文",
+   "time": "2026-12-05T02:24:26.000Z",
+   "summary": "约旦政治分析人士、前议会议员尼达尔·塔阿尼表示，法国总统与英国首相之间泄露的通话发生在一个对全世界而言非常关键的时刻，并指出这“对全球和平构成威胁”。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "上千个血液病家庭的背后，有一个“仙姐”丨国际志愿者日",
+   "link": "http://www.chinanews.com.cn/sh/shipin/2026/12-05/news1076858.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-05T02:20:45.000Z",
+   "summary": "她不是医生，也不是患者家属，却成了许多血液病患者生命中重要的人。14年前，因为一条微博，仙姐走进了血液病患者的世界，从此，这条公益之路一走就是14年。从帮助白血病患者筹集救命钱，到创办钩织工坊，让陪护家属有一份收入，再到打造“快乐家园”，让…",
+   "regions": []
+  },
+  {
+   "title": "特朗普谈中朝合作：只要我还是总统，你们就是安全的",
+   "link": "https://sputniknews.cn/20261205/1074497618.html",
+   "source": "卫星社中文",
+   "time": "2026-12-05T02:20:00.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿12月5日电 美国总统特朗普在评论中朝合作时称，只要他仍在任，美国人就是安全的，但任期结束后他无法作出这样的保证。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "特朗普称坠毁的F-16战机可能是被击落",
+   "link": "https://sputniknews.cn/20261205/1074497742.html",
+   "source": "卫星社中文",
+   "time": "2026-12-05T02:16:57.000Z",
+   "summary": "美国总统特朗普称，在霍尔木兹海峡附近坠毁的一架美国F-16战斗机可能是被击落。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "“雄奇长城看河北”主题影像展在布鲁塞尔开展",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743179.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-05T02:09:30.000Z",
+   "summary": "中新网布鲁塞尔12月5日电 (记者 德永健)以总长两千余公里的河北省现存长城为主题，“美丽中国，雄奇长城看河北”主题影像展4日在布鲁塞尔开展，向比利时及欧洲民众展示河北长城的多元风貌。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "2026年成英国有记录以来气候异常年份",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743169.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-05T02:09:02.000Z",
+   "summary": "中新网伦敦12月5日电 (记者 欧阳开宇)英国气象局与气象机构4日发布综合数据显示，2026年英国遭遇风暴、极端高温、大范围干旱、山林野火等多重极端天气轮番冲击，成为近现代英国气候最为异常的年份之一，年内整体气温大幅高于常年均值。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄外交部：美国太空霸权图谋藏不住了",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743178.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-05T02:01:38.000Z",
+   "summary": "中新网12月5日电 据俄罗斯国际文传电讯社等俄媒报道，当地时间12月4日，俄罗斯外交部发言人扎哈罗娃就美国领导层称美国正在太空测试武器发表评论，指责美国谋求太空霸权。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "一架美F-16战机在霍尔木兹海峡附近坠毁 特朗普回应",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743174.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-05T02:00:06.000Z",
+   "summary": "中新网12月5日电 据路透社报道，当地时间12月4日，一架F-16战斗机在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "美国得州发生枪击事件致8人受伤 嫌疑人死亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743172.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-05T01:57:34.000Z",
+   "summary": "中新网12月5日电 据美国《休斯敦纪事报》等美媒当地时间12月4日报道，美国得克萨斯州蒙哥马利县当天发生枪击事件，共有8人受伤，其中包括4名警员，嫌疑人已死亡。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "北约、欧盟、欧洲五国及基辅表示愿与俄罗斯谈判",
+   "link": "https://sputniknews.cn/20261205/1074497501.html",
+   "source": "卫星社中文",
+   "time": "2026-12-05T01:40:11.000Z",
+   "summary": "俄罗斯卫星通讯社柏林12月5日电 据德国政府新闻处消息，北约、欧盟、五个欧洲国家以及基辅的代表发表声明，表示愿就调解乌克兰冲突与俄罗斯举行特使级谈判。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "Former Trump advisor John Bolton sentenced to six months in prison",
+   "link": "https://news.cgtn.com/news/2026-12-05/Former-Trump-advisor-John-Bolton-sentenced-to-six-months-in-prison-1SCqB7Crdle/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-05T01:26:52.000Z",
+   "summary": "Former White House national security advisor John Bolton, who served during President Donald Trump's first term, was sen…",
+   "regions": []
+  },
+  {
+   "title": "【地震 M2.9】16 km SW of Susitna, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yajqdj",
+   "source": "USGS地震台网",
+   "time": "2026-12-05T01:08:47.420Z",
+   "summary": "美国地质调查局官方监测：16 km SW of Susitna, Alaska发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "海军参加第十六届中国航展舰艇编队抵达珠海",
+   "link": "https://sputniknews.cn/20261205/1074497412.html",
+   "source": "卫星社中文",
+   "time": "2026-12-05T01:08:15.000Z",
+   "summary": "据新华社报道，12月5日上午，由海军湖北舰、黄山舰、183舰组成的舰艇编队，携多型舰载航空装备、两栖作战装备，集中抵达广东珠海，参加第十六届中国国际航空航天博览会。",
+   "regions": []
+  },
+  {
+   "title": "Cuban president condemns airspace violation over populated urban areas",
+   "link": "https://news.cgtn.com/news/2026-12-05/Cuban-president-condemns-airspace-violation-over-populated-urban-areas-1SCqeR04VHO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-05T01:07:26.000Z",
+   "summary": "Cuban President Miguel Diaz-Canel on Friday condemned what he described as a \"flagrant violation\" of Cuban airspace over…",
+   "regions": []
+  },
+  {
+   "title": "Eisenkot rejects Netanyahu's last-minute unity offer",
+   "link": "https://news.cgtn.com/news/2026-12-05/Eisenkot-rejects-Netanyahu-s-last-minute-unity-offer-1SCod9uk3V6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-05T01:05:31.000Z",
+   "summary": "Israeli opposition leader Gadi Eisenkot said on Friday that he would bring either a majority government or a minority em…",
+   "regions": []
+  },
+  {
+   "title": "俄副外长谈英法总统对话：我们清楚欧洲正朝哪个方向前进",
+   "link": "https://sputniknews.cn/20261205/1074497299.html",
+   "source": "卫星社中文",
+   "time": "2026-12-05T01:03:23.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月4日电 俄罗斯副外长亚历山大·格鲁什科表示，对法国总统马克龙与英国首相安迪·伯纳姆之间的实质性对话没有问题，因为莫斯科已清楚欧洲正朝何方向发展。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "中方敦促少数西方国家彻底取消单边强制措施",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743151.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-05T01:02:23.000Z",
+   "summary": "中新社联合国12月4日电 中国常驻联合国代表傅聪4日在纪念“反对单边强制措施国际日”联大会议上发言，敦促少数西方国家立即无条件彻底取消单边强制措施。",
+   "regions": []
+  },
+  {
+   "title": "【地震 M3.2】9 km W of Anchor Point, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yajldb",
+   "source": "USGS地震台网",
+   "time": "2026-12-05T01:01:05.770Z",
+   "summary": "美国地质调查局官方监测：9 km W of Anchor Point, Alaska发生 3.2 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
+   "link": "https://sputniknews.cn/20261205/1074497199.html",
+   "source": "卫星社中文",
+   "time": "2026-12-05T00:49:40.000Z",
+   "summary": "12月4日，一架美军F-16战斗机在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。知情人士称，该飞行员当时正在附近水域执行任务，飞机随后坠毁。目前美方仍在调查坠机原因。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "中国3件被盗文物从法国成功追回",
+   "link": "https://sputniknews.cn/20261205/1074497092.html",
+   "source": "卫星社中文",
+   "time": "2026-12-05T00:48:02.000Z",
+   "summary": "12月4日，中国国家文物局发布消息称，从法国成功追索3件中国被盗文物。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄外交部发言人：对俄制裁已超3.5万项",
+   "link": "https://sputniknews.cn/20261205/1074496803.html",
+   "source": "卫星社中文",
+   "time": "2026-12-05T00:36:54.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月5日电 俄罗斯外交部发言人玛丽亚·扎哈罗娃12月4日表示，针对俄罗斯的制裁已超过3.5万项。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】6 km E of Calumet, Oklahoma",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ok2026xtoy",
+   "source": "USGS地震台网",
+   "time": "2026-12-05T00:27:16.449Z",
+   "summary": "美国地质调查局官方监测：6 km E of Calumet, Oklahoma发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M2.8】6 km N of Lake Henshaw, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585528",
+   "source": "USGS地震台网",
+   "time": "2026-12-05T00:21:32.230Z",
+   "summary": "美国地质调查局官方监测：6 km N of Lake Henshaw, CA发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  }
+ ],
+ "tw": [
+  {
+   "title": "美军一架F-16战机在霍尔木兹海峡附近坠毁",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743201.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-05T03:02:23.000Z",
+   "summary": "中新社华盛顿12月4日电 多家美国媒体4日晚报道称，美军一架F-16战斗机当天在霍尔木兹海峡附近坠毁，飞行员已获救。美国总统特朗普随后向媒体证实了这一消息。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "一架美F-16战机在霍尔木兹海峡附近坠毁 特朗普回应",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743174.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-05T02:00:06.000Z",
+   "summary": "中新网12月5日电 据路透社报道，当地时间12月4日，一架F-16战斗机在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  }
+ ],
+ "cn": [
+  {
+   "title": "铸牢中华民族共同体意识湖南文物古籍图片展示活动首展开展",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743183.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-05T03:09:10.000Z",
+   "summary": "中新网长沙12月5日电 (张雪盈)“石榴花开 同心筑梦”——铸牢中华民族共同体意识湖南文物古籍图片展示活动首展4日在长沙举行。106件跨越千年的湖湘文物古籍影像集中亮相，吸引民众驻足观展，沉浸式感悟中华文脉与民族团结力量。",
+   "regions": [
+    "长沙",
+    "湖南"
+   ]
+  },
+  {
+   "title": "北京短池游泳世锦赛：徐嘉余获男子50米仰泳铜牌",
+   "link": "http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212708.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-05T03:07:23.000Z",
+   "summary": "",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "中国海军三艘主战舰艇集中抵达广东珠海参加航展",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743170.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-05T03:01:01.000Z",
+   "summary": "中新网珠海12月5日电 (记者 蔡敏婕)5日，由中国人民解放军海军湖北舰、黄山舰、183舰组成的舰艇编队，携多型舰载航空装备、两栖作战装备，集中抵达广东珠海，参加第十六届中国国际航空航天博览会，军地有关部门位现场举行欢迎仪式。至此，参加本届…",
+   "regions": [
+    "珠海",
+    "湖北"
+   ]
+  },
+  {
+   "title": "沈海高速一隧道发生事故 致22人遇难",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743206.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-05T03:00:17.000Z",
+   "summary": "中新网宁德12月5日电 (记者 吕巧琴 叶茂)福建省宁德福鼎市应急管理局5日发布通报称，沈海高速一隧道发生事故，导致22人遇难。",
+   "regions": [
+    "福建"
+   ]
+  },
+  {
+   "title": "良法善治｜总书记讲述包拯著诗明志故事的深意",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743165.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-05T02:54:45.000Z",
+   "summary": "编者按：习近平法治思想蕴含着马克思主义哲学精华，闪耀着中华优秀传统文化的智慧光芒，是法治领域坚持“两个结合”的重大成果。在阐释“全面依法治国”等思想理念时，习近平总书记常常讲述故事、引用典故。这些故事典故背后的哲思穿越时空，至今仍发人深省。",
+   "regions": []
+  },
+  {
+   "title": "强对流天气蓝色预警：河南安徽江苏湖北等局地有雷暴大风或冰雹",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743204.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-05T02:51:27.000Z",
+   "summary": "中国天气网讯 中央气象台12月5日10时继续发布强对流天气蓝色预警：",
+   "regions": [
+    "江苏",
+    "安徽"
+   ]
+  },
+  {
+   "title": "图解2026年11月中国仓储指数——指数重回扩张区间 需求回升行业向好",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743199.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-05T02:38:28.000Z",
+   "summary": "",
+   "regions": []
+  },
+  {
+   "title": "大跳台世界杯北京站：三名中国选手晋级单板滑雪大跳台男子组决赛",
+   "link": "http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212704.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-05T02:33:48.000Z",
+   "summary": "",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "宁德福鼎隧道车辆着火事故已致26人死亡",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743194.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-05T02:31:32.000Z",
+   "summary": "12月5日，记者从福建省宁德市相关部门获悉，福建宁德一隧道内发生车辆着火事故已致26人死亡。",
+   "regions": [
+    "福建"
+   ]
+  },
+  {
+   "title": "The world's fastest high-speed train completes design finalization",
+   "link": "https://news.cgtn.com/news/2026-12-05/The-world-s-fastest-high-speed-train-completes-design-finalization-1SCw3msl2Zq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-05T02:19:27.000Z",
+   "summary": "The world's fastest high-speed train completes design finalization",
+   "regions": []
+  },
+  {
+   "title": "沈海高速一隧道发生事故致22人死亡 目前火情已扑灭",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743191.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-05T02:18:43.000Z",
+   "summary": "福建省福鼎市应急管理局发布通报，2026年12月5日0时许，一辆重型半挂牵引车在沈海高速A道1874公里400米处吉坑隧道内起火并产生大量浓烟，导致途经隧道内的车辆人员被困。接警后，高速交警、消防救援、医疗急救、应急管理、交通运输等部门人员…",
+   "regions": [
+    "福建"
+   ]
+  },
+  {
+   "title": "人类发展指数跃上新台阶，中国何以做到？",
+   "link": "https://www.chinanews.com.cn/ll/2026/12-05/10743190.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-05T02:16:25.000Z",
+   "summary": "人类发展指数跃上新台阶，中国何以做到？(和音)",
+   "regions": []
+  },
+  {
+   "title": "“雄奇长城看河北”主题影像展在布鲁塞尔开展",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743179.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-05T02:09:30.000Z",
+   "summary": "中新网布鲁塞尔12月5日电 (记者 德永健)以总长两千余公里的河北省现存长城为主题，“美丽中国，雄奇长城看河北”主题影像展4日在布鲁塞尔开展，向比利时及欧洲民众展示河北长城的多元风貌。",
+   "regions": [
+    "欧洲",
+    "河北"
+   ]
+  },
+  {
+   "title": "本该被“吞噬”的行星为何幸存",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743175.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-05T02:00:26.000Z",
+   "summary": "本该被“吞噬”的行星为何幸存(趣科普)",
+   "regions": []
+  },
+  {
+   "title": "冰川消融 我们怎样“跑赢”灾害链",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743173.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-05T01:58:02.000Z",
+   "summary": "冰川消融 我们怎样“跑赢”灾害链(唠“科”)",
+   "regions": []
+  },
+  {
+   "title": "石头做衣服，看懂玄武岩“变身记”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743168.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-05T01:47:13.000Z",
+   "summary": "石头做衣服，看懂玄武岩“变身记”(院士讲科普)",
+   "regions": []
+  },
+  {
+   "title": "Breathtaking sea of clouds engulfs Taihang Mountain road",
+   "link": "https://news.cgtn.com/news/2026-12-05/Breathtaking-sea-of-clouds-engulfs-Taihang-Mountain-road-1SBzwA0OMNO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-05T01:44:56.000Z",
+   "summary": "Breathtaking sea of clouds engulfs Taihang Mountain road",
+   "regions": []
+  },
+  {
+   "title": "沈海高速一隧道内发生交通事故 22人死亡",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743163.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-05T01:22:02.000Z",
+   "summary": "记者从相关部门了解到，12月4日23时50分许，沈海高速A道1874公里400米处吉坑隧道内(福建省宁德福鼎市至霞浦县方向)一重型半挂牵引车起火发生事故，导致后方车辆和人员被困。经搜救，目前发现现场26名人员被困，其中22人确认已无生命体征…",
+   "regions": [
+    "福建"
+   ]
+  },
+  {
+   "title": "Big machines, delicate moves",
+   "link": "https://news.cgtn.com/news/2026-12-05/-Big-machines-delicate-moves-1SCruWtyeqY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-05T01:09:10.000Z",
+   "summary": "Big machines, delicate moves",
+   "regions": []
+  },
+  {
+   "title": "中东部将有大范围雨雪天气 安徽江苏等地将有强对流天气",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743147.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-05T00:45:30.000Z",
+   "summary": "中新网12月5日电 据中央气象台网站5日消息，预计5日至8日，中东部地区将有大范围雨雪降温过程，局地有冻雨，关注积雪、道路结冰等对交通出行、城市运行等的影响，做好设施农业、临时搭建物、大跨度建筑等加固，防范压垮风险；5日河南、安徽、江苏等地…",
+   "regions": [
+    "中东",
+    "江苏",
+    "安徽"
+   ]
+  },
+  {
+   "title": "强对流天气蓝色预警：河南安徽江苏等局地有雷暴大风或冰雹",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743155.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-05T00:42:16.000Z",
+   "summary": "中国天气网讯 中央气象台12月5日06时继续发布强对流天气蓝色预警：",
+   "regions": [
+    "江苏",
+    "安徽"
+   ]
+  },
+  {
+   "title": "大雾黄色预警：山东湖北四川云南等地部分地区有浓雾或强浓雾",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743154.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-05T00:40:48.000Z",
+   "summary": "中国天气网讯 中央气象台12月5日06时继续发布大雾黄色预警：",
+   "regions": [
+    "山东",
+    "湖北"
+   ]
+  },
+  {
+   "title": "本周末南方气温将大面积创新高 华北黄淮等地将现雨雪转换",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743153.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-05T00:38:22.000Z",
+   "summary": "中国天气网讯 中东部大范围雨雪正在进行中！本周末(12月5日至6日)，华北、黄淮等地部分地区将遭遇同期少见的强降雪和强降雨，冻雨、强对流等天气也将轮番来袭。同时，在显著偏强的副热带高压及暖湿气流的助推下，南方地区的暖热天气也将达到极致，极端…",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "海军参加第十六届中国航展舰艇编队抵达珠海",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743152.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-05T00:33:43.000Z",
+   "summary": "原标题：新华社快讯：海军参加第十六届中国航展舰艇编队抵达珠海",
+   "regions": [
+    "珠海"
+   ]
+  },
+  {
+   "title": "冷空气来袭！本周末北京雨雪过程上线 气温下降需保暖",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743149.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-05T00:25:43.000Z",
+   "summary": "中国天气网讯 本周末(12月5日至6日)，受冷空气影响，北京雨雪、降温天气上线。其中周日傍晚至夜间，北京城区将进入雨雪明显时段，平原地区有雨或雨夹雪转雪，山区以雪为主。雨雪天气道路湿滑，公众需注意出行安全。",
+   "regions": [
+    "北京"
+   ]
+  }
+ ],
+ "econ": [
+  {
+   "title": "武汉升级算力券政策 年度补贴总额提至1亿元",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743181.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-05T03:05:39.000Z",
+   "summary": "中新网武汉12月5日电 (余哲 陈雅岚 熊欢)算力总规模达10460P，汇聚45家算力供给方；年度算力券补贴总额跃升至1亿元……在人工智能浪潮下，武汉正以“真金白银”与“硬核算力”筑牢数智发展基石。",
+   "regions": [
+    "武汉",
+    "白银"
+   ]
+  },
+  {
+   "title": "物鉴初心丨“人民的苹果”映照为民初心",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743166.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-05T03:05:09.000Z",
+   "summary": "2022年8月，习近平总书记来到位于辽宁省锦州市的辽沈战役纪念馆。英烈馆内，习近平总书记驻足在一面“仁义之师”的锦旗前。这面锦旗长108厘米、宽78厘米。它背后，有着一个关于“人民的苹果”的感人故事。",
+   "regions": [
+    "辽宁"
+   ]
+  },
+  {
+   "title": "大学生理财：如何守好“青春钱包”",
+   "link": "https://www.chinanews.com.cn/edu/2026/12-05/10743205.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-05T02:55:47.000Z",
+   "summary": "月初生活费刚到账，没过几天就花掉大半；到了月底，只能靠泡面“续命”。江西师范大学大四学生林晓回忆，刚上大学时就是如此。一次她向室友借钱应急时，对方随口问了一句：“这才月初，你的钱花哪了？”",
+   "regions": [
+    "江西"
+   ]
+  },
+  {
+   "title": "探厂鉴真章 透明铸品质——张涵予探厂直播解码“红星粮爽”的品质底气",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743193.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-05T02:42:28.000Z",
+   "summary": "光瓶酒赛道步入品质升级关键期，消费者对纯粮品质的诉求，正从“概念认证”转向“可感可验”。",
+   "regions": []
+  },
+  {
+   "title": "11月份中国大宗商品价格指数同比上涨15.5%",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743200.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-05T02:41:40.000Z",
+   "summary": "央视网消息：中国物流与采购联合会12月5日公布11月份中国大宗商品价格指数。从指数运行情况看，受中东局势缓和、美联储加息预期升温，以及部分产业进入传统淡季等影响，指数环比有所回落，但与去年同期相比，仍保持较大涨幅。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "图解2026年11月中国仓储指数——指数重回扩张区间 需求回升行业向好",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743199.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-05T02:38:28.000Z",
+   "summary": "",
+   "regions": []
+  },
+  {
+   "title": "国际领先！CR450动车组完成设计定型",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743161.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-05T01:34:11.000Z",
+   "summary": "中新网12月5日电 据“中国铁路”微信公众号消息，近日，由中国国家铁路集团有限公司承担的国家“十四五”规划重大工程项目之一的CR450动车组经全面评审，圆满完成了设计定型。相关院士和专家组成的评审委员会一致认为CR450动车组顶层技术指标先…",
+   "regions": []
+  },
+  {
+   "title": "前三季度科技活动获保险保障金额同比增63.9%",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743160.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-05T01:03:09.000Z",
+   "summary": "前三季度科技活动获保险保障金额同比增63.9%",
+   "regions": []
+  },
+  {
+   "title": "国际领先！CR450动车组完成设计定型",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743159.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-05T01:01:33.000Z",
+   "summary": "记者今天(5日)从国铁集团了解到，国家“十四五”规划重大工程项目之一的CR450动车组经全面评审，近日，CR450动车组完成设计定型。",
+   "regions": []
+  },
+  {
+   "title": "重庆银行股份有限公司原行长冉海陵被开除党籍",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743148.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-05T00:40:06.000Z",
+   "summary": "中新网12月5日电 据重庆市纪委监委消息：经重庆市委批准，重庆市纪委监委对重庆银行股份有限公司原党委副书记、行长冉海陵严重违纪违法问题进行了立案审查调查。",
+   "regions": [
+    "重庆"
+   ]
+  },
+  {
+   "title": "人这一辈子，一定要去一趟“中国最年轻的土地”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743150.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-05T00:29:27.000Z",
+   "summary": "“君不见黄河之水天上来，",
+   "regions": []
+  }
+ ],
+ "updatedAt": "2026-12-05T03:16:26.120Z"
+}

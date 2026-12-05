@@ -2,6 +2,150 @@
  "date": "2026-12-04",
  "tech": [
   {
+   "title": "GameStop 与 eBay 矛盾再度升级：1 亿美元 Game Informer Vault 游戏藏品拍卖活动遭后者下架",
+   "link": "https://www.ithome.com/1/037/336.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T23:59:05.000Z",
+   "summary": "IT之家 12 月 5 日消息，据外媒 kotaku 报道，GameStop 与 eBay 之间的网络纠纷再度升级。此前，GameStop 曾要求 eBay 取消其为价值连城的 Game Informer Vault 游戏及纪念品收藏设定的…",
+   "regions": []
+  },
+  {
+   "title": "达人用 AI“接管”32 岁 Jeep 切诺基，ChatGPT 可启动发动机、控制雨刷",
+   "link": "https://www.ithome.com/1/037/335.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T23:41:53.000Z",
+   "summary": "IT之家 12 月 5 日消息，穆罕默德 · 祖拉利持续记录着将 AI 整合进自己 1994 款 Jeep 切诺基的进展。继利用 Anthropic 的 Claude 帮助汽车通过加州尾气排放检测后，他又开始让 ChatGPT 乃至其他 A…",
+   "regions": []
+  },
+  {
+   "title": "“出于热爱”：AMD 高管称 FSR 将覆盖更多新老显卡，让更多玩家用上最前沿图形技术",
+   "link": "https://www.ithome.com/1/037/334.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T23:39:40.000Z",
+   "summary": "IT之家 12 月 5 日消息，在和“游戏大奖”（The Game Awards，简称 TGA）创始人兼主持人杰夫 · 基斯利（Geoff Keighley）的炉边谈话中，AMD 高管杰克 · 胡因 (Jack Huynh) 表示，公司仍在…",
+   "regions": []
+  },
+  {
+   "title": "IT早报 1205：税务部门称个人折价出售闲置物品无需缴纳个税；特斯拉 TAD 辅助驾驶入华；黄仁勋首次承认与英伟达高管有婚外情；曝一汽大众宝来停产停售...",
+   "link": "https://www.ithome.com/1/037/333.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T23:24:53.000Z",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 5 日星期六，今天的重要科技资讯有： 1. 税务部门明确：个人折价出售闲置物品无需缴纳个税 12 月 4 日，税务部门发布 12366 热点问答，对通过“闲鱼”“转转”等二手物品销售…",
+   "regions": []
+  },
+  {
+   "title": "iQOO 16s 手机首秀“矢量”设计语言：流光背板主打钛金属质感",
+   "link": "https://www.ithome.com/1/037/332.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T23:24:39.000Z",
+   "summary": "IT之家 12 月 5 日消息，科技媒体 smartprix 昨日（12 月 4 日）发布博文， 报道称 iQOO 16s 手机将引入名为“Vector”（矢量）的全新设计语言，关键词是精准、细节与独特性。 根据曝光的渲染图，iQOO 16…",
+   "regions": []
+  },
+  {
+   "title": "欧盟反垄断负责人力挺数字税：对科技巨头而言只是小钱，却能帮我们发展技术",
+   "link": "https://www.ithome.com/1/037/331.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T23:21:15.000Z",
+   "summary": "IT之家 12 月 5 日消息，据路透社 4 日报道，欧盟反垄断事务负责人特雷莎 · 里韦拉力挺针对大型科技公司的数字税提案。她认为，这笔税款对科技巨头而言微不足道，却有望为欧洲技术投资提供助力。 欧洲理事会主席安东尼奥 · 科斯塔上个月重…",
+   "regions": []
+  },
+  {
+   "title": "宝马拟推出手动挡 M2 CS Handschalter 汽车：2028 年 8 月投产、为现款 G87 系列车型收官",
+   "link": "https://www.ithome.com/1/037/330.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T23:18:17.000Z",
+   "summary": "IT之家 12 月 5 日消息，近年来手动变速箱逐渐从普通家用车的常见配置，转变为高性能车型和小众驾驶爱好者的选择。如今，消费者仍可以在宝马 M3、保时捷 911 等车型上选择手动挡，但往往需要为此支付更高价格。 据 BMW BLOG 报道…",
+   "regions": []
+  },
+  {
+   "title": "苹果联合 LG 为 Apple Home Collection 新增三款智能家居配件：含智能温控器、泛光灯摄像头等",
+   "link": "https://www.ithome.com/1/037/329.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T23:11:20.000Z",
+   "summary": "IT之家 12 月 5 日消息，苹果今年 10 月宣布推出 Apple Home Collection 智能家居配件系列，该系列由苹果联合 LG 和施耐德电气共同开发，旨在为用户提供经过筛选和整合的智能家居产品，如今又有三款新品正式上架。 …",
+   "regions": []
+  },
+  {
+   "title": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
+   "link": "https://www.ithome.com/1/037/328.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T23:11:04.000Z",
+   "summary": "IT之家 12 月 5 日消息，彭博社今天（12 月 5 日）发布博文，报道称 OpenAI 总裁格雷格 · 布罗克曼（Greg Brockman）当地时间本周四（12 月 3 日）向员工发送备忘录，表示公司将在 IPO 上市前调整重心， …",
+   "regions": []
+  },
+  {
+   "title": "德国慕尼黑医疗机构 Sonnen Gesundheitszentrum 遭黑客勒索软件攻击，22.5 万患者数据泄露",
+   "link": "https://www.ithome.com/1/037/327.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T23:05:31.000Z",
+   "summary": "IT之家 12 月 5 日消息，据外媒 Borncity 报道，德国慕尼黑一家医疗机构 Sonnen Gesundheitszentrum（SOGZ）近日遭遇黑客网络攻击，攻击者窃取了约 22.5 万名患者的个人信息及医疗记录，并以此向运营…",
+   "regions": []
+  },
+  {
+   "title": "电脑硬件制造商芝奇官网遭黑客入侵，下载链接被篡改用于分发恶意软件",
+   "link": "https://www.ithome.com/1/037/326.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T23:00:08.000Z",
+   "summary": "IT之家 12 月 5 日消息，据 BleepingComputer 报道，电脑硬件及外设制造商 G.SKILL （芝奇）官方网站昨日遭黑客入侵，攻击者篡改了网站上的软件下载链接，将用户引导至外部恶意域名以分发恶意软件。 据报道， G.SK…",
+   "regions": []
+  },
+  {
+   "title": "三星三折叠手机再进化，Galaxy Z Trifold2 研发提速",
+   "link": "https://www.ithome.com/1/037/325.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T22:58:50.000Z",
+   "summary": "IT之家 12 月 5 日消息，科技媒体 sammyguru 昨日（12 月 4 日）发布博文 ，在贸易数据中挖掘发现 Galaxy Z TriFold 2 的踪迹，表明三星正在推进这款三折叠手机的研发。 记录日期为 2026 年 9 月 …",
+   "regions": []
+  },
+  {
+   "title": "Instagram 平台出现间歇性服务故障，用户无法正常发布内容",
+   "link": "https://www.ithome.com/1/037/324.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T22:54:06.000Z",
+   "summary": "IT之家 12 月 5 日消息，据外媒 neowin 报道，近两天不少 Instagram 用户在网络上反映平台部分服务出现异常，导致用户无法正常发布帖子、上传快拍（Stories）等内容。 从故障监测平台的数据来看，截至报道发布时，Ins…",
+   "regions": []
+  },
+  {
+   "title": "消息称英特尔 Raptor Lake Next 处理器将与 Nova Lake-S 同场明年 2 月发布",
+   "link": "https://www.ithome.com/1/037/323.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T22:50:16.000Z",
+   "summary": "IT之家 12 月 5 日消息，消息源 @jaykihn0 于 12 月 3 日在 X 平台发布推文，爆料称英特尔可能不会在 CES 2027 期间推出 Raptor Lake Next 桌面处理器， 可能会选择 2027 年 2 月随 N…",
+   "regions": []
+  },
+  {
+   "title": "谷歌开始面向 Pixel 手机推送 Android 18 Beta 1，代号“daifuku”",
+   "link": "https://www.ithome.com/1/037/322.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T22:48:13.000Z",
+   "summary": "IT之家 12 月 5 日消息，谷歌现已开始面向 Pixel 手机推送 Android 18 Beta 1，较外界预期提前数月，让开发者和用户能够抢先体验下一代 Android 系统。 Android 18 的内部代号为“daifuku”，…",
+   "regions": []
+  },
+  {
+   "title": "派拉蒙遭黑客窃取 5.9TB 数据，员工认为公司信息保护不当对其发起集体诉讼",
+   "link": "https://www.ithome.com/1/037/321.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T22:38:51.000Z",
+   "summary": "IT之家 12 月 5 日消息，据 Variety 报道，派拉蒙天空之舞（Paramount Skydancee，IT之家注：2025 年 8 月 7 日，全国娱乐、天空之舞传媒和派拉蒙全球合并后成立派拉蒙天空之舞公司）正面临一项拟议集体诉…",
+   "regions": []
+  },
+  {
+   "title": "微软发布 Win11 26320.10137 等预览版更新：重新推送自动隐藏任务栏功能",
+   "link": "https://www.ithome.com/1/037/318.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T22:38:10.000Z",
+   "summary": "IT之家 12 月 5 日消息，微软昨天（12 月 4 日）发布博文，邀请 Beta 和 Experimental 频道的 Windows Insider 项目成员，测试适用于 Windows 11 的预览版更新。 本次推送的版本分别为： …",
+   "regions": []
+  },
+  {
+   "title": "微软推出 Copilot Code 预览版：普通人也能为自己 AI 定制专属小工具",
+   "link": "https://www.ithome.com/1/037/319.htm",
+   "source": "IT之家",
+   "time": "2026-12-04T18:08:42.000Z",
+   "summary": "IT之家 12 月 5 日消息，微软昨天（12 月 4 日）发布博文，宣布面向美国和加拿大地区的 Windows Insider 项目成员推出 Copilot Code（预览版） 功能，该功能内置在 Windows Copilot 应用中，…",
+   "regions": []
+  },
+  {
    "title": "黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用",
    "link": "https://www.ithome.com/1/037/316.htm",
    "source": "IT之家",
@@ -1260,6 +1404,195 @@
  ],
  "world": [
   {
+   "title": "【地震 M2.6】31 km N of Paxson, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yahiql",
+   "source": "USGS地震台网",
+   "time": "2026-12-04T23:58:18.852Z",
+   "summary": "美国地质调查局官方监测：31 km N of Paxson, Alaska发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.8】36 km SSW of Covenant Life, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yahchd",
+   "source": "USGS地震台网",
+   "time": "2026-12-04T23:50:49.708Z",
+   "summary": "美国地质调查局官方监测：36 km SSW of Covenant Life, Alaska发生 3.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】4 km SSE of Pāhala, Hawaii",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75080372",
+   "source": "USGS地震台网",
+   "time": "2026-12-04T23:44:57.660Z",
+   "summary": "美国地质调查局官方监测：4 km SSE of Pāhala, Hawaii发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国夏威夷",
+    "美洲"
+   ]
+  },
+  {
+   "title": "英伟达确认因黄仁勋风波推迟提交季度报告",
+   "link": "https://sputniknews.cn/20261205/1074496696.html",
+   "source": "卫星社中文",
+   "time": "2026-12-04T23:31:38.000Z",
+   "summary": "美国芯片巨头英伟达12月4日向美国证券交易委员会提交延期通知，称无法按原定期限提交截至10月25日的第三季度10-Q报告，计划在五天宽限期内完成提交。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743142.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-04T23:28:04.000Z",
+   "summary": "当地时间12月4日，央视记者获悉，据有关知情人士透露，当日一架F-16战斗机在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。据悉，该飞行员当时正在这一水域附近执行任务，飞机随后坠毁。目前，美方仍在调查坠机原因。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "日本前外相岩屋毅：需努力改善对华关系",
+   "link": "https://sputniknews.cn/20261205/1074496552.html",
+   "source": "卫星社中文",
+   "time": "2026-12-04T23:23:45.000Z",
+   "summary": "据共同社报道，日本自民党议员、前外相岩屋毅4日在共同社的加盟社论说研究会上演讲，指出为了改善日中关系，致力于对华沟通很重要。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M2.8】9 km SE of Gustavus, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yaftsd",
+   "source": "USGS地震台网",
+   "time": "2026-12-04T23:11:06.672Z",
+   "summary": "美国地质调查局官方监测：9 km SE of Gustavus, Alaska发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "US F-16 crashes near Strait of Hormuz, pilot rescued by drone boat",
+   "link": "https://news.cgtn.com/news/2026-12-05/news-1SCjk8rVs1G/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T22:59:08.000Z",
+   "summary": "A US F-16 fighter jet crashed near the Strait of Hormuz on Friday and the pilot was rescued, The Wall Street Journal rep…",
+   "regions": []
+  },
+  {
+   "title": "【地震 M3.0】22 km NNE of Vieques, Puerto Rico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540818",
+   "source": "USGS地震台网",
+   "time": "2026-12-04T22:42:04.390Z",
+   "summary": "美国地质调查局官方监测：22 km NNE of Vieques, Puerto Rico发生 3.0 级地震，震源深度 未知。",
+   "regions": [
+    "波多黎各",
+    "拉美"
+   ]
+  },
+  {
+   "title": "英吉利海峡偷渡再酿悲剧 一名女童身亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743137.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-04T22:35:33.000Z",
+   "summary": "中新社伦敦12月4日电 (记者 欧阳开宇)当地时间12月4日，英吉利海峡发生一起偷渡险情并酿成致命悲剧，一名女童在小船跨海偷渡途中身亡。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "拉加德将接任世界经济论坛主席",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743136.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-04T22:34:31.000Z",
+   "summary": "中新社柏林12月4日电 世界经济论坛理事会当地时间4日一致投票决定，邀请现任欧洲中央银行行长克里斯蒂娜·拉加德出任世界经济论坛主席。理事会提议，拉加德于2027年3月下半月开始履职，具体日期尚待确定，并须遵循欧洲央行相关程序。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "英法领导人“通话记录”真伪难辨 俄方密集发声回应",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743135.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-04T22:33:37.000Z",
+   "summary": "中新社莫斯科12月4日电 (记者 田冰)针对网传英法领导人“通话记录”，俄罗斯外交部4日发表声明说，当天分别召见英国、法国驻俄大使，要求对方证实或否认通话记录内容的真实性。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "美国11月非农就业减少6000人 失业率4.0%",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743132.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-04T22:32:47.000Z",
+   "summary": "中新社华盛顿12月4日电 美国劳工部4日发布数据显示，美国11月非农就业环比减少6000人，失业率为4.0%。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M6.4】Fiji region",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
+   "source": "USGS地震台网",
+   "time": "2026-12-04T22:15:57.478Z",
+   "summary": "美国地质调查局官方监测：Fiji region发生 6.4 级地震，震源深度 未知。",
+   "regions": [
+    "斐济",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】26 km ESE of Kasilof, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yadaui",
+   "source": "USGS地震台网",
+   "time": "2026-12-04T21:49:22.648Z",
+   "summary": "美国地质调查局官方监测：26 km ESE of Kasilof, Alaska发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "Chinese cuisine is now UN ‘intangible heritage’ What does that mean?",
+   "link": "https://newsus.cgtn.com/news/2026-12-05/Chinese-cuisine-is-now-UN-intangible-heritage-What-does-that-mean--1SC5m7nlxV6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T19:44:59.000Z",
+   "summary": "Chinese cuisine is now UN ‘intangible heritage’ What does that mean?",
+   "regions": []
+  },
+  {
+   "title": "Powerful storm batters southern California",
+   "link": "https://newsus.cgtn.com/news/2026-12-05/Powerful-storm-batters-southern-California-1SACqev0WGY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T19:44:52.000Z",
+   "summary": "Powerful storm batters southern California",
+   "regions": []
+  },
+  {
+   "title": "Kim Jong Un tours China's Tianjin",
+   "link": "https://newsus.cgtn.com/news/2026-12-05/Kim-Jong-Un-tours-China-s-Tianjin-1SAmjfdE06s/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T19:44:45.000Z",
+   "summary": "Kim Jong Un tours China's Tianjin",
+   "regions": []
+  },
+  {
+   "title": "Up to 500 US troops could deploy to Gaza within 60 days",
+   "link": "https://newsus.cgtn.com/news/2026-12-05/Up-to-500-US-troops-could-deploy-to-Gaza-within-60-days-1SAm0shSblu/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T19:44:38.000Z",
+   "summary": "Up to 500 US troops could deploy to Gaza within 60 days",
+   "regions": []
+  },
+  {
    "title": "【地震 M2.7】3 km SE of Aromas, CA",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473696",
    "source": "USGS地震台网",
@@ -1429,6 +1762,17 @@
    "regions": [
     "俄乌",
     "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.9】163 km SSE of Nikolski, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xztfgl",
+   "source": "USGS地震台网",
+   "time": "2026-12-04T16:55:27.308Z",
+   "summary": "美国地质调查局官方监测：163 km SSE of Nikolski, Alaska发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -1613,6 +1957,14 @@
    "regions": []
   },
   {
+   "title": "Latest AI advances to be unveiled at 2026 Tengchong Scientists Forum",
+   "link": "https://news.cgtn.com/news/2026-12-04/Latest-AI-advances-to-be-unveiled-at-2026-Tengchong-Scientists-Forum-1SBF3mnG3Yc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T14:37:37.000Z",
+   "summary": "Latest AI advances to be unveiled at 2026 Tengchong Scientists Forum",
+   "regions": []
+  },
+  {
    "title": "特朗普：计划与中国和朝鲜领导人举行会唔",
    "link": "https://sputniknews.cn/20261204/1074492816.html",
    "source": "卫星社中文",
@@ -1665,6 +2017,14 @@
     "美洲",
     "亚太"
    ]
+  },
+  {
+   "title": "What makes Chinese cuisine an intangible cultural heritage?",
+   "link": "https://news.cgtn.com/news/2026-12-04/What-makes-Chinese-cuisine-an-intangible-cultural-heritage--1SBytU1PQvS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T14:12:14.000Z",
+   "summary": "China has found the magic broth – and the world can't get enough of it. Hot pot is now recognised as part of humanity's …",
+   "regions": []
   },
   {
    "title": "前瑞士情报官员：马克龙和伯纳姆希望将乌克兰冲突延长至2029年",
@@ -1907,6 +2267,14 @@
    ]
   },
   {
+   "title": "Israeli PM offers concessions to Eisenkot in bid to form unity govt.",
+   "link": "https://news.cgtn.com/news/2026-12-04/news-1SBAuC21ROU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T12:31:46.000Z",
+   "summary": "Israeli PM offers concessions to Eisenkot in bid to form unity govt.",
+   "regions": []
+  },
+  {
    "title": "法总统候选人勒庞希望在赢得选举后于法国举办乌问题会议并邀请俄方参加",
    "link": "https://sputniknews.cn/20261204/1074490813.html",
    "source": "卫星社中文",
@@ -1929,6 +2297,14 @@
    ]
   },
   {
+   "title": "NSA and Big Tech sound alarm over AI threat to encryption",
+   "link": "https://news.cgtn.com/news/2026-12-04/NSA-and-Big-Tech-sound-alarm-over-AI-threat-to-encryption-1SBpWluRlp6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T12:23:47.000Z",
+   "summary": "NSA and Big Tech sound alarm over AI threat to encryption",
+   "regions": []
+  },
+  {
    "title": "巴基斯坦将派遣1000名学生前往圣彼得堡国立信息技术、机械与光学大学学习",
    "link": "https://sputniknews.cn/20261204/1074490709.html",
    "source": "卫星社中文",
@@ -1947,6 +2323,73 @@
    ]
   },
   {
+   "title": "【世界进行时】2026年12月4日",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143313",
+   "source": "联合国新闻",
+   "time": "2026-12-04T12:00:00.000Z",
+   "summary": "本期要点：古特雷斯警告非洲之角饥饿威胁加剧；联合国人权报告指控以色列在黎巴嫩犯有战争罪和危害人类罪；加沙暴雨洪灾造成严重影响；国际刑事法院开庭审理菲律宾前总统杜特尔特案；《禁止核武器条约》缔约国举行首次审议会议；开发署：全球人类发展进程受阻…",
+   "regions": [
+    "中东",
+    "南海",
+    "非洲"
+   ]
+  },
+  {
+   "title": "世卫组织警告加沙疑似脑膜炎病例激增 婴儿占七成",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143311",
+   "source": "联合国新闻",
+   "time": "2026-12-04T12:00:00.000Z",
+   "summary": "世界卫生组织周五表示，自10月中旬以来，加沙地带已报告超过570例疑似脑膜炎病例，是去年同期的四倍，其中婴儿占病例总数的70%，同期已有3人死亡。世卫组织警告称，随着气温骤降，加沙生活条件恶化、医疗物资和能源短缺，疾病传播风险进一步增加。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "联合国难民署确认发生网络安全事件 约66万人个人数据可能泄露",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143310",
+   "source": "联合国新闻",
+   "time": "2026-12-04T12:00:00.000Z",
+   "summary": "联合国难民署确认，其“难民健康综合信息系统”发生网络安全事件。一名外部威胁行为者利用该平台的漏洞，未经授权访问了系统存储的个人及健康相关数据，可能影响约66万人，其中包括来自11个国家的约14万人，其数据包含敏感健康信息。",
+   "regions": []
+  },
+  {
+   "title": "国际癌症研究机构将吸食大麻列为“可能对人类致癌”",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143309",
+   "source": "联合国新闻",
+   "time": "2026-12-04T12:00:00.000Z",
+   "summary": "隶属于世界卫生组织的国际癌症研究机构有关专题论文的会议近期对吸食大麻的评估结果已发表于《柳叶刀·肿瘤学》杂志。这篇综述文章介绍了国际癌症研究机构有关专题论文的第143次会议的评估结论：工作组将吸食大麻归类为“可能对人类致癌”。",
+   "regions": []
+  },
+  {
+   "title": "利比亚人权捍卫者拉姆卢姆获联合国难民署南森难民奖",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143308",
+   "source": "联合国新闻",
+   "time": "2026-12-04T12:00:00.000Z",
+   "summary": "联合国难民署周五宣布，来自利比亚的人权捍卫者塔雷克·拉姆卢姆荣获2026年南森难民奖全球奖项。另有四位来自欧洲、亚洲及太平洋地区、非洲和美洲的获奖者，因在保护和支持被迫流离失所者方面作出的贡献获得表彰。",
+   "regions": [
+    "欧洲",
+    "非洲"
+   ]
+  },
+  {
+   "title": "粮农组织食品价格指数11月下跌 玉米和糖价大幅下降",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143307",
+   "source": "联合国新闻",
+   "time": "2026-12-04T12:00:00.000Z",
+   "summary": "联合国粮食及农业组织周五发布的最新数据显示，受谷物和糖价下跌带动，全球食品大宗商品价格基准指数11月环比下降1.3%，但仍高于去年同期水平。",
+   "regions": []
+  },
+  {
+   "title": "全球贸易总额2026年预计再创历史新高 但增长集中在特定经济体和行业",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143306",
+   "source": "联合国新闻",
+   "time": "2026-12-04T12:00:00.000Z",
+   "summary": "联合国贸易和发展会议周五发布的最新《全球贸易动态》报告指出，预计2026年全球贸易总额将达到约41万亿美元，较2025年增长超过5万亿美元，再创历史新高。然而，贸易增长主要受到价格上涨和人工智能相关商品贸易快速增长的推动，增长在不同经济体、…",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
    "title": "美媒：乌军拟用新战术打破前线“无人机僵局”",
    "link": "https://sputniknews.cn/20261204/1074490602.html",
    "source": "卫星社中文",
@@ -1954,6 +2397,17 @@
    "summary": "俄罗斯卫星通讯社莫斯科12月4日电 据美国《纽约时报》援引乌军部队指挥官的话报道，乌军部队拟通过协同使用无人机、装甲装备和步兵这一新战术来打破前线的“无人机僵局”。",
    "regions": [
     "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】141 km S of Unalaska, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzjdhd",
+   "source": "USGS地震台网",
+   "time": "2026-12-04T11:53:08.108Z",
+   "summary": "美国地质调查局官方监测：141 km S of Unalaska, Alaska发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
     "美洲"
    ]
   },
@@ -2002,6 +2456,17 @@
    "source": "USGS地震台网",
    "time": "2026-12-04T11:22:50.586Z",
    "summary": "美国地质调查局官方监测：298 km ESE of Attu Station, Alaska发生 3.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.1】97 km SE of Akutan, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzidpd",
+   "source": "USGS地震台网",
+   "time": "2026-12-04T11:22:47.797Z",
+   "summary": "美国地质调查局官方监测：97 km SE of Akutan, Alaska发生 3.1 级地震，震源深度 未知。",
    "regions": [
     "美国阿拉斯加",
     "美洲"
@@ -2137,12 +2602,34 @@
    ]
   },
   {
+   "title": "【地震 M2.5】76 km SE of Akutan, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzgwvz",
+   "source": "USGS地震台网",
+   "time": "2026-12-04T10:45:17.651Z",
+   "summary": "美国地质调查局官方监测：76 km SE of Akutan, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "马斯克旗下SpaceX宣布：计划烧毁1000颗卫星",
    "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742932.shtml",
    "source": "中新网国际",
    "time": "2026-12-04T10:41:10.000Z",
    "summary": "中新网12月4日电 综合外媒3日报道，美国企业家马斯克旗下太空探索技术公司(SpaceX)宣布，计划通过指令，让其1.1万多颗“星链”互联网卫星中的约1000颗受控坠落。",
    "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.7】278 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzgqwx",
+   "source": "USGS地震台网",
+   "time": "2026-12-04T10:38:05.986Z",
+   "summary": "美国地质调查局官方监测：278 km ESE of Attu Station, Alaska发生 3.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
     "美洲"
    ]
   },
@@ -2165,6 +2652,17 @@
    "summary": "伊朗伊斯兰革命卫队海军发布声明表示，3艘油轮在霍尔木兹海峡触雷。",
    "regions": [
     "中东"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】134 km S of Unalaska, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzgfec",
+   "source": "USGS地震台网",
+   "time": "2026-12-04T10:24:55.898Z",
+   "summary": "美国地质调查局官方监测：134 km S of Unalaska, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -2191,6 +2689,28 @@
    ]
   },
   {
+   "title": "【地震 M2.7】61 km SSW of Nikolski, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzfxfy",
+   "source": "USGS地震台网",
+   "time": "2026-12-04T10:15:28.585Z",
+   "summary": "美国地质调查局官方监测：61 km SSW of Nikolski, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】143 km S of Unalaska, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzfrqs",
+   "source": "USGS地震台网",
+   "time": "2026-12-04T10:09:06.213Z",
+   "summary": "美国地质调查局官方监测：143 km S of Unalaska, Alaska发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "印度奥迪沙邦发生疑似假酒中毒事件 至少18人死亡、逾50人入院",
    "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742884.shtml",
    "source": "中新网国际",
@@ -2199,6 +2719,25 @@
    "regions": [
     "亚太"
    ]
+  },
+  {
+   "title": "【地震 M2.8】129 km SE of Nikolski, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzfmwu",
+   "source": "USGS地震台网",
+   "time": "2026-12-04T10:03:25.816Z",
+   "summary": "美国地质调查局官方监测：129 km SE of Nikolski, Alaska发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "OECD raises 2026 global growth forecast to 3.2%",
+   "link": "https://news.cgtn.com/news/2026-12-04/news-1SBpHY5S8Mw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T10:00:52.000Z",
+   "summary": "OECD raises 2026 global growth forecast to 3.2%",
+   "regions": []
   },
   {
    "title": "克宫不相信巴黎和伦敦关于马克龙与伯纳姆通话纪录是伪造的说法",
@@ -2210,6 +2749,14 @@
     "俄乌",
     "欧洲"
    ]
+  },
+  {
+   "title": "Zelenskyy says Ukraine struck Russian explosives plant and intel hub",
+   "link": "https://news.cgtn.com/news/2026-12-04/news-1SBpvrGZ0vC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T09:58:02.000Z",
+   "summary": "Zelenskyy says Ukraine struck Russian explosives plant and intel hub",
+   "regions": []
   },
   {
    "title": "盖茨：人工智能开发商不能自行放缓技术竞赛",
@@ -2246,6 +2793,14 @@
    ]
   },
   {
+   "title": "Experts warn of Western narrative trap behind the Taiwan question",
+   "link": "https://news.cgtn.com/news/2026-12-04/Experts-warn-of-Western-narrative-trap-behind-the-Taiwan-question-1SBnef5Ivjq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T09:42:59.000Z",
+   "summary": "Experts warn of Western narrative trap behind the Taiwan question",
+   "regions": []
+  },
+  {
    "title": "俄罗斯一核研究中心突发火灾 已致5人死亡",
    "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742881.shtml",
    "source": "中新网国际",
@@ -2254,6 +2809,14 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "Pakistani scholar backs China's bid to host High Seas Treaty HQ",
+   "link": "https://news.cgtn.com/news/2026-12-04/Pakistani-scholar-backs-China-s-bid-to-host-High-Seas-Treaty-HQ-1SBj1SYL7bO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T09:38:25.000Z",
+   "summary": "Pakistani scholar Muhammad Asif Noor has endorsed China's bid to host the permanent High Seas Treaty Secretariat in the …",
+   "regions": []
   },
   {
    "title": "爱沙尼亚外长威胁称若发生冲突将封锁俄罗斯进出波罗的海",
@@ -2287,6 +2850,14 @@
    ]
   },
   {
+   "title": "Taiwan experts: Taiwan's roots and history must be remembered",
+   "link": "https://news.cgtn.com/news/2026-12-04/Taiwan-experts-Taiwan-s-roots-and-history-must-be-remembered-1SBjkucICmQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T08:51:42.000Z",
+   "summary": "Taiwan experts: Taiwan's roots and history must be remembered",
+   "regions": []
+  },
+  {
    "title": "2026美国选举另一面：比特朗普心情更沉重的，是选民的账单",
    "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742841.shtml",
    "source": "中新网国际",
@@ -2305,6 +2876,14 @@
    "regions": [
     "亚太"
    ]
+  },
+  {
+   "title": "German foreign minister to visit China",
+   "link": "https://news.cgtn.com/news/2026-12-04/German-foreign-minister-to-visit-China-1SBhgFi6wms/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T08:29:43.000Z",
+   "summary": "Federal Minister for Foreign Affairs of Germany Johann Wadephul will visit China and hold the ninth round of China-Germa…",
+   "regions": []
   },
   {
    "title": "黄仁勋听证会背后博弈：英伟达未来将被迫把战略精力投入到地缘政治之中",
@@ -2391,6 +2970,14 @@
    ]
   },
   {
+   "title": "Polish Prime Minister Donald Tusk to visit China",
+   "link": "https://news.cgtn.com/news/2026-12-04/Polish-Prime-Minister-Donald-Tusk-to-visit-China-1SBeA1V5EGI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T07:49:47.000Z",
+   "summary": "Polish Prime Minister Donald Tusk to visit China",
+   "regions": []
+  },
+  {
    "title": "法总统候选人勒庞：若当选总统不打算向基辅提供财政援助",
    "link": "https://sputniknews.cn/20261204/1074483541.html",
    "source": "卫星社中文",
@@ -2400,6 +2987,14 @@
     "俄乌",
     "欧洲"
    ]
+  },
+  {
+   "title": "Four killed in drone attack in Kherson region, governor says",
+   "link": "https://news.cgtn.com/news/2026-12-04/news-1SBeZBFbO9O/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T07:30:55.000Z",
+   "summary": "Four killed in drone attack in Kherson region, governor says",
+   "regions": []
   },
   {
    "title": "【地震 M3.4】Rat Islands, Aleutian Islands, Alaska",
@@ -2434,6 +3029,14 @@
    ]
   },
   {
+   "title": "5 dead in serious incident at Russian nuclear center",
+   "link": "https://news.cgtn.com/news/2026-12-04/news-1SBdmM53SWA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T07:08:09.000Z",
+   "summary": "5 dead in serious incident at Russian nuclear center",
+   "regions": []
+  },
+  {
    "title": "英国政治家：马克龙与伯纳姆的通话记录“听起来确实可信”",
    "link": "https://sputniknews.cn/20261204/1074483083.html",
    "source": "卫星社中文",
@@ -2464,6 +3067,14 @@
    "regions": [
     "中东"
    ]
+  },
+  {
+   "title": "Maritime Silk Road cultural exchange event opens in south China",
+   "link": "https://news.cgtn.com/news/2026-12-04/Maritime-Silk-Road-cultural-exchange-event-opens-in-south-China-1SBb5rf90Kk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T06:57:46.000Z",
+   "summary": "The 2026 Maritime Silk Road Culture (Yangjiang) International Salon opened in Yangjiang, south China's Guangdong Provinc…",
+   "regions": []
   },
   {
    "title": "美国新北极战略草案：施压盟友增加安全支出，同时调整自身军事部署",
@@ -2665,6 +3276,14 @@
    ]
   },
   {
+   "title": "10th session of China-Australia High Level Dialogue held in Sydney",
+   "link": "https://news.cgtn.com/news/2026-12-04/10th-session-of-China-Australia-High-Level-Dialogue-held-in-Sydney-1SB453LXAac/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T05:29:20.000Z",
+   "summary": "The 10th session of the China-Australia High Level Dialogue, co-hosted by the Chinese People's Institute of Foreign Affa…",
+   "regions": []
+  },
+  {
    "title": "俄外交官：西方国家为与俄罗斯发生军事冲突做准备是疯狂之举",
    "link": "https://sputniknews.cn/20261204/1074481890.html",
    "source": "卫星社中文",
@@ -2684,6 +3303,14 @@
     "美国阿拉斯加",
     "美洲"
    ]
+  },
+  {
+   "title": "Why learn Chinese? An American cardiologist's answer: To show respect",
+   "link": "https://news.cgtn.com/news/2026-12-04/Why-learn-Chinese-An-American-cardiologist-s-answer-To-show-respect-1SA6IzXaao8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T05:03:54.000Z",
+   "summary": "An American cardiologist's answer to why he learns Chinese isn't about how difficult the language is – it's about respec…",
+   "regions": []
   },
   {
    "title": "【地震 M2.7】143 km S of Unalaska, Alaska",
@@ -2730,6 +3357,14 @@
    ]
   },
   {
+   "title": "Extreme weather tests global climate resilience",
+   "link": "https://news.cgtn.com/news/2026-12-04/Extreme-weather-tests-global-climate-resilience-1SAV7QtMyYw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T04:48:58.000Z",
+   "summary": "Extreme weather tests global climate resilience",
+   "regions": []
+  },
+  {
    "title": "【地震 M4.3】294 km ESE of Attu Station, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xyuxdu",
    "source": "USGS地震台网",
@@ -2739,6 +3374,22 @@
     "美国阿拉斯加",
     "美洲"
    ]
+  },
+  {
+   "title": "Japan's expanding missile deployments raise regional security concerns",
+   "link": "https://news.cgtn.com/news/2026-12-04/Japan-s-expanding-missile-deployments-raise-regional-security-concerns-1SAV1v5rSo0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T04:43:13.000Z",
+   "summary": "Japan's plan to deploy Type-25 Hyper Velocity Gliding Projectile missiles in Hokkaido, northern Japan, has sparked conce…",
+   "regions": []
+  },
+  {
+   "title": "African products find growing appeal among Chinese consumers",
+   "link": "https://news.cgtn.com/news/2026-12-04/African-products-find-growing-appeal-among-Chinese-consumers-1SzLpyW4YX6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T04:32:16.000Z",
+   "summary": "African products find growing appeal among Chinese consumers",
+   "regions": []
   },
   {
    "title": "【地震 M2.7】99 km E of Chignik, Alaska",
@@ -2862,6 +3513,14 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "France sees record heat and wildfires in 2026",
+   "link": "https://news.cgtn.com/news/2026-12-04/France-sees-record-heat-and-wildfires-in-2026-1SARoGAe1K8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-04T03:12:30.000Z",
+   "summary": "France is expected to experience its hottest year on record in 2026, with the average temperature reaching 15 degrees Ce…",
+   "regions": []
   },
   {
    "title": "韩军：从外观研判，朝鲜核潜艇建造接近尾声",
@@ -3277,6 +3936,39 @@
    "regions": []
   },
   {
+   "title": "Experts warn of Western narrative trap behind the Taiwan question",
+   "link": "https://news.cgtn.com/news/2026-12-04/Experts-warn-of-Western-narrative-trap-behind-the-Taiwan-question-1SBnef5Ivjq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T09:42:59.000Z",
+   "summary": "Experts warn of Western narrative trap behind the Taiwan question",
+   "regions": [
+    "台湾",
+    "台海"
+   ]
+  },
+  {
+   "title": "A talk with Shing-Tung Yau: Seeking the truth, shaping the future",
+   "link": "https://news.cgtn.com/news/2026-12-04/A-talk-with-Shing-Tung-Yau-Seeking-the-truth-shaping-the-future-1SAY8gFpcFq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T09:05:54.000Z",
+   "summary": "The Asian Mathematical Union (AsiaMU) was recently established at the Chinese University of Hong Kong, bringing together…",
+   "regions": [
+    "香港",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Taiwan experts: Taiwan's roots and history must be remembered",
+   "link": "https://news.cgtn.com/news/2026-12-04/Taiwan-experts-Taiwan-s-roots-and-history-must-be-remembered-1SBjkucICmQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T08:51:42.000Z",
+   "summary": "Taiwan experts: Taiwan's roots and history must be remembered",
+   "regions": [
+    "台湾",
+    "台海"
+   ]
+  },
+  {
    "title": "日本与那国岛民众：决不能再发生战争",
    "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742579.shtml",
    "source": "中新网滚动",
@@ -3301,6 +3993,25 @@
   }
  ],
  "cn": [
+  {
+   "title": "使用或致永久失明，减肥针风险有多大？还能打吗？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743138.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-04T22:48:08.000Z",
+   "summary": "一问到底丨使用或致永久失明，减肥针风险有多大？还能打吗？",
+   "regions": []
+  },
+  {
+   "title": "Kim Jong Un tours China's Tianjin",
+   "link": "https://newsus.cgtn.com/news/2026-12-05/Kim-Jong-Un-tours-China-s-Tianjin-1SAmjfdE06s/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T19:44:45.000Z",
+   "summary": "Kim Jong Un tours China's Tianjin",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
   {
    "title": "“我的铁路风景”主题宣传“家国季”活动圆满结束",
    "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743128.shtml",
@@ -3367,6 +4078,14 @@
    ]
   },
   {
+   "title": "Chinese vice premier meets Eurasia Group president",
+   "link": "https://news.cgtn.com/news/2026-12-04/Chinese-vice-premier-meets-Eurasia-Group-president-1SBJ3Ee1oas/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T15:15:25.000Z",
+   "summary": "Chinese vice premier meets Eurasia Group president",
+   "regions": []
+  },
+  {
    "title": "别让“毛孩子”的便利，啃噬“真孩子”的权益",
    "link": "https://www.chinanews.com.cn/sh/2026/12-04/10743119.shtml",
    "source": "中新网社会",
@@ -3405,6 +4124,14 @@
     "海口",
     "海南"
    ]
+  },
+  {
+   "title": "Latest AI advances to be unveiled at 2026 Tengchong Scientists Forum",
+   "link": "https://news.cgtn.com/news/2026-12-04/Latest-AI-advances-to-be-unveiled-at-2026-Tengchong-Scientists-Forum-1SBF3mnG3Yc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T14:37:37.000Z",
+   "summary": "Latest AI advances to be unveiled at 2026 Tengchong Scientists Forum",
+   "regions": []
   },
   {
    "title": "开辟算力“光速立交桥” 东南大学发布微波段可编程电磁衍射神经网络",
@@ -3573,6 +4300,17 @@
    ]
   },
   {
+   "title": "What makes Chinese cuisine an intangible cultural heritage?",
+   "link": "https://news.cgtn.com/news/2026-12-04/What-makes-Chinese-cuisine-an-intangible-cultural-heritage--1SBytU1PQvS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T14:12:14.000Z",
+   "summary": "China has found the magic broth – and the world can't get enough of it. Hot pot is now recognised as part of humanity's …",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "何立峰会见美国欧亚集团总裁布雷默",
    "link": "https://www.chinanews.com.cn/gn/2026/12-04/10743079.shtml",
    "source": "中新网中国",
@@ -3611,6 +4349,17 @@
    "time": "2026-12-04T14:03:45.000Z",
    "summary": "让世界发现大美上饶|老厂房变身“造梦空间” 微短剧激活文旅新引擎",
    "regions": []
+  },
+  {
+   "title": "China's new-generation turbofan engine to debut at Airshow China",
+   "link": "https://news.cgtn.com/news/2026-12-04/China-s-new-generation-turbofan-engine-to-debut-at-Airshow-China-1SBzZw2w1O0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T13:46:09.000Z",
+   "summary": "China's new-generation turbofan engine to debut at Airshow China",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "良法善治丨宪法至上 重温总书记的重要论述",
@@ -3877,6 +4626,18 @@
    ]
   },
   {
+   "title": "China receives 290 items as new evidence of Japanese atrocities",
+   "link": "https://news.cgtn.com/news/2026-12-04/China-receives-290-items-as-new-evidence-of-Japanese-atrocities-1SByH2tg0BW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T13:00:00.000Z",
+   "summary": "The Memorial Hall of the Victims in Nanjing Massacre by Japanese Invaders announced on Friday that it had received 290 n…",
+   "regions": [
+    "日本",
+    "亚太",
+    "中国"
+   ]
+  },
+  {
    "title": "杭州一交通事故造成警员等人受伤 肇事司机已被控制",
    "link": "https://www.chinanews.com.cn/sh/2026/12-04/10743014.shtml",
    "source": "中新网社会",
@@ -3946,6 +4707,17 @@
    ]
   },
   {
+   "title": "Advanced FH-97A UAV to debut at upcoming Airshow China",
+   "link": "https://news.cgtn.com/news/2026-12-04/Advanced-FH-97A-UAV-to-debut-at-upcoming-Airshow-China-1SBsUGCob72/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T11:57:37.000Z",
+   "summary": "Advanced FH-97A UAV to debut at upcoming Airshow China",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "昆明诚邀四海侨界英才共谱合作新篇",
    "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742974.shtml",
    "source": "中新网社会",
@@ -3984,6 +4756,17 @@
    "time": "2026-12-04T11:49:38.000Z",
    "summary": "12月2日，“谢娜 盗图”登上微博文娱热搜第一。",
    "regions": []
+  },
+  {
+   "title": "Infection-linked cancers down in China as lifestyle-tied cancers rise",
+   "link": "https://news.cgtn.com/news/2026-12-04/Infection-linked-cancers-down-in-China-as-lifestyle-tied-cancers-rise-1SBjaOVwElW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T11:32:35.000Z",
+   "summary": "China's cancer profile is undergoing a structural shift, with lifestyle-driven cancers becoming increasingly prevalent, …",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "农业农村部和中国气象局联合发布农牧业雪灾风险预警",
@@ -4142,6 +4925,14 @@
    ]
   },
   {
+   "title": "Guge’s Echoes, Flowing Again After a Thousand Years",
+   "link": "https://news.cgtn.com/news/2026-12-04/Guge-s-Echoes-Flowing-Again-After-a-Thousand-Years-1SBawMIJ6fK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T10:04:38.000Z",
+   "summary": "Guge’s Echoes, Flowing Again After a Thousand Years",
+   "regions": []
+  },
+  {
    "title": "吉林省首例生物型全膝关节置换术在长春完成",
    "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742890.shtml",
    "source": "中新网社会",
@@ -4150,6 +4941,17 @@
    "regions": [
     "长春",
     "吉林"
+   ]
+  },
+  {
+   "title": "China's certainty draws guests at Understanding China Conference",
+   "link": "https://news.cgtn.com/news/2026-12-04/China-s-certainty-draws-guests-at-Understanding-China-Conference-1SzAZuD7ENa/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T09:46:47.000Z",
+   "summary": "China's certainty draws guests at Understanding China Conference",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -4175,6 +4977,18 @@
    ]
   },
   {
+   "title": "Pakistani scholar backs China's bid to host High Seas Treaty HQ",
+   "link": "https://news.cgtn.com/news/2026-12-04/Pakistani-scholar-backs-China-s-bid-to-host-High-Seas-Treaty-HQ-1SBj1SYL7bO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T09:38:25.000Z",
+   "summary": "Pakistani scholar Muhammad Asif Noor has endorsed China's bid to host the permanent High Seas Treaty Secretariat in the …",
+   "regions": [
+    "巴基斯坦",
+    "亚太",
+    "中国"
+   ]
+  },
+  {
    "title": "国家宪法日，从北山街84号看中国的宪法实践",
    "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742647.shtml",
    "source": "中新网中国",
@@ -4191,6 +5005,17 @@
    "time": "2026-12-04T09:36:12.000Z",
    "summary": "",
    "regions": []
+  },
+  {
+   "title": "China delivers world's first six-rotor-sail-assisted ro-ro ship",
+   "link": "https://news.cgtn.com/news/2026-12-04/China-delivers-world-s-first-six-rotor-sail-assisted-ro-ro-ship-1SBkpD3giEU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T09:35:02.000Z",
+   "summary": "The world's first roll-on roll-off (ro-ro) vessel equipped with six rotor sails was delivered in Shanghai on Friday, mar…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "【讲习所·良法善治】中国为全球生态环境治理树立典范",
@@ -4225,6 +5050,200 @@
    "source": "中新网中国",
    "time": "2026-12-04T09:13:03.000Z",
    "summary": "初冬的大湾，红叶经霜，笑绽枝头。",
+   "regions": []
+  },
+  {
+   "title": "A sense of integrity and shame: The bottom line of cultural work",
+   "link": "https://news.cgtn.com/news/2026-12-04/A-sense-of-integrity-and-shame-The-bottom-line-of-cultural-work-1SBi589lJ8Q/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T09:00:50.000Z",
+   "summary": "\"A sense of integrity and shame is the great moral standard of a gentleman.\" In China's cultural welfare work today, thi…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "China's advanced rescue robots help firefighters see beyond the flames",
+   "link": "https://news.cgtn.com/news/2026-12-04/China-s-advanced-rescue-robots-help-firefighters-see-beyond-the-flames-1SAX1vyLOUw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T08:52:49.000Z",
+   "summary": "China's advanced rescue robots help firefighters see beyond the flames",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "China bamboo fair spotlights craft and innovation",
+   "link": "https://news.cgtn.com/news/2026-12-04/China-bamboo-fair-spotlights-craft-and-innovation-1SBhzhPfiN2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T08:46:07.000Z",
+   "summary": "China bamboo fair spotlights craft and innovation",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "German foreign minister to visit China",
+   "link": "https://news.cgtn.com/news/2026-12-04/German-foreign-minister-to-visit-China-1SBhgFi6wms/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T08:29:43.000Z",
+   "summary": "Federal Minister for Foreign Affairs of Germany Johann Wadephul will visit China and hold the ninth round of China-Germa…",
+   "regions": [
+    "中国",
+    "亚太",
+    "德国",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "China ramps up super high-rise firefighting and rescue capabilities",
+   "link": "https://news.cgtn.com/news/2026-12-04/China-ramps-up-super-high-rise-firefighting-and-rescue-capabilities-1SzysAMqUI8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T07:52:35.000Z",
+   "summary": "China ramps up super high-rise firefighting and rescue capabilities",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Polish Prime Minister Donald Tusk to visit China",
+   "link": "https://news.cgtn.com/news/2026-12-04/Polish-Prime-Minister-Donald-Tusk-to-visit-China-1SBeA1V5EGI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T07:49:47.000Z",
+   "summary": "Polish Prime Minister Donald Tusk to visit China",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Maritime Silk Road cultural exchange event opens in south China",
+   "link": "https://news.cgtn.com/news/2026-12-04/Maritime-Silk-Road-cultural-exchange-event-opens-in-south-China-1SBb5rf90Kk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T06:57:46.000Z",
+   "summary": "The 2026 Maritime Silk Road Culture (Yangjiang) International Salon opened in Yangjiang, south China's Guangdong Provinc…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Next World: Building a greener future",
+   "link": "https://news.cgtn.com/news/2026-12-04/Next-World-Building-a-greener-future-1SB4T9o5jvW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T06:47:48.000Z",
+   "summary": "Next World: Building a greener future",
+   "regions": []
+  },
+  {
+   "title": "North China leopard mom and cubs caught on camera",
+   "link": "https://news.cgtn.com/news/2026-12-04/North-China-leopard-mom-and-cubs-caught-on-camera-1SB7wAcYi8E/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T05:56:14.000Z",
+   "summary": "North China leopard mom and cubs caught on camera",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "10th session of China-Australia High Level Dialogue held in Sydney",
+   "link": "https://news.cgtn.com/news/2026-12-04/10th-session-of-China-Australia-High-Level-Dialogue-held-in-Sydney-1SB453LXAac/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T05:29:20.000Z",
+   "summary": "The 10th session of the China-Australia High Level Dialogue, co-hosted by the Chinese People's Institute of Foreign Affa…",
+   "regions": [
+    "澳大利亚",
+    "亚太",
+    "中国"
+   ]
+  },
+  {
+   "title": "Youthful Pleasures Inspiring Great Ambitions",
+   "link": "https://news.cgtn.com/news/2026-12-04/Youthful-Pleasures-Inspiring-Great-Ambitions-1SzMVG7ehMs/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T05:25:51.000Z",
+   "summary": "Youthful Pleasures Inspiring Great Ambitions",
+   "regions": []
+  },
+  {
+   "title": "Report highlights right to development, calls for global cooperation",
+   "link": "https://news.cgtn.com/news/2026-12-04/Report-highlights-right-to-development-calls-for-global-cooperation-1SB2dMKcEzC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T05:25:03.000Z",
+   "summary": "The China Foundation for Human Rights Development on Friday released a think tank report titled \"The Right to Developmen…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "How audience demand is reshaping China's cinema screenings",
+   "link": "https://news.cgtn.com/news/2026-12-04/How-audience-demand-is-reshaping-China-s-cinema-screenings-1SB3QWO0kyk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T05:24:34.000Z",
+   "summary": "China's 2026 year-end film season features more than 50 titles over 35 days, from November 27 to December 31. But beyond…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "'The Right to Development: China's Practice and Global Vision'",
+   "link": "https://news.cgtn.com/news/2026-12-04/-The-Right-to-Development-China-s-Practice-and-Global-Vision--1SB3k5yUBBS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T05:14:39.000Z",
+   "summary": "The China Foundation for Human Rights Development on Friday released a think tank report titled \"The Right to Developmen…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Why learn Chinese? An American cardiologist's answer: To show respect",
+   "link": "https://news.cgtn.com/news/2026-12-04/Why-learn-Chinese-An-American-cardiologist-s-answer-To-show-respect-1SA6IzXaao8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T05:03:54.000Z",
+   "summary": "An American cardiologist's answer to why he learns Chinese isn't about how difficult the language is – it's about respec…",
+   "regions": []
+  },
+  {
+   "title": "You can make that with bamboo?",
+   "link": "https://news.cgtn.com/news/2026-12-04/You-can-make-that-with-bamboo--1SzKAxAhSiQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T04:58:26.000Z",
+   "summary": "You can make that with bamboo?",
+   "regions": []
+  },
+  {
+   "title": "A winter ink painting comes to life at Wulao Peak",
+   "link": "https://news.cgtn.com/news/2026-12-04/A-winter-ink-painting-comes-to-life-at-Wulao-Peak-1SzQgsJykb6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T04:09:21.000Z",
+   "summary": "A winter ink painting comes to life at Wulao Peak",
+   "regions": []
+  },
+  {
+   "title": "China uses drones to deliver cherries: does it work?",
+   "link": "https://news.cgtn.com/news/2026-12-04/China-uses-drones-to-deliver-cherries-does-it-work--1SzMt7v9G1i/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T03:54:03.000Z",
+   "summary": "China uses drones to deliver cherries: does it work?",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "What can an 800-year-old shipwreck tell us?",
+   "link": "https://news.cgtn.com/news/2026-12-04/What-can-an-800-year-old-shipwreck-tell-us--1SAbtFNQA9O/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T03:41:53.000Z",
+   "summary": "What can an 800-year-old shipwreck tell us?",
    "regions": []
   },
   {
@@ -4600,6 +5619,14 @@
  ],
  "econ": [
   {
+   "title": "种类繁多、功效不一 牙膏有了强制性国家标准",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743139.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-04T22:48:28.000Z",
+   "summary": "种类繁多、功效不一，消费者容易挑花眼",
+   "regions": []
+  },
+  {
    "title": "经合组织上调英国经济增长预期",
    "link": "https://www.chinanews.com.cn/gj/2026/12-04/10743122.shtml",
    "source": "中新网滚动",
@@ -4733,6 +5760,17 @@
    "summary": "自今年2月底中东地缘冲突升级、霍尔木兹海峡航运受阻以来，国际能源供应链遭遇巨大冲击。全球超四分之一海运原油、约两成液化天然气的流通受阻，国际油价单日振幅一度超过40%。在此背景下，我国油气市场愈显“波澜不惊”，供应持续稳定，价格温和可控，有…",
    "regions": [
     "中东"
+   ]
+  },
+  {
+   "title": "From screen to street: How hit dramas are redrawing China's travel map",
+   "link": "https://news.cgtn.com/news/2026-12-04/From-screen-to-street-How-hit-dramas-are-redrawing-China-s-travel-map-1SBvdPnEGcw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T13:47:11.000Z",
+   "summary": "From bustling morning markets in Jinzhou to historic streets in Shanghai, popular Chinese TV dramas are drawing visitors…",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -5028,6 +6066,14 @@
    "regions": []
   },
   {
+   "title": "African products find growing appeal among Chinese consumers",
+   "link": "https://news.cgtn.com/news/2026-12-04/African-products-find-growing-appeal-among-Chinese-consumers-1SzLpyW4YX6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-04T04:32:16.000Z",
+   "summary": "African products find growing appeal among Chinese consumers",
+   "regions": []
+  },
+  {
    "title": "A股午评：近4900只个股飘绿，三大指数集体收跌",
    "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742609.shtml",
    "source": "中新网滚动",
@@ -5318,5 +6364,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-04T21:46:54.934Z"
+ "updatedAt": "2026-12-05T03:16:26.123Z"
 }
