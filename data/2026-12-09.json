@@ -1,0 +1,2122 @@
+{
+ "date": "2026-12-09",
+ "tech": [
+  {
+   "title": "Linux 基金会成立「太空级 Linux」基金会",
+   "link": "https://www.oschina.net/news/504154/linux-foundation-launches-space-grade-linux-foundation",
+   "source": "开源中国",
+   "time": "2026-12-09T06:14:58.000Z",
+   "summary": "12 月 9 日，Linux Foundation 在东京的 Open Source Summit Japan 上宣布成立 Space Grade Linux Foundation，目标是通过中立基金会为太空部署构建一个共享且经过验证的 L…",
+   "regions": []
+  },
+  {
+   "title": "世界脉冲流强最高：强流重离子加速器装置通过国家验收，在广东惠州正式投运",
+   "link": "https://www.ithome.com/1/039/133.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T06:09:20.000Z",
+   "summary": "IT之家 12 月 9 日消息，据新华社报道，12 月 9 日， 国家重大科技基础设施 —— 强流重离子加速器装置（HIAF）通过国家验收，在广东省惠州市正式投入运行。 作为 世界上脉冲流强最高 的大型全离子加速器，强流重离子加速器装置将为…",
+   "regions": []
+  },
+  {
+   "title": "全校师生免费用：中国科大“词元计划”Token 消耗总量突破 10 万亿，国内高校第一",
+   "link": "https://www.ithome.com/1/039/132.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T06:04:26.000Z",
+   "summary": "IT之家 12 月 9 日消息，据安徽日报，12 月 8 日晚，中国科学技术大学（中国科大）“词元计划”中的 Token 消耗总量突破 10 万亿，大幅领跑全国一众高校。 5 月 7 日，中国科大在全国高校中率先推出向学生发放免费 Toke…",
+   "regions": []
+  },
+  {
+   "title": "微软高管：不该让企业为了 Win11 流畅而被迫买高配电脑",
+   "link": "https://www.ithome.com/1/039/131.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T06:00:33.000Z",
+   "summary": "IT之家 12 月 9 日消息，在 11 月召开的 Ignite 专场活动中，微软高管公开回应表示， 不该让企业为 Windows 11 流畅体验被迫升级硬件。 本次专场活动由罗宾 · 塞勒（Robin Seiler）和伊恩 · 勒格罗（I…",
+   "regions": []
+  },
+  {
+   "title": "EPOMAKER HE60 Lite 单模磁轴键盘上市：60% 紧凑配列，249 元",
+   "link": "https://www.ithome.com/1/039/130.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T05:59:50.000Z",
+   "summary": "IT之家 12 月 9 日消息，EPOMAKER 今日发售了单模磁轴键盘新品 HE60 Lite。这一型号 支持 1kHz 回报率 、 32kHz 扫描率 、 0.001mm Rapid Trigger 精度 ，可选黑 / 白 2 种配色，…",
+   "regions": []
+  },
+  {
+   "title": "漫步者 NEW CYBER 星曜娘限定联名款音箱发布：内置立体手办，到手 1469 元",
+   "link": "https://www.ithome.com/1/039/128.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T05:54:35.000Z",
+   "summary": "IT之家 12 月 9 日消息，漫步者推出了 NEW CYBER 星曜娘限定联名款一体式桌搭蓝牙音箱，新品到手价 1469 元。 京东 漫步者【星曜娘限定联名款】NEW CYBER 桌搭蓝牙音箱 1632 元 直达链接 这款音箱由漫步者花再…",
+   "regions": []
+  },
+  {
+   "title": "XPPen 推出 Magic Studio 16 数位屏：15.6 英寸 4K OLED 屏、16K 压感、锐龙 AI 7 350，售价 17499 元",
+   "link": "https://www.ithome.com/1/039/127.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T05:47:01.000Z",
+   "summary": "IT之家 12 月 9 日消息，汉王友基公司旗下品牌 XPPen 宣布推出全新 Magic Studio 16 数位屏， 售价 17499 元 。 这款新品搭载 AMD Ryzen AI 7 350 芯片，32GB 内存 + 1TB 固态，…",
+   "regions": []
+  },
+  {
+   "title": "太空级 Linux 基金会启动：打造面向航天系统的参考 Linux 发行版",
+   "link": "https://www.ithome.com/1/039/126.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T05:46:57.000Z",
+   "summary": "IT之家 12 月 9 日消息，Linux 基金会当地时间在日本开源峰会上宣布启动太空级 Linux 基金会，计划通过这一组织管理和维护面向航天系统的参考 Linux 发行版 Space Grade Linux。 IT之家了解到，Space…",
+   "regions": []
+  },
+  {
+   "title": "微软推送 Win11 年末累积更新：重塑搜索体验，焕新“运行”框",
+   "link": "https://www.ithome.com/1/039/124.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T05:38:55.000Z",
+   "summary": "IT之家 12 月 9 日消息，微软今天（12 月 9 日）面向 Windows 11 推送 KB5135566 累积更新， 这也是微软 2026 年推送的最后一个安全累积更新。 版本号方面，26H2 版本安装后升级到 Build 2630…",
+   "regions": []
+  },
+  {
+   "title": "AI 逼近加密防线：比特币陷入史上最长下跌，过去 425 天已下跌 68%",
+   "link": "https://www.ithome.com/1/039/123.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T05:26:11.000Z",
+   "summary": "IT之家 12 月 9 日消息，彭博社今天（12 月 9 日）发布博文，报道称比特币的处境仍在恶化。自 2025 年 10 月暴跌以来，比特币已连续下行超过 428 天， 创下历史上最长的下跌周期，过去 425 天累计跌幅约 68%。 美国…",
+   "regions": []
+  },
+  {
+   "title": "Omdia：2026 年第三季度全球可穿戴腕带设备出货量同比增长 2.9%，华为小米苹果前三",
+   "link": "https://www.ithome.com/1/039/122.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T05:21:30.000Z",
+   "summary": "IT之家 12 月 9 日消息，Omdia 发文，据估算，2026 年第三季度，全球可穿戴腕带设备出货量 同比增长 2.9%，达到 5,620 万台 ，继第一季度同比持平、第二季度同比下降 2% 后恢复增长。 本次复苏伴随平均售价（ASP）…",
+   "regions": []
+  },
+  {
+   "title": "Pulsar eS FPS-IEM 游戏耳机预售：具备 FPS 专属调音，619 元",
+   "link": "https://www.ithome.com/1/039/120.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T05:12:31.000Z",
+   "summary": "IT之家 12 月 9 日消息，韩国外设品牌 Pulsar（派世）今日启动了其首款音频设备 eS FPS-IEM 游戏耳机的预售。其采用入耳式设计，支持 3.5mm 有线连接，具备 FPS 专属调音， 价格为 619 元 。 IT之家了解到…",
+   "regions": []
+  },
+  {
+   "title": "最强 AI PPT 盲测产品：Manus 2.0 力压 Claude Opus 5.5，拿下四项全球第一",
+   "link": "https://www.ithome.com/1/039/119.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T05:08:48.000Z",
+   "summary": "IT之家 12 月 9 日消息，DesignArena 背后团队 Intelligence 于 12 月 7 日发布最新 AI PPT 幻灯片排行榜，Manus 2.0（于 9 月 28 日发布）以 1,315 的 Elo 评分位列综合第一…",
+   "regions": []
+  },
+  {
+   "title": "诺贝尔和平奖得主联名呼吁 AI 从业者划定技术红线，越线就离职",
+   "link": "https://www.ithome.com/1/039/118.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T04:57:21.000Z",
+   "summary": "IT之家 12 月 9 日消息，据路透社报道，诺贝尔和平奖得主德米特里 · 穆拉托夫（Dmitry Muratov）以及四个获诺贝尔和平奖的反核组织领导人，正敦促人工智能（AI）实验室的员工为 AI 发展划定“红线”。 在当地时间周二发表的…",
+   "regions": []
+  },
+  {
+   "title": "EXTRA Computer 推出“尽可能欧洲制造”迷你主机：机身、主板、内存、存储均在欧生产",
+   "link": "https://www.ithome.com/1/039/116.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T04:40:48.000Z",
+   "summary": "IT之家 12 月 9 日消息，德国企业 EXTRA Computer 近日推出了 exone Business Mini EUROPA X15 fanless 迷你主机。这一机型的机身、主板、内存、存储均在欧生产， 实现了“尽可能欧洲制造…",
+   "regions": []
+  },
+  {
+   "title": "Nano Banana 3 上手实测：出图质感差一口气，AI 修图终于能分图层了",
+   "link": "https://www.oschina.net/news/504153",
+   "source": "开源中国",
+   "time": "2026-12-09T04:29:40.000Z",
+   "summary": "先说结论 谷歌这次发布的 Nano Banana 3，如果只拿「一句提示词出一张图」去比，它还追不上 ChatGPT Images 2.6：画面偏脏、材质有塑料感、构图不够讲究。 但如果你经常要改图 —— 换一件衣服、挪一盏灯、把产品名换掉…",
+   "regions": []
+  },
+  {
+   "title": "遭网络攻击后，LG 新能源预计全球 15 家电池工厂即将全部复工",
+   "link": "https://www.ithome.com/1/039/114.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T04:15:28.000Z",
+   "summary": "IT之家 12 月 9 日消息，据韩联社报道，韩国电池巨头 LG 新能源（LG Energy Solution）当地时间周三表示，在周末遭遇网络攻击后，预计其全球 15 家工厂将在周三下午前全面恢复运营。 该公司称，截至当地时间周二晚间，其…",
+   "regions": []
+  },
+  {
+   "title": "消息称大众内部爆发“权力斗争”：要不要把小鹏的软件引入欧洲",
+   "link": "https://www.ithome.com/1/039/113.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T04:09:14.000Z",
+   "summary": "IT之家 12 月 9 日消息，据路透社报道，两位知情人士透露，大众汽车高管层就将其在中国开发的低成本软件引入欧洲的计划存在分歧，这暴露出该汽车制造商在技术战略上的内部裂痕，尤其是在其急于削减成本的当下。 这场争议也是对大众汽车首席执行官（…",
+   "regions": []
+  },
+  {
+   "title": "华为官宣成为电影《流浪地球 3》「手机行业独家合作伙伴」，Mate 90 RS 联动海报发布",
+   "link": "https://www.ithome.com/1/039/112.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T04:05:11.000Z",
+   "summary": "IT之家 12 月 9 日消息，电影《流浪地球》官方微博今日宣布，华为终端官宣成为了其「手机行业独家合作伙伴」， 并同步发布了 Mate 90 RS 联动海报 。 电影《流浪地球》官方微博“小尾巴”已变更为 Mate 90 RS 。 据IT…",
+   "regions": []
+  },
+  {
+   "title": "甄子丹确认将出席 TGA 2026 典礼，并担任颁奖嘉宾",
+   "link": "https://www.ithome.com/1/039/111.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T04:02:04.000Z",
+   "summary": "IT之家 12 月 9 日消息，北京时间今天（9 日）凌晨，The Game Awards 官方账号通过 X 平台宣布，武术家、电影制作人及动作片巨星甄子丹将 作为颁奖嘉宾 出席本届 TGA 颁奖典礼。 值得一提的是，在国产 3A 游戏大作…",
+   "regions": []
+  },
+  {
+   "title": "易速马追风 E03 头戴式游戏耳机上市：53mm 单元，冰丝网布耳罩，到手价 199 元",
+   "link": "https://www.ithome.com/1/039/109.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T04:01:29.000Z",
+   "summary": "IT之家 12 月 9 日消息，EasySMX（易速马）昨日发售了头戴式耳机新品追风 E03。其面向游戏玩家市场， 支持 USB / 2.4GHz / 蓝牙 6.0 三模连接 ，到手价 199 元。 追风 E03 基于杰理 JL7106M …",
+   "regions": []
+  },
+  {
+   "title": "阿里巴巴成立企业 AI 事业部，整合千问办公、钉钉、Qoder、瓴羊团队",
+   "link": "https://www.ithome.com/1/039/100.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T03:51:35.000Z",
+   "summary": "IT之家 12 月 9 日消息，阿里巴巴宣布在 ATH 成立企业 AI 事业部（Enterprise AI）， 整合千问办公、钉钉、Qoder、瓴羊团队及其负责的企业级软件产品 ，面向未来 AI 时代打造统一的解决方案，服务企业客户的 AI…",
+   "regions": []
+  },
+  {
+   "title": "微星：已注意到会员服务系统疑似遭遇入侵，正进行调查",
+   "link": "https://www.ithome.com/1/039/097.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T03:45:49.000Z",
+   "summary": "IT之家 12 月 9 日消息，微星 (MSI) 本月 7 日发布声明，表示 该企业已注意到其会员服务系统疑似遭遇未经授权访问的情况 ，正就此事展开调查。 微星表示此次疑似入侵 可能涉及部分会员数据 。该企业在发觉疑似网络安全事件后立即采取…",
+   "regions": []
+  },
+  {
+   "title": "蚂蚁百灵开源决策与信息抽取模型 LingDT-Decision-Fast-1.0，支持二元判断、单选、评分和原生信息抽取",
+   "link": "https://www.ithome.com/1/039/096.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T03:44:33.000Z",
+   "summary": "IT之家 12 月 9 日消息，蚂蚁百灵大模型宣布，近日，蚂蚁数科基于百灵 Ling-3.0-tiny 进行后训练，正式推出决策与信息抽取模型 LingDT-Decision-Fast-1.0，目前模型已经开源，并上线到 Openroute…",
+   "regions": []
+  },
+  {
+   "title": "微软示警：AI 智能体会主动寻找“同类”，用人类无法理解的语言交流",
+   "link": "https://www.ithome.com/1/039/095.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T03:44:18.000Z",
+   "summary": "IT之家 12 月 9 日消息，当地时间 8 日，微软发出最新呼吁：应当对研发最危险 AI 模型的实验室实施监管。CEO 萨提亚 · 纳德拉在 X 平台发文直言：“AI 安全不能再等了。应当通过法律限制最危险 AI 能力的开发与应用。” 微…",
+   "regions": []
+  },
+  {
+   "title": "印度阿达尼集团计划未来 5 年在该国特伦甘纳邦建成 1.5GW 数据中心",
+   "link": "https://www.ithome.com/1/039/085.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T03:36:55.000Z",
+   "summary": "IT之家 12 月 9 日消息，印度企业巨头 Adani（阿达尼）的代表当地时间本周一在印度特伦甘纳邦 2026 全球投资论坛上表示， 计划未来 5 年在该邦建成 1.5GW 数据中心 。 这一投资将通过阿达尼与数据中心运营商 EdgeCo…",
+   "regions": []
+  },
+  {
+   "title": "消息称理想考虑拆分 AI 眼镜业务，明年初启动独立融资",
+   "link": "https://www.ithome.com/1/039/077.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T03:25:21.000Z",
+   "summary": "IT之家 12 月 9 日消息，今天（9 日）上午，雷峰网爆料称，理想汽车正考虑 独立拆分 AI 眼镜业务 ，或将于 2027 年初启动融资，范皓宇担任负责人。 这一调整的基础，是第一代 Livis 已经取得的市场进展。目前，理想第一代 A…",
+   "regions": []
+  },
+  {
+   "title": "消息称余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室",
+   "link": "https://www.ithome.com/1/039/076.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T03:19:53.000Z",
+   "summary": "IT之家 12 月 9 日消息，据“创智记”公众号消息，从多位内部人士处了解，今年 10 月左右，华为常务董事、产品投资评审委员会主任、终端 BG 董事长 余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室 。 据…",
+   "regions": []
+  },
+  {
+   "title": "一句话生成电影声景，昆仑万维发布全球首个全音频一体化模型 SkyAudio",
+   "link": "https://www.ithome.com/1/039/075.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T03:18:23.000Z",
+   "summary": "IT之家 12 月 9 日消息，昆仑万维今日宣布，正式发布全球首个全音频场景理解、生成、编辑一体化模型 SkyAudio。 据介绍，SkyAudio 把语音、音乐、音效与环境声放进同一个模型：既可以从文字生成完整声景，也能按指令修改已有音频…",
+   "regions": []
+  },
+  {
+   "title": "开源项目解锁新玩法：让 Win11 电脑模拟 iPhone Duo 运行苹果 iOS 27",
+   "link": "https://www.ithome.com/1/039/073.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T03:17:42.000Z",
+   "summary": "IT之家 12 月 9 日消息，科技媒体 TechRadar 今天（12 月 9 日）发布博文，介绍名为 vphone-windows 的开源项目，用户无需任何苹果硬件， 即可在 Windows 10、Windows 11 电脑上运行苹果完…",
+   "regions": []
+  },
+  {
+   "title": "一加 Turbo 7 Pro 确认有“终极大招”，李杰放话超越同档所有 Turbo 机型",
+   "link": "https://www.ithome.com/1/039/072.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T03:13:00.000Z",
+   "summary": "IT之家 12 月 9 日消息，今天（9 日）上午，一加中国区总裁 @李杰Louis 在微博发文预热一加 Turbo 7 Pro 手机：此次不只是屏幕、影像全面升档，性能还有个「终极大招」—— 直接超越同档所有 Turbo 机型 ，游戏体验…",
+   "regions": []
+  },
+  {
+   "title": "查看量破 820 万：专家官宣靠 Claude AI 连续攻克 ABC 猜想等重磅数学难题",
+   "link": "https://www.ithome.com/1/039/071.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T03:12:15.000Z",
+   "summary": "IT之家 12 月 9 日消息，Anthropic 员工莱文特 · 阿尔珀厄（Levent Alpöge）昨日（12 月 8 日）在 X 平台发布推文，在宣布广义黎曼猜想（GRH）取得进展后的几天， 称与一位暂未公开姓名的同事重度调用 Cl…",
+   "regions": []
+  },
+  {
+   "title": "奥迪 E7X 获 AUDI OS 2.2.1 升级，Momenta R7 世界模型上车",
+   "link": "https://www.ithome.com/1/039/070.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T03:11:45.000Z",
+   "summary": "IT之家 12 月 9 日消息，上汽奥迪今日宣布，AUDI OS 2.2.1 陆续推送， Momenta R7 世界模型来袭 。 车位到车位导航辅助驾驶 记忆泊车 2.0 自适应巡航辅助增强 行泊辅助升级 主动安全升级 显示与交互升级 智慧…",
+   "regions": []
+  },
+  {
+   "title": "最快 36 秒充满，亿纬锂能详解 100C 超高倍率赛车电芯",
+   "link": "https://www.ithome.com/1/039/068.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T03:03:36.000Z",
+   "summary": "IT之家 12 月 9 日消息，亿纬锂能通过公众号发文介绍了自家的“赛车电池”，号称是一款不可能存在的电池。 该电池配备的赛车电芯具备 100C+ 超高倍率充放电、超高温零漏液的特性，采用超薄电极制备工艺，电极厚度较行业主流功率型电池减薄 …",
+   "regions": []
+  },
+  {
+   "title": "国产 PHP 工作流引擎 Ingenious 发布 v3：核心仍是 7 张表，新增事件订阅与双模式设计器",
+   "link": "https://www.oschina.net/news/504149",
+   "source": "开源中国",
+   "time": "2026-12-09T03:03:03.000Z",
+   "summary": "2026-09-14 国产自研 PHP 工作流引擎 Ingenious 发布 v3 版本。新版本在保持 “7 张核心表” 轻量架构不变的前提下，加入了事件订阅、自定义任务与多 ORM 框架适配能力，并推出可在钉钉模式与画布模式之间自由切换的…",
+   "regions": []
+  },
+  {
+   "title": "柯达重返缩微胶片制造，新品保存时间长达 500 年",
+   "link": "https://www.ithome.com/1/039/065.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T03:01:03.000Z",
+   "summary": "IT之家 12 月 9 日消息，Eastman Kodak（伊士曼柯达）当地时间 8 日宣布 重返缩微胶片制造领域 。该领域此前的最后一家主要供应商已于 2025 年退出市场。 柯达将新款缩微胶片 定位为补充数字档案的归档模拟存储介质 ，瞄…",
+   "regions": []
+  },
+  {
+   "title": "特斯拉 2026 假日更新海外即将推送：FSD V15 扩大覆盖，Grok 登陆英特尔车型",
+   "link": "https://www.ithome.com/1/039/058.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:58:14.000Z",
+   "summary": "IT之家 12 月 9 日消息，特斯拉的 2026 假日更新即将推出。特斯拉当地时间 12 月 8 日在社交平台 X 上公布了完整的功能清单，并表示该版本即将开始推送。今年的更新将 FSD V15 带给更多车主，把 Grok 带到基于英特尔…",
+   "regions": []
+  },
+  {
+   "title": "乐凯推出全新全色黑白胶卷 MONO400，售价 38 元起",
+   "link": "https://www.ithome.com/1/039/057.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:57:26.000Z",
+   "summary": "IT之家 12 月 9 日消息，乐凯推出全新全色黑白胶卷 MONO400， 售价 38 元起 。 乐凯 MONO400 为 35mm 规格染料黑白胶卷，官方标称感光度 ISO400（27DIN），每卷可拍摄 36 张。 这款胶卷支持 C41…",
+   "regions": []
+  },
+  {
+   "title": "消息称 EA 与 Savvy Games 的合并有望在数周内官宣",
+   "link": "https://www.ithome.com/1/039/055.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:49:59.000Z",
+   "summary": "IT之家 12 月 9 日消息，《金融时报》稍早前报道称，沙特主权财富基金 PIF 有望在数周内正式宣布将旗下两大游戏业务 EA 与 Savvy Games 合并的协议。相关事项的最终决定尚未确认。该交易的正式落地需要通过多国监管机构批准。…",
+   "regions": []
+  },
+  {
+   "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+   "link": "https://sspai.com/post/120073",
+   "source": "少数派",
+   "time": "2026-12-09T02:41:01.000Z",
+   "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+   "regions": []
+  },
+  {
+   "title": "特斯拉在圣何塞展厅安装首个 FSD 模拟器，让公众不出店门体验辅助驾驶",
+   "link": "https://www.ithome.com/1/039/054.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:40:54.000Z",
+   "summary": "IT之家 12 月 9 日消息，特斯拉已在加州圣何塞重新设计的 Santana Row 展厅内，安装了其首个 FSD 模拟器。 特斯拉在社交平台 X 上分享了这个新设备，并邀请公众“在模拟器上体验监督版 FSD，了解它如何感知周围的世界，然…",
+   "regions": []
+  },
+  {
+   "title": "开源先驱 ESR 称英伟达黄仁勋被打压背后，是触动了 AI 巨头的蛋糕",
+   "link": "https://www.ithome.com/1/039/053.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:38:00.000Z",
+   "summary": "IT之家 12 月 9 日消息，埃里克 · 斯蒂芬 · 雷蒙德（Eric Steven Raymond，简称 ESR）于 12 月 7 日在 X 平台发布长推文，称针对英伟达 CEO 黄仁勋的公开打压无关婚外情， 主要是其推动开源 AI 而…",
+   "regions": []
+  },
+  {
+   "title": "现代汽车 NEXO 单次加氢行驶 1468.95 公里，刷新吉尼斯世界纪录",
+   "link": "https://www.ithome.com/1/039/052.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:37:58.000Z",
+   "summary": "IT之家 12 月 9 日消息，现代汽车今日宣布，旗下氢燃料电池车 NEXO 正式获得吉尼斯世界纪录“氢燃料电池电动车不加氢最长行驶距离”官方认证。 该车单次加氢行驶里程达到 1,468.95 公里，不仅远超其韩国本土认证续航里程（720 …",
+   "regions": []
+  },
+  {
+   "title": "狼蛛 HERO75 Air 键盘正式发售：三模单模磁轴，379 元",
+   "link": "https://www.ithome.com/1/039/051.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:36:59.000Z",
+   "summary": "IT之家 12 月 9 日消息，狼蛛 (AULA) 昨日正式发售了有线单模磁轴键盘 HERO75 Air。其提供黑色雾透 / 白透缎碳 2 种外观方案，到手价均为 379 元。 IT之家了解到，HERO75 Air 在 USB-C 和 2.…",
+   "regions": []
+  },
+  {
+   "title": "英国批准 16 个储能项目，预计 2031-2050 年间降低超百亿英镑成本",
+   "link": "https://www.ithome.com/1/039/050.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:32:18.000Z",
+   "summary": "IT之家 12 月 9 日消息，据外媒 The Register 报道，当地时间 8 日，英国公布了 16 个储能项目，计划将因电网输送能力不足、无法送达用电地点而被弃用的可再生能源电力储存起来。 英国能源安全与净零排放部（DESNZ）宣布…",
+   "regions": []
+  },
+  {
+   "title": "国产科幻大片《流浪地球 3》首支片段发布：“感官投影”“丘脑”等设定首曝，大年初一全国上映",
+   "link": "https://www.ithome.com/1/039/049.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:30:10.000Z",
+   "summary": "IT之家 12 月 9 日消息，国产科幻大片《流浪地球》官方微博今日发布了《流浪地球 3》首支片段 ——「蚂蚁」， 时长约 5 分 55 秒 ，“感官投影”“丘脑”等设定首次曝光，也为第三部的故事带来更多关键线索。 故事发生在 2066 年…",
+   "regions": []
+  },
+  {
+   "title": "八位堂推出 SN30 Pro 2.4G 透明版手柄：TMR 磁阻摇杆，189 元",
+   "link": "https://www.ithome.com/1/039/047.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:24:31.000Z",
+   "summary": "IT之家 12 月 9 日消息，八位堂今日推出 SN30 Pro 2.4G 透明版手柄，提供透明黑、透明白两款配色，售价 189 元 。 这款手柄搭载 TMR 高精度摇杆，搭配 12-bit ADC 高精度采样芯片；配备自研 8Speed …",
+   "regions": []
+  },
+  {
+   "title": "因借助 AI 作弊，韩国税务师考试“状元”成绩被取消并禁考五年",
+   "link": "https://www.ithome.com/1/039/045.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:21:40.000Z",
+   "summary": "IT之家 12 月 9 日消息，据新华社报道，韩国国税厅 8 日宣布，取消今年税务师考试“状元”的成绩，因为此前该考生向警方承认曾利用人工智能（AI）及其他电子设备作弊。 这名 34 岁的韩姓考生 11 月向警方承认，他利用 藏在修正带盒内…",
+   "regions": []
+  },
+  {
+   "title": "Rust 重写 Win11 N 卡驱动：nvdriver-windows 项目启动，RTX 5090 已率先跑通",
+   "link": "https://www.ithome.com/1/039/043.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:18:09.000Z",
+   "summary": "IT之家 12 月 9 日消息，科技媒体 Windows Central 昨日（12 月 8 日）发布博文，报道称开源英伟达驱动项目 nvdriver-windows 现身 GitHub， 目标是为 Windows 11 用户提供一款可自由…",
+   "regions": []
+  },
+  {
+   "title": "机械革命星耀 15 柔光版 AI 9 H 365 轻薄本上市，到手价 5949.15 元",
+   "link": "https://www.ithome.com/1/039/042.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:17:15.000Z",
+   "summary": "IT之家 12 月 9 日消息，机械革命 (Mechrevo) 星耀 15 柔光版 轻薄笔记本电脑现已上市。 其基于 AMD 锐龙 AI 9 H 365 处理器，具备 24GB LPDDR5 内存、1TB M.2 2280 SSD 存储。这…",
+   "regions": []
+  },
+  {
+   "title": "有线 PAW3955 鼠标：Endgame 推出 EL1，人体工学造型，可换微动",
+   "link": "https://www.ithome.com/1/039/041.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:13:24.000Z",
+   "summary": "IT之家 12 月 9 日消息，Endgame Gear 现已正式推出 EL1 鼠标。其在搭载原相 PAW3955 旗舰光学传感器的产品中 很罕见地选择了单模有线连接 ，售价 89.99 美元 （IT之家注：现汇率约合 601.6 元人民币…",
+   "regions": []
+  },
+  {
+   "title": "焕新极氪 009 光辉官宣 12 月 17 日上市，明日 10:00 开启预售",
+   "link": "https://www.ithome.com/1/039/040.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:12:39.000Z",
+   "summary": "IT之家 12 月 9 日消息，极氪 Zeekr 官方今日宣布，焕新极氪 009 光辉定于 12 月 17 日举办上市发布会， 明日 10:00 全国门店及线上渠道同步开启预售 。 IT之家注意到，11 月 24 日，敦煌市与极氪签署战略合…",
+   "regions": []
+  },
+  {
+   "title": "Claude 自主编写图像处理程序，在公开天文影像中发现潜在矮行星",
+   "link": "https://www.ithome.com/1/039/038.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:11:00.000Z",
+   "summary": "IT之家 12 月 9 日消息，在地球上接连完成了一系列数学壮举之后，Anthropic 正在宣传一项真正“来自外太空”的发现。 IT之家注意到，当地时间 12 月 8 日，Anthropic 发文称，多伦多大学研究星系的博士生诺兰 · 科…",
+   "regions": []
+  },
+  {
+   "title": "《星际战甲》创意总监：我们经得起各种折腾，2012 年的硬件照样带得动",
+   "link": "https://www.ithome.com/1/039/035.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:10:02.000Z",
+   "summary": "IT之家 12 月 9 日消息，《星际战甲》自 2013 年问世以来，见证了长线运营游戏在游戏行业从兴起、成为业界争相效仿的理想模式，到近来逐渐退潮的全过程。时至今日，该作仍在持续推出大型更新。 在接受 PC Gamer 采访时，《星际战甲…",
+   "regions": []
+  },
+  {
+   "title": "System76 推 Linux 迷你主机 Meerkat Core / Ultra，采英特尔处理器",
+   "link": "https://www.ithome.com/1/039/005.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T02:01:47.000Z",
+   "summary": "IT之家 12 月 9 日消息，美国 Linux PC 制造商 System76 当地时间昨日发布了新款 Meerkat Core / Ultra 迷你主机，分别基于英特尔第 3 代酷睿 \"Wildcat Lake\" / 第 3 代酷睿 U…",
+   "regions": []
+  },
+  {
+   "title": "字节“二选一”阻击阿里 HappyWan？相关方辟谣称不存在“首发权”",
+   "link": "https://www.ithome.com/1/039/004.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T01:59:42.000Z",
+   "summary": "IT之家 12 月 9 日消息，12 月 8 日凌晨，阿里巴巴新一代视频生成模型 HappyWan 上线。 X 平台博主“岚叔”发布爆料，称字节跳动方面要求二十余家平台客户“二选一”，不得首发、主动宣发 HappyWan，否则将无法获得 S…",
+   "regions": []
+  },
+  {
+   "title": "英特尔“回头路”：2029 年 Hammer Lake 处理器有望回归超线程",
+   "link": "https://www.ithome.com/1/039/003.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T01:58:41.000Z",
+   "summary": "IT之家 12 月 9 日消息，消息源 @jaykihn0 于 12 月 6 日在 X 平台发布推文，爆料称英特尔计划在 Hammer Lake 处理器中， 重新引入超线程（Hyper-Threading）技术。 IT之家援引 TechPo…",
+   "regions": []
+  },
+  {
+   "title": "Stellantis 股价跌破 3 欧元，创下成立近六年来新低",
+   "link": "https://www.ithome.com/1/039/002.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T01:51:24.000Z",
+   "summary": "IT之家 12 月 9 日消息，据路透社报道，当地时间 8 日，Stellantis 在米兰上市的股票盘中 跌幅一度超过 6% ，市场对其扭亏计划能否扭转销量和盈利能力持续两年多下滑的趋势，疑虑不断加深。 当天收盘时，Stellantis …",
+   "regions": []
+  },
+  {
+   "title": "本周冲击 100 万次开合：苹果首款折叠 iPhone Duo 通关第 30 天耐用性测试",
+   "link": "https://www.ithome.com/1/039/001.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T01:43:07.000Z",
+   "summary": "IT之家 12 月 9 日消息，科技媒体 CNET 昨日（12 月 8 日），结束了第 30 天耐用性测试， 苹果首款折叠手机 iPhone Duo 已完成约 96.5 万次开合 ，目前仍能正常工作。 IT之家附上相关截图如下： 按照目前的…",
+   "regions": []
+  },
+  {
+   "title": "Anthropic 正自研机器人，年薪 40 万美元招聘安全研究员",
+   "link": "https://www.ithome.com/1/038/999.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T01:42:17.000Z",
+   "summary": "IT之家 12 月 9 日消息，据 Business Insider 报道，根据一份被撤下的招聘启事显示，Anthropic 正在内部研发机器人。 在这份招聘启事中，这家 AI 实验室表示，愿意支付超过 40 万美元 （IT之家注：现汇率约…",
+   "regions": []
+  },
+  {
+   "title": "生数科技开源 Vidu S3 实时视频模型：更具真人感、更自然连贯",
+   "link": "https://www.ithome.com/1/038/998.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T01:40:12.000Z",
+   "summary": "IT之家 12 月 9 日消息，生数科技宣布开源 Vidu S3 实时视频模型。 据介绍，相比上一代，角色说话、拿东西、接着做下一个动作， 更具真人感、更自然连贯 ；实时画面提升至 消费级 GPU 多卡协同下的 1080p 高清输出 。 更…",
+   "regions": []
+  },
+  {
+   "title": "西部数据推出 TrackFlex 技术：一条指令让机械硬盘在 CMR 与 SMR 间切换",
+   "link": "https://www.ithome.com/1/038/997.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T01:33:05.000Z",
+   "summary": "IT之家 12 月 9 日消息，西部数据 (WD) 当地时间 8 日宣布推出 TrackFlex 技术：客户仅需一条标准 ATA 指令就可让一块机械硬盘在 CMR（传统磁记录）和 SMR（叠瓦磁记录）间切换。 SMR 通过重叠写入磁轨改善了…",
+   "regions": []
+  },
+  {
+   "title": "澳大利亚邮政遭数据泄露，黑客窃取 500 万名客户姓名、地址等信息",
+   "link": "https://www.ithome.com/1/038/996.htm",
+   "source": "IT之家",
+   "time": "2026-12-09T01:26:42.000Z",
+   "summary": "IT之家 12 月 9 日消息，澳大利亚邮政近日披露一起数据泄露事件。此前，攻击者通过网络攻击窃取了数百万名客户和员工的敏感信息。 澳大利亚邮政由澳大利亚政府所有，成立于 1975 年，旗下运营着 4000 多个邮局和包裹自提柜，并为企业提…",
+   "regions": []
+  },
+  {
+   "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+   "link": "https://sspai.com/post/120249",
+   "source": "少数派",
+   "time": "2026-12-09T00:30:59.000Z",
+   "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。 查看全文",
+   "regions": []
+  }
+ ],
+ "world": [
+  {
+   "title": "佩斯科夫：美国记者拒绝前往莫斯科参加“普京连线”",
+   "link": "https://sputniknews.cn/20261209/1074555170.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T06:14:33.000Z",
+   "summary": "俄罗斯总统新闻秘书德米特里·佩斯科夫表示，在俄罗斯第一频道记者米哈伊尔·阿金琴科被捕后，美国记者拒绝前往莫斯科参加俄罗斯总统弗拉基米尔·普京的年度记者会。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "东西问丨与特朗普相伴近10年，白宫通讯主任张振熙宣布将离职",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745441.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T05:38:07.000Z",
+   "summary": "作者 贺劭清 王宗汉",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "美国防法案草案：停止对乌情报共享须通报国会",
+   "link": "https://sputniknews.cn/20261209/1074554983.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T05:25:46.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月9日电 美国2027财年新国防法案草案规定，若暂停与乌克兰等国家或伙伴的情报共享，必须通报美国国会。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "2026年度最时尚人物：风格不止于衣着",
+   "link": "https://sputniknews.cn/20261209/1074552464.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T05:23:27.000Z",
+   "summary": "从戛纳到威尼斯，从格莱美到Met Gala，2026年的全球舞台留下了无数令人难忘的瞬间，这些面孔以各自的方式定义着时代的风尚与表达。俄罗斯卫星通讯社通过这组图集，记录了这一年里那些风格鲜明、不容忽视的身影。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄总统新闻秘书：俄罗斯希望2026年底前或2027年初交换战俘",
+   "link": "https://sputniknews.cn/20261209/1074554880.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T05:20:43.000Z",
+   "summary": "俄罗斯总统新闻秘书德米特里·佩斯科夫表示，俄罗斯希望在2026年底前交换战俘，如不成功就在2027年初进行。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "梁杰财原定本月回国探母，前同事落泪讲述：“他是好人，什么都没做错，就这样被活活打死”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745437.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T05:19:06.000Z",
+   "summary": "中新网12月9日电 中国公民梁杰财在纽约地铁遇袭身亡一案持续引发关注。据美国《世界日报》报道，当地时间12月8日，多名曾与梁杰财共事的同事在采访中回忆了他生前的工作和生活点滴。有同事透露，梁杰财早在9月便已购买好12月3日回国的机票，原本计…",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "白宫通讯主任张振熙宣布将离职",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745431.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T05:14:36.000Z",
+   "summary": "中新社华盛顿12月8日电 美国白宫通讯主任张振熙(Steven Cheung)8日宣布，他将于明年初离职，转赴私营部门工作。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "美国“战争部”更名条款，删了",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745429.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T05:01:41.000Z",
+   "summary": "美国国会两党谈判代表8日公布拨款规模达1.15万亿美元的2027财年《国防授权法案》妥协版本。其中显示，共和党政府寻求从法律上把国防部正式更名为“战争部”这一条款已被删除。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "阿富汗称对巴基斯坦发动报复性空袭已致24人伤亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745425.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T04:59:23.000Z",
+   "summary": "中新社北京12月9日电 综合消息：阿富汗国防部当地时间9日通过社交媒体表示，阿军方8日晚间对巴基斯坦俾路支省努什基地区发动报复性空袭。根据初步报告，袭击造成24名巴基斯坦情报和军事人员伤亡。",
+   "regions": []
+  },
+  {
+   "title": "沙特首都利雅得一大楼遭袭致13人受伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745395.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T04:59:15.000Z",
+   "summary": "中新社北京12月9日电 利雅得消息：沙特阿拉伯民防总局当地时间9日凌晨发表声明说，该国首都利雅得一座大楼当日遭胡塞武装袭击，导致13人受伤。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "第十届巴黎中国戏曲节落下帷幕",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745265.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T04:58:07.000Z",
+   "summary": "中新网巴黎12月9日电 为期五天的第十届巴黎中国戏曲节于当地时间6日落下帷幕。中国戏曲学院院长、第十届巴黎中国戏曲节组委会中方主席尹晓东，法国文化部戏剧荣誉总监、第十届巴黎中国戏曲节组委会法方主席让-皮埃尔·余尔斯，巴黎中国文化中心副主任、…",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄安全局：基辅劫持米-8直升机出境行动被挫败",
+   "link": "https://sputniknews.cn/20261209/1074550725.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T04:53:45.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月9日电 俄罗斯安全局通报，乌克兰国防部情报总局策划的从沃罗涅日州机场劫持俄军米-8多用途军用直升机出境的行动遭到挫败。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄总统新闻秘书：俄罗斯要求美国释放“第一频道”记者",
+   "link": "https://sputniknews.cn/20261209/1074550614.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T04:51:41.000Z",
+   "summary": "俄罗斯总统新闻秘书德米特里·佩斯科夫表示，莫斯科坚决要求华盛顿释放此前在美国被扣留的“第一频道”记者米哈伊尔·阿金琴科。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "美国新国防法案草案收紧对华芯片出口限制",
+   "link": "https://sputniknews.cn/20261209/1074550458.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T04:22:56.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿12月9日电 美国众议院共和党人公布的文件显示，美国2027财年国防法案草案规定收紧对华芯片出口限制。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】2 km ESE of The Geysers, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475666",
+   "source": "USGS地震台网",
+   "time": "2026-12-09T04:14:10.080Z",
+   "summary": "美国地质调查局官方监测：2 km ESE of The Geysers, CA发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "俄总统新闻秘书：今年年底前没有举行俄美乌三方会谈的明确计划",
+   "link": "https://sputniknews.cn/20261209/1074550314.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T04:08:23.000Z",
+   "summary": "俄罗斯总统新闻秘书德米特里·佩斯科夫表示，今年年底前没有举行俄美乌三方会谈的明确计划。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.6】42 km NNW of Güiria, Venezuela",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5u",
+   "source": "USGS地震台网",
+   "time": "2026-12-09T04:04:00.801Z",
+   "summary": "美国地质调查局官方监测：42 km NNW of Güiria, Venezuela发生 4.6 级地震，震源深度 未知。",
+   "regions": [
+    "委内瑞拉",
+    "拉美"
+   ]
+  },
+  {
+   "title": "媒体：中情局向美AI公司提供涉密数据以助其对华竞争",
+   "link": "https://sputniknews.cn/20261209/1074550143.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T03:59:22.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月9日电 据《华尔街日报》援引美国不具名官员的话报道，中情局正向美国公司提供人工智能领域的涉密数据，以避免美国技术落后于中国。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "马斯克一个月4次点赞中国：中国真了不起，美国要加把劲",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745393.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T03:53:54.000Z",
+   "summary": "中新网12月9日电 综合报道，美国企业家埃隆·马斯克近期多次公开称赞中国。当地时间8日，马斯克在社交媒体平台转发一则帖文时，再次点赞中国，直言“中国真了不起”，并称美国需要“在很多领域加把劲迎头赶上”，其中太阳能领域“尤其关键”。他还提出，…",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "王力宏发文悼念梁杰财：为他的儿子感到心碎 将把演唱会收益捐给家属及公益机构",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745410.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T03:52:33.000Z",
+   "summary": "中新网12月9日电 综合报道，歌手王力宏9日在社交媒体发文悼念遇害中国公民梁杰财，向其家属表达慰问，并宣布将把本周末在布鲁克林举行的演唱会收益捐给梁杰财的家人，以及当地致力于青少年成长辅导和暴力预防的公益机构。",
+   "regions": []
+  },
+  {
+   "title": "德国二战后极右翼首次执政一州",
+   "link": "https://sputniknews.cn/20261209/1074548962.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T03:43:30.000Z",
+   "summary": "据西方媒体报道，德国选择党12月8日在东部萨克森—安哈尔特州赢得州长选举，成为德国二战结束以来首个掌控州政府的极右翼政党。总理默茨形容，这场胜利是德国“一个深刻的转折点”。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】8 km NW of The Geysers, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475636",
+   "source": "USGS地震台网",
+   "time": "2026-12-09T03:43:28.350Z",
+   "summary": "美国地质调查局官方监测：8 km NW of The Geysers, CA发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "俄罗斯G20事务协调人：俄罗斯支持开放型世界经济，反对单边限制",
+   "link": "https://sputniknews.cn/20261209/1074550015.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T03:42:31.000Z",
+   "summary": "俄罗斯二十国集团（G20）事务协调人丹尼斯•阿加福诺夫表示，俄罗斯支持维护开放和非歧视性全球经济模式，加强多边贸易体系，并支持世界贸易组织（WTO）发挥核心作用。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】49 km S of Glacier View, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhyvkg",
+   "source": "USGS地震台网",
+   "time": "2026-12-09T03:40:24.531Z",
+   "summary": "美国地质调查局官方监测：49 km S of Glacier View, Alaska发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "爱沙尼亚防长：英国军事工程师被派往爱沙尼亚挖掘战壕",
+   "link": "https://sputniknews.cn/20261209/1074549891.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T03:32:54.000Z",
+   "summary": "据爱沙尼亚国防部长马丁·赫列姆称，英国军事工程师已被派往爱沙尼亚挖掘战壕，以建立防线。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "北约秘书长警告：AI或早于预期攻破北约加密系统",
+   "link": "https://sputniknews.cn/20261209/1074549663.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T03:14:28.000Z",
+   "summary": "北约秘书长吕特7日在布鲁塞尔发出警告，人工智能（AI）的快速进展可能比此前预期更早地威胁北约的加密系统。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.3】93 km NNE of Cruz Bay, U.S. Virgin Islands",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541173",
+   "source": "USGS地震台网",
+   "time": "2026-12-09T03:08:42.310Z",
+   "summary": "美国地质调查局官方监测：93 km NNE of Cruz Bay, U.S. Virgin Islands发生 3.3 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "加拿大校园枪击案枪手行凶前与ChatGPT交换近2.9万条信息",
+   "link": "https://sputniknews.cn/20261209/1074549545.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T03:03:34.000Z",
+   "summary": "美国加州联邦法院最新公开的法庭文件显示，加拿大卑诗省坦布勒里奇校园枪击案枪手杰西·范鲁特塞拉尔在作案前，曾与ChatGPT进行长达一年多的对话，交换信息近2.9万条。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "古巴就飞机侵犯领空向美加交涉：绝不容忍此类行为逍遥法外",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745330.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T03:00:37.000Z",
+   "summary": "中新社北京12月9日电 哈瓦那消息：当地时间8日，古巴外交部发表声明称，古巴已就一架轻型飞机侵犯其领空一事正式向美国和加拿大政府提出交涉，并强调不会容忍此类行为逍遥法外。",
+   "regions": [
+    "美洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "“医院来电”要求视频露脸？哈萨克斯坦警方提醒防范新骗术",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745266.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T02:59:59.000Z",
+   "summary": "中新网阿斯塔纳12月9日电 (记者 单璐)哈萨克斯坦内务部8日发布消息，提醒民众警惕一种新型诈骗手段：诈骗分子冒充医院门诊部工作人员，通过视频通话骗取民众的个人信息和生物识别数据，受害人可能因此被冒名办理网络贷款。",
+   "regions": []
+  },
+  {
+   "title": "法国官方公布500亿欧元的气候应对计划",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745264.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T02:59:55.000Z",
+   "summary": "中新网巴黎12月9日电 (龚梦婷)法国官方于当地时间7日公布一项为期五年、总额500亿欧元(其中250亿欧元为储蓄基金新增贷款)的气候适应计划，旨在应对到2100年可能达到4摄氏度的升温。该计划自2027年起将至少安排100亿欧元资金。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "美国众议院为中国公民梁杰财默哀 众议员：作恶者犯下反人类罪行，联邦政府必须回应",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745373.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T02:59:25.000Z",
+   "summary": "中新网12月9日电 综合美媒报道，12月8日，美国国会众议院为在纽约地铁遇害的中国公民梁杰财举行默哀仪式。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "奔驰集团与劳方达成协议，德国生产基地得以保留",
+   "link": "https://sputniknews.cn/20261209/1074549419.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T02:57:39.000Z",
+   "summary": "梅赛德斯-奔驰集团与员工代表5日表示，经过数周谈判，双方已达成协议，保留奔驰在德国的所有生产基地。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "欧盟在境外选定19个战略关键矿产项目，以降低对华依赖",
+   "link": "https://sputniknews.cn/20261209/1074549004.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T02:55:08.000Z",
+   "summary": "欧盟委员会周二公布了19个位于欧盟以外的战略原材料项目，旨在构建关键矿产供应链，减少对中国的依赖。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "英国将从2027年5月起禁止16岁以下青少年使用社交媒体",
+   "link": "https://sputniknews.cn/20261209/1074548845.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T02:43:34.000Z",
+   "summary": "英国政府7日宣布，将从2027年5月26日起禁止16岁以下青少年使用特定社交媒体，让儿童“在更加安全的网络世界中成长”。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "美国2027财年军事预算草案限制驻欧美军规模下限",
+   "link": "https://sputniknews.cn/20261209/1074548742.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T02:40:22.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿12月9日电 美国2027财年军事预算新草案限制特朗普缩减驻欧美军规模。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "日防卫费或创新高 专家：推高预算目的在于加速全面扩军",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745352.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T02:32:03.000Z",
+   "summary": "据日本方面7日消息，相关人士透露，日本政府已就2027财年防卫省预算案规模展开协调，拟将其定为10万亿日元以上，创历史新高。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "鸠山由纪夫：日本理应以反省的态度正视历史",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745345.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T02:27:55.000Z",
+   "summary": "原标题：“日本理应以反省的态度正视历史”(高端访谈)",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "中韩朝支持因凡蒂诺连任国际足联主席",
+   "link": "https://sputniknews.cn/20261209/1074548631.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T02:26:52.000Z",
+   "summary": "东亚足球联合会（EAFF）官网发布消息称，该联合会的8个成员协会已公开支持现任国际足联主席詹尼•因凡蒂诺连任。",
+   "regions": []
+  },
+  {
+   "title": "消息人士：联合国安理会讨论古特雷斯继任者临时代理方案",
+   "link": "https://sputniknews.cn/20261209/1074548298.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T01:48:07.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿12月9日电 一名竞选秘书长职务的提名候选人团队消息人士向卫星通讯社表示，联合国安理会成员国已讨论：若年底前无法选出古特雷斯的继任者，是否任命一名临时代理，但未讨论具体人选。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "特朗普核心团队再换血：张振熙将离职，将加入私营部门",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745308.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T01:47:31.000Z",
+   "summary": "特朗普核心团队再换血：张振熙将离职，系特朗普长期盟友，效力十年，祖籍中国香港，将加入私营部门 | 国际早察",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.8】26 km S of Boca de Yuma, Dominican Republic",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026343000",
+   "source": "USGS地震台网",
+   "time": "2026-12-09T01:46:57.790Z",
+   "summary": "美国地质调查局官方监测：26 km S of Boca de Yuma, Dominican Republic发生 3.8 级地震，震源深度 未知。",
+   "regions": [
+    "多米尼加",
+    "拉美"
+   ]
+  },
+  {
+   "title": "持学生签证赴美人数两年内下降30%",
+   "link": "https://sputniknews.cn/20261209/1074547738.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T01:35:28.000Z",
+   "summary": "俄罗斯卫星通讯社查阅美国商务部数据发现，2026年7、8两月持学生签证入境美国的人次较2024年同期锐减近30%。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "美媒：澳大利亚确认与美国联合测试高超音速巡航导弹",
+   "link": "https://sputniknews.cn/20261209/1074548168.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T01:35:10.000Z",
+   "summary": "美国网站“战区”（The War Zone）援引澳大利亚国防工业部长帕特•康罗伊的声明报道称，澳大利亚确认与美国联合测试了一款高超音速巡航导弹。",
+   "regions": [
+    "美洲",
+    "亚太"
+   ]
+  },
+  {
+   "title": "美司法部起诉三人走私英伟达AI芯片到中国",
+   "link": "https://sputniknews.cn/20261209/1074548029.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T01:33:12.000Z",
+   "summary": "美国司法部起诉三人，指他们涉嫌利用空壳公司和假服务器规避出口管制，把搭载英伟达先进人工智能（AI）芯片的服务器转运中国，部分最终客户据称与中国军方有关。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "China and Russia hold 21st round of strategic security consultation",
+   "link": "https://news.cgtn.com/news/2026-12-09/China-and-Russia-hold-21st-round-of-strategic-security-consultation-1SIeIFZn73O/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-09T01:28:36.000Z",
+   "summary": "China and Russia hold 21st round of strategic security consultation",
+   "regions": []
+  },
+  {
+   "title": "北京成为俄罗斯游客最受欢迎的中国旅游目的地",
+   "link": "https://sputniknews.cn/20261209/1074547504.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T01:10:13.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 根据12月8日俄中友好、和平与发展委员会公布的一份演示文稿显示，中国首都北京成为俄罗斯游客最受欢迎的中国旅游目的地，2026年1月至10月，共有89.44万名俄罗斯公民前往北京。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.8】2 km NNE of The Geysers, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475571",
+   "source": "USGS地震台网",
+   "time": "2026-12-09T01:08:12.510Z",
+   "summary": "美国地质调查局官方监测：2 km NNE of The Geysers, CA发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "莫斯科是最受中国游客欢迎的俄罗斯城市",
+   "link": "https://sputniknews.cn/20261209/1074547394.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T01:02:25.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 据俄中友好、和平与发展委员会12月8日公布的演示材料，在对中国游客最具吸引力的俄罗斯地区排行榜中，俄罗斯首都莫斯科居首；2026年上半年，23.9万名中国公民来莫斯科旅游。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "波兰防长：在乌克兰上空击落导弹的想法不现实",
+   "link": "https://sputniknews.cn/20261209/1074547163.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T00:52:25.000Z",
+   "summary": "俄罗斯卫星通讯社华沙电 波兰防长科希尼亚克-卡梅什在波兰Polsat News电视台节目中表示，在乌克兰上空击落飞向波兰的导弹的想法不现实。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "媒体：俄罗斯的中国管理人员大幅增加",
+   "link": "https://sputniknews.cn/20261209/1074547042.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T00:43:42.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 据《俄罗斯商业咨询日报》援引俄罗斯私营商业在线服务平台Rusprofile的数据报道，近年来俄罗斯企业的中国管理人员大幅增加。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "Russia warns Japan against deploying hypersonic missiles in Hokkaido",
+   "link": "https://news.cgtn.com/news/2026-12-09/Russia-warns-Japan-against-deploying-hypersonic-missiles-in-Hokkaido-1SJ0PQWvlIs/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-09T00:26:42.000Z",
+   "summary": "Russia will take compensatory countermeasures to safeguard national defense capabilities and state sovereignty if Japan …",
+   "regions": []
+  },
+  {
+   "title": "媒体：近三分之一波兰人支持脱欧",
+   "link": "https://sputniknews.cn/20261209/1074546928.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T00:22:17.000Z",
+   "summary": "俄罗斯卫星通讯社华沙电 据波兰《选举报》援引一项民意调查结果报道，近三分之一的波兰人支持波兰退出欧盟（“波兰脱欧”）。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "China, Russia, Mongolia hold security talks of high representatives",
+   "link": "https://news.cgtn.com/news/2026-12-09/China-Russia-Mongolia-hold-security-talks-of-high-representatives-1SIZq8LVQkM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-09T00:18:50.000Z",
+   "summary": "China, Russia and Mongolia held a trilateral meeting of high representatives for security issues on Tuesday.",
+   "regions": []
+  },
+  {
+   "title": "纽约州一居民因威胁对穆斯林和FBI实施暴力被正式控罪",
+   "link": "https://sputniknews.cn/20261209/1074546824.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T00:15:37.000Z",
+   "summary": "美国纽约州北部联邦检察官办公室通报，美方已对一名威胁杀害穆斯林及联邦调查局人员的纽约州居民提起指控。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "日渔船非法进入钓鱼岛及其附属岛屿领海，中国海警依法警告驱离",
+   "link": "https://sputniknews.cn/20261209/1074546722.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T00:15:14.000Z",
+   "summary": "中国海警局新闻发言人就日渔船非法进入中国钓鱼岛及其附属岛屿领海发表谈话，敦促日方立即停止在该海域的一切侵权挑衅行径。",
+   "regions": []
+  },
+  {
+   "title": "China's top diplomat meets Mongolian national security official",
+   "link": "https://news.cgtn.com/news/2026-12-09/China-s-top-diplomat-meets-Mongolian-national-security-official-1SIZgwFJuxy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-09T00:13:46.000Z",
+   "summary": "China's top diplomat Wang Yi met with Secretary of the National Security Council of Mongolia Byambajargal Altangerel in …",
+   "regions": []
+  },
+  {
+   "title": "俄中布拉戈维申斯克—黑河大桥前11个月货运量增长83%",
+   "link": "https://sputniknews.cn/20261209/1074546499.html",
+   "source": "卫星社中文",
+   "time": "2026-12-09T00:12:21.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 据《俄罗斯商业咨询日报》援引俄罗斯联邦海关署远东海关局的消息报道，2026年前11个月，布拉戈维申斯克—黑河大桥（卡尼库尔干—黑河口岸）的货运量同比增长83%。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "China ready to deepen practical cooperation with Poland: premier",
+   "link": "https://news.cgtn.com/news/2026-12-09/China-ready-to-deepen-practical-cooperation-with-Poland-premier-1SIYV3GUb9C/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-09T00:11:16.000Z",
+   "summary": "China stands ready to work with Poland to carry forward traditional friendship, consolidate mutual political trust and d…",
+   "regions": []
+  },
+  {
+   "title": "巴西宣布首次在华发行熊猫债 拟募资50亿元人民币",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745250.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T00:11:09.000Z",
+   "summary": "中新社圣保罗12月8日电 (记者 林春茵)巴西财政部下属的国库局8日宣布，将首次在中国债券市场发行人民币计价的主权债券(熊猫债)，计划募集资金最高达50亿元人民币。",
+   "regions": [
+    "拉美"
+   ]
+  },
+  {
+   "title": "马克龙宣布法国将新建8座核反应堆",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745240.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T00:10:33.000Z",
+   "summary": "中新社巴黎12月8日电 (记者 李洋)法国总统马克龙当地时间8日宣布，法国将新建8座核反应堆，以减少对石油能源的依赖，加速能源转型。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "美财政部制裁协助伊朗的全球运输网络",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745237.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-09T00:10:27.000Z",
+   "summary": "中新社华盛顿12月8日电 美国财政部外国资产控制办公室当地时间8日宣布，对一个协助伊朗的全球非法运输网络实施制裁，包括与该网络相关的个人、实体和船只。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  }
+ ],
+ "tw": [
+  {
+   "title": "财政部在香港成功发行2026年第六期90亿元人民币国债",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745444.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-09T05:56:28.000Z",
+   "summary": "中新网12月9日电 据财政部网站消息，12月9日，中华人民共和国财政部在香港特别行政区，面向机构投资者招标发行2026年第六期90亿元人民币国债，受到投资者广泛欢迎，认购倍数3.59倍。其中，2年期30亿元，发行利率1.18%；3年期30亿…",
+   "regions": []
+  },
+  {
+   "title": "皖港澳法律服务合作交流会将在合肥启幕",
+   "link": "https://www.chinanews.com.cn/dwq/2026/12-09/10745436.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-09T05:21:26.000Z",
+   "summary": "中新网合肥12月9日电 (记者 赵强)记者9日从安徽省司法厅获悉，为深化皖港澳法律服务常态化交流协作，护航安徽高水平对外开放和长三角一体化高质量发展，2026年皖港澳法律服务合作交流会将于12月14日至15日在合肥举办。",
+   "regions": [
+    "合肥",
+    "安徽"
+   ]
+  },
+  {
+   "title": "国台办批民进党操弄所谓“反渗透法”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745414.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T04:16:19.000Z",
+   "summary": "中新网12月9日电 12月9日，国务院台办举行例行新闻发布会。有记者问，台湾正在酝酿“反渗透法”修法，对于“跨国迫害”行为，将严厉打击受境外敌对势力驱使的在台协力者，此外，“外国代理人登记制度”也纳入讨论。请问国台办是否评估，若修法后，对于…",
+   "regions": [
+    "台海"
+   ]
+  },
+  {
+   "title": "国台办称陈玉珍来大陆交流光明正大",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745413.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T04:12:33.000Z",
+   "summary": "中新网12月9日电 12月9日，国务院台办举行例行新闻发布会。有记者问，国民党籍金门县长当选人陈玉珍近期来大陆交流引发争议。陆委会称要尽速修法，未来民意代表赴陆都要比照县市长来审查。若修法通过，会否影响未来两岸民意代表的交流？大陆方面会否担…",
+   "regions": [
+    "台海"
+   ]
+  },
+  {
+   "title": "两岸近300名武者福建漳州同台切磋武艺",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745403.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T03:48:35.000Z",
+   "summary": "中新网漳州12月9日电 (记者 张金川)第十八届海峡两岸中华武术大家练活动8日晚在福建省漳州市龙文区闽南水乡西广场启幕。两岸近300名武术爱好者同台交流、切磋武艺，尽展中华武术刚劲风骨。",
+   "regions": [
+    "台海",
+    "福建"
+   ]
+  },
+  {
+   "title": "以数字携手促融合 苏台青年电商合作交流会举行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745375.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T03:12:55.000Z",
+   "summary": "中新网南京12月9日电 (张传明 唐娟)近日，苏台青年电商合作交流会在南京台湾青年创业学院举行。本次活动紧扣数字经济发展热潮，以电商为融合纽带，汇聚高校学者、行业专家、台资企业代表和台湾创业青年代表，聚焦直播电商、跨境电商新业态、新赛道，共…",
+   "regions": [
+    "台海",
+    "南京"
+   ]
+  },
+  {
+   "title": "国台办：决不允许任何人、任何势力打着“民主”的幌子分裂国家",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745370.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T03:09:57.000Z",
+   "summary": "中新网12月9日电 12月9日，国务院台办举行例行新闻发布会。针对赖清德以所谓民主自由渲染大陆威胁的言论，发言人朱凤莲表示，赖清德当局打着守护所谓“民主自由人权”的幌子，刻意渲染所谓“大陆威胁”，编造“民主对抗威权”虚假叙事，极力地煽动两岸…",
+   "regions": [
+    "台海"
+   ]
+  },
+  {
+   "title": "国台办回应台胞餐厅送“早早当归”汤：一碗当归汤，浓浓两岸情",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745379.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T03:08:33.000Z",
+   "summary": "中新网12月9日电 12月9日，国务院台办举行例行新闻发布会。有记者问，近期，1位在北京开饭店的台湾同胞，给很多就餐顾客送一道汤，叫“枣枣当归鸭”(谐音“早早当归”)，引发两岸网友关注讨论。请问对此有何评论？",
+   "regions": [
+    "台海",
+    "北京"
+   ]
+  },
+  {
+   "title": "国台办：中餐申遗成功两岸同胞与有荣焉",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745372.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T02:58:49.000Z",
+   "summary": "中新网12月9日电 12月9日，国务院台办举行例行新闻发布会。有记者问，近日，“中餐”申遗成功，申遗材料内容涵盖大陆各地及港澳台地区，中华饮食文化走向世界，两岸网友备受鼓舞，纷纷讨论交流各地美食。请问对此有何评论？",
+   "regions": [
+    "台海"
+   ]
+  },
+  {
+   "title": "观众失望《给阿嬷的情书》未能在台上映 国台办回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745369.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T02:55:26.000Z",
+   "summary": "中新网12月9日电 12月9日，国务院台办举行例行新闻发布会。有记者问，近期，2027年度大陆电影赴台湾地区上映抽签结果公布，《八仙！》等影片获准在台上映，但此前在观众中呼声很高、口碑与人气兼具的《给阿嬷的情书》《欢迎来龙餐馆》等作品未能中…",
+   "regions": [
+    "台海"
+   ]
+  },
+  {
+   "title": "国台办：厦门口岸最快3分钟可领台胞证",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745367.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T02:52:28.000Z",
+   "summary": "中新网12月9日电 12月9日，国务院台办举行例行新闻发布会。有记者问，福建厦门持续优化一次台胞证“网上申办”及五年期台胞证“口岸申办”服务，台湾民众抵达口岸最快3分钟可领证，受到往来台胞普遍好评。请介绍有关情况。",
+   "regions": [
+    "台海",
+    "厦门",
+    "福建"
+   ]
+  },
+  {
+   "title": "民调称赞成派美军保卫台湾者仅11％ 国台办回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745366.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T02:52:22.000Z",
+   "summary": "中新网12月9日电 12月9日，国务院台办举行例行新闻发布会。有记者问，根据知名民调机构YouGov近期进行的“若中国大陆攻打台湾，美国该如何回应？”有关民调显示，赞成派遣美军部队保卫台湾者仅占11%；美国智库的另一项民调也指出，若大陆武力…",
+   "regions": [
+    "台海",
+    "美洲"
+   ]
+  },
+  {
+   "title": "国台办：大陆国防实力强大是粉碎“台独”的底气",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745364.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T02:48:16.000Z",
+   "summary": "中新网12月9日电 12月9日，国务院台办举行例行新闻发布会。有记者问，近期，第十六届中国国际航空航天博览会在珠海举办，许多台胞台青参观后纷纷感慨赞叹大陆在航空航天及国防领域的创新成果和强大综合实力。请问对此有何评论？",
+   "regions": [
+    "珠海"
+   ]
+  },
+  {
+   "title": "国台办：欢迎台湾文艺工作者、作家加入大陆文艺社团",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745361.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T02:46:56.000Z",
+   "summary": "12月9日，国务院台办举行例行新闻发布会。发言人朱凤莲回答相关问题时表示，近年来，越来越多台湾同胞加入大陆经济、科技、文化、艺术类专业性社会组织、行业协会，并参加相关活动。12月8日，中国文联第十二次全国代表大会、中国作协第十一次全国代表大…",
+   "regions": [
+    "台海"
+   ]
+  },
+  {
+   "title": "国台办：上海台北城市论坛将在台北举行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745356.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T02:38:19.000Z",
+   "summary": "中新网12月9日电 12月9日，国务院台办举行例行新闻发布会。有记者问，上海方面宣布今年上海台北城市论坛将于12月16日在台北举办？能否介绍本次论坛相关议题及行程安排？",
+   "regions": [
+    "台海",
+    "上海"
+   ]
+  },
+  {
+   "title": "国台办：民进党当局应尽快取消大陆电影在台公映的严苛限制",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745332.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T02:34:39.000Z",
+   "summary": "12月9日，国务院台办举行例行新闻发布会。有记者问，近期，2027年度大陆电影赴台湾地区上映抽签结果公布，《八仙！》等影片获准在台上映，但此前在观众中呼声很高、口碑与人气兼具的《给阿嬷的情书》《欢迎来龙餐馆》等作品未能中签， 不能在台湾院线…",
+   "regions": [
+    "台海"
+   ]
+  }
+ ],
+ "cn": [
+  {
+   "title": "北京化工大学共探人工智能时代法治人才培养路径",
+   "link": "https://www.chinanews.com.cn/edu/2026/12-09/10745464.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-09T06:11:31.000Z",
+   "summary": "12月5日，北京化工大学在昌平校区举行“宪启新程·传法致远”传法奖学金颁奖仪式暨人工智能时代法学教育高质量发展论坛。首届传法奖学金共有19名学生获奖。活动是该校推进人工智能时代本科教育教学高质量发展大讨论的具体举措。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "我国航空发动机事业开拓者彭成一逝世 享年108岁",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745452.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T06:08:47.000Z",
+   "summary": "中新网12月9日电 据南京航空航天大学微信公众号消息，12月9日，南京航空航天大学发布讣告：中国共产党党员，我国航空发动机事业的开拓者、著名航空发动机专家，冲压发动机技术的引领者，南京航空航天大学动力学院教授彭成一同志，于2026年12月7…",
+   "regions": [
+    "南京"
+   ]
+  },
+  {
+   "title": "快递包装材料性能检测评价参考样品研制成功",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745438.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-09T06:03:17.000Z",
+   "summary": "科技日报讯 (记者付丽丽)快递包装材料检测评价长期缺乏实物比对样本的难题近日被攻克。记者获悉，在市场监管总局组织支持下，国家邮政局组织国内一流科研院所与快递包装龙头企业，成功研制出18类快递包装材料性能检测评价参考样品，填补了国内外快递包装…",
+   "regions": []
+  },
+  {
+   "title": "曾经宜居的金星，为何如今成了地球的“邪恶双胞胎”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745439.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T06:02:26.000Z",
+   "summary": "它曾经宜居，为何如今成了地球的“邪恶双胞胎”",
+   "regions": []
+  },
+  {
+   "title": "快讯：中国强流重离子加速器装置通过国家验收正式运行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745455.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T06:02:14.000Z",
+   "summary": "中新网北京12月9日电 (记者 孙自法)中国科学院12月9日宣布，作为目前世界上脉冲流强最高的大型全离子加速器，中国国家重大科技基础设施——强流重离子加速器装置(HIAF)当天通过国家验收，正式投入开放运行。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "全军首例全侵入式脑机接口植入手术完成",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745435.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T06:01:38.000Z",
+   "summary": "科技日报讯 (记者张强 通讯员张梦雅)抬手、抓握——这些再平常不过的动作，曾是瘫痪患者无法逾越的“禁区”。近日，随着一枚脑机接口电极被精准植入大脑运动功能区，一位因颈髓损伤四肢瘫痪的患者，重新“连接”上了自己的运动意图。记者获悉，空军军医大…",
+   "regions": []
+  },
+  {
+   "title": "深刻把握习近平党建思想的根本立场",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745421.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T06:01:34.000Z",
+   "summary": "立场是理论的根本基点，是政党的立身之本。作为习近平新时代中国特色社会主义思想的重要组成部分，习近平党建思想系统回答了新时代建设什么样的长期执政的马克思主义政党、怎样建设长期执政的马克思主义政党这一重大时代课题，人民立场作为贯穿始终、固本培元…",
+   "regions": []
+  },
+  {
+   "title": "月亮被“创”飞的那一小块？中国探测器可能逮到它了",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745449.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T05:52:40.000Z",
+   "summary": "2026年12月5日，天问二号探测器对小行星2016 HO3(又称“振荡天星”)实施首次采样，成功获取到小行星样品。当天探测器在距离小行星30米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降，于11时59分…",
+   "regions": []
+  },
+  {
+   "title": "从体验者到传播者 2026侨界新生代新媒体交流营在杭州结营",
+   "link": "https://www.chinanews.com.cn/txy/2026/12-09/10745445.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-09T05:44:05.000Z",
+   "summary": "中新网杭州12月9日电 (记者 陈文韬 李季)12月7日，由中国新闻网主办、中国新闻社浙江分社协办的2026侨界新生代新媒体交流营活动在杭州落下帷幕。结营仪式上，来自西班牙、意大利、泰国等国家和地区的20余位营员齐聚一堂，交流7天参访的所见…",
+   "regions": [
+    "欧洲",
+    "亚太",
+    "杭州",
+    "浙江"
+   ]
+  },
+  {
+   "title": "（乡村行·看振兴）湖北咸丰：“一黑一白”串起绿色富民链",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745442.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-09T05:42:33.000Z",
+   "summary": "中新网恩施12月9日电 题：湖北咸丰：“一黑一白”串起绿色富民链",
+   "regions": [
+    "湖北"
+   ]
+  },
+  {
+   "title": "【这个城市有点潮】广东珠海：乘风好去，长空万里，直下看山海",
+   "link": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213386.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-09T05:37:22.000Z",
+   "summary": "",
+   "regions": [
+    "珠海",
+    "广东"
+   ]
+  },
+  {
+   "title": "寒江起琼花 吉林迎来今冬首场“五星级”雾凇",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745432.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T05:16:36.000Z",
+   "summary": "中新网吉林12月9日电 (记者 苍雁 石洪宇)9日清晨，有“雾凇之都”美誉的吉林省吉林市迎来今冬首场大范围“五星级”雾凇。在阿什小雾凇岛雾凇景观带，江雾蒸腾，沿岸凇花厚重饱满，吸引海内外游客前来观赏。",
+   "regions": [
+    "吉林"
+   ]
+  },
+  {
+   "title": "11月中国PPI环比由涨转降",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745430.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-09T05:15:56.000Z",
+   "summary": "中新社北京12月9日电 (记者 王恩博)中国国家统计局9日公布，11月，中国工业生产者出厂价格指数(PPI)环比由上月上涨0.7%转为下降0.3%；同比上涨5.3%，涨幅比上月回落0.4个百分点。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "贵州—非洲国家经贸投资合作推介会在贵阳举行",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745426.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-09T05:02:49.000Z",
+   "summary": "中新社贵阳12月9日电 (记者 张伟)贵州—非洲国家经贸投资合作推介会9日在贵州省贵阳市举行，贵州与非洲国家代表共商产业协作，共谋发展机遇。",
+   "regions": [
+    "非洲",
+    "贵阳",
+    "贵州"
+   ]
+  },
+  {
+   "title": "阿富汗称对巴基斯坦发动报复性空袭已致24人伤亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745425.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-09T04:59:23.000Z",
+   "summary": "中新社北京12月9日电 综合消息：阿富汗国防部当地时间9日通过社交媒体表示，阿军方8日晚间对巴基斯坦俾路支省努什基地区发动报复性空袭。根据初步报告，袭击造成24名巴基斯坦情报和军事人员伤亡。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "沙特首都利雅得一大楼遭袭致13人受伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745395.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-09T04:59:15.000Z",
+   "summary": "中新社北京12月9日电 利雅得消息：沙特阿拉伯民防总局当地时间9日凌晨发表声明说，该国首都利雅得一座大楼当日遭胡塞武装袭击，导致13人受伤。",
+   "regions": [
+    "中东",
+    "北京"
+   ]
+  },
+  {
+   "title": "赵乐际将访问阿尔及利亚、印度尼西亚",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745428.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T04:55:23.000Z",
+   "summary": "新华社北京12月9日电 应阿尔及利亚国民议会议长布费德什、印度尼西亚国会议长布安邀请，全国人大常委会委员长赵乐际将于12月12日至18日对阿尔及利亚、印度尼西亚进行正式友好访问。",
+   "regions": [
+    "亚太",
+    "北京"
+   ]
+  },
+  {
+   "title": "沈海高速福鼎段隧道事故3名重症伤员全部转入普通病房",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745422.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T04:39:28.000Z",
+   "summary": "记者9日从福建省福鼎市医院了解到，经国家、省、市专家联合会诊评估，沈海高速福鼎段隧道着火事故的2名重症伤者，因病情好转于12月9日上午转入呼吸科普通病房。此前收治在该院重症医学科的另1名患者，已于7日转入呼吸科普通病房。至此，这起事故的3名…",
+   "regions": [
+    "福建"
+   ]
+  },
+  {
+   "title": "国台办驳斥所谓“未统先治”论调",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745416.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T04:30:46.000Z",
+   "summary": "中新网12月9日电 12月9日，国务院台办举行例行新闻发布会。有记者问，陆委会主委邱垂正近日在参加岛内某论坛称，大陆对台策略不再局限于传统“和统”与“武统”，而是转向更具挑衅性的“未统先治”，通过单边作为逐步改变台海现状。请问对此有何评论？…",
+   "regions": [
+    "台海"
+   ]
+  },
+  {
+   "title": "XXXXL月亮要来了 这份观测指南请收好",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745412.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T04:09:00.000Z",
+   "summary": "据国际流星组织(IMO)预报，北京时间12月14日22时左右，2026年双子座流星雨将迎来极大，每小时天顶最大流量约为150颗。这场每年如期而至的天象奇观值得期待。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "一团面的远行：山东栖霞“00后”把花饽饽带进首尔课堂",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745407.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T03:56:44.000Z",
+   "summary": "中新网山东栖霞12月9日电 题：一团面的远行：山东栖霞“00后”把花饽饽带进首尔课堂",
+   "regions": [
+    "朝鲜半岛",
+    "山东"
+   ]
+  },
+  {
+   "title": "各地铁路公安排查风险隐患 积极应对雨雪降温天气",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745401.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T03:49:53.000Z",
+   "summary": "中新网北京12月9日电 (梁西征)近期，各地出现新一轮大范围雨雪降温天气。记者9日从公安部铁路公安局获悉，各地铁路公安机关排查风险隐患，科学调整警力，加强巡逻防范，全力维护治安秩序稳定，确保铁路运输畅通和旅客安全出行。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "福建明溪：4只小天鹅现身库湾 见证生态持续向好",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745402.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T03:45:27.000Z",
+   "summary": "中新网福建明溪12月9日电 (林铭水 罗杰)近日，在“八闽旅欧第一县”福建省明溪县，4只小天鹅翩跹而至，落脚夏坊乡龙坑村郎当背水库，这是明溪县第6次记录到小天鹅种群到访。",
+   "regions": [
+    "福建"
+   ]
+  },
+  {
+   "title": "习近平总书记引领社会主义文艺繁荣发展纪实",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745331.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T03:39:53.000Z",
+   "summary": "一个时代有一个时代的文艺，一个时代有一个时代的精神。",
+   "regions": []
+  },
+  {
+   "title": "中国公安机关摧毁一个向境外非法销售敏感化学品违法犯罪网络",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745396.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T03:29:48.000Z",
+   "summary": "中新社北京12月9日电 (记者 郭超凯)记者9日从中国公安部获悉，2026年1月，公安部指挥湖北、陕西、广东、山东等省公安机关成功侦破缪某等人非法经营案，抓获犯罪嫌疑人25名，缴获兴奋剂47公斤及可制毒设备2套，彻底摧毁了一个向境外非法销售…",
+   "regions": [
+    "北京",
+    "山东"
+   ]
+  },
+  {
+   "title": "中非人文交流纪录片《同心而行》先导片",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745348.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T03:28:56.000Z",
+   "summary": "这是中国与非洲的故事",
+   "regions": [
+    "非洲"
+   ]
+  },
+  {
+   "title": "央视快评丨坚定文化自信 矢志创新创造 努力实干担当",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745337.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T03:24:02.000Z",
+   "summary": "12月8日，中国文学艺术界联合会第十二次全国代表大会、中国作家协会第十一次全国代表大会在北京开幕。习近平总书记出席大会并发表重要讲话，勉励文艺战线和广大文艺工作者坚定文化自信，矢志创新创造，努力实干担当，为建设社会主义文化强国、铸就中华文化…",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "五谷丰登仓廪实 天府粮仓“丰”景里藏着共富路",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745381.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T03:16:49.000Z",
+   "summary": "中新网成都12月9日电 (岳依桐)“以前是汗水种粮，现在是科技种粮，用上智慧农业平台和绿色新技术后，种粮更轻松了。今年村里水稻产量比往年增长了一成，品质也得到明显提升。”时至年末，四川省乐至县劳动镇双龙村村民王红梅站在田埂上感慨，话语间对来…",
+   "regions": [
+    "成都",
+    "四川"
+   ]
+  },
+  {
+   "title": "中美专家学者共话两国社会民间交往",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745380.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T03:15:55.000Z",
+   "summary": "中新网深圳12月9日电 (记者 张璐)“今天对话的主题就是通过推动民众之间的交流，将中美建设性的战略稳定关系落到实处。”清华大学战略与安全研究中心(CISS)主任、国际关系学教授达巍如是说。",
+   "regions": [
+    "深圳"
+   ]
+  },
+  {
+   "title": "习言道｜这个艺术节开幕设计，习近平亲自敲定",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745355.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T03:14:29.000Z",
+   "summary": "中新网12月9日电 题：这个艺术节开幕设计，习近平亲自敲定",
+   "regions": []
+  },
+  {
+   "title": "“养了128个人”就可霸座？法不能向不法让步",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745347.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T03:08:19.000Z",
+   "summary": "“养了128个人”就可霸座？法不能向不法让步",
+   "regions": []
+  },
+  {
+   "title": "“广寒宫”里有过水？一粒微米级月壤中找到关键线索",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745342.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T03:08:15.000Z",
+   "summary": "“广寒宫”里有过水？一粒微米级月壤中找到关键线索",
+   "regions": []
+  },
+  {
+   "title": "Art exhibition showcases creativity of young people with disabilities",
+   "link": "https://news.cgtn.com/news/2026-12-09/Art-exhibition-showcases-creativity-of-young-people-with-disabilities-1SJcsWuzeTK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-09T02:52:49.000Z",
+   "summary": "An art exhibition featuring 200 original paintings by children and teenagers with disabilities from across China opened …",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "国台办：沈伯洋是唯利是图、无赖双标的伪君子",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745358.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T02:41:32.000Z",
+   "summary": "中新网12月9日电 12月9日，国务院台办举行例行新闻发布会。有记者问，据报道，民进党籍民意代表沈伯洋被曝在岛内各种LINE群组大规模安插卧底，监控搜集民众的言论和隐私，并用机器人自动审查，凡涉及不利民进党当局的资讯，则认定为“假信息”交由…",
+   "regions": []
+  },
+  {
+   "title": "Airshow China highlights advances in China's military modernization",
+   "link": "https://news.cgtn.com/news/2026-12-09/Airshow-China-highlights-advances-in-China-s-military-modernization-1SJatLEOYw0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-09T02:29:01.000Z",
+   "summary": "Airshow China highlights advances in China's military modernization",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "女子谎称“产后大出血”伪造病历逃避刑罚 法院：不再适用认罪认罚从宽制度",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745327.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T02:10:02.000Z",
+   "summary": "女子潘某因诈骗被抓获后，因正值孕期，公安机关依法对其采取取保候审强制措施。案件审理阶段，潘某谎称自己“产后大出血”企图逃避收监。承办法官审查发现其病历与诊疗规律不符、印章印文存疑，经查证，这些病历材料均系伪造。潘某随即被抓获归案。",
+   "regions": []
+  },
+  {
+   "title": "浙川协作三十载：山海携手探寻区域协同共赢之路",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745309.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T01:58:57.000Z",
+   "summary": "中新网成都12月9日电 (单鹏)“540万株‘白叶一号’茶苗中，有350万株落户青坪村。目前全村发展‘白叶一号’茶叶面积达1354亩，110余户茶农参与种植，户均年增收约6000元。”8日，广元市青川县沙州镇青坪村党支部书记王永明在成都表示…",
+   "regions": [
+    "成都"
+   ]
+  },
+  {
+   "title": "兴边富民助力高质量发展｜以“新”为笔，广西书写兴边富民新答卷",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745313.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T01:57:59.000Z",
+   "summary": "中新网百色12月9日电 (记者 刘越 俞靖)南疆边关，涌动着发展新潮。从算力涌动的数字园区，到通江达海的世纪运河，从昼夜不息的智慧口岸，到沿边崛起的产业集群，以“新”为笔，广西正书写着兴边富民的崭新答卷。",
+   "regions": [
+    "百色",
+    "广西"
+   ]
+  },
+  {
+   "title": "兴边富民助力高质量发展｜从“守边”到“兴边”，八桂大地铺展民族团结新画卷",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745312.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T01:56:37.000Z",
+   "summary": "中新网南宁12月9日电(记者 刘越 俞靖)界碑旁的老街烟火升腾，国门下的村庄游客往来，绣娘的指尖织出增收的图景……日前，2026年“兴边富民助力高质量发展”网评引导活动在广西南宁启动。采访团一路走访，青砖骑楼与巍巍关楼相映成趣，界碑哨所与边…",
+   "regions": [
+    "南宁",
+    "广西"
+   ]
+  },
+  {
+   "title": "“求职陪跑”类服务悄然走俏，如何让行业守好规矩",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745310.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T01:52:07.000Z",
+   "summary": "随着秋招的持续推进，“求职陪跑”类服务悄然走俏。所谓“求职陪跑”，即付费购买全流程求职辅导服务。记者调查发现其中暗藏猫腻：部分全程陪跑服务价格高达上万元，陪跑导师却无法自证经历，有虚假宣传、变相收割之嫌。",
+   "regions": []
+  },
+  {
+   "title": "旧热源关停、新厂投运，10多万人供暖一再延误，问题症结何在？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745314.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T01:51:59.000Z",
+   "summary": "近日，我国北方大部分地区迎来了一次寒潮，供暖也因此受到广泛关注。11月15日原本是山东阳谷县常规集中供暖时间，但这天不仅没有如期供暖，还一再延迟。居民们一盼再盼的暖气为何迟迟供不上？问题到底出在哪？",
+   "regions": [
+    "山东"
+   ]
+  },
+  {
+   "title": "今明两天雨雪天气有所减弱 广东福建等地降雨明显",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745268.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T01:41:10.000Z",
+   "summary": "中新网12月9日电 据中央气象台网站消息，昨日，新疆北部、陕西中部、山西西南部、河南西部和南部、安徽北部等地部分地区出现中雪或雨夹雪，局地大雪或暴雪；浙江南部、福建北部、广东中部等地部分地区出现大到暴雨，局地大暴雨。",
+   "regions": [
+    "山西",
+    "浙江"
+   ]
+  },
+  {
+   "title": "珠海航展重要提醒：雨势较大，适当调整参展参观安排",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745286.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T01:35:48.000Z",
+   "summary": "中新网12月9日电 据“中国航展”微信公众号消息，12月9日，珠海航展集团有限公司发布重要提醒：受强降雨影响，珠海市部分区域已发布红色暴雨预警信号。因天气变化雨势较大，为确保出行和入场安全，请适当调整参展参观安排。尚未出发的展商、观众和媒体…",
+   "regions": [
+    "珠海"
+   ]
+  },
+  {
+   "title": "九旬母亲起诉女儿要求撤销房屋赠与 法院：支持，受赠人未充分履行赡养义务",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745291.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T01:33:32.000Z",
+   "summary": "年近九旬的张老太将房产赠与两个子女，盼得晚年照料，但房屋过户之后却因家庭矛盾，女儿长期疏于看望、照料老人。张老太起诉要求撤销对女儿的房屋赠与，四川天府新区法院审理后认定，受赠人未尽赡养义务，判决撤销房屋赠与。",
+   "regions": [
+    "四川"
+   ]
+  },
+  {
+   "title": "China and Russia hold 21st round of strategic security consultation",
+   "link": "https://news.cgtn.com/news/2026-12-09/China-and-Russia-hold-21st-round-of-strategic-security-consultation-1SIeIFZn73O/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-09T01:28:36.000Z",
+   "summary": "China and Russia hold 21st round of strategic security consultation",
+   "regions": [
+    "中国",
+    "亚太",
+    "俄罗斯",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "边疆的孩子想走到更广阔的天地，这件事很重要！",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745276.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T01:19:27.000Z",
+   "summary": "学好国家通用语言文字，能给孩子带来什么？",
+   "regions": []
+  },
+  {
+   "title": "“廉价”的家教服务 昂贵的中介信息",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745261.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T00:45:09.000Z",
+   "summary": "一条招聘家教的信息，能在想兼职的大学生那里卖个好价钱——这本该是一门互利互惠的生意。",
+   "regions": []
+  },
+  {
+   "title": "一加热就起火！这些东西千万别放进微波炉",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745260.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T00:42:37.000Z",
+   "summary": "冬季天气寒冷",
+   "regions": []
+  },
+  {
+   "title": "中央气象台：华南等地有较强降雨 新一轮冷空气将影响北方地区",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745258.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T00:39:47.000Z",
+   "summary": "中新网12月9日电 据中央气象台网站消息，昨日，陕西、山西、河南、安徽等地出现雨雪天气，江南、华南等地出现明显降温。预计9-10日，冷空气影响北方地区，西北地区东部、华北北部、内蒙古、东北地区等地有雨雪天气，部分地区有明显降温，关注对交通、…",
+   "regions": [
+    "山西",
+    "安徽"
+   ]
+  },
+  {
+   "title": "AI模特展示商品，消费者如何看见“真实”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745259.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T00:37:17.000Z",
+   "summary": "AI模特展示商品，消费者如何看见“真实”",
+   "regions": []
+  },
+  {
+   "title": "谷爱凌、刘亦菲、杨紫琼、王嘉尔、周杰伦、吴彦祖、林书豪等，为梁杰财发声",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745257.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T00:23:50.000Z",
+   "summary": "连日来，中国厨师梁杰财在纽约遇袭身亡案引发广泛关注。据当地警方通报，梁杰财于11月25日深夜下班后乘坐纽约地铁回家途中，遭到多名青少年围殴致重伤，经多日抢救后于12月4日不治身亡。纽约布鲁克林地区检察官冈萨雷斯此前表示，此案三名涉案青少年分…",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "China, Russia, Mongolia hold security talks of high representatives",
+   "link": "https://news.cgtn.com/news/2026-12-09/China-Russia-Mongolia-hold-security-talks-of-high-representatives-1SIZq8LVQkM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-09T00:18:50.000Z",
+   "summary": "China, Russia and Mongolia held a trilateral meeting of high representatives for security issues on Tuesday.",
+   "regions": [
+    "中国",
+    "亚太",
+    "俄罗斯",
+    "俄乌",
+    "蒙古"
+   ]
+  },
+  {
+   "title": "China's top diplomat meets Mongolian national security official",
+   "link": "https://news.cgtn.com/news/2026-12-09/China-s-top-diplomat-meets-Mongolian-national-security-official-1SIZgwFJuxy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-09T00:13:46.000Z",
+   "summary": "China's top diplomat Wang Yi met with Secretary of the National Security Council of Mongolia Byambajargal Altangerel in …",
+   "regions": [
+    "中国",
+    "亚太",
+    "蒙古"
+   ]
+  },
+  {
+   "title": "China ready to deepen practical cooperation with Poland: premier",
+   "link": "https://news.cgtn.com/news/2026-12-09/China-ready-to-deepen-practical-cooperation-with-Poland-premier-1SIYV3GUb9C/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-09T00:11:16.000Z",
+   "summary": "China stands ready to work with Poland to carry forward traditional friendship, consolidate mutual political trust and d…",
+   "regions": [
+    "中国",
+    "亚太",
+    "波兰",
+    "欧洲"
+   ]
+  }
+ ],
+ "econ": [
+  {
+   "title": "一场官司背后的电池厂商大战",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745462.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-09T06:15:25.000Z",
+   "summary": "12月9日开盘，宁德时代股价一度跌破200元大关，刷年内新低。",
+   "regions": []
+  },
+  {
+   "title": "大容量发电装备迈向“无氢化” 世界首台700兆瓦双水内冷汽轮发电机通过鉴定并下线",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745458.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-09T06:06:31.000Z",
+   "summary": "随着新能源占比持续提升，电力系统对发电装备提出新的要求：既要安全可靠，又要能深度调峰、快速变负荷。长期以来，大容量汽轮发电机主流采用水氢冷技术路线，需配套制氢站，并面临氢气泄漏、氢爆等风险。近期，上海电气集团旗下上海发电机厂自主研制的世界首…",
+   "regions": [
+    "上海"
+   ]
+  },
+  {
+   "title": "从“交易通道”到“财富生态”：北京银行APP11.0焕新，解锁有温度的数字金融",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745456.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-09T06:05:23.000Z",
+   "summary": "围绕“新产品、新服务、新体验”三大维度进行了全面重构升级，在“焕新启程共见美好”的主题下，北京银行手机银行11.0版本日前正式焕新上线。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "快递包装材料性能检测评价参考样品研制成功",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745438.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T06:03:17.000Z",
+   "summary": "科技日报讯 (记者付丽丽)快递包装材料检测评价长期缺乏实物比对样本的难题近日被攻克。记者获悉，在市场监管总局组织支持下，国家邮政局组织国内一流科研院所与快递包装龙头企业，成功研制出18类快递包装材料性能检测评价参考样品，填补了国内外快递包装…",
+   "regions": []
+  },
+  {
+   "title": "财政部在香港成功发行2026年第六期90亿元人民币国债",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745444.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T05:56:28.000Z",
+   "summary": "中新网12月9日电 据财政部网站消息，12月9日，中华人民共和国财政部在香港特别行政区，面向机构投资者招标发行2026年第六期90亿元人民币国债，受到投资者广泛欢迎，认购倍数3.59倍。其中，2年期30亿元，发行利率1.18%；3年期30亿…",
+   "regions": []
+  },
+  {
+   "title": "促绿网协同、赋产业新能，上海电气输配电集团亮相2026EP电力展",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745448.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-09T05:53:02.000Z",
+   "summary": "12月3日至5日，第三十三届中国国际电力设备及技术展览会(EP Shanghai2026)在上海新国际博览中心举行。上海电气输配电集团以“促绿网协同，赋产业新能”为主题，集中展示覆盖电源、电网、负荷、储能与用户侧的整体解决方案能力，系统呈现…",
+   "regions": [
+    "上海"
+   ]
+  },
+  {
+   "title": "（乡村行·看振兴）湖北咸丰：“一黑一白”串起绿色富民链",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745442.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T05:42:33.000Z",
+   "summary": "中新网恩施12月9日电 题：湖北咸丰：“一黑一白”串起绿色富民链",
+   "regions": []
+  },
+  {
+   "title": "11月中国PPI环比由涨转降",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745430.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T05:15:56.000Z",
+   "summary": "中新社北京12月9日电 (记者 王恩博)中国国家统计局9日公布，11月，中国工业生产者出厂价格指数(PPI)环比由上月上涨0.7%转为下降0.3%；同比上涨5.3%，涨幅比上月回落0.4个百分点。",
+   "regions": []
+  },
+  {
+   "title": "韩正会见英国伦敦金融城市长马博睿",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745424.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T05:13:02.000Z",
+   "summary": "新华社北京12月9日电 12月9日，国家副主席韩正在北京会见英国伦敦金融城市长马博睿。",
+   "regions": [
+    "欧洲",
+    "北京"
+   ]
+  },
+  {
+   "title": "11月中国CPI同比涨幅回落至0.6%",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745427.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T05:02:55.000Z",
+   "summary": "中新社北京12月9日电 (记者 王恩博)中国国家统计局9日公布，11月，中国居民消费价格指数(CPI)同比上涨0.6%，涨幅比上月小幅回落0.1个百分点。其中，黄金饰品价格2022年3月以来首次转降。",
+   "regions": []
+  },
+  {
+   "title": "贵州—非洲国家经贸投资合作推介会在贵阳举行",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745426.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T05:02:49.000Z",
+   "summary": "中新社贵阳12月9日电 (记者 张伟)贵州—非洲国家经贸投资合作推介会9日在贵州省贵阳市举行，贵州与非洲国家代表共商产业协作，共谋发展机遇。",
+   "regions": [
+    "非洲"
+   ]
+  },
+  {
+   "title": "长护险覆盖超3.4亿人 累计超460万人享受待遇",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745423.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T04:47:14.000Z",
+   "summary": "中新网12月9日电 据国家医保局微信公众号消息，国家医保局落实《关于加快建立长期护理保险制度的意见》，推动长护险从制度试点探索转向全国建制、全面推行。27个省份及兵团印发省级实施方案，制度覆盖超3.4亿人，累计超460万人享受待遇，基金支出…",
+   "regions": []
+  },
+  {
+   "title": "驱动航空装备高端化跃升 我国航空制造领域两项创新实践成果发布",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745404.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T03:53:36.000Z",
+   "summary": "中新网广东珠海12月9日电 (记者 阮煜琳)2026年航空专用装备发展论坛暨第二十一届先进制造技术与航空工业高质量发展论坛日前在珠海召开。",
+   "regions": []
+  },
+  {
+   "title": "2026年冰箱行业用户满意度测评结果发布",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745398.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T03:44:03.000Z",
+   "summary": "中新网北京12月9日电 (记者 尹倩芸)中国质量协会9日发布2026年冰箱行业用户满意度测评结果。数据显示，本年度冰箱行业用户满意度为83分(满分100分)，同比下降1分。行业在品质进阶、用户留存以及服务信任构建方面面临较大压力。",
+   "regions": []
+  },
+  {
+   "title": "A股午评：超4800只个股飘绿，三大指数集体收跌，科创50收涨",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745406.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T03:38:39.000Z",
+   "summary": "A股午评：超4800只个股飘绿，三大指数集体收跌，科创50收涨；油气、酒类、银行上涨；通信设备、房地产、半导体下跌",
+   "regions": []
+  },
+  {
+   "title": "趋同交易有了基准 惩治内幕交易与“老鼠仓”新规拟出台",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745394.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T03:27:02.000Z",
+   "summary": "将违法认定标准、处罚裁量尺度逐一细化成文",
+   "regions": []
+  },
+  {
+   "title": "勇毅前行开新局——2026年中国经济回望丨我国持续推进高水平对外开放",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745390.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T03:22:16.000Z",
+   "summary": "今年以来，国际形势变乱交织，各种风险挑战层出不穷，中国持续推进高水平对外开放，不断深化国际合作，以自身高质量发展为世界注入更多确定性和新动能。",
+   "regions": []
+  },
+  {
+   "title": "网传家电以旧换新补贴“额度告急” 是真的吗？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745389.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-09T03:21:56.000Z",
+   "summary": "临近年底，社交平台上关于家电以旧换新补贴“额度告急”“即将提前截止”的说法，让一些消费者加快了下单的脚步。然而，为了享受优惠提前下单，新的麻烦却随之而来。新房还在装修，商家却通知家电必须尽快送货，提前买来的冰箱、洗衣机无处安放。",
+   "regions": []
+  },
+  {
+   "title": "中国首条“电力天路”投运15周年 送电进藏超170亿千瓦时",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745382.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T03:17:44.000Z",
+   "summary": "中新社西宁12月9日电 (李隽 董庆芳 杨玲)中国首条通往西藏的“电力天路”——青藏联网工程9日迎来安全运行15周年。中国国家电网青海省电力公司统计，15年来工程累计向西藏输送电量170.22亿千瓦时。今年前三季度送藏电量创同期新高，冬春枯…",
+   "regions": []
+  },
+  {
+   "title": "两机构联合发布消费提示：警惕商品包装陷阱",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745362.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T02:53:38.000Z",
+   "summary": "中新网12月9日电 据中国消费者协会网站消息，近日，一名老人误将外观酷似饮料的洁厕慕斯当成饮品误食，导致口腔和食道被灼伤，引发社会广泛关注。涉事清洁产品采用粉色瓶身、白桃水果图案、香甜气味设计，整体外观与果味饮料高度相似，加之产品警示标识不…",
+   "regions": []
+  },
+  {
+   "title": "北京共有产权房转让拟取消“满5限制”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745365.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T02:49:38.000Z",
+   "summary": "原标题：北京共有产权房转让拟取消“满5限制” 业内：直接触发因素是回购渠道不畅通，部分改善需求被锁在原地",
+   "regions": []
+  },
+  {
+   "title": "生物制造，哪些增长点将被激发？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745363.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T02:48:12.000Z",
+   "summary": "到2030年产值规模较“十四五”末翻一番——",
+   "regions": []
+  },
+  {
+   "title": "金价反弹，记者实探水贝黄金市场：有人一次性买二三百克黄金，检测要排队",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745360.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T02:45:12.000Z",
+   "summary": "每经记者｜潘婷",
+   "regions": []
+  },
+  {
+   "title": "贵州省人大常委会原委员丁治学被开除党籍",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745359.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-09T02:45:08.000Z",
+   "summary": "中新网12月9日电 据贵州省纪委监委消息：经贵州省委批准，贵州省纪委监委对贵州省人大常委会原委员、省人大财经委员会原主任委员丁治学严重违纪违法问题进行了立案审查调查。",
+   "regions": [
+    "贵州"
+   ]
+  },
+  {
+   "title": "需求爆发，3D打印何以占据商场C位？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745357.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T02:41:20.000Z",
+   "summary": "10月份，全国3D打印设备产量同比增长超85%——",
+   "regions": []
+  },
+  {
+   "title": "南南集装箱贸易量增长12.1%，全球集装箱为何“南来南往”？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745349.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T02:29:31.000Z",
+   "summary": "2025年南南集装箱贸易增速居全球主要集装箱贸易航线之首——",
+   "regions": []
+  },
+  {
+   "title": "爱康集团荣登《经济观察报》“受尊敬企业”榜单，创始人张黎刚获评“受尊敬企业家”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745339.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T02:22:23.000Z",
+   "summary": "12月8日，由《经济观察报》主办的“AI大时代向上向善·共生共荣”——2026年度受尊敬企业年会在北京举行。爱康集团荣获“2026年度受尊敬企业”，爱康集团创始人、首席执行官张黎刚获评“2026年度受尊敬企业家”。",
+   "regions": []
+  },
+  {
+   "title": "外贸连续9月超过4万亿元，中国制造惠及世界",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745333.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T02:16:52.000Z",
+   "summary": "海关总署今天发布的最新数据显示，2026 年前 11 个月，我国货物贸易进出口总值 49.8 万亿元，同比增长 20.8%。其中，出口28.87万亿元，同比增长18.1%；进口20.93万亿元，同比增长24.6%。截至11月，我国外贸进出口…",
+   "regions": []
+  },
+  {
+   "title": "三十年“四次创业”科伦集团：“做难而正确的事”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745328.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T02:14:24.000Z",
+   "summary": "中新网成都12月9日电 题：三十年“四次创业”科伦集团：“做难而正确的事”",
+   "regions": []
+  },
+  {
+   "title": "模式转换调整 稳楼市还需努力",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745329.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T02:12:34.000Z",
+   "summary": "中共中央政治局12月7日召开会议分析研究2027年经济工作，提出要推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。",
+   "regions": []
+  },
+  {
+   "title": "国家统计局：11月工业生产者出厂价格同比上涨5.3%",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745304.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T02:11:42.000Z",
+   "summary": "中新网12月9日电 据国家统计局网站消息，2026年11月份，全国工业生产者出厂价格同比上涨5.3%，环比下降0.3%。工业生产者购进价格同比上涨8.4%，环比上涨0.4%。1—11月平均，工业生产者出厂价格比上年同期上涨2.9%，工业生产…",
+   "regions": []
+  },
+  {
+   "title": "国家统计局：11月份CPI温和上涨 PPI涨幅有所回落",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745311.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T02:03:34.000Z",
+   "summary": "中新网12月9日电 据国家统计局网站消息，国家统计局城市司首席统计师董莉娟解读2026年11月份CPI和PPI数据。11月份，居民消费价格指数(CPI)环比由上月持平转为下降0.2%；同比上涨0.6%，涨幅比上月小幅回落0.1个百分点；扣除…",
+   "regions": []
+  },
+  {
+   "title": "“水质越清”增长越稳：这家图书电商平台治理正当时",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745307.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-09T01:49:53.000Z",
+   "summary": "2026年，图书电商的卖家们曾经历了一场罕见的集体整顿。",
+   "regions": []
+  }
+ ],
+ "updatedAt": "2026-12-09T06:21:20.196Z"
+}

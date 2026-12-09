@@ -2,6 +2,14 @@
  "date": "2026-12-08",
  "tech": [
   {
+   "title": "Termexo v0.21.8 发布，新增终端双视图与 Codex 主会话恢复",
+   "link": "https://www.oschina.net/news/504147",
+   "source": "开源中国",
+   "time": "2026-12-08T17:46:55.000Z",
+   "summary": "Termexo 是一个采用 MIT 许可证的开源终端工作台，可在同一项目中运行 Codex CLI、Claude Code 和 OpenCode 等编程助手。v0.21.6 至 v0.21.8 集中改进了多终端浏览和历史会话恢复。 在「新建…",
+   "regions": []
+  },
+  {
    "title": "又一关键特性补齐：华为鸿蒙 HarmonyOS 7.0.0.130 版本新增“通过蓝牙共享网络”功能",
    "link": "https://www.ithome.com/1/038/946.htm",
    "source": "IT之家",
@@ -1116,6 +1124,276 @@
  ],
  "world": [
   {
+   "title": "为特朗普效力十年 白宫通讯主任宣布将离职",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745248.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-08T23:52:24.000Z",
+   "summary": "中新网12月9日电 据美国有线电视新闻网(CNN)报道，当地时间8日，美国白宫通讯主任史蒂文·张(Steven Cheung)在社交媒体上发文称，将于2027年初离开白宫，转往私营部门发展。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄联合发动机制造集团：开始研制用于战机和无人机的新一代SM-100发动机",
+   "link": "https://sputniknews.cn/20261209/1074546363.html",
+   "source": "卫星社中文",
+   "time": "2026-12-08T23:51:33.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 俄罗斯国家技术集团下属的联合发动机制造集团12月8日表示，俄罗斯已开始研制新一代SM-100发动机，该发动机用于作战飞机，包括雅克-130M战斗教练机和无人飞行系统。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "NASA’s new telescope shares its first photos of the universe",
+   "link": "https://newsus.cgtn.com/news/2026-12-09/NASA-s-new-telescope-shares-its-first-photos-of-the-universe-1SIZt9DFpp6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T23:37:38.000Z",
+   "summary": "NASA’s new telescope shares its first photos of the universe",
+   "regions": []
+  },
+  {
+   "title": "俄总统新闻秘书：欧盟正变成一个实际上取代北约的军事政治集团",
+   "link": "https://sputniknews.cn/20261209/1074545357.html",
+   "source": "卫星社中文",
+   "time": "2026-12-08T23:34:16.000Z",
+   "summary": "俄罗斯总统新闻秘书佩斯科夫称，欧盟正走在军事化和变成军事政治集团的道路上，实际上取代北约。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄汽车市场分析机构：11月俄二手乘用车进口中超四分之一来自中国",
+   "link": "https://sputniknews.cn/20261209/1074546046.html",
+   "source": "卫星社中文",
+   "time": "2026-12-08T23:30:20.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 俄罗斯汽车市场分析机构“机动车统计网”向卫星通讯社表示，2026年11月，中国占俄罗斯二手乘用车进口总量的26.5%，使中国在该领域的供应商排名中位居第二。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.3】51 km WNW of Darreh Shahr, Iran",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh3a",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T23:29:30.673Z",
+   "summary": "美国地质调查局官方监测：51 km WNW of Darreh Shahr, Iran发生 4.3 级地震，震源深度 未知。",
+   "regions": [
+    "伊朗",
+    "中东"
+   ]
+  },
+  {
+   "title": "Saudi coalition says Riyadh tower damaged, 2 missiles intercepted",
+   "link": "https://news.cgtn.com/news/2026-12-09/news-1SIYKiubKiA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T23:24:24.000Z",
+   "summary": "Saudi coalition says Riyadh tower damaged, 2 missiles intercepted",
+   "regions": []
+  },
+  {
+   "title": "中俄蒙举行安全事务高级代表会晤",
+   "link": "https://sputniknews.cn/20261209/1074545907.html",
+   "source": "卫星社中文",
+   "time": "2026-12-08T23:24:10.000Z",
+   "summary": "2026年12月8日，中国、俄罗斯、蒙古国在北京举行三国安全事务高级代表会晤。中共中央政治局委员、中央外办主任王毅，俄罗斯联邦安全会议秘书绍伊古，蒙古国家安全委员会秘书宾巴扎尔格勒出席。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄罗斯强烈抗议：日本拟在北海道部署导弹绝不可接受",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745239.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-08T23:14:04.000Z",
+   "summary": "中新网12月9日电 当地时间8日，俄罗斯外交部网站发布通报表示，俄方7日向日本驻俄罗斯大使馆提出强烈抗议，反对日本计划2026年年底前在北海道上富良野驻屯地长期部署配备高超音速弹头的导弹系统。",
+   "regions": [
+    "俄乌",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Two teens face murder charges in Chinese chef’s death in NYC",
+   "link": "https://newsus.cgtn.com/news/2026-12-09/Two-teens-face-murder-charges-in-Chinese-chef-s-death-in-NYC-1SIX4xhCz96/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T23:09:20.000Z",
+   "summary": "Two teens face murder charges in Chinese chef’s death in NYC",
+   "regions": []
+  },
+  {
+   "title": "澳大利亚公司将为五角大楼建造第二架高超音速飞行器",
+   "link": "https://sputniknews.cn/20261209/1074545614.html",
+   "source": "卫星社中文",
+   "time": "2026-12-08T23:08:23.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月9日电 澳大利亚Hypersonix航空航天公司发布的声明表示，与五角大楼签署了建造第二架DART AE高超音速飞行器的合同。",
+   "regions": [
+    "俄乌",
+    "美洲",
+    "亚太"
+   ]
+  },
+  {
+   "title": "克宫：普京将评议巴黎和伦敦谈话速记，值得期待",
+   "link": "https://sputniknews.cn/20261209/1074545485.html",
+   "source": "卫星社中文",
+   "time": "2026-12-08T23:00:12.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月9日电 俄联邦总统新闻秘书佩斯科夫表示，普京将评议巴黎和伦敦谈话速记，值得期待。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "美国经济学家：俄罗斯在乌克兰冲突谈判中具有强势地位",
+   "link": "https://sputniknews.cn/20261209/1074545259.html",
+   "source": "卫星社中文",
+   "time": "2026-12-08T22:51:49.000Z",
+   "summary": "俄罗斯卫星通讯社维也纳电 美国知名经济学家杰弗里·萨克斯认为，俄罗斯在乌克兰冲突调解的谈判中占有强势地位。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "涉及石油 美国财政部宣布针对伊朗新制裁",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745236.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-08T22:50:33.000Z",
+   "summary": "中新网12月9日电 美国财政部网站当地时间8日发布新闻稿称，美国财政部外国资产控制办公室宣布对一个全球非法运输协助网络实施制裁，目标包括与伊朗相关网络有关联的个人、实体和船只。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.6】Rat Islands, Aleutian Islands, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5k",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T22:41:39.557Z",
+   "summary": "美国地质调查局官方监测：Rat Islands, Aleutian Islands, Alaska发生 3.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "阿富汗国防部：对巴基斯坦境内目标发动报复性空袭",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745234.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-08T22:31:00.000Z",
+   "summary": "中新网12月9日电 据路透社报道，阿富汗国防部当地时间9日称，阿军方对巴基斯坦俾路支省努什基地区发动报复性空袭，作为对巴基斯坦军方空袭阿富汗尼姆鲁兹省的回应。",
+   "regions": []
+  },
+  {
+   "title": "美国俄亥俄州一小学附近发生枪击案 2名未成年人死亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745233.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-08T22:29:00.000Z",
+   "summary": "当地时间12月8日，美国俄亥俄州哥伦布市北部的温兰公园小学校外发生枪击事件，造成两名未成年人死亡。这两人此前因伤势危重被送往附近医院救治，随后均被宣告死亡。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.1】86 km NW of Chignik Lake, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhoaqs",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T22:17:12.635Z",
+   "summary": "美国地质调查局官方监测：86 km NW of Chignik Lake, Alaska发生 3.1 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M5.4】270 km SE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2w",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T22:13:50.577Z",
+   "summary": "美国地质调查局官方监测：270 km SE of Attu Station, Alaska发生 5.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "乌克兰在2062年之前要支付超过2450亿美元国债",
+   "link": "https://sputniknews.cn/20261209/1074545153.html",
+   "source": "卫星社中文",
+   "time": "2026-12-08T22:03:23.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 乌克兰财政部支付日程表显示，国家在2062年底之前要支付超过2456.9亿美元偿还国债及其利息。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745232.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-08T21:59:18.000Z",
+   "summary": "当地时间8日，也门胡塞武装发表声明，威胁袭击沙特首都利雅得的地标建筑王国中心大厦。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "阿富汗称对巴基斯坦境内目标实施报复性空袭",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745231.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-08T21:57:52.000Z",
+   "summary": "阿富汗国防部9日凌晨在社交媒体发文称，阿军方于8日晚间对巴基斯坦俾路支省努什基地区发动报复性空袭，作为对巴基斯坦军方空袭阿富汗尼姆鲁兹省的回应。",
+   "regions": []
+  },
+  {
+   "title": "俄移交给哈萨克斯坦的虎已离开保护区，被全天候跟踪",
+   "link": "https://sputniknews.cn/20261209/1074545024.html",
+   "source": "卫星社中文",
+   "time": "2026-12-08T21:56:39.000Z",
+   "summary": "俄罗斯卫星通讯社阿拉木图电 哈萨克斯坦生态部新闻处表示，一只名叫“阿穆尔”的阿穆尔虎已走出伊犁-巴尔喀什自然保护区，其移动情况正通过卫星全天候跟踪，目前对人类没有威胁。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "哈萨克斯坦批准《联合国打击网络犯罪公约》",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745229.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-08T21:53:14.000Z",
+   "summary": "中新社阿斯塔纳12月8日电 (记者 单璐)哈萨克斯坦总统托卡耶夫8日签署关于批准《联合国打击网络犯罪公约》的法律。哈萨克斯坦内务部当天表示，批准公约将增强哈打击网络诈骗的能力。",
+   "regions": []
+  },
+  {
+   "title": "美国纽约加强地铁安保部署 增派警员和国民警卫队",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745228.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-08T21:52:38.000Z",
+   "summary": "中新社纽约12月8日电 (记者 王帆)美国纽约州州长霍楚尔8日宣布，扩大国民警卫队在纽约市地铁系统的部署范围。同日，纽约市警察局表示，已将每天在地铁系统部署的警员数量额外增加100名，以加强公共交通安全。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "美众议员奥卡西奥－科尔特斯宣布2028年将竞选参议员接替舒默",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745227.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-08T21:49:50.000Z",
+   "summary": "中新社华盛顿12月8日电 (记者 沙晗汀)美国联邦众议员亚历山德里娅·奥卡西奥－科尔特斯当地时间8日宣布，2028年将参选纽约州联邦参议员，接替近日宣布不再寻求连任的参议院民主党领袖舒默。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "中国驻慕尼黑总领事：中国与德国巴伐利亚州各层级各领域交往密切",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745226.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-08T21:49:18.000Z",
+   "summary": "中新社柏林12月8日电 “中国与巴伐利亚州秉持务实友好的理念，各层级、各领域交往密切开展。”中国驻慕尼黑总领事邱学军8日在慕尼黑召开的媒体吹风会上谈及中国与德国巴伐利亚州关系时如是表示。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
    "title": "爱沙尼亚国防部长：欧洲没有任何国家能够抵御俄罗斯超过一周",
    "link": "https://sputniknews.cn/20261209/1074544762.html",
    "source": "卫星社中文",
@@ -1155,6 +1433,16 @@
    "summary": "俄罗斯卫星通讯社莫斯科电 俄罗斯总统普京签署命令，允许中国石油化工集团旗下海外投资控股有限公司从该集团中石化海外投资控股塞浦路斯有限公司手中收购俄罗斯NIPIGAS公司的28236股股票，占该公司注册资本的5%，这一命令已在俄罗斯官方法律信…",
    "regions": [
     "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.7】Carlsberg Ridge",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2x",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T20:51:16.124Z",
+   "summary": "美国地质调查局官方监测：Carlsberg Ridge发生 4.7 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
    ]
   },
   {
@@ -1274,6 +1562,38 @@
    ]
   },
   {
+   "title": "My China Story: South African fruit exporter targets growth in China",
+   "link": "https://newsaf.cgtn.com/news/2026-12-09/My-China-Story-South-African-fruit-exporter-targets-growth-in-China-1SIAg6Ti5yg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T18:48:43.000Z",
+   "summary": "South African fruit exporter Riyp is looking to expand its business in China, where demand for citrus fruit, apples and …",
+   "regions": []
+  },
+  {
+   "title": "Brazilian scientists uncover new plastic risks to sea turtles",
+   "link": "https://newsus.cgtn.com/news/2026-12-09/Brazilian-scientists-uncover-new-plastic-risks-to-sea-turtles-1SH6JJMcN44/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T18:29:34.000Z",
+   "summary": "Brazilian scientists uncover new plastic risks to sea turtles",
+   "regions": []
+  },
+  {
+   "title": "U.S. detention center purchase raises oversight concerns",
+   "link": "https://newsus.cgtn.com/news/2026-12-09/U-S-detention-center-purchase-raises-oversight-concerns-1SH6B2Ualfq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T18:29:21.000Z",
+   "summary": "U.S. detention center purchase raises oversight concerns",
+   "regions": []
+  },
+  {
+   "title": "South American leaders gather for Mercosur Summit",
+   "link": "https://newsus.cgtn.com/news/2026-12-09/South-American-leaders-gather-for-Mercosur-Summit-1SH6S6DwzmM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T18:29:12.000Z",
+   "summary": "South American leaders gather for Mercosur Summit",
+   "regions": []
+  },
+  {
    "title": "美国将在罗德岛州基地部署两艘新型破冰船以保护北极利益",
    "link": "https://sputniknews.cn/20261209/1074541950.html",
    "source": "卫星社中文",
@@ -1356,6 +1676,17 @@
    "regions": [
     "中东",
     "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.1】191 km SE of Perryville, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhdrrm",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T17:08:05.160Z",
+   "summary": "美国地质调查局官方监测：191 km SE of Perryville, Alaska发生 3.1 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
     "美洲"
    ]
   },
@@ -1510,6 +1841,17 @@
    ]
   },
   {
+   "title": "【地震 M3.0】71 km ESE of Atka, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhavbe",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T15:40:05.826Z",
+   "summary": "美国地质调查局官方监测：71 km ESE of Atka, Alaska发生 3.0 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "中国驻俄大使：中美俄元首深圳峰会为大国互动构建新范式",
    "link": "https://sputniknews.cn/20261208/1074539518.html",
    "source": "卫星社中文",
@@ -1531,6 +1873,14 @@
    ]
   },
   {
+   "title": "UN refugee chief urges lasting solutions for displaced people",
+   "link": "https://newsaf.cgtn.com/news/2026-12-08/UN-refugee-chief-urges-lasting-solutions-for-displaced-people-1SGy4kQaVzO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T15:26:58.000Z",
+   "summary": "UN High Commissioner for Refugees Barham Salih has urged world leaders to move beyond indefinite reliance on humanitaria…",
+   "regions": []
+  },
+  {
    "title": "瑞典国防军：瑞典首次在波兰部署“爱国者”系统",
    "link": "https://sputniknews.cn/20261208/1074539397.html",
    "source": "卫星社中文",
@@ -1542,6 +1892,17 @@
    ]
   },
   {
+   "title": "【地震 M2.9】234 km WSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygzsxa",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T15:07:46.849Z",
+   "summary": "美国地质调查局官方监测：234 km WSW of Adak, Alaska发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "泰国和马来西亚总理支持缅甸重返东盟",
    "link": "https://sputniknews.cn/20261208/1074539158.html",
    "source": "卫星社中文",
@@ -1549,6 +1910,17 @@
    "summary": "泰国总理阿努廷·参威拉军和马来西亚总理安瓦尔·易卜拉欣表示，支持缅甸逐步重返东南亚国家联盟（东盟）的高级别和最高级别活动。",
    "regions": [
     "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】43 km NNW of Glacier View, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygzjok",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T14:57:00.692Z",
+   "summary": "美国地质调查局官方监测：43 km NNW of Glacier View, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -1603,6 +1975,25 @@
    ]
   },
   {
+   "title": "【地震 M3.2】236 km WSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygxxvi",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T14:13:29.444Z",
+   "summary": "美国地质调查局官方监测：236 km WSW of Adak, Alaska发生 3.2 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "Vice premier: China welcomes US firms to tap development opportunities",
+   "link": "https://news.cgtn.com/news/2026-12-08/Vice-premier-China-welcomes-US-firms-to-tap-development-opportunities-1SIh429Uz1C/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T14:10:42.000Z",
+   "summary": "Chinese Vice Premier He Lifeng said on Tuesday that China welcomes US enterprises to seize the opportunities presented b…",
+   "regions": []
+  },
+  {
    "title": "【地震 M4.5】148 km S of Severo-Kuril’sk, Russia",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugz7",
    "source": "USGS地震台网",
@@ -1612,6 +2003,22 @@
     "俄罗斯",
     "俄乌"
    ]
+  },
+  {
+   "title": "Nigeria declared Ebola-free after 42 days without new cases",
+   "link": "https://newsaf.cgtn.com/news/2026-12-08/Nigeria-declared-Ebola-free-after-42-days-without-new-cases-1SIh4kmNhkc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T14:05:25.000Z",
+   "summary": "Nigeria has been declared Ebola-free after completing the World Health Organization's required 42-day monitoring period …",
+   "regions": []
+  },
+  {
+   "title": "Nigeria declares itself Ebola free after 42 day observation period",
+   "link": "https://newsaf.cgtn.com/news/2026-12-08/Nigeria-declares-itself-Ebola-free-after-42-day-observation-period-1SIasfNcdZS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T14:01:51.000Z",
+   "summary": "Nigeria's Ministry of Health has declared Africa's most populous country Ebola-free after 42 days without a new case of …",
+   "regions": []
   },
   {
    "title": "法院：调查人员通过一杜松子酒杯确认涉嫌参与“北溪”管道爆炸案的游艇船长身份",
@@ -1625,6 +2032,14 @@
    ]
   },
   {
+   "title": "China's top legislator meets Polish PM",
+   "link": "https://news.cgtn.com/news/2026-12-08/China-s-top-legislator-meets-Polish-PM-1SIgUrLSbVC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T13:58:36.000Z",
+   "summary": "China's top legislator Zhao Leji met with Polish Prime Minister Donald Tusk in Beijing on Tuesday.",
+   "regions": []
+  },
+  {
    "title": "芬兰向乌克兰提供新一批价值3.41亿欧元的军援",
    "link": "https://sputniknews.cn/20261208/1074538784.html",
    "source": "卫星社中文",
@@ -1632,6 +2047,47 @@
    "summary": "芬兰国防部发布消息称，芬兰向乌克兰提供第36批军事援助，价值3.41亿欧元。",
    "regions": [
     "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M3.2】291 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygxfab",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T13:51:34.398Z",
+   "summary": "美国地质调查局官方监测：291 km ESE of Attu Station, Alaska发生 3.2 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】235 km W of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygxddx",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T13:49:41.265Z",
+   "summary": "美国地质调查局官方监测：235 km W of Adak, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "African leaders gather in Abu Dhabi for 2026 UN Water Conference",
+   "link": "https://newsaf.cgtn.com/news/2026-12-08/African-leaders-gather-in-Abu-Dhabi-for-2026-UN-Water-Conference-1SI262nc6U8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T13:48:44.000Z",
+   "summary": "African leaders and government representatives have gathered in Abu Dhabi for the three-day 2026 UN Water Conference to …",
+   "regions": []
+  },
+  {
+   "title": "【地震 M3.2】235 km WSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygxbqq",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T13:47:54.797Z",
+   "summary": "美国地质调查局官方监测：235 km WSW of Adak, Alaska发生 3.2 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -1701,6 +2157,25 @@
    ]
   },
   {
+   "title": "Kenyan court rules US health funding deal unconstitutional",
+   "link": "https://newsaf.cgtn.com/news/2026-12-08/Kenyan-court-rules-US-health-funding-deal-unconstitutional-1SHUrBjxIiI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T13:12:30.000Z",
+   "summary": "A Kenyan High Court has declared a $1.6 billion health funding agreement between Kenya and the United States null and vo…",
+   "regions": []
+  },
+  {
+   "title": "【地震 M3.6】264 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygvjun",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T12:57:07.989Z",
+   "summary": "美国地质调查局官方监测：264 km ESE of Attu Station, Alaska发生 3.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "俄总统特别代表：俄中计划于2027年4月举行旅游论坛",
    "link": "https://sputniknews.cn/20261208/1074538034.html",
    "source": "卫星社中文",
@@ -1720,6 +2195,14 @@
     "俄乌",
     "欧洲"
    ]
+  },
+  {
+   "title": "MOFA: China, US have shared duty to uphold postwar international order",
+   "link": "https://news.cgtn.com/news/2026-12-08/MOFA-China-US-have-shared-duty-to-uphold-postwar-international-order-1SIa8RoEPPW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T12:42:26.000Z",
+   "summary": "A spokesperson for the Chinese Foreign Ministry said on Tuesday that China and the US have a shared responsibility to up…",
+   "regions": []
   },
   {
    "title": "俄中战略安全磋商达成多项共识 强调绝不允许军国主义死灰复燃",
@@ -1772,6 +2255,22 @@
    "regions": []
   },
   {
+   "title": "China slams Japan's acts to deny wartime crimes and atrocities",
+   "link": "https://news.cgtn.com/news/2026-12-08/China-slams-Japan-s-acts-to-deny-wartime-crimes-and-atrocities-1SI9HzSZxtu/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T12:12:01.000Z",
+   "summary": "A Chinese defense ministry spokesperson stressed on Tuesday that Japan's crimes of aggression and atrocities during Worl…",
+   "regions": []
+  },
+  {
+   "title": "China urges Japan to punish Yokohama attacker of Chinese national",
+   "link": "https://news.cgtn.com/news/2026-12-08/China-urges-Japan-to-punish-Yokohama-attacker-of-Chinese-national-1SI9j1qSc8g/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T12:09:36.000Z",
+   "summary": "The Chinese Embassy in Japan said on Tuesday that it had immediately lodged representations with local Japanese police o…",
+   "regions": []
+  },
+  {
    "title": "水就是生命：阿布扎比联合国水事会议拉开帷幕",
    "link": "https://news.un.org/feed/view/zh/story/2026/12/1143325",
    "source": "联合国新闻",
@@ -1788,6 +2287,34 @@
    "regions": [
     "俄乌",
     "欧洲"
+   ]
+  },
+  {
+   "title": "难民署启动“志在更高”计划 承诺到2035年提供逾14万个高等教育名额",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143328",
+   "source": "联合国新闻",
+   "time": "2026-12-08T12:00:00.000Z",
+   "summary": "联合国难民署与全球高校、政府、企业、学生及难民领袖组成的联盟周二在日内瓦启动“志在更高”（Aiming Higher）计划，旨在扩大难民接受高等教育的机会，消除学习障碍，促进经济融入和自力更生。",
+   "regions": []
+  },
+  {
+   "title": "伊朗抗议活动一周年：人权高专对镇压加剧、死刑激增和经济困境表示关切",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143327",
+   "source": "联合国新闻",
+   "time": "2026-12-08T12:00:00.000Z",
+   "summary": "联合国人权事务高级专员蒂尔克周二表示，过去一年，伊朗人民在权利和自由受到长期限制、国内镇压加剧以及经济困境不断恶化的情况下，承受着日益加深的苦难。他敦促伊朗当局停止镇压，并呼吁各方停止敌对行动，重返谈判桌。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "联合国警告非洲毒品贩运威胁和平与安全 呼吁加强预防和区域合作",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143326",
+   "source": "联合国新闻",
+   "time": "2026-12-08T12:00:00.000Z",
+   "summary": "安理会周二召开关于“非洲毒品贩运对和平与安全的威胁：加强预防与区域合作”的简报会。两位联合国高级官员在会上发出警告：毒品贩运已从刑事司法问题演变为威胁非洲和平、安全与稳定的紧迫挑战。",
+   "regions": [
+    "非洲"
    ]
   },
   {
@@ -1855,6 +2382,14 @@
    ]
   },
   {
+   "title": "Xi calls on China, Poland to open new chapter of friendly cooperation",
+   "link": "https://news.cgtn.com/news/2026-12-08/President-Xi-meets-Polish-PM-1SHWUkCuWSk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T11:23:20.000Z",
+   "summary": "Chinese President Xi Jinping met with Polish Prime Minister Donald Tusk in Beijing on Tuesday. Xi called on the two side…",
+   "regions": []
+  },
+  {
    "title": "克宫：德国提高对乌克兰冲突的直接介入程度",
    "link": "https://sputniknews.cn/20261208/1074536767.html",
    "source": "卫星社中文",
@@ -1888,6 +2423,14 @@
    ]
   },
   {
+   "title": "UN chief calls for action on water security at UN Water Conference",
+   "link": "https://news.cgtn.com/news/2026-12-08/UN-chief-calls-for-action-on-water-security-at-UN-Water-Conference-1SI1jGKAzIc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T11:02:32.000Z",
+   "summary": "United Nations Secretary-General Antonio Guterres on Tuesday called for concerted global action to address water securit…",
+   "regions": []
+  },
+  {
    "title": "俄原子能集团完成“俄罗斯”号新一代原子破冰船核燃料生产工作",
    "link": "https://sputniknews.cn/20261208/1074535236.html",
    "source": "卫星社中文",
@@ -1896,6 +2439,14 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "China, Russia hold new round of strategic security consultation",
+   "link": "https://news.cgtn.com/news/2026-12-08/China-Russia-hold-new-round-of-strategic-security-consultation-1SI4jUn2jiU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T10:57:45.000Z",
+   "summary": "Wang Yi, a member of the Political Bureau of the Communist Party of China Central Committee and director of the Office o…",
+   "regions": []
   },
   {
    "title": "克宫：北约可能扩至乌克兰是展开特别军事行动的首要原因之一",
@@ -1971,6 +2522,17 @@
    "regions": []
   },
   {
+   "title": "【地震 M3.3】227 km SSE of King Cove, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygqbxa",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T10:18:09.037Z",
+   "summary": "美国地质调查局官方监测：227 km SSE of King Cove, Alaska发生 3.3 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "专家：若美国政府停摆乌克兰恐失去每年150亿美元的援助",
    "link": "https://sputniknews.cn/20261208/1074535084.html",
    "source": "卫星社中文",
@@ -2021,6 +2583,14 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "China urges relevant countries to stop weaponizing, militarizing space",
+   "link": "https://news.cgtn.com/news/2026-12-08/China-urges-relevant-countries-to-stop-weaponizing-militarizing-space-1SI0yeJnlfO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T09:36:23.000Z",
+   "summary": "A Chinese defense spokesperson on Tuesday urged relevant countries to abandon their Cold War mentality and refrain from …",
+   "regions": []
   },
   {
    "title": "中欧业界代表热议中欧职业教育与高技能人才发展",
@@ -2107,6 +2677,17 @@
    ]
   },
   {
+   "title": "【地震 M3.6】283 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygnenk",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T08:51:15.198Z",
+   "summary": "美国地质调查局官方监测：283 km ESE of Attu Station, Alaska发生 3.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "俄外交部：俄罗斯从未拒绝谈判而是北约国家领导人破坏谈判",
    "link": "https://sputniknews.cn/20261208/1074534340.html",
    "source": "卫星社中文",
@@ -2164,6 +2745,17 @@
    ]
   },
   {
+   "title": "【地震 M3.2】291 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygmetr",
+   "source": "USGS地震台网",
+   "time": "2026-12-08T08:21:31.796Z",
+   "summary": "美国地质调查局官方监测：291 km ESE of Attu Station, Alaska发生 3.2 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "中国国防部：美方应慎之又慎处理台湾问题",
    "link": "https://sputniknews.cn/20261208/1074533921.html",
    "source": "卫星社中文",
@@ -2172,6 +2764,22 @@
    "regions": [
     "台海"
    ]
+  },
+  {
+   "title": "The Order and Precision of Chinese Car Making",
+   "link": "https://news.cgtn.com/news/2026-12-08/The-Order-and-Precision-of-Chinese-Car-Making-1SHzqrimdIk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T08:14:00.000Z",
+   "summary": "In the first ten months of 2026, China produced 26.32 million vehicles and sold 26.29 million, while exports reached 9.7…",
+   "regions": []
+  },
+  {
+   "title": "A Factory Through a Panoramic Lens: 9.2% Growth, Made Visible",
+   "link": "https://news.cgtn.com/news/2026-12-08/A-Factory-Through-a-Panoramic-Lens-9-2-Growth-Made-Visible-1SHAf9wuQ6c/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T08:13:43.000Z",
+   "summary": "In April 2026, the value-added of China's automobile manufacturing industry by industrial enterprises above designated s…",
+   "regions": []
   },
   {
    "title": "日本右翼企图将中国铭记二战历史与“仇日教育”混为一谈",
@@ -2229,6 +2837,22 @@
    "regions": [
     "亚太"
    ]
+  },
+  {
+   "title": "Media leaders convene in Changsha for North-South dialogue",
+   "link": "https://news.cgtn.com/news/2026-12-08/Media-leaders-convene-in-Changsha-for-North-South-dialogue-1SHDmAeiPPa/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T07:48:21.000Z",
+   "summary": "Media leaders convene in Changsha for North-South dialogue",
+   "regions": []
+  },
+  {
+   "title": "Xi, Icelandic president exchange congratulations on 55 years of ties",
+   "link": "https://news.cgtn.com/news/2026-12-08/Xi-Icelandic-president-exchange-congratulations-on-55-years-of-ties-1SHOWbndeM0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T07:43:37.000Z",
+   "summary": "Chinese President Xi Jinping and Icelandic President Halla Tomasdottir on Tuesday exchanged congratulations on the 55th …",
+   "regions": []
   },
   {
    "title": "中国国防部敦促美国停止将太空变为战场",
@@ -2413,6 +3037,14 @@
    ]
   },
   {
+   "title": "Japan's defense spending ambitions exceed fiscal capacity, expert says",
+   "link": "https://news.cgtn.com/news/2026-12-08/Japan-s-defense-spending-ambitions-exceed-fiscal-capacity-expert-says-1SHCFPh1THi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T05:22:31.000Z",
+   "summary": "Japan's defense spending ambitions exceed fiscal capacity, expert says",
+   "regions": []
+  },
+  {
    "title": "吴彦祖就梁杰财遇袭身亡案发声：应该大声表达愤怒，不能再一味低头隐忍",
    "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744761.shtml",
    "source": "中新网国际",
@@ -2501,6 +3133,22 @@
    ]
   },
   {
+   "title": "NASA’s Roman Space Telescope reveals the universe in first images",
+   "link": "https://news.cgtn.com/news/2026-12-08/NASA-s-Roman-Space-Telescope-reveals-the-universe-in-first-images-1SHzIMEcqSA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T04:14:43.000Z",
+   "summary": "NASA’s Roman Space Telescope reveals the universe in first images",
+   "regions": []
+  },
+  {
+   "title": "Trump threatens to halt Ukraine aid if gov't shuts down",
+   "link": "https://news.cgtn.com/news/2026-12-08/Trump-threatens-to-halt-Ukraine-aid-if-gov-t-shuts-down-1SHACXACpuE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T04:12:20.000Z",
+   "summary": "US President Donald Trump on Monday threatened to withdraw American troops stationed around the world and halt foreign a…",
+   "regions": []
+  },
+  {
    "title": "【地震 M4.1】79 km SSE of Alo, Wallis and Futuna",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxj",
    "source": "USGS地震台网",
@@ -2516,6 +3164,14 @@
    "source": "中新网国际",
    "time": "2026-12-08T03:48:51.000Z",
    "summary": "中新网12月8日电 据路透社7日报道，英伟达、微软和OpenAI正组建一个联盟，帮助用户在不同人工智能(AI)智能体之间交换数据。",
+   "regions": []
+  },
+  {
+   "title": "Moroccan politician calls for sovereignty, equal benefits at G20 Miami",
+   "link": "https://news.cgtn.com/news/2026-12-08/Moroccan-politician-calls-for-sovereignty-equal-benefits-at-G20-Miami-1SHzkEI9KY8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T03:45:57.000Z",
+   "summary": "Developing countries should be able to pursue growth based on mutual respect, solidarity and equal benefits, with their …",
    "regions": []
   },
   {
@@ -2586,6 +3242,14 @@
    "regions": [
     "美洲"
    ]
+  },
+  {
+   "title": "Exclusive: From APEC's table to UNESCO's list",
+   "link": "https://news.cgtn.com/news/2026-12-08/Exclusive-From-APEC-s-table-to-UNESCO-s-list-1SGMcw3oNAk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-08T03:11:07.000Z",
+   "summary": "Exclusive: From APEC's table to UNESCO's list",
+   "regions": []
   },
   {
    "title": "万斯回应美军机坠毁：美国尚未进入大规模作战行动阶段",
@@ -3044,6 +3708,14 @@
  ],
  "cn": [
   {
+   "title": "AI时代，人的不可替代性是什么",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745245.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-08T23:42:24.000Z",
+   "summary": "近日，在媒体发布的“2026年十大流行语”中，“词元”榜上有名。一个专业术语跻身年度流行语，足以说明AI早已走出实验室、跳出技术圈，进入餐桌闲谈、工位热议和会场研讨，成为全民公共话题。“词元”所标记的，不只是一项技术走向大众化，更是AI渗入…",
+   "regions": []
+  },
+  {
    "title": "中俄蒙举行安全事务高级代表会晤",
    "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745223.shtml",
    "source": "中新网中国",
@@ -3253,6 +3925,17 @@
    ]
   },
   {
+   "title": "Vice premier: China welcomes US firms to tap development opportunities",
+   "link": "https://news.cgtn.com/news/2026-12-08/Vice-premier-China-welcomes-US-firms-to-tap-development-opportunities-1SIh429Uz1C/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T14:10:42.000Z",
+   "summary": "Chinese Vice Premier He Lifeng said on Tuesday that China welcomes US enterprises to seize the opportunities presented b…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "山西完成免费产前筛查10.5万余例 减免费用2365万余元",
    "link": "https://www.chinanews.com.cn/sh/2026/12-08/10745167.shtml",
    "source": "中新网社会",
@@ -3273,6 +3956,17 @@
     "非洲",
     "贵阳",
     "贵州"
+   ]
+  },
+  {
+   "title": "China's top legislator meets Polish PM",
+   "link": "https://news.cgtn.com/news/2026-12-08/China-s-top-legislator-meets-Polish-PM-1SIgUrLSbVC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T13:58:36.000Z",
+   "summary": "China's top legislator Zhao Leji met with Polish Prime Minister Donald Tusk in Beijing on Tuesday.",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -3390,6 +4084,17 @@
    ]
   },
   {
+   "title": "How China's Xiamen restores nature and builds a greener city",
+   "link": "https://news.cgtn.com/news/2026-12-08/How-China-s-Xiamen-restores-nature-and-builds-a-greener-city-1SIfM52BlMQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T13:18:56.000Z",
+   "summary": "How China's Xiamen restores nature and builds a greener city",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "赵乐际会见波兰总理图斯克",
    "link": "https://www.chinanews.com.cn/gn/2026/12-08/10745114.shtml",
    "source": "中新网中国",
@@ -3464,6 +4169,38 @@
    "regions": []
   },
   {
+   "title": "Friendships know no borders!",
+   "link": "https://news.cgtn.com/news/2026-12-08/-Friendships-know-no-borders--1SI7gvIXihi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T12:46:55.000Z",
+   "summary": "Friendships know no borders!",
+   "regions": []
+  },
+  {
+   "title": "China slams Japan's acts to deny wartime crimes and atrocities",
+   "link": "https://news.cgtn.com/news/2026-12-08/China-slams-Japan-s-acts-to-deny-wartime-crimes-and-atrocities-1SI9HzSZxtu/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T12:12:01.000Z",
+   "summary": "A Chinese defense ministry spokesperson stressed on Tuesday that Japan's crimes of aggression and atrocities during Worl…",
+   "regions": [
+    "日本",
+    "亚太",
+    "中国"
+   ]
+  },
+  {
+   "title": "China urges Japan to punish Yokohama attacker of Chinese national",
+   "link": "https://news.cgtn.com/news/2026-12-08/China-urges-Japan-to-punish-Yokohama-attacker-of-Chinese-national-1SI9j1qSc8g/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T12:09:36.000Z",
+   "summary": "The Chinese Embassy in Japan said on Tuesday that it had immediately lodged representations with local Japanese police o…",
+   "regions": [
+    "日本",
+    "亚太",
+    "中国"
+   ]
+  },
+  {
    "title": "今年以来山西破获食药假冒伪劣刑事案件1473起 涉案4.5亿余元",
    "link": "https://www.chinanews.com.cn/sh/2026/12-08/10745071.shtml",
    "source": "中新网社会",
@@ -3485,6 +4222,27 @@
    ]
   },
   {
+   "title": "President Xi stresses cultural confidence, creativity",
+   "link": "https://news.cgtn.com/news/2026-12-08/Xi-urges-making-new-advances-in-literature-arts-1SHXIyDuBUs/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T11:24:16.000Z",
+   "summary": "Chinese President Xi Jinping on Tuesday called on the country's artists and writers to strengthen their cultural confide…",
+   "regions": []
+  },
+  {
+   "title": "Xi calls on China, Poland to open new chapter of friendly cooperation",
+   "link": "https://news.cgtn.com/news/2026-12-08/President-Xi-meets-Polish-PM-1SHWUkCuWSk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T11:23:20.000Z",
+   "summary": "Chinese President Xi Jinping met with Polish Prime Minister Donald Tusk in Beijing on Tuesday. Xi called on the two side…",
+   "regions": [
+    "中国",
+    "亚太",
+    "波兰",
+    "欧洲"
+   ]
+  },
+  {
    "title": "中国渤海辽东湾进入今冬海冰期",
    "link": "https://www.chinanews.com.cn/sh/2026/12-08/10745060.shtml",
    "source": "中新网社会",
@@ -3493,6 +4251,19 @@
    "regions": [
     "大连",
     "北海"
+   ]
+  },
+  {
+   "title": "China, Russia hold new round of strategic security consultation",
+   "link": "https://news.cgtn.com/news/2026-12-08/China-Russia-hold-new-round-of-strategic-security-consultation-1SI4jUn2jiU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T10:57:45.000Z",
+   "summary": "Wang Yi, a member of the Political Bureau of the Communist Party of China Central Committee and director of the Office o…",
+   "regions": [
+    "中国",
+    "亚太",
+    "俄罗斯",
+    "俄乌"
    ]
   },
   {
@@ -3557,6 +4328,25 @@
    ]
   },
   {
+   "title": "China will work to build a world free of nuclear weapons",
+   "link": "https://news.cgtn.com/news/2026-12-08/China-will-work-to-build-a-world-free-of-nuclear-weapons-1SHVGudUbv2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T09:41:24.000Z",
+   "summary": "China will work to build a world free of nuclear weapons",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "How much Chinese food can $8 get you?",
+   "link": "https://news.cgtn.com/news/2026-12-08/How-much-Chinese-food-can-8-get-you--1SHY6zfEGME/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T09:40:04.000Z",
+   "summary": "How much Chinese food can $8 get you?",
+   "regions": []
+  },
+  {
    "title": "宁夏银川探路算力词元化交易",
    "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744999.shtml",
    "source": "中新网滚动",
@@ -3589,6 +4379,17 @@
    ]
   },
   {
+   "title": "China urges relevant countries to stop weaponizing, militarizing space",
+   "link": "https://news.cgtn.com/news/2026-12-08/China-urges-relevant-countries-to-stop-weaponizing-militarizing-space-1SI0yeJnlfO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T09:36:23.000Z",
+   "summary": "A Chinese defense spokesperson on Tuesday urged relevant countries to abandon their Cold War mentality and refrain from …",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "文明实践站成传习新阵地：渝东南非遗在重庆酉阳同台“赶集”",
    "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744993.shtml",
    "source": "中新网滚动",
@@ -3606,6 +4407,17 @@
    "time": "2026-12-08T09:35:18.000Z",
    "summary": "中新网锡林郭勒12月8日电 题：一条通途铺进草原深处 牧民少了好多烦心事",
    "regions": []
+  },
+  {
+   "title": "Coming home: International graduates return to China",
+   "link": "https://news.cgtn.com/news/2026-12-08/Coming-home-International-graduates-return-to-China-1SI0qhoOSfS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T09:34:33.000Z",
+   "summary": "Chinese international graduates are returning to China in large numbers after studies abroad, according to recent data. …",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "《首善答卷·展翼十年∣宏图筑城》",
@@ -3706,6 +4518,14 @@
    "regions": [
     "广西"
    ]
+  },
+  {
+   "title": "When snowfall meets ancient splendor",
+   "link": "https://news.cgtn.com/news/2026-12-08/When-snowfall-meets-ancient-splendor-1SHQz6m0ef6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T09:20:58.000Z",
+   "summary": "When snowfall meets ancient splendor",
+   "regions": []
   },
   {
    "title": "省际交界路为何出现“接不上”“走不畅”？如何打通？",
@@ -3922,6 +4742,14 @@
    ]
   },
   {
+   "title": "Cultivating integrity when no one is watching",
+   "link": "https://news.cgtn.com/news/2026-12-08/Cultivating-integrity-when-no-one-is-watching-1SHRAHCY0eY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T08:16:30.000Z",
+   "summary": "\"A gentleman is vigilant even when alone.\" For Chinese officials, this has never been a scholarly maxim, but a daily pra…",
+   "regions": []
+  },
+  {
    "title": "贵州省贵阳市委原常委、政法委原书记彭容江接受审查调查",
    "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744928.shtml",
    "source": "中新网中国",
@@ -3930,6 +4758,28 @@
    "regions": [
     "贵阳",
     "贵州"
+   ]
+  },
+  {
+   "title": "Into Space from Land and Sea - China's reusable rocket development",
+   "link": "https://news.cgtn.com/news/2026-12-08/Into-Space-from-Land-and-Sea-China-s-reusable-rocket-development-1S9dSBVwmgo/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T08:14:07.000Z",
+   "summary": "Two Chinese private space companies. Two different technological approaches.",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "A Factory Through a Panoramic Lens: 9.2% Growth, Made Visible",
+   "link": "https://news.cgtn.com/news/2026-12-08/A-Factory-Through-a-Panoramic-Lens-9-2-Growth-Made-Visible-1SHAf9wuQ6c/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T08:13:43.000Z",
+   "summary": "In April 2026, the value-added of China's automobile manufacturing industry by industrial enterprises above designated s…",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -3942,6 +4792,44 @@
     "珠海",
     "广东"
    ]
+  },
+  {
+   "title": "Media leaders convene in Changsha for North-South dialogue",
+   "link": "https://news.cgtn.com/news/2026-12-08/Media-leaders-convene-in-Changsha-for-North-South-dialogue-1SHDmAeiPPa/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T07:48:21.000Z",
+   "summary": "Media leaders convene in Changsha for North-South dialogue",
+   "regions": []
+  },
+  {
+   "title": "Cinema bridges China and Southeast Asia at Hainan film festival",
+   "link": "https://news.cgtn.com/news/2026-12-08/Cinema-bridges-China-and-Southeast-Asia-at-Hainan-film-festival-1SHQ2x32SVq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T07:45:42.000Z",
+   "summary": "China and ASEAN are turning to cinema to deepen cultural ties. At the ASEAN section film screening and the China-ASEAN F…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Xi, Icelandic president exchange congratulations on 55 years of ties",
+   "link": "https://news.cgtn.com/news/2026-12-08/Xi-Icelandic-president-exchange-congratulations-on-55-years-of-ties-1SHOWbndeM0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T07:43:37.000Z",
+   "summary": "Chinese President Xi Jinping and Icelandic President Halla Tomasdottir on Tuesday exchanged congratulations on the 55th …",
+   "regions": [
+    "冰岛",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "First flock of wintering whooper swans arrives in Qinghai",
+   "link": "https://news.cgtn.com/news/2026-12-08/First-flock-of-wintering-whooper-swans-arrives-in-Qinghai-1SGkHvxvosw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T07:40:06.000Z",
+   "summary": "First flock of wintering whooper swans arrives in Qinghai",
+   "regions": []
   },
   {
    "title": "中方谈太平洋战争爆发85周年：所有爱好和平的国家都应坚守和平底线",
@@ -4033,6 +4921,14 @@
    ]
   },
   {
+   "title": "Life beyond the dialysis room",
+   "link": "https://news.cgtn.com/news/2026-12-08/Life-beyond-the-dialysis-room-1SHB3gjR50A/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T07:03:16.000Z",
+   "summary": "Life beyond the dialysis room",
+   "regions": []
+  },
+  {
    "title": "山东长岛南北长山旅游景区获评国家5A级旅游景区",
    "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744828.shtml",
    "source": "中新网社会",
@@ -4050,6 +4946,29 @@
    "time": "2026-12-08T07:00:13.000Z",
    "summary": "中新网12月8日电 厄尔尼诺是热带太平洋海温异常变化引起的气候现象，会影响全球大气环流，可能增加部分地区冬季气温偏高的概率。但我国冬季气温还受到东亚冬季风、冷空气活动等多种因素共同影响。",
    "regions": []
+  },
+  {
+   "title": "Indonesian envoy on wuxia and the China-ASEAN screen connection",
+   "link": "https://news.cgtn.com/news/2026-12-08/Indonesian-envoy-on-wuxia-and-the-China-ASEAN-screen-connection-1SHKrYMIqE8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T06:48:53.000Z",
+   "summary": "Dr. Irene, Indonesia's vice ambassador to China, has joined the ASEAN section film screening and the China-ASEAN Film an…",
+   "regions": [
+    "印尼",
+    "亚太",
+    "中国"
+   ]
+  },
+  {
+   "title": "Mixed-media artist explores fusion of ceramics and painting",
+   "link": "https://news.cgtn.com/news/2026-12-08/Mixed-media-artist-explores-fusion-of-ceramics-and-painting-1SHMimA4yZi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T06:45:20.000Z",
+   "summary": "Artist Zhang Yanni, a native of Jiangxi Province, a renowned ceramic producing region in China, recently showcased her e…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "直达航展中心！坐动车观展的出行攻略来了！",
@@ -4096,6 +5015,52 @@
    "regions": []
   },
   {
+   "title": "Airshow China marks 30 years with record range of exhibits",
+   "link": "https://news.cgtn.com/news/2026-12-08/Airshow-China-marks-30-years-with-record-range-of-exhibits-1SHHtRITJi8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T05:46:46.000Z",
+   "summary": "Airshow China marks 30 years with record range of exhibits",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Shanxi Loongs end Beijing Ducks' perfect start with 5th straight win",
+   "link": "https://news.cgtn.com/news/2026-12-08/Shanxi-Loongs-end-Beijing-Ducks-perfect-start-with-5th-straight-win-1SHvdR5pU2Y/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T05:38:45.000Z",
+   "summary": "Shanxi Loongs end Beijing Ducks' perfect start with 5th straight win",
+   "regions": []
+  },
+  {
+   "title": "Behind the Curtain: When the 'koi' dance defies gravity",
+   "link": "https://news.cgtn.com/news/2026-12-08/Behind-the-Curtain-When-the-koi-dance-defies-gravity-1SGkdspCnjG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T05:06:49.000Z",
+   "summary": "Against a vivid green backdrop, dancers glide through the air, trailing flowing red silk that mimics the graceful moveme…",
+   "regions": []
+  },
+  {
+   "title": "Moroccan politician calls for sovereignty, equal benefits at G20 Miami",
+   "link": "https://news.cgtn.com/news/2026-12-08/Moroccan-politician-calls-for-sovereignty-equal-benefits-at-G20-Miami-1SHzkEI9KY8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T03:45:57.000Z",
+   "summary": "Developing countries should be able to pursue growth based on mutual respect, solidarity and equal benefits, with their …",
+   "regions": []
+  },
+  {
+   "title": "Airshow China: Robot wolves and humanoid soldiers make debut",
+   "link": "https://news.cgtn.com/news/2026-12-08/Airshow-China-Robot-wolves-and-humanoid-soldiers-make-debut-1SGPrhD78w8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T03:32:28.000Z",
+   "summary": "Airshow China: Robot wolves and humanoid soldiers make debut",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "合力共护“校园餐”安全（贯彻五中全会精神一线见闻）",
    "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744727.shtml",
    "source": "中新网社会",
@@ -4104,6 +5069,33 @@
    "regions": [
     "哈尔滨",
     "黑龙江"
+   ]
+  },
+  {
+   "title": "Exclusive: From APEC's table to UNESCO's list",
+   "link": "https://news.cgtn.com/news/2026-12-08/Exclusive-From-APEC-s-table-to-UNESCO-s-list-1SGMcw3oNAk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T03:11:07.000Z",
+   "summary": "Exclusive: From APEC's table to UNESCO's list",
+   "regions": []
+  },
+  {
+   "title": "Chinese physicist Huang Yanping named on Nature's 10 list for 2026",
+   "link": "https://news.cgtn.com/news/2026-12-08/Chinese-physicist-Huang-Yanping-named-on-Nature-s-10-list-for-2026-1SHpmws68PS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T03:08:22.000Z",
+   "summary": "Chinese physicist Huang Yanping named on Nature's 10 list for 2026",
+   "regions": []
+  },
+  {
+   "title": "China's C919 aircraft secures over 200 orders at Airshow China",
+   "link": "https://news.cgtn.com/news/2026-12-08/China-s-C919-aircraft-secures-over-200-orders-at-Airshow-China-1SHp73Vghby/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T03:05:43.000Z",
+   "summary": "China's C919 aircraft secures over 200 orders at Airshow China",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -4283,6 +5275,17 @@
    "time": "2026-12-08T12:55:56.000Z",
    "summary": "中新网大连12月8日电 (记者 杨毅)12月7日，恒力重工为国际知名船东举行五艘114000载重吨LR2型成品油轮命名仪式，其中三艘于该日签字交付，刷新了造船行业内船厂为同一船东同日批量交付大型远洋船舶的纪录。",
    "regions": []
+  },
+  {
+   "title": "China's zero tariffs bring African coffee to more markets",
+   "link": "https://news.cgtn.com/news/2026-12-08/China-s-zero-tariffs-bring-African-coffee-to-more-markets-1SHZbhYxcSA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T12:52:38.000Z",
+   "summary": "China's zero tariffs bring African coffee to more markets",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "纽约地铁悲剧折射美国治安困局",
@@ -4564,6 +5567,17 @@
    "regions": []
   },
   {
+   "title": "The Order and Precision of Chinese Car Making",
+   "link": "https://news.cgtn.com/news/2026-12-08/The-Order-and-Precision-of-Chinese-Car-Making-1SHzqrimdIk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T08:14:00.000Z",
+   "summary": "In the first ten months of 2026, China produced 26.32 million vehicles and sold 26.29 million, while exports reached 9.7…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "（经济观察）加力“四稳”，中国酝酿宏观政策提效",
    "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744897.shtml",
    "source": "中新网财经",
@@ -4660,6 +5674,17 @@
    "regions": []
   },
   {
+   "title": "Big business on small screens in China's digital economy",
+   "link": "https://news.cgtn.com/news/2026-12-08/Big-business-on-small-screens-in-China-s-digital-economy-1SHMse60jJK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-08T06:59:16.000Z",
+   "summary": "Big business on small screens in China's digital economy",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "银行计息每年将多出5天，“含金量”高在哪？",
    "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744808.shtml",
    "source": "中新网财经",
@@ -4710,5 +5735,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-08T21:41:47.280Z"
+ "updatedAt": "2026-12-09T06:21:20.200Z"
 }
