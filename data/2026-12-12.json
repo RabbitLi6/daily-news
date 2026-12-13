@@ -2,6 +2,358 @@
  "date": "2026-12-12",
  "tech": [
   {
+   "title": "爱奇艺秀场服务将于 12 月 16 日下线，用户可将奇豆余额转换为奇点",
+   "link": "https://www.ithome.com/1/041/076.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:59:11.000Z",
+   "summary": "IT之家 12 月 13 日消息，爱奇艺 App 发布公告，宣布平台秀场服务将于 12 月 16 日下线，用户无法在爱奇艺平台进行奇豆的充值及消费使用。自 2026 年 9 月 16 日起至 2027 年 2 月 15 日，爱奇艺平台已开放…",
+   "regions": []
+  },
+  {
+   "title": "希捷明年 HDD 产能已售罄：持续涨价试探需求，毛利率攀升至 60%",
+   "link": "https://www.ithome.com/1/041/075.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:55:06.000Z",
+   "summary": "IT之家 12 月 13 日消息，希捷（Seagate）未来一年的 HDD 产能已全部售罄，并据此敲定了出货量、交付时间表及定价。关于定价，该公司表示目前尚未触及产品的价格上限，因为客户愿意支付更高的价格。据 Digitimes 报道，尽管…",
+   "regions": []
+  },
+  {
+   "title": "苹果 Apple Pay 在美国市场正式接入 PayPal“先买后付”服务，购买商品可申请分期付款方案",
+   "link": "https://www.ithome.com/1/041/074.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:52:45.000Z",
+   "summary": "IT之家 12 月 13 日消息，据 MacRumors 报道，苹果 Apple Pay 现已正式在美国市场接入 PayPal“先买后付（Pay Later）”服务，用户在购买商品时选择分期付款，进一步降低一次性支付的压力。 启用该功能后，…",
+   "regions": []
+  },
+  {
+   "title": "CDPR 为《赛博朋克 2077》推出 2.51 版本补丁，将 18 名模组开发者列入制作人员名单",
+   "link": "https://www.ithome.com/1/041/073.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:48:06.000Z",
+   "summary": "IT之家 12 月 13 日消息，CD Projekt Red 近日更新《赛博朋克 2077》游戏制作人员名单，将 18 名社区模组（Mod）开发者的名字加入其中，以表彰他们为游戏模组生态建设作出的贡献。这些开发者此前参与制作了模组所依赖的…",
+   "regions": []
+  },
+  {
+   "title": "离谱操作！玩家已在《GTA 6》游戏内手机成功运行《GTA：罪恶都市》",
+   "link": "https://www.ithome.com/1/041/072.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:46:58.000Z",
+   "summary": "IT之家 12 月 13 日消息，《GTA 6》在 PC 端不仅还没正式发售，甚至连官方消息都还没公布，但模组制作者（Modders）就已经开始疯狂试探技术的边界了。现在，玩家居然能在《GTA 6》的游戏内手机上运行原版《GTA：罪恶都市》…",
+   "regions": []
+  },
+  {
+   "title": "CDPR 确认基努 · 里维斯将为《赛博朋克》全新动画《Cyberpunk：Night City Stories》强尼 · 银手配音",
+   "link": "https://www.ithome.com/1/041/071.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:40:09.000Z",
+   "summary": "IT之家 12 月 13 日消息，CD Projekt Red 在 TGA 2026 中正式公布了《赛博朋克》系列全新动画作品《Cyberpunk: Night City Stories》，作品以《赛博朋克 2077》的世界观为背景，采用动…",
+   "regions": []
+  },
+  {
+   "title": "研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标",
+   "link": "https://www.ithome.com/1/041/070.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:37:29.000Z",
+   "summary": "IT之家 12 月 13 日消息，在对 AWS 环境进行安全评估时，AI 智能体被电子游戏“带偏”了。在一项旨在探究此类干扰能否延缓 AI 驱动的网络攻击的实验中，这些智能体在玩游戏上耗费了大量的时间和资源。 这项测试由网络安全威胁欺骗公司…",
+   "regions": []
+  },
+  {
+   "title": "《塞尔达传说：时之笛》重制版第三方 PC 移植项目 Longshot 取得新进展：性能改进、原生支持 Steam Deck 游戏掌机",
+   "link": "https://www.ithome.com/1/041/069.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:33:03.000Z",
+   "summary": "IT之家 12 月 13 日消息，据外媒 wccftech 报道，《塞尔达传说：时之笛》重制版非官方 PC 移植项目 Longshot 近期取得重大进展，在游戏性能和画面表现方面均得到明显提升。 IT之家获悉，Longshot 是基于此前由…",
+   "regions": []
+  },
+  {
+   "title": "美国得州三分之二拟建数据中心暂无客户，“幽灵”AI 项目或推高居民电价",
+   "link": "https://www.ithome.com/1/041/068.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:25:52.000Z",
+   "summary": "IT之家 12 月 13 日消息，美国得克萨斯州的一个监管机构发现，在申请接入电网的 429 个数据中心中，有 286 个尚未找到客户，占申请总数的三分之二（67%）。 负责管理该州电网的独立运营商 —— 得州电力可靠性委员会（ERCOT）…",
+   "regions": []
+  },
+  {
+   "title": "IT早报 1213：华为今年营收有望首破万亿；Kimi 与昇腾超节点完成训推适配；曝华为鸿蒙电脑侧载能力已开放；民航拟要求持新国标认证充电宝乘国际航班...",
+   "link": "https://www.ithome.com/1/041/067.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:24:10.000Z",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 13 日星期日，今天的重要科技资讯有： 1. 历史最高值！华为今年营收有望首破万亿元，徐直军称昇腾发货已超百万 内容提到，华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史…",
+   "regions": []
+  },
+  {
+   "title": "徐直军：明后年华为终端可能遇到暂时困难",
+   "link": "https://www.ithome.com/1/041/066.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:19:23.000Z",
+   "summary": "IT之家 12 月 13 日消息，据财联社报道，华为轮值董事长徐直军日前表示， 由于存储大幅涨价及全球消费低迷，华为终端明后年可能遇到暂时困难 。 他提到，华为的应对策略是把 AI 与终端结合起来，打造精品，让鸿蒙终端的智能化竞争力、智能化…",
+   "regions": []
+  },
+  {
+   "title": "吴恩达：警惕以 AI 安全之名打压开源竞争",
+   "link": "https://www.ithome.com/1/041/065.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:17:00.000Z",
+   "summary": "IT之家 12 月 13 日消息，美国立法者和科技巨头们正推动对人工智能（AI）实施更严格的监管，但外界对他们的真实动机并非全都买账。尽管支持者将新限制措施包装在“国家安全”和“公共安全”的名义下，但知名研究人员认为，这显然是为了将规模较小…",
+   "regions": []
+  },
+  {
+   "title": "继首站泰国后：小米米家空调「数字抽真空」服务官宣在马来西亚上线",
+   "link": "https://www.ithome.com/1/041/064.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:10:28.000Z",
+   "summary": "IT之家 12 月 13 日消息，小米集团大家电部总经理单联瑜昨日宣布， 米家空调数字抽真空服务在马来西亚正式上线 。 单联瑜表示，2026 年， 米家空调在马来西亚的销量同比增长 314% 。小米正在加快脚步，把这项服务覆盖到更多海外市场…",
+   "regions": []
+  },
+  {
+   "title": "OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明",
+   "link": "https://www.ithome.com/1/041/063.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:08:05.000Z",
+   "summary": "IT之家 12 月 13 日消息，当地时间周六，OpenAI 公布了对十多个长期悬而未决的数学问题的解决方案，进一步扩充了这家 AI 巨头宣称已攻克的重大数学谜题名单。 OpenAI 表示，其模型在本次发布中解决的问题包括广义黎曼猜想（ex…",
+   "regions": []
+  },
+  {
+   "title": "部分经销商开始打折销售《GTA6》兑换码，游戏标准版价格从 79.99 美元降至 69.99 美元",
+   "link": "https://www.ithome.com/1/041/062.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:05:03.000Z",
+   "summary": "IT之家 12 月 13 日消息，Rockstar Games 于 11 月 19 日正式推出《GTA 6》，游戏登陆 PS5 和 XBOX Series X｜S 平台，发售后迅速吸引数百万玩家，创下相当亮眼的首发成绩。考虑到该作的超高人气…",
+   "regions": []
+  },
+  {
+   "title": "美国配送无人机大规模扩张，居民噪音投诉量激增",
+   "link": "https://www.ithome.com/1/041/061.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:01:40.000Z",
+   "summary": "IT之家 12 月 13 日消息，亚马逊（Amazon）、Wing、Zipline 等公司在 2026 年将配送无人机业务扩展至全美各地，与此同时，美国联邦航空管理局（FAA）收到的噪音投诉量比去年增加了近 300 起。由社区主导的无人机追…",
+   "regions": []
+  },
+  {
+   "title": "极星旗下首款纯电动车型 Polestar 2 停产，CEO 预热新一代车型将于 2027 年推出",
+   "link": "https://www.ithome.com/1/041/060.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T23:00:21.000Z",
+   "summary": "IT之家 12 月 13 日消息，据外媒 carbuzz 报道，电动汽车制造商极星（Polestar）现已正式结束旗下首款纯电动车型极星 2 的生产，官方计划于 2027 年正式发布新一代极星 2。 极星 CEO 迈克尔 · 洛舍勒表示“极…",
+   "regions": []
+  },
+  {
+   "title": "天马天工屏用户突破 1500 万，覆盖 OPPO、荣耀、vivo、小米等旗舰机型",
+   "link": "https://www.ithome.com/1/041/059.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T22:57:47.000Z",
+   "summary": "IT之家 12 月 13 日消息，天马微电子官方宣布，截至 2026 年 11 月底， 天马天工屏的旗舰用户已突破 1500 万 ，OPPO、荣耀、vivo、小米等多款旗舰相继搭载。 据介绍，2025 年 9 月，天马高端 OLED 技术品…",
+   "regions": []
+  },
+  {
+   "title": "《GTA6》演员：如果 Rockstar 延后新版《GTAOL》上线时间，开发团队有望获得更多精力投入单人 DLC",
+   "link": "https://www.ithome.com/1/041/058.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T22:53:39.000Z",
+   "summary": "IT之家 12 月 13 日消息，Rockstar 可能要到 2027 年夏季甚至更晚才会推出新一代《GTA Online》。这一消息令部分玩家感到失望，但也有不少玩家更希望 Rockstar 为《GTA 6》推出单人剧情 DLC。对此，在…",
+   "regions": []
+  },
+  {
+   "title": "超越宝马 M4 CSL，梅赛德斯‑AMG CLE 646 刷新纽北中型车圈速纪录",
+   "link": "https://www.ithome.com/1/041/057.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T22:47:02.000Z",
+   "summary": "IT之家 12 月 13 日消息，宝马 M4 CSL 已经不再保持纽博格林北环赛道（Nordschleife）的中型车圈速纪录了。梅赛德斯-AMG CLE 646 跑出了 7:14.616 的成绩，比 M4 CSL 此前保持了三年多的 7:…",
+   "regions": []
+  },
+  {
+   "title": "微软 XBOX 部门内部调查问卷泄露：员工对管理层信任度持续下降",
+   "link": "https://www.ithome.com/1/041/056.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T22:45:18.000Z",
+   "summary": "IT之家 12 月 13 日消息，尽管微软 XBOX 近年来经历了多轮裁员和管理层调整，但直到今年 2 月，Asha Sharma 才正式接任 XBOX CEO，Matt Booty 则出任首席内容官（CCO）。上任后，两人迅速推出一系列重…",
+   "regions": []
+  },
+  {
+   "title": "《巫师 4》TGA 2026 公布首支剧情预告片后愿望单突破百万，Lady Gaga 确认参演游戏",
+   "link": "https://www.ithome.com/1/041/055.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T22:39:56.000Z",
+   "summary": "IT之家 12 月 13 日消息，据外媒 insider-gaming 报道，自 TGA2026 公布首支剧情预告片后，目前《巫师 4》（The Witcher 4）的愿望单数量已经突破 100 万份。 相应预告片不仅展示了全新的实机画面，…",
+   "regions": []
+  },
+  {
+   "title": "领克预告首款量产性能 SUV，配车顶激光雷达",
+   "link": "https://www.ithome.com/1/041/054.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T15:23:23.000Z",
+   "summary": "IT之家 12 月 12 日消息，领克 900L 旗舰大七座 SUV 今晚发布，本次发布会还预告了一款新车 —— 首款量产性能 SUV。 预告视频显示了车身侧面设计，可以看到新车采用较为低趴的造型设计，车顶搭载激光雷达，预计支持高阶辅助驾驶…",
+   "regions": []
+  },
+  {
+   "title": "FIA 国际汽联主席为比亚迪仰望 U9X 颁发证书，503.17km/h 刷新全球量产纯电汽车单向极速纪录",
+   "link": "https://www.ithome.com/1/041/053.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T15:06:26.000Z",
+   "summary": "IT之家 12 月 12 日消息，12 月 12 日，2026 FIA 国际汽联年度颁奖盛典（FIA Awards）在上海西岸国际会展中心举行，这是该盛典首次落地中国。 据比亚迪官方透露，活动现场，FIA 主席穆罕默德 · 本 · 苏拉耶姆…",
+   "regions": []
+  },
+  {
+   "title": "科学家首次实现自由电子与光子之间的量子纠缠",
+   "link": "https://www.ithome.com/1/041/052.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T15:05:05.000Z",
+   "summary": "IT之家 12 月 12 日消息，德国马克斯 · 普朗克多学科科学研究所与哥廷根大学的研究人员近日实现了一项量子物理领域的新突破：首次在实验中实现自由电子与光子之间的量子纠缠，并利用电子显微镜对这一纠缠态进行了制备和测量。相关成果已于当地时…",
+   "regions": []
+  },
+  {
+   "title": "AYANEO Controller FLEX 拉伸手柄发布：TMR 摇杆 + 霍尔扳机、双磁悬浮马达，首发 399 元",
+   "link": "https://www.ithome.com/1/041/051.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T15:02:09.000Z",
+   "summary": "IT之家 12 月 12 日消息，AYANEO Controller FLEX 拉伸手柄今晚正式发布，提供曜石黑、冰魄白两种配色，定价 599 元， 首发价 399 元 。 据介绍，作为 AYANEO 首款专业级拉伸手柄，Controlle…",
+   "regions": []
+  },
+  {
+   "title": "马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入",
+   "link": "https://www.ithome.com/1/041/050.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T14:58:27.000Z",
+   "summary": "IT之家 12 月 12 日消息，埃隆 · 马斯克旗下隧道挖掘公司 The Boring Company 今日宣布，已完成拉斯维加斯 Vegas Loop 地下交通网络的一段新隧道施工。 这条隧道未来投入使用后，将为 Vegas Loop …",
+   "regions": []
+  },
+  {
+   "title": "GitHub 公布 5 月安全事件调查结果：黑客通过恶意 VS Code 扩展窃取凭证，约 4300 个内部代码仓库遭窃",
+   "link": "https://www.ithome.com/1/041/049.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T14:49:04.000Z",
+   "summary": "IT之家 12 月 12 日消息，GitHub 首席信息安全官（CISO）亚历克西斯 · 威尔士（Alexis Wales）于当地时间 12 月 10 日发布调查更新称，攻击者在 2026 年 5 月发生的一起安全事件中，窃取了约 4300…",
+   "regions": []
+  },
+  {
+   "title": "微软停止向 Win10 用户推送 Microsoft 365 新功能，并计划回滚至 2608 版",
+   "link": "https://www.ithome.com/1/041/048.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T14:40:06.000Z",
+   "summary": "IT之家 12 月 12 日消息，微软计划将部分运行 Windows 10、Windows Server 2019 和 Windows Server 2022 的设备上的 Microsoft 365 Apps 回滚至 2608 版。 该版本…",
+   "regions": []
+  },
+  {
+   "title": "消息称荣耀 2027 年 15000mAh± 电池已启动量产可行性评估",
+   "link": "https://www.ithome.com/1/041/047.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T14:06:58.000Z",
+   "summary": "IT之家 12 月 12 日消息，据博主 @数码闲聊站 今日爆料，荣耀 Power3 搭载 14000mAh 电池并非终点，2027 年 15000mAh± 已启动量产可行性评估。 据其透露，春节前预计有四家推出 6 台万级大电池，其中性能…",
+   "regions": []
+  },
+  {
+   "title": "“马东铁”开通运营，中国标准轨距客运动车组首次在马来西亚投入商用",
+   "link": "https://www.ithome.com/1/041/046.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T13:55:49.000Z",
+   "summary": "IT之家 12 月 12 日消息，据央视新闻报道，今天（12 日），马来西亚东海岸铁路（ECRL，简称马东铁）一期工程 —— 哥打巴鲁至鹅唛段正式开通运营。 作为中马高质量共建“一带一路”的旗舰项目，“马东铁”线路设计全长约 665 公里，…",
+   "regions": []
+  },
+  {
+   "title": "消息称特斯拉 20 万美元年薪挖角三星工程师，底薪高出近 70%",
+   "link": "https://www.ithome.com/1/041/045.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T13:38:45.000Z",
+   "summary": "IT之家 12 月 12 日消息，据韩媒《每日经济新闻》12 月 10 日报道，三星电子美国得州奥斯汀、泰勒工厂正面临资深工程师流失，特斯拉、台积电及多家 AI 数据中心运营商正在高薪挖角。 报道称，一名拥有 5 年工作经验的三星工程师于 …",
+   "regions": []
+  },
+  {
+   "title": "光荣特库摩宣布《三国志 15》全力开发中，将带来前所未见的进化",
+   "link": "https://www.ithome.com/1/041/043.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T13:08:27.000Z",
+   "summary": "IT之家 12 月 12 日消息，光荣特库摩今日发布了《三国志》系列 40 周年纪念视频。并宣布《三国志 15》目前正在全力开发中，并表示新作将带来“前所未见的进化”。 《三国志》系列于 1985 年 12 月 10 日推出首部作品，至今已…",
+   "regions": []
+  },
+  {
+   "title": "消息称三星 Galaxy S27 Ultra 开启防窥后，亮度比上代提高 40%",
+   "link": "https://www.ithome.com/1/041/042.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T13:07:08.000Z",
+   "summary": "IT之家 12 月 12 日消息，据博主 @i冰宇宙 今日爆料，三星 Galaxy S27 Ultra 的防窥屏 2.0 将带来改善：开启防窥后，亮度比上代提高 40%。 IT之家注意到，消息源 Lanzuk 此前爆料称三星 Galaxy …",
+   "regions": []
+  },
+  {
+   "title": "漫威宣布《复仇者联盟 5》预售票房破 2 亿，中国内地 12 月 16 日全球领先上映",
+   "link": "https://www.ithome.com/1/041/041.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T13:01:06.000Z",
+   "summary": "IT之家 12 月 12 日消息，漫威影业今日宣布《复仇者联盟 5》预售票房破 2 亿，中国内地将于 12 月 16 日全球领先上映。 《复仇者联盟 5》电影票预售于 12 月 4 日正式开启 ，影片将讲述多元宇宙的故事，会链接 X 战警、…",
+   "regions": []
+  },
+  {
+   "title": "华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用性、支撑下一代模型预训练",
+   "link": "https://www.ithome.com/1/041/040.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T12:51:41.000Z",
+   "summary": "IT之家 12 月 12 日现场消息，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，今日在北京中关村国际创新中心举办。 大会现场，华为副总裁、计算产品线总裁张熙伟发表致辞。他表示，AI 产业的发展充满想象和机遇，向上的高…",
+   "regions": []
+  },
+  {
+   "title": "原道 B90 动圈平头耳机开售：14.8mm 动圈、类钢琴烤漆幻彩腔体，249 元起",
+   "link": "https://www.ithome.com/1/041/039.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T12:37:06.000Z",
+   "summary": "IT之家 12 月 12 日消息，原道 B90 动圈平头耳机现已开售， 售价 249 元起 ： 3.5mm 无麦：249 元 3.5mm 带麦：259 元 4.4mm 平衡：269 元 这款耳机搭载 14.8mm 全频动圈单元，振膜部分采用…",
+   "regions": []
+  },
+  {
+   "title": "领克 900L 旗舰大七座 SUV 上市：全系标配 EM-P 900V 超级电混，限时置换价 28.98 万元起",
+   "link": "https://www.ithome.com/1/041/037.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T12:35:43.000Z",
+   "summary": "IT之家 12 月 12 日消息，领克 900L 旗舰大七座 SUV 上市，搭载 900V 超级电混，共推出四款车型，官方指导价 30.98 万元起，限时置换价 28.98 万元起。 320 长续航 Halo 官方指导价 30.98 万元，…",
+   "regions": []
+  },
+  {
+   "title": "DeepSeek Harness 0.3.0 首个候选版本发布：支持 QQ、Telegram、飞书等插件，在群聊中收发消息",
+   "link": "https://www.ithome.com/1/041/036.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T12:31:45.000Z",
+   "summary": "IT之家 12 月 12 日消息，DeepSeek Harness 0.3.0-rc.1 版本今日正式发布。 作为 0.3.0 系列的首个候选版本，本次更新汇总了自 v0.2.2-rc.5 以来的主要变化，涉及新功能、交互体验、问题修复及开…",
+   "regions": []
+  },
+  {
+   "title": "海康威视：终止分拆控股子公司海康机器人上市",
+   "link": "https://www.ithome.com/1/041/035.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T12:26:56.000Z",
+   "summary": "IT之家 12 月 12 日消息，海康威视 12 月 11 日晚间公告称，公司董事会审议通过议案， 同意终止分拆所属控股子公司杭州海康机器人股份有限公司至深交所创业板上市并撤回相关上市申请文件 。 公司承诺自公告披露之日起一个月内，不再筹划…",
+   "regions": []
+  },
+  {
+   "title": "AI新时代 共建新生态，2026昇腾开源软件大会在京成功举办",
+   "link": "https://www.oschina.net/news/504237",
+   "source": "开源中国",
+   "time": "2026-12-12T12:19:37.000Z",
+   "summary": "[中国，北京，12月12日]以“AI新时代 共建新生态”为主题的2026昇腾开源软件大会，在北京中关村国际创新中心成功举办。大会现场，汇聚头部模型厂商、行业客户与业界主流三方社区分享基于昇腾开源软件的前沿实践，深度拆解前沿技术与落地创新成果…",
+   "regions": []
+  },
+  {
+   "title": "惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存",
+   "link": "https://www.ithome.com/1/041/033.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T12:15:12.000Z",
+   "summary": "IT之家 12 月 12 日消息，惠普本周新推出了一款 Z2 Mini G3a 迷你工作站，采用 AMD 锐龙 AI Max PRO 400 系列处理器平台，最高可选锐龙 AI Max+ PRO 495 处理器，并提供最高 192GB LP…",
+   "regions": []
+  },
+  {
+   "title": "蔚来萤火虫「glow rod」收藏版车型开售：全球仅 3 台，整车售 18.18 万元",
+   "link": "https://www.ithome.com/1/041/031.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T11:58:53.000Z",
+   "summary": "IT之家 12 月 12 日消息，蔚来萤火虫「glow rod」收藏版车型今日 20:00 准时开售，全球限量 3 台。目前，firefly 萤火虫 App 专属活动页现已开放，可提前完成个人信息预填。 据介绍，该车以蔚来设计高级副总裁 K…",
+   "regions": []
+  },
+  {
+   "title": "比亚迪方程豹钛 6 谍照曝光：延续方盒子设计，预计明年上半年推出",
+   "link": "https://www.ithome.com/1/041/030.htm",
+   "source": "IT之家",
+   "time": "2026-12-12T11:55:34.000Z",
+   "summary": "IT之家 12 月 12 日消息，小红书博主“战神之音”今日分享了一张比亚迪方程豹新车的谍照，预计为方程豹钛 6 车型，头顶激光雷达，延续方盒子设计。 IT之家注意到，比亚迪方程豹总经理熊甜波在 2026 广州车展期间接受采访时透露，方程豹…",
+   "regions": []
+  },
+  {
    "title": "神牛推出糖果闪光灯 Rainbow Candy：重约 37g、单触点设计，168 元",
    "link": "https://www.ithome.com/1/040/988.htm",
    "source": "IT之家",
@@ -507,6 +859,752 @@
   }
  ],
  "world": [
+  {
+   "title": "【地震 M2.6】78 km E of Ugashik, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypatet",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T23:35:18.049Z",
+   "summary": "美国地质调查局官方监测：78 km E of Ugashik, Alaska发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "中使馆：20余名中国公民在塞尔维亚军工厂爆炸事故中受伤",
+   "link": "https://sputniknews.cn/20261213/1074629464.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T23:25:41.000Z",
+   "summary": "当地时间12月12日凌晨，塞尔维亚首都贝尔格莱德郊区巴里奇地区一军工厂发生重大爆炸事故，已造成11人死亡，1772人受伤。据中国驻塞尔维亚大使馆消息，20余名中国公民在事故中受伤。",
+   "regions": []
+  },
+  {
+   "title": "【地震 M3.7】234 km WSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xd",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T22:59:42.669Z",
+   "summary": "美国地质调查局官方监测：234 km WSW of Adak, Alaska发生 3.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.2】23 km NNE of Semboku, Japan",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ww",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T22:09:42.379Z",
+   "summary": "美国地质调查局官方监测：23 km NNE of Semboku, Japan发生 4.2 级地震，震源深度 未知。",
+   "regions": [
+    "日本",
+    "亚太"
+   ]
+  },
+  {
+   "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747651.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-12T22:08:57.000Z",
+   "summary": "当地时间12月12日，中国驻塞尔维亚大使馆发布安全提醒。当天凌晨，贝尔格莱德郊区奥布雷诺瓦茨区一家军工厂发生爆炸，附近两家中资企业受到波及，20余名中方员工不同程度受伤，均无生命危险。塞消防、警察、医务人员赴现场救援，火势已得到控制，善后工…",
+   "regions": []
+  },
+  {
+   "title": "特朗普签署短期拨款法案 避免美国政府停摆",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747650.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-12T22:07:03.000Z",
+   "summary": "当地时间12月12日，美国总统特朗普签署短期拨款法案，避免联邦政府停摆，并为大部分联邦政府机构提供资金至2027年3月19日。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "以色列总理任命新任驻美大使",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747649.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-12T21:59:52.000Z",
+   "summary": "当地时间12月12日，据美国方面消息，以色列总理埃森科特当天任命现任以色列驻德国大使罗恩·普罗索尔为新任驻美国大使。以色列官员表示，这项任命由埃森科特和新任外交部长拉皮德共同决定。",
+   "regions": [
+    "中东",
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "全球有记录在世最长寿老人卡特哈姆离世 享年117岁",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747648.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-12T21:58:08.000Z",
+   "summary": "中新社伦敦12月12日电 (记者 欧阳开宇)世界长寿纪录研究机构朗维奎斯特12日发布消息称，此前被认定为全球有记录在世最长寿者的英国女性埃塞尔·卡特哈姆，已于当地时间10日去世，享年117岁零111天。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M5.3】south of the Fiji Islands",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T21:52:03.000Z",
+   "summary": "美国地质调查局官方监测：south of the Fiji Islands发生 5.3 级地震，震源深度 未知。",
+   "regions": [
+    "斐济",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M2.9】14 km NNW of Lee Vining, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477451",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T21:49:02.500Z",
+   "summary": "美国地质调查局官方监测：14 km NNW of Lee Vining, CA发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M4.8】131 km WSW of Nikolski, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wn",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T21:22:29.748Z",
+   "summary": "美国地质调查局官方监测：131 km WSW of Nikolski, Alaska发生 4.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.9】41 km WSW of Panguna, Papua New Guinea",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wj",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T20:37:54.448Z",
+   "summary": "美国地质调查局官方监测：41 km WSW of Panguna, Papua New Guinea发生 4.9 级地震，震源深度 未知。",
+   "regions": [
+    "巴布亚新几内亚",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M4.5】268 km NW of Abepura, Indonesia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wd",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T19:38:47.454Z",
+   "summary": "美国地质调查局官方监测：268 km NW of Abepura, Indonesia发生 4.5 级地震，震源深度 未知。",
+   "regions": [
+    "印尼",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M4.3】287 km WNW of Houma, Tonga",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wb",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T19:16:25.923Z",
+   "summary": "美国地质调查局官方监测：287 km WNW of Houma, Tonga发生 4.3 级地震，震源深度 未知。",
+   "regions": [
+    "汤加",
+    "亚太"
+   ]
+  },
+  {
+   "title": "特朗普：梁杰财家属抵美，将参加葬礼",
+   "link": "https://sputniknews.cn/20261213/1074629340.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T19:16:06.000Z",
+   "summary": "美国总统特朗普在社交平台“真实社交”上发文称，在纽约地铁遭袭后不治身亡的中国厨师梁杰财的家属已抵达美国，将于周五出席葬礼。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "爱沙尼亚纳尔瓦在关闭对俄边境口岸后从塔林获得的资金仅为申请金额的十分之一",
+   "link": "https://sputniknews.cn/20261213/1074624157.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T19:01:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月12日电 爱沙尼亚纳尔瓦市议会主席乌尔博·瓦尔曼表示，纳尔瓦市政府为解决关闭与俄罗斯边境口岸带来的相关问题向本国政府申请拨款，最终获批资金仅为申请总额的十分之一。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "特朗普促泽连斯基缔结和约",
+   "link": "https://sputniknews.cn/20261213/1074629047.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T18:53:53.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿12月12日电 美国总统唐纳德·特朗普表示，他在与弗拉基米尔·泽连斯基的通话中要求泽连斯基缔结和约。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】20 km NW of Susitna, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoqqeh",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T18:31:55.649Z",
+   "summary": "美国地质调查局官方监测：20 km NW of Susitna, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "前新西兰部长：普京的安全政策符合所有人民的利益",
+   "link": "https://sputniknews.cn/20261213/1074628068.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T18:29:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月12日电 新西兰前副外长兼前裁军与军控部长马特·罗布森表示，俄罗斯总统弗拉基米尔·普京所倡导的不可分割安全原则和核不扩散原则，以及他提出的安全保障建议，符合所有人民的利益。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "英媒：特朗普敦促泽连斯基前往莫斯科与普京举行直接和平会谈",
+   "link": "https://sputniknews.cn/20261213/1074628911.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T18:28:51.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿12月12日电 美国总统唐纳德·特朗普在与弗拉基米尔·泽连斯基的最后一次通话中，敦促他前往莫斯科与俄罗斯总统弗拉基米尔·普京举行直接的和平会谈。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.4】143 km NNE of Cruz Bay, U.S. Virgin Islands",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541478",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T18:23:08.110Z",
+   "summary": "美国地质调查局官方监测：143 km NNE of Cruz Bay, U.S. Virgin Islands发生 3.4 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "欧洲议员警告：欧盟若继续敌视俄罗斯将没有未来",
+   "link": "https://sputniknews.cn/20261213/1074628799.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T18:06:15.000Z",
+   "summary": "斯斯洛伐克籍欧洲议会议员卢博什·布拉哈12月12日在莫斯科举行的第三届“金砖国家—欧洲”国际研讨会上表示，欧洲全球影响力正在下降，欧盟若继续以敌对方式对待俄罗斯，将难有未来。他主张利用斯洛伐克与俄罗斯的关系重建沟通桥梁，并警告欧洲军事化及在…",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "媒体：激光武器被用于保护迈阿密G20峰会预防无人机攻击",
+   "link": "https://sputniknews.cn/20261213/1074627843.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T18:02:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月12日电 据《华盛顿观察家》杂志援引五角大楼协调无人机打击跨部门部门负责人扎克·瓦格纳的报道，激光武器正在被用于保护迈阿密的G20峰会免受无人机威胁。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.7】197 km SSE of Unalaska, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yopmtm",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T17:57:58.997Z",
+   "summary": "美国地质调查局官方监测：197 km SSE of Unalaska, Alaska发生 3.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.4】26 km SE of La Romana, Dominican Republic",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541468",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T17:48:09.890Z",
+   "summary": "美国地质调查局官方监测：26 km SE of La Romana, Dominican Republic发生 3.4 级地震，震源深度 未知。",
+   "regions": [
+    "多米尼加",
+    "拉美"
+   ]
+  },
+  {
+   "title": "比利时国王在预算谈判失败后接受德韦弗政府的辞呈",
+   "link": "https://sputniknews.cn/20261213/1074627698.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T17:18:21.000Z",
+   "summary": "比利时王宫宣布，比利时国王菲利普在预算谈判失败后接受了比利时首相巴尔特·德韦弗政府的辞呈，并指示内阁处理当前事务。",
+   "regions": []
+  },
+  {
+   "title": "【地震 M2.5】52 km ESE of Pedro Bay, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yonyeh",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T17:11:08.224Z",
+   "summary": "美国地质调查局官方监测：52 km ESE of Pedro Bay, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.6】54 km S of Shikotan, Russia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vw",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T16:57:42.053Z",
+   "summary": "美国地质调查局官方监测：54 km S of Shikotan, Russia发生 4.6 级地震，震源深度 未知。",
+   "regions": [
+    "俄罗斯",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.5】west of Macquarie Island",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wg",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T16:47:48.492Z",
+   "summary": "美国地质调查局官方监测：west of Macquarie Island发生 4.5 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "罗马数千人游行，反对军费开支与政府政策",
+   "link": "https://sputniknews.cn/20261213/1074628630.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T16:43:35.000Z",
+   "summary": "据俄罗斯卫星通讯社记者报道，周六，数千人在罗马市中心参加游行，反对总理焦尔吉娅·梅洛尼政府的政策、反对军费开支和生活成本上涨。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "2026年泰国登革热病例累计逾4万例 年末疫情防控压力持续",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747646.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-12T16:39:03.000Z",
+   "summary": "中新社曼谷12月12日电 (梁峻祥 李映民)泰国公共卫生部疾病控制厅12日发布数据显示，2026年1月1日至12月9日，泰国累计报告登革热病例41515例，死亡56例。尽管泰国多地已进入旱季，登革热疫情仍需持续警惕，近期全国平均每周新增病例…",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M4.0】46 km WSW of Santa Cruz, Chile",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vs",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T16:35:17.264Z",
+   "summary": "美国地质调查局官方监测：46 km WSW of Santa Cruz, Chile发生 4.0 级地震，震源深度 未知。",
+   "regions": [
+    "智利",
+    "拉美"
+   ]
+  },
+  {
+   "title": "朝鲜将日本远程武器部署区域指定为打击目标",
+   "link": "https://sputniknews.cn/20261213/1074627580.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T16:29:00.000Z",
+   "summary": "俄罗斯卫星通讯社首尔12月12日电 朝鲜劳动党中央委员会第一副部长、中央军委委员金正植将军表示，朝鲜打算将日本部署远程打击武器的区域指定为重要打击目标，相关措施将在年底前确定。",
+   "regions": [
+    "俄乌",
+    "朝鲜半岛",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M4.5】173 km N of Lospalos, Timor Leste",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vq",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T16:16:23.748Z",
+   "summary": "美国地质调查局官方监测：173 km N of Lospalos, Timor Leste发生 4.5 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "英国原子能管理局报告一起网络安全事件",
+   "link": "https://sputniknews.cn/20261212/1074627215.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T15:58:00.000Z",
+   "summary": "英国原子能管理局（UKAEA）报告了一起网络安全事件。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "总台记者观察丨日本拟大幅增加防卫费遭舆论批评",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747645.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-12T15:44:21.000Z",
+   "summary": "11日，日本首相高市早苗针对“安保三文件”修订等事宜召开记者会。高市早苗表示，拟将2027财年起5年的防卫费总额定为约66.3万亿日元(约合2.75万亿元人民币)，这一数字较现行计划的43万亿日元大幅增加。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M4.9】196 km NNW of Houma, Tonga",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vj",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T15:35:22.180Z",
+   "summary": "美国地质调查局官方监测：196 km NNW of Houma, Tonga发生 4.9 级地震，震源深度 未知。",
+   "regions": [
+    "汤加",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M4.0】77 km NNW of Bela, Pakistan",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vh",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T15:29:35.461Z",
+   "summary": "美国地质调查局官方监测：77 km NNW of Bela, Pakistan发生 4.0 级地震，震源深度 未知。",
+   "regions": [
+    "巴基斯坦",
+    "亚太"
+   ]
+  },
+  {
+   "title": "欧洲议员：派遣西方军队到乌克兰可能会演变成核战争",
+   "link": "https://sputniknews.cn/20261212/1074627100.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T15:27:00.000Z",
+   "summary": "俄罗斯卫星通讯社布拉迪斯拉发12月12日电 斯洛伐克籍欧洲议会议员卢博什·布拉哈认为，派遣西方军队前往乌克兰可能会演变成核战争。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】132 km ESE of McCarthy, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yokdkv",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T15:17:18.161Z",
+   "summary": "美国地质调查局官方监测：132 km ESE of McCarthy, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.4】129 km ESE of McCarthy, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vg",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T15:13:32.913Z",
+   "summary": "美国地质调查局官方监测：129 km ESE of McCarthy, Alaska发生 3.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "加泰罗尼亚前领导人普伊格德蒙特在国外生活九年后返回西班牙",
+   "link": "https://sputniknews.cn/20261212/1074626710.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T14:59:00.000Z",
+   "summary": "在2017年加泰罗尼亚关于独立地区的全民公决后离开西班牙的加泰罗尼亚政府前领导人卡莱斯·普伊格德蒙特周六结束了长达九年的海外生活返回了西班牙。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】9 km NW of Minto, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoirej",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T14:33:10.917Z",
+   "summary": "美国地质调查局官方监测：9 km NW of Minto, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄罗斯制定首个关于类人机器人的伦理标准",
+   "link": "https://sputniknews.cn/20261212/1074626490.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T14:33:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月12日电 俄罗斯高等经济大学发布消息称，俄罗斯制定了首个关于人形机器人的伦理标准，该标准明确了机器人与人类互动的技术要求。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.2】132 km ESE of McCarthy, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v8",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T14:29:45.822Z",
+   "summary": "美国地质调查局官方监测：132 km ESE of McCarthy, Alaska发生 4.2 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.7】51 km NE of Chase, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoiihb",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T14:22:58.431Z",
+   "summary": "美国地质调查局官方监测：51 km NE of Chase, Alaska发生 3.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】62 km S of Whites City, New Mexico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v6",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T14:16:50.908Z",
+   "summary": "美国地质调查局官方监测：62 km S of Whites City, New Mexico发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "墨西哥",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄罗斯大使馆就贝尔格莱德附近发生的爆炸事件表示慰问",
+   "link": "https://sputniknews.cn/20261212/1074626358.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T14:05:00.000Z",
+   "summary": "俄罗斯卫星通讯社贝尔格莱德12月12日电 俄罗斯大使馆就贝尔格莱德附近巴里奇村一家国防工厂发生的爆炸事件向遇难者家属表示慰问，并祝愿伤者早日康复。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.8】Reykjanes Ridge",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v3",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T14:02:35.758Z",
+   "summary": "美国地质调查局官方监测：Reykjanes Ridge发生 4.8 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M3.0】40 km N of Brenas, Puerto Rico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541453",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T13:51:12.730Z",
+   "summary": "美国地质调查局官方监测：40 km N of Brenas, Puerto Rico发生 3.0 级地震，震源深度 未知。",
+   "regions": [
+    "波多黎各",
+    "拉美"
+   ]
+  },
+  {
+   "title": "塞媒：塞尔维亚国防工厂爆炸事件死亡人数升至11人",
+   "link": "https://sputniknews.cn/20261212/1074626048.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T13:44:29.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月12日电 12月12日，俄新社自贝尔格莱德发布消息：据塞尔维亚《电讯报》报道，位于贝尔格莱德附近巴里奇村的“第一火花”国防工厂爆炸事件的死亡人数已升至11人，另有1600多人受伤。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.8】Reykjanes Ridge",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5uz",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T13:44:20.909Z",
+   "summary": "美国地质调查局官方监测：Reykjanes Ridge发生 4.8 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "俄外交部：二十国集团峰会或为恢复公平合作提供驱动力",
+   "link": "https://sputniknews.cn/20261212/1074625456.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T13:31:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月12日电 俄罗斯外交部表示，俄方期待二十国集团峰会的成果能为重返公平、互利的合作提供驱动力。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M5.1】Reykjanes Ridge",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T13:09:09.689Z",
+   "summary": "美国地质调查局官方监测：Reykjanes Ridge发生 5.1 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "塞警方：塞尔维亚国防企业爆炸致7死1300伤",
+   "link": "https://sputniknews.cn/20261212/1074625742.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T13:07:26.000Z",
+   "summary": "俄罗斯卫星通讯社贝尔格莱德12月12日电 塞尔维亚贝尔格莱德警察局局长助理茨韦约维奇表示，该国国防企业爆炸事件导致7人死亡，约1300人受伤。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】47 km W of Petrolia, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477301",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T13:06:59.290Z",
+   "summary": "美国地质调查局官方监测：47 km W of Petrolia, CA发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "第17期中德高级军官安全政策研讨班在德国举行",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747568.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-12T13:03:11.000Z",
+   "summary": "中新社北京12月12日电 据中国国防部网站消息，12月7日至12日，第17期中德高级军官安全政策研讨班在德国举行，双方就国家安全与国防政策、军队建设发展、地区形势与热点问题、双边军事关系等研讨交流，表示将持续加强军事互信，推进防务领域务实合…",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "外媒：塞尔维亚爆炸事故已致7人死亡 1300人受伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747567.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-12T12:44:20.000Z",
+   "summary": "中新网12月12日电 据法新社报道，据最新初步统计，当地时间12日凌晨在塞尔维亚首都贝尔格莱德郊区发生的军工厂爆炸事故已造成7人死亡，另有1300人受伤。",
+   "regions": []
+  },
+  {
+   "title": "【地震 M2.5】53 km E of Pedro Bay, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoevzz",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T12:38:48.559Z",
+   "summary": "美国地质调查局官方监测：53 km E of Pedro Bay, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "英国首相并未排除恢复全民兵役制的可能性",
+   "link": "https://sputniknews.cn/20261212/1074625078.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T12:37:00.000Z",
+   "summary": "英国首相安迪·伯纳姆并未排除在本国重新实行全民兵役制的可能性。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄花滑选手拉扎列夫赢得世界青年花样滑冰大奖赛总决赛冠军",
+   "link": "https://sputniknews.cn/20261212/1074625349.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T12:15:17.000Z",
+   "summary": "俄罗斯花样滑冰选手列夫·拉扎列夫在中国重庆举行的世界青年大奖赛总决赛男子单人滑比赛中夺冠。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "全球媒体聚焦 | 美媒：中国加入世贸组织 美国是受益方",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747559.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-12T12:10:54.000Z",
+   "summary": "今年是中国正式加入世界贸易组织(WTO)25周年。2001年12月11日，中国正式成为世贸组织第143个成员。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "芬媒：芬兰将在与俄边境的若干地段设置防御设施",
+   "link": "https://sputniknews.cn/20261212/1074624929.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T11:59:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月12日电 据芬兰广播公司援引芬兰陆军司令帕西·韦利迈基的话报道，芬兰政府计划在对俄罗斯边境修建的防御设施不会设在整个边境线上，而只会部署在部分地段。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄技总裁：公司生产数十种无人机并不断扩大生产范围",
+   "link": "https://sputniknews.cn/20261212/1074624465.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T11:31:00.000Z",
+   "summary": "俄罗斯国家技术集团首席执行官谢尔盖·切梅佐夫对俄罗斯卫星通讯社表示，集团旗下企业正在生产数十种无人机并不断扩大生产范围，同时还引入自主控制技术和应用人工智能。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】79 km N of Chickaloon, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoclbw",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T11:26:18.151Z",
+   "summary": "美国地质调查局官方监测：79 km N of Chickaloon, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M5.4】199 km NW of Tobelo, Indonesia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T11:20:40.920Z",
+   "summary": "美国地质调查局官方监测：199 km NW of Tobelo, Indonesia发生 5.4 级地震，震源深度 未知。",
+   "regions": [
+    "印尼",
+    "亚太"
+   ]
+  },
+  {
+   "title": "外媒：塞尔维亚爆炸事故已致超1000人受伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747526.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-12T11:18:01.000Z",
+   "summary": "中新网12月12日电 据英国广播公司(BBC)报道，当地时间12月12日，塞尔维亚卫生部最新通报称，贝尔格莱德各医疗机构已接诊巴里奇军工厂爆炸事故伤者超过1000人，其中122人留院接受“治疗和观察”。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M5.2】129 km ENE of Mocímboa, Mozambique",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9",
+   "source": "USGS地震台网",
+   "time": "2026-12-12T11:17:20.823Z",
+   "summary": "美国地质调查局官方监测：129 km ENE of Mocímboa, Mozambique发生 5.2 级地震，震源深度 未知。",
+   "regions": [
+    "莫桑比克",
+    "非洲"
+   ]
+  },
+  {
+   "title": "塞尔维亚国防企业的爆炸发生在爆炸物干燥设施",
+   "link": "https://sputniknews.cn/20261212/1074624794.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T11:04:24.000Z",
+   "summary": "俄罗斯卫星通讯社贝尔格莱德12月12日电 塞尔维亚国防工厂Prva Iskra Namenska厂长斯塔诺耶·比奥查宁表示，该企业爆炸发生在一处爆炸物干燥的设施。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "爱莎尼亚媒体：北约成员国参与的“闪电2026”军事演习在爱沙尼亚结束",
+   "link": "https://sputniknews.cn/20261212/1074624330.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T10:45:00.000Z",
+   "summary": "爱沙尼亚国家广播电视台（ERR）报道，包括法国和英国部队在内的“闪电2026”国际军事演习在爱沙尼亚结束。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "“回到废墟上的家”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747501.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-12T10:25:00.000Z",
+   "summary": "中国新闻周刊作者：李知默",
+   "regions": []
+  },
+  {
+   "title": "俄国防部：乌军一天在特别军事行动中损失约1095名军人",
+   "link": "https://sputniknews.cn/20261212/1074624013.html",
+   "source": "卫星社中文",
+   "time": "2026-12-12T10:17:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月12日电 据俄罗斯国防部12月12日发布的战报，过去一昼夜内，乌军在特别军事行动中损失约1095名军人。",
+   "regions": [
+    "俄乌"
+   ]
+  },
   {
    "title": "塞尔维亚一军工厂爆炸“几乎被夷为平地” 已确认一名消防员殉职、700余人受伤",
    "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747479.shtml",
@@ -1165,6 +2263,16 @@
  ],
  "tw": [
   {
+   "title": "台北秋祭白色恐怖受难者 冀国家统一、民族团结",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747633.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T15:25:24.000Z",
+   "summary": "中新社台北12月12日电 (记者 路梅)2026年“50年代白色恐怖政治受难者追思慰灵大会”(简称“秋祭”)12日在台北马场町纪念公园举行，近五百名受难人家属及各界代表共同缅怀20世纪50年代牺牲的进步人士。",
+   "regions": [
+    "台海"
+   ]
+  },
+  {
    "title": "广珠（澳）高铁鹤洲至横琴段正式开工",
    "link": "https://www.chinanews.com.cn/dwq/2026/12-12/10747466.shtml",
    "source": "中新网滚动",
@@ -1186,6 +2294,282 @@
   }
  ],
  "cn": [
+  {
+   "title": "直播：南京大屠杀死难者国家公祭日：勿忘国殇 以史砺行",
+   "link": "https://www.chinanews.com.cn/iframe/2026/12-13/10747653.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-12T23:30:51.000Z",
+   "summary": "",
+   "regions": [
+    "南京"
+   ]
+  },
+  {
+   "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747651.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-12T22:08:57.000Z",
+   "summary": "当地时间12月12日，中国驻塞尔维亚大使馆发布安全提醒。当天凌晨，贝尔格莱德郊区奥布雷诺瓦茨区一家军工厂发生爆炸，附近两家中资企业受到波及，20余名中方员工不同程度受伤，均无生命危险。塞消防、警察、医务人员赴现场救援，火势已得到控制，善后工…",
+   "regions": []
+  },
+  {
+   "title": "2026年泰国登革热病例累计逾4万例 年末疫情防控压力持续",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747646.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-12T16:39:03.000Z",
+   "summary": "中新社曼谷12月12日电 (梁峻祥 李映民)泰国公共卫生部疾病控制厅12日发布数据显示，2026年1月1日至12月9日，泰国累计报告登革热病例41515例，死亡56例。尽管泰国多地已进入旱季，登革热疫情仍需持续警惕，近期全国平均每周新增病例…",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "军事科学院国防科技创新研究院研究员常超——矢志国防科研，向“无人区”挺进",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747629.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T15:05:31.000Z",
+   "summary": "军事科学院国防科技创新研究院研究员常超—— 矢志国防科研，向“无人区”挺进（最美新时代革命军人）",
+   "regions": []
+  },
+  {
+   "title": "巴彦淖尔百年乡土年俗进城 冬日年猪宴烹出浓浓河套年味",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747617.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-12T14:31:41.000Z",
+   "summary": "中新网巴彦淖尔12月12日电 (记者 张林虎)冬日严寒挡不住乡土烟火气。12日，2026全国冬季“村晚”巴彦淖尔市示范展示活动在临河区启幕。杭锦后旗将本土百年与年猪有关的民俗搬入城区，以特色年猪宴、民俗展演、农产品展销为载体，让市民沉浸式体…",
+   "regions": []
+  },
+  {
+   "title": "西安事变90周年：民众瞻仰旧址重温历史",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747610.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-12T14:05:52.000Z",
+   "summary": "中新网西安12月12日电 (梅镱泷 刘星)12月12日正值西安事变90周年。当日，来自全国各地的民众走进西安事变纪念馆，瞻仰张学良、杨虎城两位爱国将军的事迹，共同缅怀这一历史“转折点”。",
+   "regions": [
+    "西安"
+   ]
+  },
+  {
+   "title": "我眼中的习主席｜一位可靠的伙伴",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747587.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T13:47:49.000Z",
+   "summary": "“习近平主席是一个坚定、冷静、务实和可靠的伙伴，只要我们达成一致意见，我们就能确保双方都遵守协议。”在普京、特朗普等外国元首的眼中，习近平主席不仅是一位大国领导人，更是一位值得信任、能够共同合作的朋友。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "特写：内蒙古牛羊肉上海飘香记",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747601.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-12T13:40:39.000Z",
+   "summary": "中新网上海12月12日电 题：内蒙古牛羊肉上海飘香记",
+   "regions": [
+    "上海",
+    "内蒙古"
+   ]
+  },
+  {
+   "title": "大道行丨以桥为喻 读懂G20",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747583.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T13:40:31.000Z",
+   "summary": "“二十国集团就宛若一座桥，让大家从四面八方走到了一起。”国家主席习近平曾在G20峰会上以桥为喻，话友谊、谈合作、谋未来。",
+   "regions": []
+  },
+  {
+   "title": "西藏区内外专家学者聚拉萨 共话人大工作与理论研究",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747597.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T13:38:02.000Z",
+   "summary": "中新网拉萨12月12日电 (记者 赵朗)西藏自治区人大工作与理论研究会2026年度研讨会12日在拉萨举行。",
+   "regions": [
+    "拉萨",
+    "西藏"
+   ]
+  },
+  {
+   "title": "有眼骨针技术如何由亚传欧？研究首次揭示或由冰期人群迁徙推动",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747596.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T13:36:22.000Z",
+   "summary": "中新网北京12月12日电 (记者 孙自法)史前时期，有眼骨针及其缝纫技术如何在亚欧大陆传播扩散？",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "新时代研学旅行大会在湖北武当山举行",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747584.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-12T13:29:16.000Z",
+   "summary": "中新网十堰12月12日电 (李秀文 刘雪琴 张倩龙)新时代研学旅行大会暨2026研学产业发展会议12日在湖北武当山开幕。约300位来自政、产、学、研等领域的精英翘楚、专家学者等齐聚一堂，共同探讨研学旅行产业高质量发展新路径。",
+   "regions": [
+    "十堰",
+    "湖北"
+   ]
+  },
+  {
+   "title": "首个、首艘、首次！本周我国硬核成果持续上新",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747591.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T13:13:03.000Z",
+   "summary": "本周",
+   "regions": []
+  },
+  {
+   "title": "2026中国应用新闻传播十大创新案例在南京发布",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747589.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T13:12:01.000Z",
+   "summary": "中新网南京12月12日电 (记者 徐珊珊)12月12日，2026中国应用新闻传播十大创新案例发布大会在南京师范大学举行。大会发布了年度十大创新案例，集中呈现出当前主流媒体系统性变革的新特点：人工智能正由“工具应用”进入“组织重构”，国际传播…",
+   "regions": [
+    "南京"
+   ]
+  },
+  {
+   "title": "近200名海内外信众福建泉州祈福共祭关帝",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747553.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-12T13:06:59.000Z",
+   "summary": "中新社福建泉州12月12日电 (记者 孙虹)福建泉州通淮关岳庙12日举办丙午年信众感恩祈福祭拜仪式，吸引包括五大关庙朝圣团信众代表在内的近200名海内外信众相聚一堂、祈福祭拜，携手弘扬关公文化。",
+   "regions": [
+    "泉州",
+    "福建"
+   ]
+  },
+  {
+   "title": "冬游广西热度攀升 山海边关引游客赴暖冬之约",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747550.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-12T13:01:26.000Z",
+   "summary": "中新网北海12月12日电 (陈秋霞)冬日的广西北部湾气候温润，当地依托滨海风光、边关风情与生态资源，冬游热度持续走高，观光、自驾、旅居客流络绎不绝。",
+   "regions": [
+    "北海",
+    "广西"
+   ]
+  },
+  {
+   "title": "中老两军合作协调委员会第十次会议在老挝举行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747540.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T12:53:12.000Z",
+   "summary": "中新社北京12月12日电 据中国国防部网站消息，12月12日，中国和老挝两军合作协调委员会第十次会议在老挝举行。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "侵略者笔下的战争：长春高校打捞日本民间侵华战争罪证",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747535.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-12T12:50:52.000Z",
+   "summary": "中新网长春12月12日电 题：侵略者笔下的战争：长春高校打捞日本民间侵华战争罪证",
+   "regions": [
+    "亚太",
+    "长春"
+   ]
+  },
+  {
+   "title": "美丽中国行 | 一声猿啼 一簇源火",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747541.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-12T12:15:36.000Z",
+   "summary": "一声猿啼 一簇源火",
+   "regions": []
+  },
+  {
+   "title": "专家：警惕日本“存亡危机”老话术的新包装",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747562.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T12:15:12.000Z",
+   "summary": "新华网北京12月12日电(记者张玉洁 常博深)近期，日本拟修订《防卫力整备计划》，计划引进舰载新型远程反舰导弹、大幅上调防卫费预算，并推进部署“25式高速滑翔弹”等进攻性装备，相关动向引发国际社会关注。",
+   "regions": [
+    "亚太",
+    "北京"
+   ]
+  },
+  {
+   "title": "一线调研丨自主育种+跨境畅通 解锁云花产业升级密码",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747552.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-12T12:02:17.000Z",
+   "summary": "全国每10枝鲜切花，7枝来自云南，鲜切花产量世界第一。昆明国际花卉拍卖交易中心，每天上千个品种完成竞价拍卖，牵动着全国鲜切花的价格。云南的花，从早年的粗放流通，到全链条统一分级的规范交易，不断对齐的产业标准，正在打通鲜花产业的堵点、难点，推…",
+   "regions": [
+    "昆明",
+    "云南"
+   ]
+  },
+  {
+   "title": "湖北启动低温雨雪冰冻灾害四级应急响应",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747515.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-12T11:18:23.000Z",
+   "summary": "中新网武汉12月12日电 (记者 武一力)受强冷空气影响，12日至19日湖北省将先后出现两轮强低温雨雪冰冻过程。根据《湖北省低温雨雪冰冻灾害应急预案》规定，湖北省防办和省防减救灾办决定于12日16时启动低温雨雪冰冻灾害四级应急响应。",
+   "regions": [
+    "武汉",
+    "湖北"
+   ]
+  },
+  {
+   "title": "宁夏贺兰启动冬季文旅系列活动 借岩画文脉打造暖冬文旅品牌",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747518.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-12T11:13:07.000Z",
+   "summary": "中新网银川12月12日电 (记者 李佩珊)冬日贺兰山山色清朗、光影温润，贺兰山岩画景区霜染崖壁，古老岩画在暖阳下静静诉说千年文脉，山间市集暖意融融、人声熙攘，一派热闹鲜活的冬日景致。",
+   "regions": [
+    "银川",
+    "宁夏"
+   ]
+  },
+  {
+   "title": "两部门对皖豫鄂湘黔启动国家低温雨雪冰冻灾害四级应急响应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747506.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T10:52:38.000Z",
+   "summary": "中新网12月12日电 据应急管理部网站消息，12月12日，国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省，启动国家低温雨雪冰冻灾害四级应急响应。",
+   "regions": [
+    "安徽",
+    "河南"
+   ]
+  },
+  {
+   "title": "一夜顶流：辽构、汉墓出圈记",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747507.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-12T10:50:11.000Z",
+   "summary": "中国新闻周刊记者：倪伟",
+   "regions": []
+  },
+  {
+   "title": "多所高校给师生发Token",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747504.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-12T10:44:47.000Z",
+   "summary": "中国新闻周刊记者：胡可欣",
+   "regions": []
+  },
+  {
+   "title": "习近平主席赴美国出席二十国集团领导人峰会前瞻",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747483.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T10:13:09.000Z",
+   "summary": "应美利坚合众国总统特朗普邀请，国家主席习近平将于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "警方通报“国家电网招聘考试试题疑似泄题”：立案调查",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747494.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-12T10:12:21.000Z",
+   "summary": "中新网12月12日电 据武汉市东湖新技术开发区公安分局官方微博消息，12月12日，武汉市东湖新技术开发区公安分局发布警情通报：12月8日，国家电网有限公司到东湖新技术开发区公安分局报案称，其招聘考试试题疑似泄题。武汉市东湖新技术开发区公安分…",
+   "regions": [
+    "武汉"
+   ]
+  },
   {
    "title": "直播海报：南京大屠杀死难者国家公祭日：勿忘国殇 以史砺行",
    "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747496.shtml",
@@ -1736,6 +3120,326 @@
  ],
  "econ": [
   {
+   "title": "入世25年，读懂开放的价值",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747644.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T15:42:21.000Z",
+   "summary": "原标题：入世25年，读懂开放的价值(望海楼)",
+   "regions": []
+  },
+  {
+   "title": "面积、单产、总产再次“三增”！一图解读大国粮仓成绩单",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747641.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T15:33:35.000Z",
+   "summary": "理响中国·聚焦2026中国经济丨面积、单产、总产再次“三增”！一图解读大国粮仓成绩单",
+   "regions": []
+  },
+  {
+   "title": "中央经济工作会议两次提到\"六张网\"，释放了哪些信号？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747640.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T15:30:56.000Z",
+   "summary": "央广网北京12月11日消息(记者 万玉航)12月9日至10日召开的中央经济工作会议，两次提到“六张网”：一处是在“培育和激发内需潜力部分，与“促进投资止跌回稳”并列；另一处是在货币政策部署中，被列入金融机构重点支持领域。",
+   "regions": []
+  },
+  {
+   "title": "千万辆出口背后 看动力电池如何把整条产业链带向全球",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747631.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T15:07:31.000Z",
+   "summary": "中央经济工作会议为明年经济工作作出重要部署，在推动经济转型发展方面强调要因地制宜发展新质生产力，加快建设现代化产业体系，深入推进“人工智能+”行动，扩大高水平对外开放。",
+   "regions": []
+  },
+  {
+   "title": "点“经”之笔丨关键时期，我国经济如何争取主动权？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747628.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T15:01:59.000Z",
+   "summary": "明年经济怎么干？企业关心订单和投资，百姓关心就业和收入，市场关心消费和预期。12月9日至10日举行的中央经济工作会议给出了信号：“我们要把握新情况，争取主动权”。",
+   "regions": []
+  },
+  {
+   "title": "定调2027 中国经济这样干丨筑牢“三农”基本盘 增强发展底气和信心",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747626.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-12T14:37:56.000Z",
+   "summary": "昨天(10日)闭幕的中央经济工作会议指出，要持续筑牢农业农村发展基础。专家表示，发展的形势越复杂，越要筑牢“三农”基本盘，增强发展底气和信心。",
+   "regions": []
+  },
+  {
+   "title": "黑龙江对俄农业结硕果 累计回运1500多万吨大豆",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747618.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T14:32:17.000Z",
+   "summary": "中新网哈尔滨12月12日电(记者 王妮娜)12月12日，黑龙江省对俄农业产业协会第二届第四次理事会在哈尔滨召开。记者从会上获悉，该协会成立十三年来，会员企业已发展至122家，与俄方共同种植面积达1000多万亩，累计回运大豆1500多万吨，为…",
+   "regions": []
+  },
+  {
+   "title": "一铺一折一冲一泡见真功 山西餐饮饭店服务业精英角逐“技能状元”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747616.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T14:30:25.000Z",
+   "summary": "中新网晋城12月12日电 (任丽娜)铺床整理、摆台折花、冲泡品鉴……看似寻常的服务工作，在赛场上却成了一项项精细的硬核考验。12月10日至12日，2026年度“技能山西”职业技能大赛——山西省第二届餐饮饭店服务行业职工职业技能大赛决赛在晋城…",
+   "regions": []
+  },
+  {
+   "title": "一条牛仔裤的突围：广西“世界裤都”逐绿向新",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747615.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T14:28:41.000Z",
+   "summary": "中新网广西玉林12月12日电(记者 黄艳梅 蒋雪林)南流江畔，广西玉林(福绵)节能环保产业园内蒸汽管道纵横交错，污水处理设施昼夜不息。每天，超百万条牛仔裤在这片园区完成水洗，随后发往全球市场。这里支撑着“世界裤都”广西玉林市福绵区的产业底盘…",
+   "regions": []
+  },
+  {
+   "title": "民生调查局|海狸家跑了，牙套还在孩子们嘴里",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747608.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T13:50:19.000Z",
+   "summary": "编者按： 这里是民生调查局，见人所未见，调查民生之变。关注你想关注的、你没关注的，调查你想看的、未看到的。 中新网北京12月12日电 (钟余 陈圣兰)常去的那家口腔机构关停时，沈琳孩子的正畸治疗进程还不到一半。",
+   "regions": []
+  },
+  {
+   "title": "联播+｜定调2027：新部署里的民生主线",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747607.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T13:49:47.000Z",
+   "summary": "｜联播+｜12月9日至10日，中央经济工作会议在北京举行，习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年任务。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "第一观察｜多个维度领会明年经济工作要把握的重大问题",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747599.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T13:43:57.000Z",
+   "summary": "中央经济工作会议12月9日至10日在北京举行，习近平总书记出席会议并发表重要讲话，为2027年中国经济领航定向、谋篇布局。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "挪威输华水产品首次通过检验检疫证书联网核查通关",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747590.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T13:31:52.000Z",
+   "summary": "中新网大连12月12日电 (记者 杨毅) 在大连海关所属大窑湾海关关员监管下，自挪威进口的21吨冷冻北方长额虾经检验检疫电子证书联网核查无误后，11日顺利通关放行。这是全国首票通过检验检疫电子证书联网核查通关的挪威输华水产品，为中挪水产品贸…",
+   "regions": []
+  },
+  {
+   "title": "巨额防卫预算拉锯暴露日本扩军野心",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747593.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T13:23:08.000Z",
+   "summary": "日本未来5年的防卫预算，大幅增加了。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "宁夏出台新规规范贺兰山东麓葡萄酒地理标志专用标志使用 2027年1月起实施",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747582.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T13:21:30.000Z",
+   "summary": "中新网银川12月12日电 (记者 李佩珊)记者12日从宁夏贺兰山东麓葡萄酒产业园区管委会获悉，宁夏知识产权局、宁夏贺兰山东麓葡萄酒产业园区管委会联合印发《宁夏贺兰山东麓葡萄酒地理标志专用标志使用管理办法》(下称《办法》)对该地理标志专用标志…",
+   "regions": []
+  },
+  {
+   "title": "借旅交会搭桥外国旅行商盼客源双向流动",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747571.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T13:18:07.000Z",
+   "summary": "中新社海口12月12日电 (记者 张茜翼)“海南是哈萨克斯坦游客感兴趣的海岛旅游目的地，其中三亚尤其受青睐。”2026中国国际旅游交易会(旅交会)12日在海口举行，来自哈萨克斯坦的旅游公司代表英迪拉(Indira)一边对接中国客源，一边推介…",
+   "regions": []
+  },
+  {
+   "title": "以旧换新政策着眼长期撬动消费",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747581.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T13:07:47.000Z",
+   "summary": "2027年，以旧换新政策有新变化。",
+   "regions": []
+  },
+  {
+   "title": "中国商务部约谈通用汽车等美国车企",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747543.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T12:55:20.000Z",
+   "summary": "中新社北京12月12日电 中国商务部新闻发言人12日表示，商务部近日约谈了通用汽车等美国车企，了解相关法案具体情况，提醒有关企业不要做有损中美经贸关系稳定的事。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "培育和激发内需潜力——论学习贯彻中央经济工作会议精神",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747449.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T12:41:09.000Z",
+   "summary": "明年经济怎么干？把握重点是关键。",
+   "regions": []
+  },
+  {
+   "title": "高端访谈丨专访世界贸易组织总干事伊维拉",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747435.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T12:33:45.000Z",
+   "summary": "中国加入世界贸易组织25周年之际，《高端访谈》专访世贸组织总干事伊维拉。她表示，中国已经展现出对多边贸易体制的坚定支持。中国消除了极端贫困，这是了不起的成就，也为世界其他国家树立了良好典范。中国在世贸组织改革进程中发挥引领作用。",
+   "regions": []
+  },
+  {
+   "title": "焦点访谈｜把握好六个重大问题 中央经济工作会议释放重磅政策信号",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747420.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T12:30:17.000Z",
+   "summary": "央视网消息(焦点访谈)：12月9日至10日，中央经济工作会议在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。这次会议释放出很多重要的政策信号，比如“把实施扩大内需战略和就业优…",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "为共同发展汇聚合力 为全球治理注入信心（和音）",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747422.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T12:26:55.000Z",
+   "summary": "中方愿同各方一道，推动建设开放型世界经济，完善全球治理体系，为世界和平与发展贡献更大力量",
+   "regions": []
+  },
+  {
+   "title": "法国学者：从深圳到迈阿密，两场会议，一次“大考”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747564.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T12:19:00.000Z",
+   "summary": "导读",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "国际锐评丨中国经济“任务书”为世界提供了“机遇清单”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747517.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T12:17:14.000Z",
+   "summary": "作为世界第二大经济体，中国经济走向关乎着世界经济增长。2027年，中国经济怎么干？将给世界带来哪些机遇？12月9日至10日举行的中央经济工作会议，为国际社会提供了重要观察窗口。",
+   "regions": []
+  },
+  {
+   "title": "加入世贸组织25周年 中国恪守承诺 推动共同发展",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747560.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T12:12:44.000Z",
+   "summary": "今年是中国加入世界贸易组织25周年。加入世贸组织25年来，中国恪守“入世”承诺，深度融入全球价值链，不断共享发展机遇、贡献治理智慧，始终以开放之姿拥抱世界，以融合之势汇聚合力，以发展之效普惠各方。中国坚持对外开放，不仅通过“入世”实现经济和…",
+   "regions": []
+  },
+  {
+   "title": "全球洞察│世行前副行长：“六张网”建设支持中国经济释放潜能、增强韧性",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747558.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T12:07:42.000Z",
+   "summary": "12月9日至10日，中央经济工作会议在北京举行。会议指出，要引导金融机构加大对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的支持力度，并把加快推进“六张网”规划建设，作为培育和激发内需潜力的重要工作。",
+   "regions": []
+  },
+  {
+   "title": "良好开局看成效|织密扎牢新就业群体权益保障网",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747555.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T12:04:49.000Z",
+   "summary": "就业大盘中，新就业群体的分量愈发重要，也是观察民生政策走向的重要窗口。“十五五”开局之年，社会保障、算法治理、报酬休息、维权调解、公共服务多线协同推进，一张兼顾产业发展活力与劳动者基本权益的保障网络不断织密扎牢。",
+   "regions": []
+  },
+  {
+   "title": "湾区速评丨三艘船里的外贸新答案",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747549.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T11:56:27.000Z",
+   "summary": "12月11日，根据海关总署广东分署发布的外贸数据，今年前11个月，广东货物贸易进出口达10.81万亿元，增长25.7%，占全国总值21.7%，成为全国首个外贸规模超10万亿元的省份。",
+   "regions": []
+  },
+  {
+   "title": "太原⇌海口⇌新加坡、海口⇌金边航线开通",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747524.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T11:31:36.000Z",
+   "summary": "中新网海口12月12日电 (蔡莲珠 王彩霜)海口美兰国际机场(简称美兰机场)12日介绍，12月11日和12日，该机场先后开通太原#8652;海口#8652;新加坡与海口#8652;金边两条国际客运航线，并计划于12月22日将海口#8652;…",
+   "regions": []
+  },
+  {
+   "title": "上下游配套技术集中亮相中国航展 国产航空产业链呈现哪些新特点？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747529.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T11:21:23.000Z",
+   "summary": "逛航展，大家的目光总被天上呼啸而过的飞机牢牢吸住。但很多人不知道，展馆展台之间上演着另一场好戏！客商递名片、当场画图纸、追着问有没有现货……热闹的洽谈、实打实的合作意向，就在熙熙攘攘的展台间落地。",
+   "regions": []
+  },
+  {
+   "title": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747525.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T11:18:01.000Z",
+   "summary": "今年的中央经济工作会议提出要加力稳就业、稳企业、稳市场、稳预期，强化就业优先政策。明年的稳就业如何加力？",
+   "regions": []
+  },
+  {
+   "title": "高位再增产，为何还要毫不放松抓好粮食生产",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747522.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T11:15:31.000Z",
+   "summary": "2026年全国粮食实现增产丰收。国家统计局数据显示，今年全国粮食总产量14447亿斤，比2025年增加149亿斤，增长1.0%。",
+   "regions": []
+  },
+  {
+   "title": "（走进中国乡村）山东胶州“小帽子”玩转全球大市场",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747509.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T11:12:27.000Z",
+   "summary": "中新社山东青岛12月12日电 题：山东胶州“小帽子”玩转全球大市场",
+   "regions": []
+  },
+  {
+   "title": "2026年流行语里的中国经济新动能（每周经济评论）",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747519.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T11:11:43.000Z",
+   "summary": "语言是时代的传感器。12月1日，《咬文嚼字》编辑部发布2026年流行语，其中词元、中国购物开箱(China Haul)、一人公司等流行语反映出中国经济发展的新变化、新特点、新动能。",
+   "regions": []
+  },
+  {
+   "title": "从“单一感知”到“感算一体” 中国智能传感器加速链接AI新赛道",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747497.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T11:09:04.000Z",
+   "summary": "中新社郑州12月12日电 (记者 韩章云 范晓恒)2026传感器大会12日在河南郑州启幕。大会传递一个信号：中国智能传感器正加速链接人工智能(AI)新赛道正在成为业界共识。",
+   "regions": []
+  },
+  {
+   "title": "天天学习｜从G20一个个“首次” 感受大国担当",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747385.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T10:43:29.000Z",
+   "summary": "｜天天学习｜2026年12月14日至15日，二十国集团(G20)领导人第二十一次峰会将在美国迈阿密召开。作为国际经济合作主要论坛，G20汇聚了全球主要发达经济体和新兴市场经济体，肩负着推动世界经济增长、完善全球治理的重要使命。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747502.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-12T10:28:10.000Z",
+   "summary": "中新网12月12日电 据商务部网站消息，12月12日，商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "时政微观察丨从良好开局看中国经济的韧性与活力",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747491.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-12T10:26:12.000Z",
+   "summary": "",
+   "regions": []
+  },
+  {
    "title": "2026年中央经济工作会议侧记",
    "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747459.shtml",
    "source": "中新网中国",
@@ -2077,5 +3781,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-12T10:14:01.302Z"
+ "updatedAt": "2026-12-13T02:09:50.646Z"
 }
