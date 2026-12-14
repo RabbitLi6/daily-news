@@ -2,6 +2,22 @@
  "date": "2026-12-13",
  "tech": [
   {
+   "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+   "link": "https://sspai.com/post/120643",
+   "source": "少数派",
+   "time": "2026-12-13T23:31:44.000Z",
+   "summary": "民航局将充电宝 3C 要求扩大到境内始发国际航班 OpenAI 发布 GPT-6.3 Astra TGA 2026 奖项公布 澳大利亚青少年社交媒体禁令实施半年效果不佳 闲鱼禁售境外大模型账号及境内外 API、Token 中转服务 苹果计划…",
+   "regions": []
+  },
+  {
+   "title": "XXL-AI v2.0.0 发布｜AI应用开发平台（新Bot助理、知识库强化、会话模型重构）",
+   "link": "https://www.oschina.net/news/504264",
+   "source": "开源中国",
+   "time": "2026-12-13T16:44:52.000Z",
+   "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【新增】Bot助理： 定位：一个拥有独立身份与长期记忆、能在授权边界内自主发起并持续推进任务、并对目标拆分与结果验收负责的常驻型个人助理实体。 对比：Agent 是能力，Ses…",
+   "regions": []
+  },
+  {
    "title": "苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等",
    "link": "https://www.ithome.com/1/041/262.htm",
    "source": "IT之家",
@@ -114,6 +130,14 @@
    "regions": []
   },
   {
+   "title": "covo-agent 1.1.1 发布：完善 ACP/MCP 集成，加固运行安全与终端体验",
+   "link": "https://www.oschina.net/news/504262",
+   "source": "开源中国",
+   "time": "2026-12-13T13:38:44.000Z",
+   "summary": "covo-agent 是一个运行在终端里的通用型 AI Agent，提供 general、code、cyber 三种工作模式，覆盖日常知识工作、软件开发、安全侦察与验证等场景。它带有交互式 TUI、工具调用、持久上下文和技能系统，并支持 M…",
+   "regions": []
+  },
+  {
    "title": "可用于睡眠呼吸暂停预筛查，中国科学院开发出柔性呼吸监测平台",
    "link": "https://www.ithome.com/1/041/247.htm",
    "source": "IT之家",
@@ -207,6 +231,14 @@
    "source": "IT之家",
    "time": "2026-12-13T12:02:24.000Z",
    "summary": "IT之家 12 月 13 日消息，据央视军事报道，第十六届中国航展今天在珠海闭幕。在为期 7 天的展览中，签订总值约 2980 亿元人民币合作协议。第十七届中国航展将于 2028 年 11 月 6 日至 12 日举行。 中国航展全称为中国国…",
+   "regions": []
+  },
+  {
+   "title": "Orin v1.8.0 全新文件夹视图 千首本地音乐终于好整理了",
+   "link": "https://www.oschina.net/news/504261",
+   "source": "开源中国",
+   "time": "2026-12-13T11:53:38.000Z",
+   "summary": "轻量、开源、跨平台的 Orin 音乐播放器迎来了 v1.8.0！这一版的重头戏是曲库管理——全新推出的「文件夹」选项卡，让你像浏览磁盘目录一样管理整盘音乐，直观又高效。同时我们也顺手解决了标签乱码、在线歌词等体验问题。 一、全新「文件夹」选…",
    "regions": []
   },
   {
@@ -311,6 +343,14 @@
    "source": "IT之家",
    "time": "2026-12-13T09:34:30.000Z",
    "summary": "IT之家 12 月 13 日消息，据上海证券报报道，12 月 13 日，国盾量子在 2026 量子科技和产业大会上正式发布国产量子计算操作系统 ez-Q OS，该项成果技术来源于中国科学技术大学。 报道提到，长期以来，量子计算实验高度依赖科…",
+   "regions": []
+  },
+  {
+   "title": "Jync v2.7.3 · AI 运维摘要、钉钉机器人与同步修复",
+   "link": "https://www.oschina.net/news/504259",
+   "source": "开源中国",
+   "time": "2026-12-13T09:17:50.000Z",
+   "summary": "本版概要 v2.7.3 新增 AI 每日运维摘要与钉钉机器人只读问答；修复增量游标特殊值（PG -infinity、MySQL 零日期）造成的整表停更、rowversion 排序与序列回退；同时补齐 JDBC 参数闸、版本校验与前端交互。涉…",
    "regions": []
   },
   {
@@ -636,6 +676,550 @@
  ],
  "world": [
   {
+   "title": "【地震 M2.5】13 km WSW of Cohoe, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqxhof",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T23:51:13.230Z",
+   "summary": "美国地质调查局官方监测：13 km WSW of Cohoe, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "德国零售协会：德国零售商对圣诞节前销售量不满",
+   "link": "https://sputniknews.cn/20261214/1074639970.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T23:37:10.000Z",
+   "summary": "俄罗斯卫星通讯社柏林电 德国零售协会（HDE）的一项研究显示，超过70%的德国零售商对即将到来的圣诞节前的销售量表示不满。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】136 km W of Gold Beach, Oregon",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u628",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T23:36:09.350Z",
+   "summary": "美国地质调查局官方监测：136 km W of Gold Beach, Oregon发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "Serbia plant blast death toll rises to 14 as search continues",
+   "link": "https://news.cgtn.com/news/2026-12-14/Serbia-plant-blast-death-toll-rises-to-14-as-search-continues-1SRfhhkl4E8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T23:30:21.000Z",
+   "summary": "Serbian firefighters discovered another body while searching the site of an explosion at a military plant in Baric late …",
+   "regions": []
+  },
+  {
+   "title": "第十六届中国航展落幕，签订总值约2980亿元合作协议",
+   "link": "https://sputniknews.cn/20261214/1074639853.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T23:27:02.000Z",
+   "summary": "据中国媒体报道，第十六届中国国际航空航天博览会13日在广东珠海落幕，本届中国航展签订总值约2980亿元人民币合作协议，主展区吸引55.4万人参观。",
+   "regions": []
+  },
+  {
+   "title": "白俄安全委员会：欧洲军事化不利于促进该地区的和平对话",
+   "link": "https://sputniknews.cn/20261214/1074639720.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T23:24:28.000Z",
+   "summary": "俄罗斯卫星通讯社明斯克电 白俄罗斯安全委员会国务秘书亚历山大·沃尔福维奇表示，欧洲军事化的进程并不利于该地区的和平对话。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "伊朗军队宣布击落一架美军MQ-9无人机",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748064.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-13T23:16:15.000Z",
+   "summary": "中新网12月14日电 据伊朗媒体当地时间14日报道，伊朗军队表示，一架美军MQ-9无人机在霍尔木兹海峡以东空域被击落。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "以军空袭加沙地带 已造成7人死亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748062.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-13T23:12:02.000Z",
+   "summary": "中新网12月14日电 据《以色列时报》报道，当地时间13日，以色列国防军对加沙地带发起空袭，造成6名巴勒斯坦人死亡、另有多人受伤。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "President Xi meets EU's Costa and von der Leyen in Miami",
+   "link": "https://news.cgtn.com/news/2026-12-14/President-Xi-meets-EU-s-Costa-and-von-der-Leyen-in-Miami-1SRe54f7KEw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T23:11:37.000Z",
+   "summary": "President Xi meets EU's Costa and von der Leyen in Miami",
+   "regions": []
+  },
+  {
+   "title": "美国军方称伊朗伊斯兰革命卫队关于在霍尔木兹海峡有船只触雷爆炸的说法不实",
+   "link": "https://sputniknews.cn/20261214/1074639588.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T23:01:59.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿12月14日电 美国军方称伊朗关于在霍尔木兹海峡5艘船只触雷爆炸的说法不实。",
+   "regions": [
+    "中东",
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "拉夫罗夫将出席迈阿密G20峰会",
+   "link": "https://sputniknews.cn/20261214/1074639461.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T22:56:17.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密12月14日电 俄罗斯外交部长谢尔盖·拉夫罗夫将率领俄罗斯代表团出席12月14-15日在迈阿密举行的二十国集团（G20）峰会，莫斯科希望强调承认世界经济中的多极现实以及加强全球南方国家声音的必要性。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "塞军工厂爆炸事故遇难人数升至14人 古特雷斯发声",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748058.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-13T22:51:55.000Z",
+   "summary": "中新网12月14日电 当地时间12月13日，联合国秘书长古特雷斯通过发言人就塞尔维亚军工厂爆炸事件发表声明。",
+   "regions": []
+  },
+  {
+   "title": "地震机构：中国西北部发生5.4级地震",
+   "link": "https://sputniknews.cn/20261214/1074639380.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T22:46:45.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 美国地质勘探局（USGS）发布消息称，中国西北部定西市附近发生5.4级地震。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄总统新闻秘书：预计普京12月14日将在G20峰会上进行线上发言",
+   "link": "https://sputniknews.cn/20261214/1074639270.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T22:17:41.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 俄总统新闻秘书佩斯科夫通报称，俄罗斯总统普京12月14日将在迈阿密G20峰会上发表线上讲话，讲话将围绕经济问题。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "媒体：以色列新任总理艾森科特或将于下周访美会见特朗普",
+   "link": "https://sputniknews.cn/20261214/1074639169.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T22:10:11.000Z",
+   "summary": "俄罗斯卫星通讯社特拉维夫电 以色列国家广播公司Kan周日报道称，以色列总理加迪·艾森科特或将于下周访美会见美国总统唐纳德·特朗普。",
+   "regions": [
+    "中东",
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M5.2】5 km ESE of Santa Catarina Roatina, Mexico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T22:09:50.202Z",
+   "summary": "美国地质调查局官方监测：5 km ESE of Santa Catarina Roatina, Mexico发生 5.2 级地震，震源深度 未知。",
+   "regions": [
+    "墨西哥",
+    "美洲"
+   ]
+  },
+  {
+   "title": "以军空袭加沙地带多地造成3死多伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748049.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-13T22:07:09.000Z",
+   "summary": "当地时间13日晚，据巴勒斯坦方面消息，以军战机当晚向加沙地带南部汗尤尼斯以北发射两枚导弹，造成1名巴勒斯坦人死亡、另有数人受伤。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "【地震 M2.8】6 km N of Minto, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqtuqv",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T22:06:19.890Z",
+   "summary": "美国地质调查局官方监测：6 km N of Minto, Alaska发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.6】21 km ENE of Bagacay, Philippines",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61x",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T22:03:37.115Z",
+   "summary": "美国地质调查局官方监测：21 km ENE of Bagacay, Philippines发生 4.6 级地震，震源深度 未知。",
+   "regions": [
+    "菲律宾",
+    "南海"
+   ]
+  },
+  {
+   "title": "俄外交部：莫斯科愿意在解决围绕伊朗的危机中充当调解人",
+   "link": "https://sputniknews.cn/20261214/1074639071.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T22:02:25.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯外交部副部长亚历山大·阿利莫夫表示，如有相关方的请求，莫斯科愿意在解决围绕伊朗冲突中充当调解人。",
+   "regions": [
+    "中东",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "习近平抵达迈阿密，特朗普第一时间发文称“很荣幸有他到场”，随后更新帖文补充专机抵达画面",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748046.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-13T21:55:06.000Z",
+   "summary": "中新网12月14日电 当地时间12月13日，中国国家主席习近平抵达美国迈阿密，将出席二十国集团领导人第二十一次峰会。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄总统新闻秘书：迈阿密G20峰会将聚焦全球经济进程",
+   "link": "https://sputniknews.cn/20261214/1074638965.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T21:54:12.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯总统新闻秘书佩斯科夫表示，迈阿密G20峰会将聚焦全球经济进程及其中存在的问题。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄副防长：被摧毁的武器装备中近80%是无人系统部队的战果",
+   "link": "https://sputniknews.cn/20261214/1074638856.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T21:45:38.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 俄罗斯国防部副部长克里沃鲁奇科表示，被摧毁的乌军武器装备中近80%是无人系统部队的战果。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "法国戛纳市长利斯纳尔正式启动总统竞选活动",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748044.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-13T21:33:57.000Z",
+   "summary": "中新社巴黎12月13日电 (记者 李洋)法国戛纳市长戴维·利斯纳尔当地时间13日在里昂正式启动总统竞选活动，全面投入2027年总统选举。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "美国侦察机在黑海西部海域上空飞行超过三个小时",
+   "link": "https://sputniknews.cn/20261214/1074638744.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T21:28:14.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 根据卫星社分析的飞行数据，一架美国海军波音P-8A“波塞冬”侦察机已在黑海西部上空飞行超过三个小时。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "伊朗革命卫队声称已缴获第12架美国MQM-170无人机",
+   "link": "https://sputniknews.cn/20261214/1074638641.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T21:19:55.000Z",
+   "summary": "俄罗斯卫星通讯社德黑兰电 伊朗伊斯兰革命卫队发布消息称，在一次使用最新电子战系统的行动中，拦截并缴获了第12架美国MQM-170无人机。",
+   "regions": [
+    "中东",
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M5.4】73 km ENE of Dingxi, China",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T21:13:20.947Z",
+   "summary": "美国地质调查局官方监测：73 km ENE of Dingxi, China发生 5.4 级地震，震源深度 未知。",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "拉夫罗夫抵达迈阿密出席二十国集团峰会",
+   "link": "https://sputniknews.cn/20261214/1074638531.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T21:10:22.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密电 俄罗斯外长谢尔盖·拉夫罗夫已抵达迈阿密，出席将于12月14日至15日举行的二十国集团（G20）峰会。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "莫斯科市长表示又有五架无人机被击落",
+   "link": "https://sputniknews.cn/20261214/1074638438.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T20:59:51.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 莫斯科市长谢尔盖·索比亚宁表示，又有五架无人机被击落。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "特朗普称在迈阿密G20峰会上会见习近平是其荣幸",
+   "link": "https://sputniknews.cn/20261214/1074638333.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T20:54:27.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿电 美国总统唐纳德·特朗普称，能在迈阿密举行的G20峰会上会见中国国家主席习近平是他的荣幸。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "美国迈阿密G20峰会会场被封锁并竖起围栏",
+   "link": "https://sputniknews.cn/20261214/1074638218.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T20:47:52.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密电 俄新社记者从现场发来消息称，美国迈阿密G20峰会会场安保措施严格，周围已竖起围栏，并部署了封锁力量 ，直升机和无人机紧急升空。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.3】52 km NW of Tomé, Chile",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61p",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T20:31:35.879Z",
+   "summary": "美国地质调查局官方监测：52 km NW of Tomé, Chile发生 4.3 级地震，震源深度 未知。",
+   "regions": [
+    "智利",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M3.1】93 km NNE of Dawson City, Canada",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqqqgy",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T20:31:19.517Z",
+   "summary": "美国地质调查局官方监测：93 km NNE of Dawson City, Canada发生 3.1 级地震，震源深度 未知。",
+   "regions": [
+    "加拿大",
+    "美洲"
+   ]
+  },
+  {
+   "title": "莫斯科市长索比亚宁：国防部防空部队击落13架飞往莫斯科的无人机",
+   "link": "https://sputniknews.cn/20261214/1074637944.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T20:21:28.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 莫斯科市长谢尔盖·索比亚宁宣布，国防部防空部队击落了13架飞往莫斯科的无人机。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "塞尔维亚议长：爆炸后塞国加强军事设施的安全措施",
+   "link": "https://sputniknews.cn/20261214/1074637838.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T20:00:00.000Z",
+   "summary": "俄罗斯卫星通讯社贝尔格莱德电 塞尔维亚议会议长、代理总统亚历山大·楚皮奇表示，塞尔维亚当局已加强军用设施及军工综合体的安全措施，此前贝尔格莱德附近巴里奇村的一家国防企业发生爆炸。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M5.4】266 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61d",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T19:45:44.514Z",
+   "summary": "美国地质调查局官方监测：266 km ESE of Attu Station, Alaska发生 5.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "专家：熊频繁闯入人类生活区可能与全球变暖有关",
+   "link": "https://sputniknews.cn/20261214/1074636344.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T19:31:00.000Z",
+   "summary": "俄罗斯卫星通讯社彼尔姆12月13日电 “巴塞吉”国立自然保护区研究员维克多·谢苗诺夫表示 ，2026年夏秋季俄罗斯地区多次出现熊闯入人类生活区并伴随着冲突，这可能与全球变暖有关。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "媒体：美中G20人工智能谈判陷入停滞",
+   "link": "https://sputniknews.cn/20261214/1074637564.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T18:54:00.000Z",
+   "summary": "美国总统唐纳德·特朗普将在12月14日至15日于迈阿密举行的G20峰会期间与中国国家主席习近平会晤。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "新一批6架美制F-16战斗机将于2026年底前抵台",
+   "link": "https://sputniknews.cn/20261214/1074637697.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T18:40:00.000Z",
+   "summary": "台湾中央社（CNA）援引军方消息人士的话报道称，台湾向美国采购的新一批F-16V Block 70型战斗机将于2026年底前抵台。",
+   "regions": [
+    "台海",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】10 km W of Boonville, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477796",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T18:20:36.780Z",
+   "summary": "美国地质调查局官方监测：10 km W of Boonville, CA发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M5.1】144 km ESE of Kimbe, Papua New Guinea",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T18:15:12.991Z",
+   "summary": "美国地质调查局官方监测：144 km ESE of Kimbe, Papua New Guinea发生 5.1 级地震，震源深度 未知。",
+   "regions": [
+    "巴布亚新几内亚",
+    "亚太"
+   ]
+  },
+  {
+   "title": "媒体：以色列新任总理公开反对攻击伊朗",
+   "link": "https://sputniknews.cn/20261214/1074637257.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T18:15:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月13日电 以色列第14电视频道援引消息称，以色列新任总理加迪·艾森科特公开反对针对伊朗发动新一轮攻击，这种攻击不仅得到以色列军队的支持，也得到美国的支持。",
+   "regions": [
+    "中东",
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "媒体：特朗普将与习近平讨论在华被捕美国科学家的命运",
+   "link": "https://sputniknews.cn/20261214/1074637467.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T18:11:07.000Z",
+   "summary": "特朗普将在12月14日至15日于迈阿密举行的G20峰会期间与中国国家主席会晤。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "习近平抵达迈阿密，数百名同胞沿途迎接",
+   "link": "https://sputniknews.cn/20261214/1074637364.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T18:00:20.000Z",
+   "summary": "据俄罗斯卫星通讯社记者报道，抵达迈阿密出席G20峰会的中国国家主席习近平受到数百名同胞的迎接，他们列队站在其车队经过的道路两旁。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄军事专家：一枚“萨尔马特”导弹足以摧毁一个国家的军事设施",
+   "link": "https://sputniknews.cn/20261214/1074637023.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T17:53:00.000Z",
+   "summary": "俄罗斯总统弗拉基米尔·普京宣布，俄最新型“萨尔马特”战略导弹系统已投入战斗值班。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "媒体：塞尔维亚爆炸事件将使欧洲仅剩波兰一家TNT工厂",
+   "link": "https://sputniknews.cn/20261214/1074637143.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T17:25:51.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月13日电： 《华尔街日报》记者博扬·潘切夫斯基称，由于贝尔格莱德附近巴里奇村一家国防工厂发生爆炸，欧洲将仅剩波兰一家TNT工厂。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.8】91 km NNW of Karluk, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqkigt",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T17:22:13.114Z",
+   "summary": "美国地质调查局官方监测：91 km NNW of Karluk, Alaska发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.8】150 km W of Houma, Tonga",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u612",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T17:13:02.362Z",
+   "summary": "美国地质调查局官方监测：150 km W of Houma, Tonga发生 4.8 级地震，震源深度 未知。",
+   "regions": [
+    "汤加",
+    "亚太"
+   ]
+  },
+  {
+   "title": "专家：一枚“萨尔马特”几乎足以毁灭英国这样的国家",
+   "link": "https://sputniknews.cn/20261214/1074636922.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T17:08:52.000Z",
+   "summary": "军事专家、退役上校阿纳托利·马特维伊丘克（曾在阿富汗和叙利亚有作战经验）对“萨尔马特”综合体进入战斗值班一事作出评论。在回答“萨尔马特”批量生产对保障俄罗斯长期安全和加强核威慑有何意义时，他强调，俄罗斯“三位一体”核力量包括海军、航空兵和陆…",
+   "regions": [
+    "中东",
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "以色列外长：以色列将致力于同黎巴嫩、叙利亚及巴勒斯坦实现和平",
+   "link": "https://sputniknews.cn/20261214/1074636805.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T16:55:00.000Z",
+   "summary": "以色列新任外交部长亚伊尔·拉皮德周日在职务交接仪式上表示，以色列新政府将致力于同黎巴嫩、叙利亚及巴勒斯坦等邻国实现和平。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "【地震 M4.7】19 km WNW of Ōtsuchi, Japan",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u611",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T16:53:55.190Z",
+   "summary": "美国地质调查局官方监测：19 km WNW of Ōtsuchi, Japan发生 4.7 级地震，震源深度 未知。",
+   "regions": [
+    "日本",
+    "亚太"
+   ]
+  },
+  {
+   "title": "格里尔：美中贸易逆差与峰值相比已减半",
+   "link": "https://sputniknews.cn/20261214/1074636686.html",
+   "source": "卫星社中文",
+   "time": "2026-12-13T16:23:51.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿12月13日电 美国贸易代表杰米森·格里尔表示，美国对华贸易逆差较峰值已经减半，达到2000亿美元。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
    "title": "习近平抵达迈阿密，将出席二十国集团领导人第二十一次峰会",
    "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748028.shtml",
    "source": "中新网滚动",
@@ -687,6 +1271,65 @@
    ]
   },
   {
+   "title": "Fundraiser for slain Chinese chef passes $12 million",
+   "link": "https://newsus.cgtn.com/news/2026-12-13/Fundraiser-for-slain-Chinese-chef-passes-12-million-1SPFItAf6qQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T14:57:44.000Z",
+   "summary": "A fundraiser for the family of slain Chinese chef Jie Cai “Jacky” Liang has surpassed $12 million, becoming the largest …",
+   "regions": []
+  },
+  {
+   "title": "What's sabotage behind the Serbian explosion?",
+   "link": "https://newsus.cgtn.com/news/2026-12-13/What-s-sabotage-behind-the-Serbian-explosion--1SPFvhBp0OY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T14:57:04.000Z",
+   "summary": "Three days of national mourning have been declared after a massive explosion at a Serbian arms factory left several peop…",
+   "regions": []
+  },
+  {
+   "title": "Cuba keeps the movies running through blackouts",
+   "link": "https://newsus.cgtn.com/news/2026-12-13/Cuba-keeps-the-movies-running-through-blackouts-1SPF52Ht040/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T14:56:56.000Z",
+   "summary": "Cuba keeps the movies running through blackouts",
+   "regions": []
+  },
+  {
+   "title": "Ho-Ho and the Sound of Brazil brings China and South America together",
+   "link": "https://newsus.cgtn.com/news/2026-12-13/Ho-Ho-and-the-Sound-of-Brazil-brings-China-and-South-America-together-1SPES5Wr9XG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T14:56:39.000Z",
+   "summary": "A music-loving Chinese panda is bringing China and South America closer together through the universal language of music…",
+   "regions": []
+  },
+  {
+   "title": "Chicago community shows up for Jacky Liang Day",
+   "link": "https://newsus.cgtn.com/news/2026-12-13/Chicago-community-shows-up-for-Jacky-Liang-Day-1SPED1s6Yg0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T14:56:30.000Z",
+   "summary": "For National Jacky Liang Day taking place in multiple cities across the U.S. on Saturday, Dec. 12, thousands of members …",
+   "regions": []
+  },
+  {
+   "title": "Gaza 2026: Our coverage of the war",
+   "link": "https://newsus.cgtn.com/news/2026-12-13/Gaza-2026-Our-coverage-of-the-war-1SPEkPGWoxO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T14:56:20.000Z",
+   "summary": "CGTN America has extensively covered the devastating human toll of the war in Gaza. Here are some of the moments we capt…",
+   "regions": []
+  },
+  {
+   "title": "【地震 M4.4】38 km SSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqfglf",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T14:50:11.897Z",
+   "summary": "美国地质调查局官方监测：38 km SSW of Adak, Alaska发生 4.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "基谢廖夫：欧洲无意重建乌克兰",
    "link": "https://sputniknews.cn/20261213/1074635987.html",
    "source": "卫星社中文",
@@ -719,6 +1362,17 @@
    ]
   },
   {
+   "title": "【地震 M3.8】Rat Islands, Aleutian Islands, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqdxai",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T14:09:19.748Z",
+   "summary": "美国地质调查局官方监测：Rat Islands, Aleutian Islands, Alaska发生 3.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "俄技术集团总裁：俄罗斯自主生产航空发动机及航空装备配套件",
    "link": "https://sputniknews.cn/20261213/1074635741.html",
    "source": "卫星社中文",
@@ -739,6 +1393,14 @@
    ]
   },
   {
+   "title": "Israeli FM vows to tackle 'Jewish terrorism' in West Bank",
+   "link": "https://news.cgtn.com/news/2026-12-13/Israeli-FM-vows-to-tackle-Jewish-terrorism-in-West-Bank-1SQyO3ACwGA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T13:40:31.000Z",
+   "summary": "Israel's new Foreign Minister Yair Lapid described the suffering of Palestinians in Gaza as a \"human tragedy\" on Sunday,…",
+   "regions": []
+  },
+  {
    "title": "德国政界人士瓦根克内希特：默茨政府正使德国日益成为乌克兰冲突的参与方",
    "link": "https://sputniknews.cn/20261213/1074635637.html",
    "source": "卫星社中文",
@@ -747,6 +1409,17 @@
    "regions": [
     "俄乌",
     "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.6】285 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqcnzg",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T13:28:42.269Z",
+   "summary": "美国地质调查局官方监测：285 km ESE of Attu Station, Alaska发生 3.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -835,6 +1508,14 @@
    ]
   },
   {
+   "title": "CPEC projects drive development in Pakistan's Gwadar",
+   "link": "https://news.cgtn.com/news/2026-12-13/CPEC-projects-drive-development-in-Pakistan-s-Gwadar-1SQvDYRvkYg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T12:47:22.000Z",
+   "summary": "CPEC projects drive development in Pakistan's Gwadar",
+   "regions": []
+  },
+  {
    "title": "【地震 M4.6】24 km WSW of Ovalle, Chile",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u609",
    "source": "USGS地震台网",
@@ -851,6 +1532,14 @@
    "source": "卫星社中文",
    "time": "2026-12-13T12:39:38.000Z",
    "summary": "德涅斯特河沿岸摩尔达维亚共和国（德左）领导人瓦季姆·克拉斯诺谢利斯基周日向记者表示，蒂拉斯波尔注意到摩尔多瓦方面对德涅斯特河沿岸地区选举的关注，而摩尔多瓦当局正在蓄意制造负面舆论。",
+   "regions": []
+  },
+  {
+   "title": "6 soldiers killed in drone attack in northeastern Colombia",
+   "link": "https://news.cgtn.com/news/2026-12-13/news-1SQxaH7Rvi0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T12:39:23.000Z",
+   "summary": "6 soldiers killed in drone attack in northeastern Colombia",
    "regions": []
   },
   {
@@ -896,6 +1585,14 @@
    ]
   },
   {
+   "title": "古特雷斯对塞尔维亚军工厂爆炸事故造成人员伤亡表示哀悼",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143352",
+   "source": "联合国新闻",
+   "time": "2026-12-13T12:00:00.000Z",
+   "summary": "联合国秘书长古特雷斯周日通过发言人发表声明，对塞尔维亚首都贝尔格莱德附近一座军工厂发生爆炸、造成重大人员伤亡表示深切悲痛，并向遇难者家属以及塞尔维亚人民和政府致以诚挚慰问。",
+   "regions": []
+  },
+  {
    "title": "塞尔维亚贝尔格莱德附近一家企业发生爆炸致7名印度尼西亚公民受伤",
    "link": "https://sputniknews.cn/20261213/1074635025.html",
    "source": "卫星社中文",
@@ -903,6 +1600,25 @@
    "summary": "印度尼西亚驻塞尔维亚大使馆发布消息称，周六，位于塞尔维亚首都贝尔格莱德郊区巴里奇地区的一家军工企业发生爆炸，波及当地一家工厂。至少7名在该厂工作的印度尼西亚公民受伤，目前伤者正在接受治疗。",
    "regions": [
     "亚太"
+   ]
+  },
+  {
+   "title": "6 soldiers killed in military helicopter crash in Indonesia",
+   "link": "https://news.cgtn.com/news/2026-12-13/news-1SQsywDkmXe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T11:34:48.000Z",
+   "summary": "6 soldiers killed in military helicopter crash in Indonesia",
+   "regions": []
+  },
+  {
+   "title": "【地震 M3.8】235 km WSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypypbt",
+   "source": "USGS地震台网",
+   "time": "2026-12-13T11:30:11.326Z",
+   "summary": "美国地质调查局官方监测：235 km WSW of Adak, Alaska发生 3.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -989,6 +1705,14 @@
    ]
   },
   {
+   "title": "Death toll rises to 13 in the Serbian munitions plant explosions",
+   "link": "https://news.cgtn.com/news/2026-12-13/news-1SQlS9sYZr2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T10:01:16.000Z",
+   "summary": "Death toll rises to 13 in the Serbian munitions plant explosions",
+   "regions": []
+  },
+  {
    "title": "俄参议员：普京出席二十国集团峰会表明俄罗斯持开放态度",
    "link": "https://sputniknews.cn/20261213/1074634362.html",
    "source": "卫星社中文",
@@ -1007,6 +1731,14 @@
    "regions": [
     "中东"
    ]
+  },
+  {
+   "title": "Chinese vice premier pays tribute to Nanjing Massacre victims",
+   "link": "https://news.cgtn.com/news/2026-12-13/Chinese-vice-premier-pays-tribute-to-Nanjing-Massacre-victims-1SQhr0n9v4A/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T09:28:55.000Z",
+   "summary": "Chinese people hold history firmly in mind, never forget the fallen heroes, cherish peace and look to the future, Chines…",
+   "regions": []
   },
   {
    "title": "俄国防部：乌军一天在特别军事行动中损失约1020名军人",
@@ -1112,6 +1844,30 @@
    "regions": [
     "亚太"
    ]
+  },
+  {
+   "title": "World's oldest living person dies at 117",
+   "link": "https://news.cgtn.com/news/2026-12-13/World-s-oldest-living-person-dies-at-117-1SQ7qvHLyi4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T08:12:48.000Z",
+   "summary": "Ethel Caterham, the British woman recognized as the world's oldest living person, died at the age of 117 years and 111 d…",
+   "regions": []
+  },
+  {
+   "title": "China advances high-standard opening-up, shares opportunities globally",
+   "link": "https://news.cgtn.com/news/2026-12-13/China-advances-high-standard-opening-up-shares-opportunities-globally-1SQ9DNChrsk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T08:09:33.000Z",
+   "summary": "As China advances high-standard opening-up, its expanding market, growing imports and broader access for foreign investo…",
+   "regions": []
+  },
+  {
+   "title": "How a Test Track is Producing New Momentum for China's Economy",
+   "link": "https://news.cgtn.com/news/2026-12-13/How-a-Test-Track-is-Producing-New-Momentum-for-China-s-Economy-1SOWNo8DjyM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T08:03:43.000Z",
+   "summary": "A quiet test track in the hills of China may offer valuable insight into a variety of sectors, from green travel, cross‑…",
+   "regions": []
   },
   {
    "title": "【地震 M4.6】64 km SW of Merizo Village, Guam",
@@ -1259,6 +2015,14 @@
    ]
   },
   {
+   "title": "Newly released records reveal how a Japanese company supplied Unit 731",
+   "link": "https://news.cgtn.com/news/2026-12-13/Newly-released-records-reveal-how-a-Japanese-company-supplied-Unit-731-1SPRat1NHXy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T06:09:05.000Z",
+   "summary": "Newly released records reveal how a Japanese company supplied Unit 731",
+   "regions": []
+  },
+  {
    "title": "【地震 M4.5】83 km SSE of Amahai, Indonesia",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yi",
    "source": "USGS地震台网",
@@ -1296,6 +2060,14 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "President Xi leaves for G20 summit in US. Here are the expectations",
+   "link": "https://news.cgtn.com/news/2026-12-13/President-Xi-leaves-for-G20-summit-in-US-Here-are-the-expectations-1SPVCHIIxQA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T05:32:58.000Z",
+   "summary": "Chinese President Xi Jinping left Beijing on Sunday for the 21st G20 Summit in Miami at the invitation of US President D…",
+   "regions": []
   },
   {
    "title": "美媒：特朗普称普京将线上参加G20峰会",
@@ -1394,6 +2166,22 @@
    ]
   },
   {
+   "title": "Robert Daly: Liang Jiecai's Killing Is an American Nightmare",
+   "link": "https://news.cgtn.com/news/2026-12-13/Robert-Daly-Liang-Jiecai-s-Killing-Is-an-American-Nightmare-1SP0mEg2fPW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T03:52:52.000Z",
+   "summary": "Robert Daly: Liang Jiecai's Killing Is an American Nightmare",
+   "regions": []
+  },
+  {
+   "title": "Technology for a shared future: Communication, building and mobility",
+   "link": "https://news.cgtn.com/news/2026-12-13/Technology-for-a-shared-future-Communication-building-and-mobility-1SPPENvpbX2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T03:48:06.000Z",
+   "summary": "This photo series captures moments showcasing China's technological innovation and industrial transformation.",
+   "regions": []
+  },
+  {
    "title": "新西兰前部长：一系列北约国家以俄中“威胁”为借口掩盖军备竞赛",
    "link": "https://sputniknews.cn/20261213/1074631205.html",
    "source": "卫星社中文",
@@ -1424,6 +2212,14 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "CGTN Poll: Over 80% call for vigilance amid Japan's defense spending",
+   "link": "https://news.cgtn.com/news/2026-12-13/CGTN-Poll-Over-80-call-for-vigilance-amid-Japan-s-defense-spending-1SPQ94xVbnW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T03:14:42.000Z",
+   "summary": "Japan has announced a substantial increase in defense spending over the next five years, bringing the total to about 66.…",
+   "regions": []
   },
   {
    "title": "伊朗伊斯兰革命卫队：一艘载逾200万桶原油的超级油轮在霍尔木兹海峡触雷",
@@ -1586,6 +2382,14 @@
    "source": "卫星社中文",
    "time": "2026-12-13T01:37:39.000Z",
    "summary": "据央视新闻消息，当地时间12月12日，塞尔维亚前总统武契奇就巴里奇军工厂爆炸事件发表讲话，表示此次爆炸给塞尔维亚国家及国防工业造成沉重打击，事件存在诸多疑点，必须查明责任人。",
+   "regions": []
+  },
+  {
+   "title": "Trump says Putin will attend G20 virtually",
+   "link": "https://news.cgtn.com/news/2026-12-13/news-1SPLSG7jstO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-13T01:37:37.000Z",
+   "summary": "US President Donald Trump said on Saturday that Russian President Vladimir Putin would join next week's G20 summit via v…",
    "regions": []
   },
   {
@@ -1758,6 +2562,17 @@
  ],
  "tw": [
   {
+   "title": "Hong Kong holds commemoration for Nanjing Massacre victims",
+   "link": "https://news.cgtn.com/news/2026-12-14/Hong-Kong-holds-commemoration-for-Nanjing-Massacre-victims-1SRe4DUp2tq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T23:31:02.000Z",
+   "summary": "The Hong Kong Special Administrative Region (HKSAR) government held a memorial ceremony on Sunday morning to mourn the v…",
+   "regions": [
+    "香港",
+    "亚太"
+   ]
+  },
+  {
    "title": "两岸音乐人聚首沈葆桢故居共谱“海峡和鸣”",
    "link": "https://www.chinanews.com.cn/gn/2026/12-13/10748015.shtml",
    "source": "中新网中国",
@@ -1787,9 +2602,91 @@
     "海口",
     "海南"
    ]
+  },
+  {
+   "title": "How could a drone capture the viral night shot of Taipei's skyline?",
+   "link": "https://news.cgtn.com/news/2026-12-13/How-could-a-drone-capture-the-viral-night-shot-of-Taipei-s-skyline--1SPWCD0x8yc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T06:10:24.000Z",
+   "summary": "How could a drone capture the viral night shot of Taipei's skyline?",
+   "regions": []
   }
  ],
  "cn": [
+  {
+   "title": "特稿｜从APEC到G20，中国方案汇聚发展合力",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748066.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-13T23:51:01.000Z",
+   "summary": "新华社北京12月13日电#8195;特稿｜从APEC到G20，中国方案汇聚发展合力",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "President Xi meets EU's Costa and von der Leyen in Miami",
+   "link": "https://news.cgtn.com/news/2026-12-14/President-Xi-meets-EU-s-Costa-and-von-der-Leyen-in-Miami-1SRe54f7KEw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T23:11:37.000Z",
+   "summary": "President Xi meets EU's Costa and von der Leyen in Miami",
+   "regions": []
+  },
+  {
+   "title": "M5.8 quake hits northwest China's Gansu Province",
+   "link": "https://news.cgtn.com/news/2026-12-14/news-1SR8gnYGHjG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T21:18:26.000Z",
+   "summary": "M5.8 quake hits northwest China's Gansu Province",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Chinese President Xi Jinping arrives in Miami for G20 summit",
+   "link": "https://news.cgtn.com/news/2026-12-14/Chinese-President-Xi-Jinping-arrives-in-Miami-US-1SQL09WC2qs/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T16:14:28.000Z",
+   "summary": "Chinese President Xi Jinping arrived in Miami, Florida, on Sunday for the 21st G20 Leaders' Summit at the invitation of …",
+   "regions": []
+  },
+  {
+   "title": "Vision Of The Future: Inside Shenzhen's Robotics Ecosystem",
+   "link": "https://news.cgtn.com/news/2026-12-13/Vision-Of-The-Future-Inside-Shenzhen-s-Robotics-Ecosystem-1S6qyK2iO3K/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T15:09:44.000Z",
+   "summary": "Vision Of The Future: Inside Shenzhen's Robotics Ecosystem",
+   "regions": []
+  },
+  {
+   "title": "Ho-Ho and the Sound of Brazil brings China and South America together",
+   "link": "https://newsus.cgtn.com/news/2026-12-13/Ho-Ho-and-the-Sound-of-Brazil-brings-China-and-South-America-together-1SPES5Wr9XG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T14:56:39.000Z",
+   "summary": "A music-loving Chinese panda is bringing China and South America closer together through the universal language of music…",
+   "regions": [
+    "中国",
+    "亚太",
+    "巴西",
+    "拉美"
+   ]
+  },
+  {
+   "title": "Chicago community shows up for Jacky Liang Day",
+   "link": "https://newsus.cgtn.com/news/2026-12-13/Chicago-community-shows-up-for-Jacky-Liang-Day-1SPED1s6Yg0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T14:56:30.000Z",
+   "summary": "For National Jacky Liang Day taking place in multiple cities across the U.S. on Saturday, Dec. 12, thousands of members …",
+   "regions": []
+  },
+  {
+   "title": "Gaza 2026: Our coverage of the war",
+   "link": "https://newsus.cgtn.com/news/2026-12-13/Gaza-2026-Our-coverage-of-the-war-1SPEkPGWoxO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T14:56:20.000Z",
+   "summary": "CGTN America has extensively covered the devastating human toll of the war in Gaza. Here are some of the moments we capt…",
+   "regions": []
+  },
   {
    "title": "第十六届中国航展参展装备透露出三重信号",
    "link": "https://www.chinanews.com.cn/gn/2026/12-13/10748014.shtml",
@@ -1970,6 +2867,17 @@
    ]
   },
   {
+   "title": "CPEC projects drive development in Pakistan's Gwadar",
+   "link": "https://news.cgtn.com/news/2026-12-13/CPEC-projects-drive-development-in-Pakistan-s-Gwadar-1SQvDYRvkYg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T12:47:22.000Z",
+   "summary": "CPEC projects drive development in Pakistan's Gwadar",
+   "regions": [
+    "巴基斯坦",
+    "亚太"
+   ]
+  },
+  {
    "title": "抬头看飞机，低头淘文创成第十六届中国航展“标准动作”",
    "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747979.shtml",
    "source": "中新网社会",
@@ -1996,6 +2904,25 @@
    "source": "中新网中国",
    "time": "2026-12-13T12:35:25.000Z",
    "summary": "原标题：以真相守护历史，以正义捍卫和平(钟声)",
+   "regions": []
+  },
+  {
+   "title": "No roots, no leaves: rare parasitic flowers blooms in SW China",
+   "link": "https://news.cgtn.com/news/2026-12-13/No-roots-no-leaves-rare-parasitic-flowers-blooms-in-SW-China-1SQtny8ueWI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T12:28:59.000Z",
+   "summary": "No roots, no leaves: rare parasitic flowers blooms in SW China",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Light a candle for Nanjing Massacre victims",
+   "link": "https://news.cgtn.com/news/2026-12-13/Light-a-candle-for-Nanjing-Massacre-victims-1SQscmLW1fW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T12:27:28.000Z",
+   "summary": "Light a candle for Nanjing Massacre victims",
    "regions": []
   },
   {
@@ -2059,6 +2986,17 @@
    "regions": []
   },
   {
+   "title": "Sea-Skimming Missiles vs. Layered Air Defense at Airshow China",
+   "link": "https://news.cgtn.com/news/2026-12-13/Sea-Skimming-Missiles-vs-Layered-Air-Defense-at-Airshow-China-1SQpxmuofDO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T11:24:08.000Z",
+   "summary": "Sea-Skimming Missiles vs. Layered Air Defense at Airshow China",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "两轮低温雨雪冰冻天气接连来袭，下周开启“冰冻周”！",
    "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747922.shtml",
    "source": "中新网社会",
@@ -2079,6 +3017,17 @@
    "regions": [
     "安徽",
     "河南"
+   ]
+  },
+  {
+   "title": "How China is unleashing the potential of domestic demand",
+   "link": "https://news.cgtn.com/news/2026-12-13/How-China-is-unleashing-the-potential-of-domestic-demand-1SQfnpfvcQw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T10:37:29.000Z",
+   "summary": "With the meeting identifying the need to cultivate and unleash domestic demand potential as a top priority, this article…",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -2165,6 +3114,14 @@
    ]
   },
   {
+   "title": "Chinese vice premier pays tribute to Nanjing Massacre victims",
+   "link": "https://news.cgtn.com/news/2026-12-13/Chinese-vice-premier-pays-tribute-to-Nanjing-Massacre-victims-1SQhr0n9v4A/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T09:28:55.000Z",
+   "summary": "Chinese people hold history firmly in mind, never forget the fallen heroes, cherish peace and look to the future, Chines…",
+   "regions": []
+  },
+  {
    "title": "“南京大屠杀”正在日本消失",
    "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747867.shtml",
    "source": "中新网中国",
@@ -2187,6 +3144,14 @@
    ]
   },
   {
+   "title": "Hukou Waterfall surges as Yellow River water levels rise",
+   "link": "https://news.cgtn.com/news/2026-12-13/Hukou-Waterfall-surges-as-Yellow-River-water-levels-rise-1SQbDIWyfPq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T09:13:29.000Z",
+   "summary": "Hukou Waterfall surges as Yellow River water levels rise",
+   "regions": []
+  },
+  {
    "title": "回收废鹅毛自制羽绒服！医生：警惕“鹦鹉热”",
    "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747876.shtml",
    "source": "中新网社会",
@@ -2205,6 +3170,28 @@
    ]
   },
   {
+   "title": "Chinese as a bridge bringing young people in China and the US together",
+   "link": "https://news.cgtn.com/news/2026-12-13/Chinese-as-a-bridge-bringing-young-people-in-China-and-the-US-together-1SQfi5kdGmc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T08:54:41.000Z",
+   "summary": "Chinese as a bridge bringing young people in China and the US together",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Echoes of War: Why Japan’s Militarist Past Still Haunts the Present?",
+   "link": "https://news.cgtn.com/news/2026-12-13/Echoes-of-War-Why-Japan-s-Militarist-Past-Still-Haunts-the-Present--1SQewurKDg4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T08:30:45.000Z",
+   "summary": "Echoes of War: Why Japan’s Militarist Past Still Haunts the Present?",
+   "regions": [
+    "日本",
+    "亚太"
+   ]
+  },
+  {
    "title": "聚焦G20之约：中国务实方案回应全球南方发展关切",
    "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747866.shtml",
    "source": "中新网中国",
@@ -2219,6 +3206,17 @@
    "time": "2026-12-13T08:13:53.000Z",
    "summary": "全球洞察｜联合国前副秘书长：期待G20峰会推动合作共赢 中国绿色发展理念值得借鉴",
    "regions": []
+  },
+  {
+   "title": "How a Test Track is Producing New Momentum for China's Economy",
+   "link": "https://news.cgtn.com/news/2026-12-13/How-a-Test-Track-is-Producing-New-Momentum-for-China-s-Economy-1SOWNo8DjyM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T08:03:43.000Z",
+   "summary": "A quiet test track in the hills of China may offer valuable insight into a variety of sectors, from green travel, cross‑…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "东北烈士纪念馆举行国家公祭日主题纪念活动",
@@ -2261,6 +3259,17 @@
    "regions": [
     "郑州",
     "内蒙古"
+   ]
+  },
+  {
+   "title": "China Weekly News Quiz: December 7-13, 2026",
+   "link": "https://news.cgtn.com/news/2026-12-13/China-Weekly-News-Quiz-December-7-13-2026-1SQasAmRKp2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T07:52:39.000Z",
+   "summary": "Do you know what happened in China last week? Take our weekly news quiz to test your knowledge and get up to speed on th…",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -2351,6 +3360,47 @@
    "regions": [
     "台海",
     "北京"
+   ]
+  },
+  {
+   "title": "China's first female Tibetan fighter pilot makes Airshow China debut",
+   "link": "https://news.cgtn.com/news/2026-12-13/China-s-first-female-Tibetan-fighter-pilot-makes-Airshow-China-debut-1SPXbe8ChEY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T06:11:55.000Z",
+   "summary": "China's first female Tibetan fighter pilot makes Airshow China debut",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Newly released records reveal how a Japanese company supplied Unit 731",
+   "link": "https://news.cgtn.com/news/2026-12-13/Newly-released-records-reveal-how-a-Japanese-company-supplied-Unit-731-1SPRat1NHXy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T06:09:05.000Z",
+   "summary": "Newly released records reveal how a Japanese company supplied Unit 731",
+   "regions": [
+    "日本",
+    "亚太"
+   ]
+  },
+  {
+   "title": "President Xi leaves for G20 summit in US. Here are the expectations",
+   "link": "https://news.cgtn.com/news/2026-12-13/President-Xi-leaves-for-G20-summit-in-US-Here-are-the-expectations-1SPVCHIIxQA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T05:32:58.000Z",
+   "summary": "Chinese President Xi Jinping left Beijing on Sunday for the 21st G20 Summit in Miami at the invitation of US President D…",
+   "regions": []
+  },
+  {
+   "title": "Technology for a shared future: Communication, building and mobility",
+   "link": "https://news.cgtn.com/news/2026-12-13/Technology-for-a-shared-future-Communication-building-and-mobility-1SPPENvpbX2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T03:48:06.000Z",
+   "summary": "This photo series captures moments showcasing China's technological innovation and industrial transformation.",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -2506,6 +3556,33 @@
   }
  ],
  "econ": [
+  {
+   "title": "冰雪热带火“冷装备” 国产滑雪手套订单已排至2027年",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748054.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-13T22:46:29.000Z",
+   "summary": "随着新雪季到来，冰雪运动热度持续走高。滑雪手套是雪场上必不可少的防护装备。山东嘉祥是国内主要手套生产基地之一，年产各类手套约8000万双，其中滑雪手套占国内市场份额六成以上，出口量接近全国八成，目前当地正迎来生产旺季。",
+   "regions": []
+  },
+  {
+   "title": "China's auto exports top 10 million as green transition accelerates",
+   "link": "https://news.cgtn.com/news/2026-12-13/China-s-auto-exports-top-10-million-as-green-transition-accelerates-1SQFITtvoK4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T15:16:09.000Z",
+   "summary": "China's auto exports top 10 million as green transition accelerates",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Fundraiser for slain Chinese chef passes $12 million",
+   "link": "https://newsus.cgtn.com/news/2026-12-13/Fundraiser-for-slain-Chinese-chef-passes-12-million-1SPFItAf6qQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T14:57:44.000Z",
+   "summary": "A fundraiser for the family of slain Chinese chef Jie Cai “Jacky” Liang has surpassed $12 million, becoming the largest …",
+   "regions": []
+  },
   {
    "title": "科技赋能出行权利 外方学员体验北京无人驾驶",
    "link": "https://www.chinanews.com.cn/gn/2026/12-13/10748008.shtml",
@@ -2758,6 +3835,28 @@
    ]
   },
   {
+   "title": "New tools for all trades: Inside China's new quality productive forces",
+   "link": "https://news.cgtn.com/news/2026-12-13/New-tools-for-all-trades-Inside-China-s-new-quality-productive-forces-1SQb4EymIqk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T08:24:01.000Z",
+   "summary": "New tools for all trades: Inside China's new quality productive forces",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "China advances high-standard opening-up, shares opportunities globally",
+   "link": "https://news.cgtn.com/news/2026-12-13/China-advances-high-standard-opening-up-shares-opportunities-globally-1SQ9DNChrsk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-13T08:09:33.000Z",
+   "summary": "As China advances high-standard opening-up, its expanding market, growing imports and broader access for foreign investo…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "土山货不“土” 重庆苗乡在深山刨“薯”光",
    "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747841.shtml",
    "source": "中新网财经",
@@ -2856,5 +3955,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-13T16:23:00.050Z"
+ "updatedAt": "2026-12-14T06:38:13.548Z"
 }
