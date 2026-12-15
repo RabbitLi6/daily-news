@@ -2,11 +2,563 @@
  "date": "2026-12-15",
  "tech": [
   {
+   "title": "能开口聊天了，Anthropic 为 Claude Code 推出语音对话功能",
+   "link": "https://www.ithome.com/1/042/535.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T23:29:48.000Z",
+   "summary": "IT之家 12 月 16 日消息，Claude Code 现在可以“开口说话”与你交流了，Anthropic 已向其付费订阅用户开放了 AI 编程工具 Claude Code 的语音对话 Beta 测试。 目前，Pro、Max、Ultra …",
+   "regions": []
+  },
+  {
+   "title": "IT早报 1216：DeepSeek 用华为加速卡算子效率升至 3.57 倍；曝小米 SU7 加长版 SU9 现身北京通州；曝红果短剧试水付费免广告...",
+   "link": "https://www.ithome.com/1/042/534.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T23:26:30.000Z",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 16 日星期三，今天的重要科技资讯有： 1. 国产 AI 算力新引擎：DeepSeek 携手华为开发评测集，昇腾效率暴涨 3.57 倍 在 12 月 14 日发布的公告中，深度求索（…",
+   "regions": []
+  },
+  {
+   "title": "既售卖芯片又提供资金，曝英伟达为甲骨文 AI 基建提供 157 亿美元融资",
+   "link": "https://www.ithome.com/1/042/533.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T23:23:51.000Z",
+   "summary": "IT之家 12 月 16 日消息，当地时间 15 日，据 Semafor 报道，甲骨文本周披露的 157 亿美元 （IT之家注：现汇率约合 1,052.17 亿元人民币） 融资额度由英伟达提供。通过这笔交易，英伟达对 使用其芯片的 AI 基…",
+   "regions": []
+  },
+  {
+   "title": "帮植物更卖力地“吃掉”二氧化碳：谷歌 Gemini 4 改造细菌固碳酶，最快提速 1.37 倍",
+   "link": "https://www.ithome.com/1/042/517.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T23:22:04.000Z",
+   "summary": "IT之家 12 月 16 日消息，谷歌 DeepMind 昨日（12 月 15 日）发布 Gemini 4 的科研应用成果。研究人员通过智能体平台 Google Antigravity 调用 Gemini 4，已在量子物理、蛋白质结构预测、…",
+   "regions": []
+  },
+  {
+   "title": "对标 Jev！英伟达推出其首款开源决策模型 Nemotron 3.5 Decision",
+   "link": "https://www.ithome.com/1/042/532.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T23:20:38.000Z",
+   "summary": "IT之家 12 月 16 日消息，当地时间本周二，英伟达加入了发布“决策模型”的科技巨头行列，推出了 Nemotron 3.5 Decision，这是一款拥有 80 亿参数、权重开放且支持高度定制的模型。 据IT之家了解，决策模型专为简单、…",
+   "regions": []
+  },
+  {
+   "title": "OpenAI 提议设立联邦 AI 监管机构，呼吁 AI 发展不能超过人类掌控能力",
+   "link": "https://www.ithome.com/1/042/531.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T23:12:42.000Z",
+   "summary": "IT之家 12 月 16 日消息，据美联社报道，当地时间 15 日，OpenAI CEO 萨姆 · 奥尔特曼和总裁格雷格 · 布罗克曼将赴华盛顿，阐述在美国成立新的政府机构、协助监管 AI 技术的构想。 OpenAI 政策沟通负责人莉兹 ·…",
+   "regions": []
+  },
+  {
+   "title": "谷歌发布 Gemini Decision 2 前沿决策模型：时延更低，定价不变",
+   "link": "https://www.ithome.com/1/042/530.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T23:10:30.000Z",
+   "summary": "IT之家 12 月 16 日消息，谷歌 DeepMind 于当地时间 12 月 15 日发布了 Gemini Decision 2，这是其前沿决策模型的最新升级版本。目前，该模型已通过 Google AI Studio 中的 Gemini …",
+   "regions": []
+  },
+  {
+   "title": "苹果 iOS 27.4 开发者 Beta 版更新汇总：Safari 支持图像搜索、iPhone Duo 壁纸配动态选项",
+   "link": "https://www.ithome.com/1/042/529.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T23:06:41.000Z",
+   "summary": "IT之家 12 月 16 日消息，科技媒体 9to5Mac 今天（12 月 16 日）发布博文，梳理了苹果 iOS 27.4 首个开发者预览版 Beta 的更新内容， 主要是 Safari 地址栏新增了图像搜索功能。 一、Safari 浏览…",
+   "regions": []
+  },
+  {
+   "title": "特努斯：决定接任苹果 CEO 前，我曾征求过我妻子意见",
+   "link": "https://www.ithome.com/1/042/528.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T23:03:35.000Z",
+   "summary": "IT之家 12 月 16 日消息，据《商业内幕》今天（16 日）凌晨报道，苹果 CEO 约翰 · 特努斯在决定是否接任前，也遵循了一句老话：“凡是涉及人生的重大决定， 一定要先和伴侣商量 。” 今年 9 月接任 CEO 的苹果资深工程师特努…",
+   "regions": []
+  },
+  {
+   "title": "谷歌 macOS 版 Gemini 应用向用户免费开放电脑操作功能",
+   "link": "https://www.ithome.com/1/042/527.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T22:59:32.000Z",
+   "summary": "IT之家 12 月 16 日消息，当地时间周二，谷歌宣布 macOS 版的 Gemini 应用现在已经免费向用户开放“电脑操作（computer use）”功能，用户完全可以放心地把那些繁琐或重复的桌面任务交给它来处理。 该功能会在一个后台…",
+   "regions": []
+  },
+  {
+   "title": "Meta 为 AI 智能体 Muse 推出 Windows 原生客户端，支持 x64 和 ARM64 架构设备",
+   "link": "https://www.ithome.com/1/042/526.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T22:50:35.000Z",
+   "summary": "IT之家 12 月 16 日消息，Meta 为其备受瞩目的 AI 智能体 Muse 推出了 Windows 客户端，用户现在可以从微软商店（Microsoft Store）下载该应用。 IT之家注意到，Meta 在今年 10 月就曾承诺会推…",
+   "regions": []
+  },
+  {
+   "title": "谷歌发布 Lyria 4 音乐生成模型：可生成长达 5 分钟音频，支持定向编辑",
+   "link": "https://www.ithome.com/1/042/525.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T22:48:00.000Z",
+   "summary": "IT之家 12 月 16 日消息，谷歌的 AI 模型发布热潮今天仍在继续，这次带来的是 Lyria 4—— 一款能够生成最长 5 分钟音频的音乐生成模型。坦白说，大众对 AI 音乐的反应并不怎么友好，但谷歌似乎正试图通过 Lyria 4 来…",
+   "regions": []
+  },
+  {
+   "title": "苹果 visionOS 27.4 开发者预览版 Beta 发布：修复证书相关机制",
+   "link": "https://www.ithome.com/1/042/521.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T18:15:39.000Z",
+   "summary": "IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版本号：24N5531g），本次更新距离上次发布 Beta / RC 间隔 8 天。 需要注意的是…",
+   "regions": []
+  },
+  {
+   "title": "苹果 macOS 27.4 开发者预览版 Beta 发布，不再自动补全中间证书",
+   "link": "https://www.ithome.com/1/042/520.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T18:15:39.000Z",
+   "summary": "IT之家 12 月 16 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.4 开发者预览版 Beta 更新（内部版本号：26D5036g），本次更新距离上次发布 Beta / RC 间隔 8 天。 根据苹果官方更新日志，在 m…",
+   "regions": []
+  },
+  {
+   "title": "苹果 iOS / iPadOS 27.4 开发者预览版 Beta 发布：修复 TLS 证书相关问题",
+   "link": "https://www.ithome.com/1/042/519.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T18:15:38.000Z",
+   "summary": "【 点此直达升级教程 】 IT之家 12 月 16 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS / iPadOS 27.4 开发者预览版 Beta 更新（内部版本号：24D5036h），本次更新距离上次发布 Beta…",
+   "regions": []
+  },
+  {
+   "title": "苹果 watchOS 27.4 开发者预览版 Beta 发布",
+   "link": "https://www.ithome.com/1/042/518.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T18:14:04.000Z",
+   "summary": "【 点此直达升级教程 】 IT之家 12 月 16 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.4 开发者预览版 Beta 更新（内部版本号：24S5531e），本次更新距离上次发布 Beta / RC 间…",
+   "regions": []
+  },
+  {
+   "title": "漫威电影《复仇者联盟 5》今日上映：预售破 3 亿，口碑两极分化",
+   "link": "https://www.ithome.com/1/042/514.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T16:00:00.000Z",
+   "summary": "IT之家 12 月 16 日消息，漫威新片《复仇者联盟 5：毁灭之日》今日在中国内地正式上映，比北美提前两天。 据灯塔专业版实时数据，截至 12 月 15 日 21 时 14 分，该片预售总票房突破 3 亿元。城市票房方面，上海、北京、广州…",
+   "regions": []
+  },
+  {
+   "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
+   "link": "https://www.ithome.com/1/042/513.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T15:46:22.000Z",
+   "summary": "IT之家 12 月 15 日消息，谷歌官方今日发布《AI 与经济图谱 2.0》研究报告， 分析 Gemini 应用程序、谷歌搜索 AI Mode 和 Gemini API 的 6000 万次去标识化交互数据 ，数据源覆盖 151 个国家 /…",
+   "regions": []
+  },
+  {
+   "title": "Omdia：通用 DRAM 内存价格将在 2028 年转跌 12%，2029 年再跌 30%",
+   "link": "https://www.ithome.com/1/042/512.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T15:44:28.000Z",
+   "summary": "IT之家 12 月 15 日消息，路透社报道称，市场研究公司 Omdia 高级首席分析师 MS Song 在当地时间今日于韩国首尔举行的一场论坛上表示， 预计 通用 DRAM 价格将在 2028 年转向下跌 。 分析师在报告中指出，大宗内存…",
+   "regions": []
+  },
+  {
+   "title": "塔防游戏《植物大战僵尸 2》鸿蒙版官宣明日上线，号称“还是原来的味道”",
+   "link": "https://www.ithome.com/1/042/511.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T15:34:42.000Z",
+   "summary": "IT之家 12 月 15 日消息，塔防游戏《植物大战僵尸 2》官方今日宣布， 本作的鸿蒙版本将于 12 月 16 日上线 ，号称“还是原来的味道”。 据IT之家此前报道，2024 年 2 月， 拓维信息宣布启动《植物大战僵尸 2》鸿蒙原生应…",
+   "regions": []
+  },
+  {
+   "title": "OpenAI：2027 年将成为智能体企业元年",
+   "link": "https://www.ithome.com/1/042/501.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T15:32:08.000Z",
+   "summary": "IT之家 12 月 15 日消息，OpenAI 今日发文称，2027 年将成为智能体企业元年，届时企业将围绕人类与 AI 智能体的工作模式，重新设计工作流程。 IT之家注意到，OpenAI 认为 AI 的发展十分迅速，前进路线基本可以预测。…",
+   "regions": []
+  },
+  {
+   "title": "梅赛德斯-AMG GLC 53 纯电 SUV 发布：671 马力，续航超 600 公里",
+   "link": "https://www.ithome.com/1/042/497.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T15:21:53.000Z",
+   "summary": "IT之家 12 月 15 日消息，梅赛德斯-AMG 今日在美国正式发布了 2028 款高性能 SUV 纯电车型 AMG GLC 53 4MATIC Electric。 类似于上周发布的 C53 轿车，新 SUV 搭载前后双电机，综合功率 6…",
+   "regions": []
+  },
+  {
+   "title": "Steam 新一周游戏销量榜：《酒鬼女神的酒诡》登顶，《GTA 5 增强版》依然在榜",
+   "link": "https://www.ithome.com/1/042/496.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T15:20:57.000Z",
+   "summary": "IT之家 12 月 15 日消息，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 8 日 - 2026 年 12 月 15 日，剔除免费游戏），新作《酒鬼女神的酒诡》空降全球收费游戏榜首。 同时，上周冠军《战锤 4…",
+   "regions": []
+  },
+  {
+   "title": "全球仅 2077 块，玩家称希捷擅自丢弃送保的《赛博朋克 2077》限量版 SSD 并拒赔",
+   "link": "https://www.ithome.com/1/042/495.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T15:17:35.000Z",
+   "summary": "IT之家 12 月 15 日消息，Reddit 网友 u/Avrona 今日发文，分享自己将希捷《赛博朋克 2077》联名固态硬盘寄回维修的不愉快经历。 这名用户表示，他手里这块 SSD 不久前出现故障，由于还在保修期内，他将硬盘寄给希捷售…",
+   "regions": []
+  },
+  {
+   "title": "《我爱我家》AI 续集因侵权下架：作者致歉称出于喜爱与怀念制作，已第一时间删除",
+   "link": "https://www.ithome.com/1/042/494.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T15:16:12.000Z",
+   "summary": "IT之家 12 月 15 日消息，国内经典情景喜剧《我爱我家》最近迎来 AI 二创，网友用 AI 给这一剧集制作了续集内容。据北京日报报道，《我爱我家》著作权方发布了版权维权声明，要求停止侵权并即刻下架涉案视频。目前， B站用户“吐嚎影院”…",
+   "regions": []
+  },
+  {
+   "title": "《魔兽世界》12.2“临界蚀刻”延期更新，为打磨质量留出更多时间",
+   "link": "https://www.ithome.com/1/042/493.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T15:12:19.000Z",
+   "summary": "IT之家 12 月 15 日消息，《魔兽世界》执行制作人 Ion Hazzikostas 当地时间昨日宣布， 《魔兽世界》：“至暗之夜”战役终章“临界蚀刻”(12.2) 将延期发布 ，为打磨质量留出更多时间。 Ion Hazzikostas…",
+   "regions": []
+  },
+  {
+   "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
+   "link": "https://www.ithome.com/1/042/492.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T15:03:48.000Z",
+   "summary": "IT之家 12 月 15 日消息，谷歌宣布向全球面向 Android 和 iOS 平台用户免费开放 Gemini Live 的高级 AI 智能体功能，支持用户通过自然语音（支持 70 多种语言和方言）交互同时委派多项任务，并在 Gemini…",
+   "regions": []
+  },
+  {
+   "title": "苹果 Apple Music 推出「自拍自唱」功能：用 iPhone 一边 K 歌一边录视频",
+   "link": "https://www.ithome.com/1/042/491.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T15:03:27.000Z",
+   "summary": "IT之家 12 月 15 日消息，苹果今日宣布为 Apple Music 正式推出「自拍自唱」功能，用户在跟唱部分歌曲时，可以通过 iPhone 前置摄像头录制自己的演唱视频，并将片段分享给亲朋好友。 根据苹果官方公告，用户只需在支持该功能…",
+   "regions": []
+  },
+  {
+   "title": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
+   "link": "https://www.ithome.com/1/042/490.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T15:01:42.000Z",
+   "summary": "IT之家 12 月 15 日消息，甲骨文近日召开 2027 财年第二季度财报电话会议，该公司联席 CEO Clay Magouyrk 透露，位于美国得克萨斯州阿比林的数据中心（归属 OpenAI“星际之门”计划）现已全面交付，共部署 45.…",
+   "regions": []
+  },
+  {
+   "title": "消息称小米 SU7 加长版（SU9）现身北京市通州区，支持后轮转向",
+   "link": "https://www.ithome.com/1/042/488.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T14:58:42.000Z",
+   "summary": "IT之家 12 月 15 日消息，博主 @尊川川 昨日发文透露， 小米 SU7 加长版（也就是俗称 SU9）现身北京市通州区 。 博主还在评论区透露， 该车支持后轮转向 。 据IT之家此前报道，第 1986 期商标公告显示，小米 SU9 L…",
+   "regions": []
+  },
+  {
+   "title": "LG Innotek 宣布向半导体基板领域投资 3 万亿韩元，提升 FC-BGA 基板产能",
+   "link": "https://www.ithome.com/1/042/487.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T14:49:57.000Z",
+   "summary": "IT之家 12 月 15 日消息，LG Innotek 当地时间今日宣布将向半导体基板领域进行总计 3 万亿韩元 （IT之家注：现汇率约合 151.59 亿元人民币） 的大规模投资， 重心放在提升 FC-BGA 基板产能 。 在韩国新建 F…",
+   "regions": []
+  },
+  {
+   "title": "山灵 M1 PLUS 播放器新增“千山翠”配色，998 元",
+   "link": "https://www.ithome.com/1/042/486.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T14:48:24.000Z",
+   "summary": "IT之家 12 月 15 日消息，山灵现已为旗下 M1 Plus 便携 HiFi 播放器新增一款“千山翠”配色，该播放器主打“661mW@32Ω 输出功率、ES9069Q DAC”，定价 1188 元， 首发价 998 元 。 京东 山灵 …",
+   "regions": []
+  },
+  {
+   "title": "任天堂《密特罗德绝境嗜生》专场直面会定档 2027 年 1 月 7 日",
+   "link": "https://www.ithome.com/1/042/484.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T14:47:09.000Z",
+   "summary": "IT之家 12 月 15 日消息，任天堂今天宣布， 《密特罗德绝境嗜生》（Metroid Ravenous）专场直面会将于日本时间 2027 年 1 月 7 日 23 时（北京时间 1 月 7 日 22 时）举行 。 IT之家了解到，本次直…",
+   "regions": []
+  },
+  {
+   "title": "绿联海外推出 PB730 充电宝：双自带线、多口最大功率 165W、25000mAh",
+   "link": "https://www.ithome.com/1/042/483.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T14:40:01.000Z",
+   "summary": "IT之家 12 月 15 日消息，绿联现已在海外市场推出 PB730 移动电源，该产品最大的亮点是自带两根 Type-C 线，多口输出功率可达 165W， 售价 149.99 美元 （IT之家注：现汇率约合 1,005 元人民币） 。 据介…",
+   "regions": []
+  },
+  {
+   "title": "Apple Home Collection 智能家居配件海外开售：含 LG 摄像头、门铃及智能门锁等",
+   "link": "https://www.ithome.com/1/042/482.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T14:38:54.000Z",
+   "summary": "IT之家 12 月 15 日消息，在 10 月随 HomeView 发布之后，Apple Home Collection 智能家居配件直到今天才开始在苹果官网及线下零售店销售。 该系列产品由苹果与 LG 电子、施耐德电气合作推出，涵盖室内及…",
+   "regions": []
+  },
+  {
+   "title": "赛力斯张正萍强调：鸿蒙智行强则问界强，问界强则鸿蒙智行更强",
+   "link": "https://www.ithome.com/1/042/481.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T14:31:42.000Z",
+   "summary": "IT之家 12 月 15 日现场消息，在今天下午的鸿蒙智行问界新 M7 上市发布会上，赛力斯集团轮值总裁、赛力斯汽车董事长张正萍登台发表讲话。 在发布会上，张正萍强调， 鸿蒙智行强则问界强，问界强则鸿蒙智行更强 。 据IT之家此前报道，9 …",
+   "regions": []
+  },
+  {
+   "title": "Cloudflare CEO 普林斯：AI 将让网络更安全，但未来两年可能会有动荡期",
+   "link": "https://www.ithome.com/1/042/480.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T14:25:02.000Z",
+   "summary": "IT之家 12 月 15 日消息，Cloudflare 首席执行官马修 · 普林斯（Matthew Prince）近日接受 CNBC 采访，他认为从长远来看，AI 将让互联网变得更加安全。 不过未来两年 ， 人们将经历大量动荡和冲击 ，可能…",
+   "regions": []
+  },
+  {
+   "title": "绘王推出 Kamvas 12 (Gen3) 数位屏，选用 12.2\" WUGXA 60Hz 面板",
+   "link": "https://www.ithome.com/1/042/479.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T14:25:02.000Z",
+   "summary": "IT之家 12 月 15 日消息，绘王 (HUION) 近日推出了数位屏新品 Kamvas 12 (Gen3)。其选用 12.2\" WUGXA (1920×1080) 60Hz IPS LCD 显示面板， 支持 16,348 级压力感应 。…",
+   "regions": []
+  },
+  {
+   "title": "用户催更澎湃 OS 系统信号堆叠功能，小米王乐回应称“预备备了”",
+   "link": "https://www.ithome.com/1/042/477.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T14:11:22.000Z",
+   "summary": "IT之家 12 月 15 日消息，信号堆叠设计近期成为用户关注的系统优化方向之一。网友昨日在微博向小米公司应用软件部总监王乐催更澎湃 OS 系统的信号堆叠功能。王乐回应称：“ 预备备了。 ” 这并非网友第一次催更信号堆叠功能。据博主 @67…",
+   "regions": []
+  },
+  {
+   "title": "微星推出全铝三模磁轴键盘 STRIKE 700 WIRELESS 8K HE，65% 配列",
+   "link": "https://www.ithome.com/1/042/476.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T14:09:23.000Z",
+   "summary": "IT之家 12 月 15 日消息，微星 (MSI) 今日宣布推出 STRIKE 700 WIRELESS 8K HE。该键盘是微星第二款磁轴型号，也是 其首款面向全球市场的磁轴产品 。 STRIKE 700 WIRELESS 8K HE 基…",
+   "regions": []
+  },
+  {
+   "title": "《艾尔登法环》《黑暗之魂 2》《小小梦魇》等游戏加入微软 Xbox 实体光盘转数字版计划",
+   "link": "https://www.ithome.com/1/042/474.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T14:07:51.000Z",
+   "summary": "IT之家 12 月 15 日消息，Xbox 次世代业务副总裁杰森 · 罗纳德（Jason Ronald）宣布扩大实体游戏光盘转数字授权计划（Disc-to-Digital）的支持范围，新增多款万代南梦宫和 FromSoftware 旗下游戏…",
+   "regions": []
+  },
+  {
+   "title": "九州风神推出 CH170 PLUS UES 机箱：双侧板快拆设计，349 元",
+   "link": "https://www.ithome.com/1/042/473.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T13:59:50.000Z",
+   "summary": "IT之家 12 月 15 日消息，九州风神现已在京东上架 CH170 PLUS UES 机箱，该产品遵循 Intel UES 机箱规范打造，提供 22L 内部容积，定价为 349 元。 京东 九州风神 CH170PLUS UES 机箱 34…",
+   "regions": []
+  },
+  {
+   "title": "OWC 推出 Atlas 读卡器：CFExpress Type A+SD 双卡槽，专为索尼用户打造",
+   "link": "https://www.ithome.com/1/042/472.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T13:56:36.000Z",
+   "summary": "IT之家 12 月 15 日消息，OWC（Other World Computing）今日宣布推出 Atlas 双卡槽读卡器，该产品内置 CFExpress Type A 和 SD 卡槽， 专为索尼相机用户打造 。 据介绍，这款读卡器使用 …",
+   "regions": []
+  },
+  {
+   "title": "850 亿日元成交：瑞萨官宣收购夏普三重龟山二厂，将改建为半导体工厂",
+   "link": "https://www.ithome.com/1/042/470.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T13:54:47.000Z",
+   "summary": "IT之家 12 月 15 日消息，Renesas（瑞萨）当地时间今日正式宣布将收购 SHARP（夏普）位于日本三重县龟山市的第二工厂。 这笔包含土地、建物、附属设施的 交易总额为 850 亿日元 （IT之家注：现汇率约合 35.2 亿元人民…",
+   "regions": []
+  },
+  {
+   "title": "法拉第未来官宣放弃造车后：贾跃亭及高管以自有资金无折扣增持，每股 0.5 美元",
+   "link": "https://www.ithome.com/1/042/469.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T13:53:51.000Z",
+   "summary": "IT之家 12 月 15 日消息，法拉第未来（FaradayFuture，简称 FF）昨日发文， 称计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务 ，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical…",
+   "regions": []
+  },
+  {
+   "title": "宇树科技拟使用不超 35 亿元闲置募集资金进行现金管理，可在 12 个月内循环滚动使用",
+   "link": "https://www.ithome.com/1/042/468.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T13:49:42.000Z",
+   "summary": "IT之家 12 月 15 日消息，宇树科技今日发布公告，宣布将使用最高不超过 35 亿元的部分闲置募集资金（含超募资金）进行阶段性现金管理。该额度为阶段性现金管理上限，随着募投项目投入将相应减少。 公告称，公司募投项目拟分二至三年投入。四个…",
+   "regions": []
+  },
+  {
+   "title": "甘肃会宁发生 5.8 级地震，长城汽车宣布捐赠 20 辆皮卡驰援一线",
+   "link": "https://www.ithome.com/1/042/467.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T13:40:58.000Z",
+   "summary": "IT之家 12 月 15 日消息，据中国地震台网正式测定，2026 年 12 月 14 日 5 时 13 分，在甘肃白银市会宁县（北纬 35.79 度，东经 105.38 度）发生 5.8 级地震，震源深度 10 公里。 长城汽车今日宣布，…",
+   "regions": []
+  },
+  {
+   "title": "泰坦军团推出“27Q22”27 英寸显示器：2K 210Hz / 720P 420Hz 双模，810 元",
+   "link": "https://www.ithome.com/1/042/466.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T13:30:09.000Z",
+   "summary": "IT之家 12 月 15 日消息，泰坦军团现已在京东上架型号为“27Q22”的 27 英寸显示器，该机主打 2K 210Hz / 720P 420Hz 双模，定价为 810 元，部分地区国补后低至 729 元。 京东 泰坦军团“27Q22”…",
+   "regions": []
+  },
+  {
+   "title": "量子计算公司 Quantinuum 向 Monarch Quantum 投资 4000 万美元，加码美国光子技术供应链",
+   "link": "https://www.ithome.com/1/042/465.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T13:29:50.000Z",
+   "summary": "IT之家 12 月 15 日消息，量子计算公司 Quantinuum 宣布向先进光子技术开发商及制造商 Monarch Quantum 战略投资 4,000 万美元 （IT之家注：现汇率约合 2.68 亿元人民币） 。此次投资采用优先有担保…",
+   "regions": []
+  },
+  {
+   "title": "迈凯伦 2027 赛季 F1 赛车 MCL41 拍出 900.5 万美元，2029 年底交付",
+   "link": "https://www.ithome.com/1/042/463.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T13:18:25.000Z",
+   "summary": "IT之家 12 月 15 日消息，迈凯伦（McLaren）一辆尚未正式亮相、甚至尚未制造完成的 2027 赛季 F1 赛车，已经以 900.5 万美元 （IT之家注：现汇率约合 6,034.9 万元人民币） 的价格拍卖售出。 RM Soth…",
+   "regions": []
+  },
+  {
+   "title": "大规模资料外泄事件频发，香港证监会提醒持牌机构加强管控措施",
+   "link": "https://www.ithome.com/1/042/462.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T13:16:55.000Z",
+   "summary": "IT之家 12 月 15 日消息，香港证券及期货事务监察委员会今日发布通函，鉴于香港近期资料外泄事件急剧上升，提醒持牌法团、获证监会发牌的虚拟资产服务提供者及有联系实体（统称“持牌机构”）检视及加强其系统及管控措施，以保护客户资料。 香港证…",
+   "regions": []
+  },
+  {
+   "title": "“没有 Flyme 的魅族手机”魅蓝 30 今日开售：Helio G99 处理器，首发 899 元起",
+   "link": "https://www.ithome.com/1/042/461.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T13:16:34.000Z",
+   "summary": "IT之家 12 月 15 日消息，魅族科技官方今日宣布，魅蓝 30 今日在京东独家开售， 首发 899 元起 。 8GB+128GB 规格：预售价 999 元、首发 899 元； 8GB+256GB 规格：预售价 1099 元、首发 999…",
+   "regions": []
+  },
+  {
+   "title": "豆包 App 图标更新：头像 3D 质感增强，网友戏称“豆姐已整容”",
+   "link": "https://www.ithome.com/1/042/460.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T13:11:13.000Z",
+   "summary": "IT之家 12 月 15 日消息，字节跳动于 12 月 14 日发布了豆包 iOS 端的 16.2.0 版本更新，应用封面 Logo 同步更换为新版头像。有网友晒出前后对比图，戏称“豆包已整容”，相关话题登上热搜。 IT之家注意到，新版豆包…",
+   "regions": []
+  },
+  {
+   "title": "吉利千里浩瀚 G‑ASD 官宣开启主驾无人公开道路测试",
+   "link": "https://www.ithome.com/1/042/459.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T13:08:27.000Z",
+   "summary": "IT之家 12 月 15 日消息，吉利汽车集团官方微博刚刚宣布， 吉利千里浩瀚 G‑ASD 开启主驾无人公开道路测试 。 首批全栈自研车企 ，数百辆搭载 L4 车辆已在多座城市开展公开道路测试； 基于 WAM 世界行为模型 ，云端千亿参数基…",
+   "regions": []
+  },
+  {
+   "title": "长城推出海王星 H1 机箱：无立柱双面玻璃结构、兼容 360mm 水冷，159 元",
+   "link": "https://www.ithome.com/1/042/458.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T13:01:47.000Z",
+   "summary": "IT之家 12 月 15 日消息，长城现已在京东上架海王星 H1 机箱，该产品采用无立柱双面玻璃结构，定价为 159 元。 京东 长城海王星 H1 机箱 159 元 直达链接 该机箱的整体尺寸为 436mm×285mm×377mm，机身使用…",
+   "regions": []
+  },
+  {
+   "title": "三星 Galaxy Tab Active6 三防平板外观曝光，有望近期发布",
+   "link": "https://www.ithome.com/1/042/456.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T12:59:01.000Z",
+   "summary": "IT之家 12 月 15 日消息，据科技媒体 SamMobile 报道，三星 Galaxy Tab Active6 三防平板近日出现在韩国安全认证机构 SafetyKorea 数据库中， 预计将在近期发布 。 IT之家注意到，该平板型号为 …",
+   "regions": []
+  },
+  {
+   "title": "Epic 喜加一：横版冒险游戏《Bunnyhop》免费领",
+   "link": "https://www.ithome.com/1/042/455.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T12:49:45.000Z",
+   "summary": "IT之家 12 月 15 日消息，由独立游戏团队 Oddbrd 开发的温馨横版冒险游戏《Bunnyhop》目前已在 Epic 游戏商城开启限时免费领取“喜加一”活动。 需要注意的是，本次限免并非 Epic 官方活动，而是由开发团队自行发起的…",
+   "regions": []
+  },
+  {
+   "title": "国家超算互联网发布国内首个面向第五代科研范式的人机共研平台 SCNet 科学智能体",
+   "link": "https://www.ithome.com/1/042/454.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T12:41:53.000Z",
+   "summary": "IT之家 12 月 15 日消息，首届超算互联网科学智能体开发者峰会今日在北京国家会议中心举行。 会上，国家超算互联网正式发布国内首个面向第五代科研范式的人机共研平台 ——SCNet 科学智能体，SCNet 科学智能体生态联盟同步成立。该峰…",
+   "regions": []
+  },
+  {
+   "title": "索尼 PS5 游戏机获推 26.08-14.42.00 版本更新，对系统进行安全性修正",
+   "link": "https://www.ithome.com/1/042/453.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T12:35:39.000Z",
+   "summary": "IT之家 12 月 15 日消息，索尼现已为 PS5 游戏机推送 26.08-14.42.00 版本更新，补丁大小约 1.267GB，距离上一次（12 月 3 日）推送的 14.40.00 版本不到半个月。 根据索尼 PlayStation…",
+   "regions": []
+  },
+  {
+   "title": "OpenAI 推出 Skydive：用语音实时操控电脑、反应速度比之前快 17 倍",
+   "link": "https://www.oschina.net/news/504313/openai-skydive",
+   "source": "开源中国",
+   "time": "2026-12-15T09:44:20.000Z",
+   "summary": "OpenAI 宣布推出名为 Skydive 的全新 AI 交互助手，用户只需通过语音发出指令，就能让 ChatGPT 代替自己实时操作电脑。 先简单介绍一下 Skydive，它是 OpenAI 为 Mac 版 ChatGPT 桌面应用新增的…",
+   "regions": []
+  },
+  {
+   "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+   "link": "https://sspai.com/post/120727",
+   "source": "少数派",
+   "time": "2026-12-15T09:03:00.000Z",
+   "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
+   "regions": []
+  },
+  {
+   "title": "不到 1 年 5599 → 3048 元：荣耀 Magic 8 Pro Air 手机直降，重 155g 厚 6.1mm",
+   "link": "https://www.ithome.com/1/042/212.htm",
+   "source": "IT之家",
+   "time": "2026-12-15T08:51:04.000Z",
+   "summary": "荣耀 Magic8 Pro Air 手机开售于 1 月 23 日，该机搭载联发科天玑 9500 处理器，配备旗舰级 3 摄。 支持 80W 荣耀超级快充 + 50W 荣耀无线超级快充 + 无线反向充电，IP68 + IP69 防尘抗水，支持…",
+   "regions": []
+  },
+  {
+   "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+   "link": "https://sspai.com/post/120587",
+   "source": "少数派",
+   "time": "2026-12-15T07:37:45.000Z",
+   "summary": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ... 查看全文",
+   "regions": []
+  },
+  {
+   "title": "Ubuntu 文档团队负责人宣布离职，未来投身非洲开源运动",
+   "link": "https://www.oschina.net/news/504312",
+   "source": "开源中国",
+   "time": "2026-12-15T07:13:09.000Z",
+   "summary": "Daniele Procida 在 Canonical 的最后一天是 2026 年 12 月 31 日。 这个消息如果不看内容，很容易被读成又一个人事变动。但读完他的离职说明会发现，这是一篇感谢信，不是控诉信。 他 2021 年入职，担任 …",
+   "regions": []
+  },
+  {
+   "title": "Rust 需要“去中心化”治理",
+   "link": "https://www.oschina.net/news/504311/rust-needs-to-decentralize",
+   "source": "开源中国",
+   "time": "2026-12-15T06:43:28.000Z",
+   "summary": "上面这张图来自 ‌Jynn Nelson 最新文章《Rust 需要去中心化》的统计，横轴是提案接受的年份，纵轴是当年那些提案里「至今仍未处理」的比例。2023 年那一列，详细设计类提案还有 25% 挂着没动，而 2024 年只有 10% 出…",
+   "regions": []
+  },
+  {
+   "title": "这个跨年夜，来贵阳和科技一起过节",
+   "link": "https://sspai.com/post/120730",
+   "source": "少数派",
+   "time": "2026-12-15T03:57:18.000Z",
+   "summary": "今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年企划「盛筵将至FEASTINCOMING」。这次聚会你不会看到 ... 查看全文",
+   "regions": []
+  },
+  {
+   "title": "国行“Apple 智能”正式上线",
+   "link": "https://www.oschina.net/news/504304/apple-intelligence-available-to-users-in-china",
+   "source": "开源中国",
+   "time": "2026-12-15T03:55:33.000Z",
+   "summary": "12 月 15 日，随着 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 的更新，苹果推出了首批旨在进一步提升中国用户 iPhone、iPad 和 Mac 体验的 Apple 智能功能。 Appl…",
+   "regions": []
+  },
+  {
+   "title": "「豆包手机」系统级智能体服务已下线",
+   "link": "https://www.oschina.net/news/504303",
+   "source": "开源中国",
+   "time": "2026-12-15T03:30:48.000Z",
+   "summary": "12 月 14 日晚 22 点，豆包手机助手下线了系统级智能体服务。涉及努比亚 M153 和 NaviX Ultra 两款机型。两款机上的豆包 App 和语音助手还能正常用，下线的只是「替用户操作手机」那部分。 这件事的标志性在于，被下线的…",
+   "regions": []
+  },
+  {
    "title": "到手 179 元：小米智能屏显开关 2（双开四键）开售，单火、零火均可用",
    "link": "https://www.ithome.com/1/041/923.htm",
    "source": "IT之家",
    "time": "2026-12-15T02:45:52.000Z",
    "summary": "IT之家 12 月 15 日消息，小米智能屏显开关 2（双开四键）于今日正式发布，定价为 198.8 元，到手价 178.92 元。 京东 小米智能屏显开关 2 (双开四键) 178.92 元 直达链接 据IT之家了解，其采用四键双开设计，…",
+   "regions": []
+  },
+  {
+   "title": "国行 Apple 智能正式发布：这些功能已经准备好",
+   "link": "https://sspai.com/post/118404",
+   "source": "少数派",
+   "time": "2026-12-15T02:45:02.000Z",
+   "summary": "iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。 查看全文",
    "regions": []
   },
   {
@@ -380,12 +932,1658 @@
  ],
  "world": [
   {
+   "title": "中国斯诺克年轻一代 悄然改写“世界版图”",
+   "link": "https://www.chinanews.com.cn/ty/2026/12-16/10749419.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T23:28:09.000Z",
+   "summary": "即将过去的一年，中国斯诺克把一张写满惊喜的答卷摆在了世人面前。从年初球员系列赛的连番大捷，到克鲁斯堡剧院的青春加冕，再到约克巴比肯中心掀起的中国风暴，中国斯诺克迎来爆发时刻。赵心童、吴宜泽轮番站上世界排名之巅，常冰玉实现排名赛冠军零的突破，…",
+   "regions": []
+  },
+  {
+   "title": "习近平同美国总统特朗普举行会晤",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749418.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T23:25:22.000Z",
+   "summary": "新华社快讯：习近平同美国总统特朗普举行会晤。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "美国总统特朗普表示他将与中国国家主席习近平讨论是否需要引入对人工智能发展的限制问题",
+   "link": "https://sputniknews.cn/20261216/1074677537.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T23:14:06.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密12月16日电 美国总统特朗普表示，他将与中国国家主席习近平讨论是否需要引入对人工智能发展的限制。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "习言道｜合力实现全球能源共享富足的美好愿景",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749407.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T23:09:30.000Z",
+   "summary": "当地时间12月15日，国家主席习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话中指出——",
+   "regions": []
+  },
+  {
+   "title": "【地震 M2.7】100 km SE of Ugashik, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yunyit",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T23:09:13.772Z",
+   "summary": "美国地质调查局官方监测：100 km SE of Ugashik, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "特朗普感谢俄罗斯和乌克兰就天主教圣诞节停火达成一致",
+   "link": "https://sputniknews.cn/20261216/1074677431.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T23:05:35.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密12月16日电 美国总统特朗普表示，他感谢俄罗斯和乌克兰就天主教圣诞节停火达成一致。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "习近平会见巴西总统卢拉",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749408.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T22:57:59.000Z",
+   "summary": "新华社美国迈阿密12月15日电(记者万方 乔继红)当地时间12月15日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见巴西总统卢拉。",
+   "regions": [
+    "美洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "俄战略火箭兵司令：俄罗斯正研制不惧任何反导系统的新型战略火箭兵机动综合体",
+   "link": "https://sputniknews.cn/20261216/1074677277.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T22:55:23.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月16日电 俄罗斯战略火箭兵司令谢尔盖·卡拉卡耶夫上将表示，俄罗斯正在研制一种能够突破现有和未来反导系统的新型战略火箭兵机动综合体。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄战略火箭军司令：暂无计划调整战略导弹部队中固定部署与机动部署单位的比例",
+   "link": "https://sputniknews.cn/20261216/1074677117.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T22:42:41.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月16日电 俄罗斯战略火箭军司令谢尔盖·卡拉卡耶夫表示，暂无计划调整俄罗斯战略火箭军固定部署部队与机动部署部队的比例，该比例能够确保俄方对可能出现的威胁作出适当反应，并完成核威慑的全部任务。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】79 km WSW of Karluk, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yumszw",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T22:33:07.280Z",
+   "summary": "美国地质调查局官方监测：79 km WSW of Karluk, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "习近平继续出席二十国集团领导人第二十一次峰会",
+   "link": "http://www.chinanews.com.cn/tp/hd2011/2026/12-16/1214104.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T22:27:20.000Z",
+   "summary": "",
+   "regions": []
+  },
+  {
+   "title": "俄外长：鲁比奥表示美国希望与古巴开展政治外交工作",
+   "link": "https://sputniknews.cn/20261216/1074676999.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T22:26:33.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密（美国）电 俄罗斯外交部长拉夫罗夫表示б美国国务卿鲁比奥证实，美国希望与古巴开展政治外交合作。",
+   "regions": [
+    "俄乌",
+    "美洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M3.9】6 km WSW of Kahaluu-Keauhou, Hawaii",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085267",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T22:24:53.860Z",
+   "summary": "美国地质调查局官方监测：6 km WSW of Kahaluu-Keauhou, Hawaii发生 3.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国夏威夷",
+    "美洲"
+   ]
+  },
+  {
+   "title": "中方代表“全球治理之友小组”就人工智能发展提三点建议",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749396.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T22:20:49.000Z",
+   "summary": "中新社联合国12月15日电 当地时间15日，中国常驻联合国代表傅聪在纽约联合国总部举行的第81届联大人工智能主题会议上代表“全球治理之友小组”作共同发言，就人工智能发展提出三点建议。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "胎压勿乱调、油门别狠踩、智驾快关掉 雪天开车指南请收好",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749401.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T22:19:23.000Z",
+   "summary": "近期我国中东部迎来雨雪冰冻天气，多地出现暴雪、冻雨，路面极易积雪结冰，开车出行的风险随之上升。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "俄外长：全球经济正在进入能耗巨大的时代",
+   "link": "https://sputniknews.cn/20261216/1074676674.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T22:16:56.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密电 俄罗斯外交部长拉夫罗夫表示，全球经济正在进入能耗巨大的时代。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749400.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T22:16:53.000Z",
+   "summary": "新华社美国迈阿密12月15日电",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749398.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T22:12:49.000Z",
+   "summary": "新华社美国迈阿密12月15日电",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "“无理且敌对” 古巴强烈谴责哥伦比亚宣布与古断交",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749399.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T22:08:34.000Z",
+   "summary": "当地时间12月15日，古巴外交部发表声明，强烈谴责哥伦比亚总统宣布与古巴断绝外交关系。",
+   "regions": [
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M2.9】116 km SE of Chignik, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yultcr",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T22:03:17.263Z",
+   "summary": "美国地质调查局官方监测：116 km SE of Chignik, Alaska发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "习近平继续出席二十国集团领导人第二十一次峰会",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749397.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T22:02:44.000Z",
+   "summary": "新华社美国迈阿密12月15日电(记者朱基钗 刘亚南)当地时间12月15日，国家主席习近平在迈阿密继续出席二十国集团领导人第二十一次峰会，围绕“能源富足”和“创新”议题发表重要讲话。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄外长：俄罗斯主张就构建稳固的安全架构进行对话 其中包括乌克兰问题",
+   "link": "https://sputniknews.cn/20261216/1074676557.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T22:02:38.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密电 俄罗斯外交部长拉夫罗夫表示，俄罗斯主张就构建稳固的安全架构进行讨论，包括在乌克兰局势背景下讨论这一议题，目前，围绕这一问题的对话正在进行中。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M3.9】131 km SE of Chignik, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yulqux",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T22:00:35.629Z",
+   "summary": "美国地质调查局官方监测：131 km SE of Chignik, Alaska发生 3.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄外长：俄美关系发展受解决乌克兰冲突这一论调的制约",
+   "link": "https://sputniknews.cn/20261216/1074676439.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T21:53:24.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密电 俄罗斯外交部长拉夫罗夫表示，美国政府真诚希望发展对俄关系的态度，受到应首先解决乌克兰冲突问题这一论调的制约。拉夫罗夫还表示，美国未接收俄罗斯柴油，这是因为有人反对俄美关系正常化。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "二十国集团领导人将解决冲突视为实现可持续经济增长的前提条件",
+   "link": "https://sputniknews.cn/20261216/1074676302.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T21:33:55.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿电 G20峰会结束后通过的“多罗宣言”表示，二十国集团领导人将解决当前持续的战争和冲突视为实现全球经济可持续增长的必要条件。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄外长：美国与全球大多数国家都有意解决乌克兰危机",
+   "link": "https://sputniknews.cn/20261216/1074676154.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T21:15:10.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密电 俄罗斯外长拉夫罗夫表示， G20峰会的成果中完全未涉及乌克兰问题。他说，欧洲代表试图在二十国集团最终宣言中加入有关乌克兰议程的内容。俄罗斯外长表示，美国以及来自全球多数国家的代表们有意促成乌克兰危机的迅速解决，与欧…",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "英国接棒成为二十国集团新一任轮值主席国",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749395.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T21:14:17.000Z",
+   "summary": "当地时间12月15日下午，二十国集团领导人第二十一次峰会在美国迈阿密闭幕。英国正式接棒成为二十国集团新一任轮值主席国。",
+   "regions": [
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "纽约时报广场跨年活动进入最后筹备阶段",
+   "link": "http://www.chinanews.com.cn/tp/hd2011/2026/12-16/1214100.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T21:09:58.000Z",
+   "summary": "",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.6】181 km SW of Nikolski, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6eh",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T20:50:55.151Z",
+   "summary": "美国地质调查局官方监测：181 km SW of Nikolski, Alaska发生 4.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "特朗普表示G20峰会结束后顺利制定“多罗宣言”联合文件",
+   "link": "https://sputniknews.cn/20261216/1074675869.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T20:48:05.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密电 美国总统特朗普表示，在G20峰会结束后顺利制定了一份名为“多罗宣言”的联合文件。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "巴西前11个月农牧业产品出口达1646亿美元",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749393.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T20:45:32.000Z",
+   "summary": "中新社圣保罗12月15日电 (记者 林春茵)巴西农业部15日公布，今年1月至11月，巴西农牧业产品出口额达1646亿美元，同比增长6%，实现贸易顺差约1457亿美元。其中，11月出口额达154亿美元，同比增长16.3%，出口额和出口量均创历…",
+   "regions": [
+    "美洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "尼泊尔本财年前4个月对华出口额同比增逾两倍",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749392.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T20:44:02.000Z",
+   "summary": "中新社加德满都12月15日电 (记者 崔楠)尼泊尔中央银行15日发布的宏观经济与金融形势报告显示，2026/27财年前4个月，按尼泊尔卢比计算，尼泊尔对华商品出口额同比增长236.9%，自华商品进口额同比增长23.9%。",
+   "regions": []
+  },
+  {
+   "title": "俄外长在G20峰会上承诺将提供有关基辅政权纳粹本质的材料",
+   "link": "https://sputniknews.cn/20261216/1074675530.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T20:21:00.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密电 俄罗斯外交部长拉夫罗夫承诺，将向德国总理默茨提供相关材料，以证明泽连斯基政权的纳粹本质。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "普京：2026年全年 俄罗斯共将铺设、改造公路2.7万公里",
+   "link": "https://sputniknews.cn/20261216/1074675077.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T20:00:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 俄罗斯总统普京表示，2026年全面，俄罗斯共将铺设、改造公路2.7万公里。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M3.5】17 km E of Funny River, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuhove",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T19:58:22.147Z",
+   "summary": "美国地质调查局官方监测：17 km E of Funny River, Alaska发生 3.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.6】140 km NW of Tobelo, Indonesia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e5",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T19:23:08.421Z",
+   "summary": "美国地质调查局官方监测：140 km NW of Tobelo, Indonesia发生 4.6 级地震，震源深度 未知。",
+   "regions": [
+    "印尼",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M5.3】24 km NW of Norsup, Vanuatu",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T19:12:27.705Z",
+   "summary": "美国地质调查局官方监测：24 km NW of Norsup, Vanuatu发生 5.3 级地震，震源深度 未知。",
+   "regions": [
+    "瓦努阿图",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M4.7】92 km SE of Gul’cha, Kyrgyzstan",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T18:54:11.818Z",
+   "summary": "美国地质调查局官方监测：92 km SE of Gul’cha, Kyrgyzstan发生 4.7 级地震，震源深度 未知。",
+   "regions": [
+    "吉尔吉斯斯坦",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄亚工企联主席点出了俄在东南亚的主要伙伴国",
+   "link": "https://sputniknews.cn/20261216/1074674911.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T18:52:00.000Z",
+   "summary": "俄罗斯-亚洲工业家和企业家联盟（RAUIE/RASPP）主席维塔利·曼克维奇对俄罗斯卫星通讯社称，除中国和印度外，俄罗斯还在积极发展与东盟国家的关系，特别是越南、印度尼西亚、泰国、马来西亚和菲律宾。",
+   "regions": [
+    "俄乌",
+    "南海",
+    "亚太"
+   ]
+  },
+  {
+   "title": "特朗普：计划与包括中国在内的多国讨论降低人工智能风险的措施",
+   "link": "https://sputniknews.cn/20261216/1074674681.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T18:30:00.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密12月15日电 美国总统特朗普表示，将与许多国家讨论人工智能发展的管控措施，特别是与中国。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "胡塞武装称袭击利雅得的炼油厂、发电站和塔楼",
+   "link": "https://sputniknews.cn/20261216/1074674797.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T18:17:42.000Z",
+   "summary": "在也门北部执政的“安萨尔真主”运动（胡塞武装）声称，对沙特阿拉伯的重要设施实施了六次行动，包括一座炼油厂、一座发电站和利雅得最高的塔楼。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "【地震 M3.2】51 km N of Loíza, Puerto Rico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541618",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T18:06:19.490Z",
+   "summary": "美国地质调查局官方监测：51 km N of Loíza, Puerto Rico发生 3.2 级地震，震源深度 未知。",
+   "regions": [
+    "波多黎各",
+    "拉美"
+   ]
+  },
+  {
+   "title": "俄外长：G20应致力于保障能源充裕 而非将能源资源分为优劣",
+   "link": "https://sputniknews.cn/20261216/1074674579.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T18:00:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯外交部长拉夫罗夫表示，G20的任务不是把能源资源分为好的，或者坏的，而是要保障能源充裕。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.8】Bonin Islands, Japan region",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T17:52:06.042Z",
+   "summary": "美国地质调查局官方监测：Bonin Islands, Japan region发生 4.8 级地震，震源深度 未知。",
+   "regions": [
+    "日本",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M4.5】48 km SE of Boyuibe, Bolivia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dj",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T17:50:56.766Z",
+   "summary": "美国地质调查局官方监测：48 km SE of Boyuibe, Bolivia发生 4.5 级地震，震源深度 未知。",
+   "regions": [
+    "玻利维亚",
+    "拉美"
+   ]
+  },
+  {
+   "title": "俄中商定加快启动新的能源项目",
+   "link": "https://sputniknews.cn/20261216/1074674466.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T17:47:28.000Z",
+   "summary": "俄罗斯驻华大使馆在俄罗斯能源部长谢尔盖·齐维廖夫与中国国家能源局局长王宏志会晤后称，俄中双方商定将推动扩大能源资源供应，并加快就新的联合项目达成协议。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄国防部：在白俄罗斯交换回来的俄罗斯官兵将回国接受治疗",
+   "link": "https://sputniknews.cn/20261216/1074674331.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T17:40:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯国防部12月15日表示，在白俄罗斯与乌方完成交换的俄军官兵将返回俄罗斯接受治疗和康复。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】9 km NW of Guffey, Colorado",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e7",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T17:36:00.176Z",
+   "summary": "美国地质调查局官方监测：9 km NW of Guffey, Colorado发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "俄人权事务专员： 12月15日至16日将有1000名俄罗斯被俘人员从乌克兰返回",
+   "link": "https://sputniknews.cn/20261216/1074674127.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T17:20:00.000Z",
+   "summary": "俄罗斯卫星通讯社新古塔（白俄罗斯）12月15日电 俄罗斯人权事务专员亚娜·兰特拉托娃表示，在12月15日至16日为期两天的交换行动中，将有1000名俄罗斯被俘人员从乌克兰返回",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄专家指出俄中在热核领域的成功合作",
+   "link": "https://sputniknews.cn/20261216/1074674226.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T17:05:31.000Z",
+   "summary": "俄罗斯科学院应用物理研究所代理所长米哈伊尔·格利亚温在莫斯科举行的新闻发布会上表示：“毫无疑问，俄罗斯作为托卡马克、电子回旋加热、回旋管的发源地，当然应当站在前沿，科学界的研究无疑应当融入这一共同目标。谈到国际学术联系，我首先想指出我们与中…",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄人权事务专员：俄罗斯和乌克兰正在筹划一项新年人道主义行动",
+   "link": "https://sputniknews.cn/20261216/1074674007.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T17:00:00.000Z",
+   "summary": "俄罗斯卫星通讯社新古塔（白俄罗斯）12月15日电 俄罗斯人权事务专员亚娜·兰特拉托娃表示，俄罗斯和乌克兰正在筹划一项人道主义行动，计划在新年前向被俘人员转交包裹。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄罗斯茶事图鉴",
+   "link": "https://sputniknews.cn/20261216/1074673906.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T16:44:18.000Z",
+   "summary": "12月15日是国际茶日，为此俄罗斯卫星通讯社介绍俄罗斯的茶与茶文化。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "美国总统宣布哈萨克斯坦、乌兹别克斯坦和土耳其加入“特朗普之路”项目",
+   "link": "https://sputniknews.cn/20261216/1074673614.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T16:33:15.000Z",
+   "summary": "美国总统特朗普周二表示，哈萨克斯坦、乌兹别克斯坦和土耳其将加入美国、亚美尼亚和阿塞拜疆参与的“特朗普国际和平与繁荣之路”（TRIPP）项目的实施。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "普京向北京世界游泳锦标赛上获得奖牌的俄罗斯运动员颁发国家奖章",
+   "link": "https://sputniknews.cn/20261216/1074673502.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T16:28:48.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯总统普京表示，俄罗斯运动员在中国举行的世界游泳锦标赛上取得的成绩令人瞩目。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "加拿大总理卡尼：加拿大不会为了美国的汽车工业而与美国达成不利自身的协议",
+   "link": "https://sputniknews.cn/20261216/1074673381.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T16:08:14.000Z",
+   "summary": "加拿大总理马克·卡尼表示，加拿大不打算为了防止美国汽车工业状况恶化而达成对自身不利的贸易协议。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄人权事务专员：俄罗斯计划开展新一轮战俘交换，并推动相关家庭团聚",
+   "link": "https://sputniknews.cn/20261215/1074673267.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T15:48:55.000Z",
+   "summary": "俄罗斯卫星通讯社新古塔（白俄罗斯）12月15日电 俄罗斯人权事务专员亚娜·兰特拉托娃表示，俄罗斯计划开展新一轮战俘交换，并推动相关家庭团聚。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "普京：俄罗斯将继续发展国际运输走廊",
+   "link": "https://sputniknews.cn/20261215/1074673163.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T15:45:08.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯总统普京表示，俄罗斯将继续发展国际运输走廊，提高其通行能力。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "泰国加快推进汽车减排 应对PM2.5污染",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749386.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T15:42:37.000Z",
+   "summary": "中新社曼谷12月15日电 (梁峻祥 李映民)针对近期PM2.5污染提前加重的情况，泰国政府加快推进交通领域减排措施。泰国内阁15日批准两项总额约128亿泰铢的车辆更新补贴计划，鼓励民众淘汰老旧汽车、购买电动摩托车，以减少交通污染排放。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "特朗普对明年1月后延长对华贸易休战持开放态度",
+   "link": "https://sputniknews.cn/20261215/1074672887.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T15:40:00.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿12月15日电 美国贸易代表贾米森•格里尔表示，美国总统唐纳德•特朗普对明年1月后可能延长对华贸易休战持开放态度，但达成协议的时间尚不明确。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄罗斯今年以来农产品出口增长9%",
+   "link": "https://sputniknews.cn/20261215/1074673043.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T15:33:35.000Z",
+   "summary": "俄罗斯农业部下属“农业出口”联邦中心负责人伊利亚·伊柳申表示，今年以来俄罗斯农工综合体产品出口按金额计增长了9%。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.5】40 km W of Palaióchora, Greece",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ca",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T15:26:45.436Z",
+   "summary": "美国地质调查局官方监测：40 km W of Palaióchora, Greece发生 4.5 级地震，震源深度 未知。",
+   "regions": [
+    "希腊",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄乌人权事务代表在会谈中讨论失踪人员名单",
+   "link": "https://sputniknews.cn/20261215/1074672789.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T15:20:00.000Z",
+   "summary": "俄罗斯卫星通讯社新古塔（白俄罗斯）12月15日电 俄罗斯联邦人权事务全权代表兰特拉托娃表示，自己在与乌克兰最高拉达人权事务专员卢比涅茨的会谈中讨论了失踪人员名单以及一同探视战俘问题。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "德国选择党领导人在德国总理默茨在G20峰会发声后指其脱离现实",
+   "link": "https://sputniknews.cn/20261215/1074672679.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T15:05:00.000Z",
+   "summary": "反对党德国选择党（AfD）联合主席爱丽丝·魏德尔指责总理弗里德里希·默茨脱离现实，因为他在G20峰会期间发表了所谓德国改革推进和国家经济复苏成功的言论。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄外交部：俄罗斯与蒙古国讨论战略伙伴关系发展",
+   "link": "https://sputniknews.cn/20261215/1074671952.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T15:00:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯外交部表示，俄罗斯副外长安德烈•鲁坚科与蒙古国副外长贡布苏伦•阿马尔图夫申讨论了俄蒙两国全面战略伙伴关系的现状和发展前景。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄人权事务全权代表迎接在战俘交换中返回的俄军官兵",
+   "link": "https://sputniknews.cn/20261215/1074672484.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T14:40:21.000Z",
+   "summary": "俄罗斯卫星通讯社新古塔（白俄罗斯）12月15日电 卫星通讯社记者报道，俄罗斯联邦人权事务全权代表兰特拉托娃迎接了抵达白俄罗斯-乌克兰边境的俄罗斯战俘，12月15日，战俘交换在当地举行。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "菲律宾中部发现130只死亡海龟 死因仍待查明",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749378.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T14:35:03.000Z",
+   "summary": "中新网马尼拉12月15日电 菲律宾媒体15日报道，菲律宾中部朗布隆省近期接连发现死亡海龟，数量已增至130只，包括极度濒危的玳瑁和绿海龟。有关部门正调查海龟死亡原因，目前尚无明确结论。",
+   "regions": [
+    "南海"
+   ]
+  },
+  {
+   "title": "外媒关注习近平G20峰会重要讲话：中国主张助力全球经济发展 为世界注入稳定性",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749383.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T14:33:35.000Z",
+   "summary": "中新网12月15日电 当地时间12月14日上午，中国国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。在峰会第一阶段会议围绕“增长和去监管”议题讨论时，习近平发表题为《建设合作伙伴关系 促进世界经济增长》的重要讲话，国际媒体对此高度…",
+   "regions": []
+  },
+  {
+   "title": "伊朗外长：伊朗愿在最短时间内使霍尔木兹海峡局势正常化",
+   "link": "https://sputniknews.cn/20261215/1074672326.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T14:33:32.000Z",
+   "summary": "伊朗外长阿巴斯·阿拉格奇称，只要美国履行其此前已经同意承担的义务，伊朗就准备好在最短时间内使霍尔木兹海峡局势重回正轨。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "兵马俑展览所有展品已从中国运至俄罗斯国家历史博物馆",
+   "link": "https://sputniknews.cn/20261215/1074671706.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T14:25:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯国家历史博物馆馆长阿列克谢·列维金表示，“秦始皇兵马俑：永恒的守卫”展览所有展品都已送至该博物馆。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄国防部：俄乌按“500对500”交换战俘",
+   "link": "https://sputniknews.cn/20261215/1074672219.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T14:23:08.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯国防部表示，俄罗斯与乌克兰以500人换500人的规模交换了战俘。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄人权事务专员：俄罗斯和乌克兰在白俄罗斯与乌克兰边境交换被俘军事人员 行动将持续2天",
+   "link": "https://sputniknews.cn/20261215/1074672070.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T14:18:34.000Z",
+   "summary": "俄罗斯卫星通讯社新古塔(白俄罗斯)12月15日电 俄罗斯人权事务专员兰特拉托娃表示，俄罗斯与乌克兰正在白俄罗斯与乌克兰边境地区交换被俘军事人员，该行动将从12月15日持续至16日。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M5.2】South Sandwich Islands region",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T14:11:57.501Z",
+   "summary": "美国地质调查局官方监测：South Sandwich Islands region发生 5.2 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "俄人权事务代表：俄乌将在白俄罗斯进行战俘交换",
+   "link": "https://sputniknews.cn/20261215/1074671568.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T14:10:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯人权事务全权代表兰特拉托娃表示，俄乌两国将于12月15日在白俄罗斯与乌克兰交界处进行战俘交换。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.9】271 km SSW of Pagar Alam, Indonesia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T14:05:26.654Z",
+   "summary": "美国地质调查局官方监测：271 km SSW of Pagar Alam, Indonesia发生 4.9 级地震，震源深度 未知。",
+   "regions": [
+    "印尼",
+    "亚太"
+   ]
+  },
+  {
+   "title": "中国境外规模最大的兵马俑展之一将于12月30日在莫斯科开幕",
+   "link": "https://sputniknews.cn/20261215/1074671818.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T13:59:00.000Z",
+   "summary": "《秦始皇兵马俑：永恒的守卫》展览将于12月30日在莫斯科国家历史博物馆开幕。展览将持续至2027年6月29日。今年5月，莫斯科市文化局局长富尔辛表示，秦始皇兵马俑特展展品清单已经确定，正在安排展品运输工作。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "乌总理：乌克兰从世界银行获得七亿美元",
+   "link": "https://sputniknews.cn/20261215/1074671450.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T13:55:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 乌克兰总理科列茨基12月15日表示，乌克兰从世界银行获得7亿美元用于扶持企业。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.0】12 km WNW of Kalaoa, Hawaii",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085072",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T13:40:26.870Z",
+   "summary": "美国地质调查局官方监测：12 km WNW of Kalaoa, Hawaii发生 3.0 级地震，震源深度 未知。",
+   "regions": [
+    "美国夏威夷",
+    "美洲"
+   ]
+  },
+  {
+   "title": "印度与美国完成贸易协定谈判",
+   "link": "https://sputniknews.cn/20261215/1074671323.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T13:40:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 印度商业和工业部发布新闻稿表示，印度和美国已完成临时贸易协定谈判的主要部分。",
+   "regions": [
+    "俄乌",
+    "美洲",
+    "亚太"
+   ]
+  },
+  {
+   "title": "美国为何无法在电子产品领域与中国“脱钩”？",
+   "link": "https://sputniknews.cn/20261215/1074671179.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T13:23:50.000Z",
+   "summary": "OpenAI 在中国大陆设立了首家子公司。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "八国呼吁确保向苏丹无障碍运送人道主义援助",
+   "link": "https://sputniknews.cn/20261215/1074671047.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T13:20:58.000Z",
+   "summary": "土耳其、沙特阿拉伯、埃及、科威特、阿曼、巴基斯坦、索马里和卡塔尔发表联合声明，对苏丹局势军事升级深表关切，并呼吁保持最大程度克制。",
+   "regions": [
+    "中东",
+    "非洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.9】3 km WNW of Nuing, Philippines",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T13:11:51.274Z",
+   "summary": "美国地质调查局官方监测：3 km WNW of Nuing, Philippines发生 4.9 级地震，震源深度 未知。",
+   "regions": [
+    "菲律宾",
+    "南海"
+   ]
+  },
+  {
+   "title": "国际观察：日本“新型军国主义”正在亮出更多吃人獠牙",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749326.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T13:10:59.000Z",
+   "summary": "12月11日，日本防卫省正式将“25式高速滑翔弹”部署在北海道的上富良野基地。这是日本国内第二处部署该型远程高超音速导弹的地点。今年3月，日本已在静冈县富士基地部署“25式高速滑翔弹”，并计划于本财年内在宫崎县虾野基地也部署该型导弹。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "泰国批准向外国游客统一收取450泰铢入境费",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749301.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T13:10:28.000Z",
+   "summary": "中新社曼谷12月15日电(梁峻祥 李映民)泰国政府15日发布公告称，批准向外国游客统一收取450泰铢(约合人民币90元)旅游入境费的方案。新规将适用于经航空、陆路和海路入境的外国游客，相关收入将用于旅游基础设施建设、旅游安全保障及游客保险等…",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "韩国首尔多车连环碰撞致1死2伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749281.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T13:09:48.000Z",
+   "summary": "中新网首尔12月15日电(记者 金旭)当地时间15日，韩国首尔市永登浦区发生一起多车连环碰撞事故，造成1人死亡、2人受伤。",
+   "regions": [
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "国际观察：东京审判对南京大屠杀的司法定论不容模糊",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749324.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T13:08:26.000Z",
+   "summary": "历史事实不会因时间流逝而改变，经国际司法程序确认的历史结论更不应在公共叙事中被任意淡化。2026年11月，日本长崎市公布长崎原爆资料馆展陈更新定稿，虽然保留日军杀害平民和战俘的事实描述，但将“南京大虐杀”改为“南京事件”。长崎原爆资料馆由长…",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M4.7】6 km NW of Sarangani, Philippines",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bq",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T13:01:21.038Z",
+   "summary": "美国地质调查局官方监测：6 km NW of Sarangani, Philippines发生 4.7 级地震，震源深度 未知。",
+   "regions": [
+    "菲律宾",
+    "南海"
+   ]
+  },
+  {
+   "title": "普京重温中俄美元首会晤，呼吁G20效仿深圳发声",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749300.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T12:58:22.000Z",
+   "summary": "中新网12月15日电 综合报道，当地时间14日，俄罗斯总统普京在二十国集团峰会上发表视频讲话时称，二十国集团可以向世界传递一个“迈阿密信号”，即经贸战没有赢家，并表示必须携手制定并落实富有建设性的合作议程。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "伊朗石油部：伊朗继续出售石油 与美方所称不同",
+   "link": "https://sputniknews.cn/20261215/1074670925.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T12:57:54.000Z",
+   "summary": "俄罗斯卫星通讯社德黑兰12月15日电 伊朗石油部代理部长哈米德·博瓦尔德表示，与美国声称的不同，伊朗在继续出售石油。",
+   "regions": [
+    "中东",
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.0】23 km ENE of Golfo de Santa Clara, Mexico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bi",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T12:18:42.029Z",
+   "summary": "美国地质调查局官方监测：23 km ENE of Golfo de Santa Clara, Mexico发生 3.0 级地震，震源深度 未知。",
+   "regions": [
+    "墨西哥",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.9】144 km S of False Pass, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytsfso",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T12:18:05.529Z",
+   "summary": "美国地质调查局官方监测：144 km S of False Pass, Alaska发生 3.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "首届中国对话大会在德国柏林举行",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749261.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T12:17:04.000Z",
+   "summary": "中新社柏林12月15日电(记者 马秀秀)由Quadriga柏林应用科学大学主办的首届中国对话大会(China Dialog 2026)14日至15日在德国柏林举行。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄冬季两项奥运冠军：因欧盟制裁俄公民，国际奥委会可能剥夺法国2030年冬季奥运会主办权",
+   "link": "https://sputniknews.cn/20261215/1074670798.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T12:12:28.000Z",
+   "summary": "两届冬季两项奥运冠军德米特里·瓦西里耶夫对俄罗斯卫星通讯社称，若欧盟通过新一轮反俄制裁方案，国际奥委会可能剥夺法国2030年冬季奥运会主办权。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "“都江堰的治水智慧与中国传统医学”讲座在巴黎举办",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749214.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T11:43:46.000Z",
+   "summary": "中新网巴黎12月15日电 巴黎中国文化中心当地时间近日举办“都江堰的治水智慧与中国传统医学——从水利工程到人体生命的平衡之道”专题讲座。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "旅韩双胞胎大熊猫启程回国 民众依依惜别送祝福",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749210.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T11:43:14.000Z",
+   "summary": "中新网首尔12月15日(记者 金旭)当地时间15日，在韩国出生的双胞胎中国大熊猫“睿宝”和“辉宝”启程回国，位于京畿道龙仁市的爱宝乐园当天为它们举行欢送仪式。",
+   "regions": [
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "专家：金砖国家和上合组织建立战略储备的倡议将为全球南方国家打开销售市场",
+   "link": "https://sputniknews.cn/20261215/1074670682.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T11:40:13.000Z",
+   "summary": "俄罗斯联邦安全会议秘书绍伊古为俄罗斯卫星通讯社撰写署名文章《资源储备与国家安全》。文章回顾了战略储备的历史，指出全球供应链脆弱、联合国储备机制效率低下，并提出由金砖国家和上合组织建立资源储备的倡议：全球南方和东方国家应优先储备粮食、能源、关…",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M3.2】10 km SE of Deering, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytqitw",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T11:21:24.793Z",
+   "summary": "美国地质调查局官方监测：10 km SE of Deering, Alaska发生 3.2 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.0】226 km W of Port McNeill, Canada",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6b8",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T11:21:21.991Z",
+   "summary": "美国地质调查局官方监测：226 km W of Port McNeill, Canada发生 4.0 级地震，震源深度 未知。",
+   "regions": [
+    "加拿大",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄驻以色列大使：俄方希望以色列新政府在乌克兰冲突问题上保持平衡立场",
+   "link": "https://sputniknews.cn/20261215/1074670564.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T11:15:00.000Z",
+   "summary": "俄罗斯驻以色列大使阿纳托利·维克托罗夫对俄罗斯卫星通讯社称，俄方希望以色列新政府在乌克兰冲突问题上继续保持平衡、务实的立场。",
+   "regions": [
+    "中东",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长",
+   "link": "https://sputniknews.cn/20261215/1074670444.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T11:01:00.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密12月15日电 据俄罗斯卫星通讯社记者报道，美国总统特朗普及其夫人梅拉尼娅在镜头前仅亲自迎接了四位前往海湖庄园出席欢迎晚宴的二十国集团峰会参与者，其中包括俄罗斯外交部长拉夫罗夫。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "塞媒：塞尔维亚爆炸事件致死人数已升至15人",
+   "link": "https://sputniknews.cn/20261215/1074670332.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T10:45:22.000Z",
+   "summary": "俄罗斯卫星通讯社贝尔格莱德12月15日电 据塞尔维亚《晚报》网站报道，位于贝尔格莱德附近巴里奇镇的“第一火花”国防工厂爆炸事件造成的死亡人数已升至15人，其中一名受伤者在医院不治身亡。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "沙特推进美制F-35战机采购 或成中东第二个引进国",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749120.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T10:44:39.000Z",
+   "summary": "中新网北京12月15日电 综合消息：据沙特阿拉伯《欧卡兹报》当地时间15日报道，沙特已同美国就采购至多48架F-35战斗机达成一致，军售金额或达243亿美元。若交易完成，沙特将成为继以色列之后中东地区第二个引进国。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "在柬埔寨，中国专家为一尾虾寻找本土“口粮”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749102.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T10:43:59.000Z",
+   "summary": "中新社金边12月15日电 题：在柬埔寨，中国专家为一尾虾寻找本土“口粮”",
+   "regions": []
+  },
+  {
+   "title": "马斯克纠正外界对中国的错误认知",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749191.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T10:37:52.000Z",
+   "summary": "中新网12月15日电 综合报道，当地时间14日，美国企业家马斯克在社交媒体平台上发文，指出外界对中国当前的电力结构存在错误认知。他表示，许多人仍误以为中国主要依靠煤炭增加电力供应，而实际上，新增电力主要来自太阳能。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "专家：金砖国家和上合组织拥有资源，能够承受西方霸权衰落的后果",
+   "link": "https://sputniknews.cn/20261215/1074670201.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T10:35:18.000Z",
+   "summary": "南非专家阿莱克西斯·哈比亚雷米在评论俄罗斯联邦安全会议秘书谢尔盖·绍伊古为俄罗斯卫星通讯社撰写的《资源储备与国家安全》一文时表示，俄罗斯关于在金砖国家和上合组织框架内建立战略资源储备的倡议，是对日益增长的地缘政治威胁的必要反应。",
+   "regions": [
+    "俄乌",
+    "非洲"
+   ]
+  },
+  {
+   "title": "俄总统新闻秘书：克宫对普京在G20峰会上发表讲话感到满意",
+   "link": "https://sputniknews.cn/20261215/1074670089.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T10:26:37.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯总统新闻秘书佩斯科夫表示，克宫对俄总统普京在二十国集团峰会上发表讲话感到满意。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "欧盟防务与航天专员：西方未能遏制俄罗斯",
+   "link": "https://sputniknews.cn/20261215/1074669946.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T10:13:51.000Z",
+   "summary": "俄罗斯卫星通讯社布鲁塞尔12月15日电 欧盟防务与航天事务专员安德留斯·库比柳斯在对2026年进行总结时表示，西方未能遏制俄罗斯。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "美专家：俄罗斯关于金砖国家和上合组织建立联合资源储备的倡议是正确的，中国将在这方面发挥重要作用",
+   "link": "https://sputniknews.cn/20261215/1074669819.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T10:02:20.000Z",
+   "summary": "俄罗斯联邦安全会议秘书绍伊古为俄罗斯卫星通讯社撰写署名文章《资源储备与国家安全》。文章回顾了战略储备的历史，指出全球供应链脆弱、联合国储备机制效率低下，并提出由金砖国家和上合组织建立资源储备的倡议：全球南方和东方国家应优先储备粮食、能源、关…",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.3】42 km SSE of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ay",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T09:51:31.542Z",
+   "summary": "美国地质调查局官方监测：42 km SSE of Adak, Alaska发生 4.3 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "伊朗伊斯兰革命卫队：两艘油轮在霍尔木兹海峡触雷爆炸",
+   "link": "https://sputniknews.cn/20261215/1074669569.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T09:45:57.000Z",
+   "summary": "伊朗伊斯兰革命卫队称，两艘油轮在霍尔木兹海峡触雷爆炸。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "俄对外情报局：慕尼黑安全会议领导层开始制定“遏制俄罗斯”的概念",
+   "link": "https://sputniknews.cn/20261215/1074669400.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T09:31:35.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯对外情报局新闻办公室表示，慕尼黑安全会议领导层已开始制定“遏制俄罗斯的跨大西洋统一政策”的概念基础。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】27 km SW of Anchor Point, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytmikp",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T09:21:12.908Z",
+   "summary": "美国地质调查局官方监测：27 km SW of Anchor Point, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄国防部：乌军过去一昼夜在特别军事行动中损失约965名军人",
+   "link": "https://sputniknews.cn/20261215/1074669216.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T09:16:15.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 据俄罗斯国防部12月15日发布的战报，过去一昼夜，乌军在特别军事行动中损失约965名军人。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M3.1】8 km N of Guffey, Colorado",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ai",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T08:58:50.533Z",
+   "summary": "美国地质调查局官方监测：8 km N of Guffey, Colorado发生 3.1 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "跨越84年的共鸣 美国前飞行员追寻中美友谊的历史足迹",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749062.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T08:56:25.000Z",
+   "summary": "坐在84年前美国飞行员查尔斯·奥祖克曾坐过的竹椅上，感受他当年所看到的景象、闻到的气息，前美国空军飞行员马修·科尔曼对一段熟读多年的历史有了更身临其境的感受。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "中国专家：俄方资源储备倡议不是另起炉灶，而是给发展中国家再加一道防线",
+   "link": "https://sputniknews.cn/20261215/1074668978.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T08:53:38.000Z",
+   "summary": "中国军事专家秦安表示，俄罗斯关于建立资源储备的倡议不是另起炉灶，而是在各国本国储备之外增加一层集体防护，让金砖国家和上合组织成员国在供应中断和价格剧烈波动时能够互相补位。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】45 km ENE of Pedro Bay, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytljwi",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T08:52:55.248Z",
+   "summary": "美国地质调查局官方监测：45 km ENE of Pedro Bay, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "媒体：黑客借AI窃取欧委会数千员工数据",
+   "link": "https://sputniknews.cn/20261215/1074668864.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T08:51:12.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 据美国政治新闻网站《政治报》报道，黑客11月借助人工智能发动网络攻击，获取了欧洲委员会数千名员工的个人数据。",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄外交部：拉夫罗夫在G20峰会首日与多位美国政界人士举行双边会晤",
+   "link": "https://sputniknews.cn/20261215/1074668687.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T08:46:09.000Z",
+   "summary": "俄罗斯外交部发言人玛丽亚·扎哈罗娃表示，二十国集团（G20）峰会第一天的工作非常有建设性，俄罗斯外交部长谢尔盖·拉夫罗夫与多位美国政界和国际事务相关人士举行了一系列双边会晤。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "中国国防部：台湾的前途命运系于祖国统一和中华民族伟大复兴",
+   "link": "https://sputniknews.cn/20261215/1074668568.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T08:32:15.000Z",
+   "summary": "12月15日下午，中国国防部新闻发言人蒋斌大校在就近期涉军问题发布消息时指出，民进党当局顽固坚持“台独”分裂立场完全是枉费心机、自欺欺人，台湾的前途命运系于祖国统一和中华民族伟大复兴。",
+   "regions": [
+    "台海"
+   ]
+  },
+  {
+   "title": "日本数千民众集会抗议 反对高市政府扩军备武危险动向",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749043.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T08:30:39.000Z",
+   "summary": "中新网12月15日电 综合日媒报道，近日，大量日本民众在东京举行抗议集会，反对高市政府的“再军事化”动向。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "中国外交部：中英加强互利合作符合两国和世界利益",
+   "link": "https://sputniknews.cn/20261215/1074668350.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T08:26:07.000Z",
+   "summary": "俄罗斯卫星通讯社北京12月15日电 中国外交部发言人郭嘉昆12月15日在例行记者会上表示，中英加强互利合作，符合两国和世界利益。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "面对涉修订“安保三文件”质询 日本防卫省一问三不知",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749032.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T08:14:06.000Z",
+   "summary": "14日，日本多个民间团体及部分民众在位于东京的参议院议员会馆，就修订“安保三文件”等与防卫省展开交涉。他们围绕防卫政策调整、防卫预算编制、核动力潜艇研究等19项内容提出质询，不少关切未能得到防卫省的明确回应，日本民众对扩军动向的担忧持续升温…",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "哥伦比亚宣布与古巴和尼加拉瓜断交",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748955.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T08:13:58.000Z",
+   "summary": "中新社北京12月15日电 波哥大消息：当地时间12月14日，哥伦比亚总统德拉埃斯普列亚发表电视讲话，宣布哥伦比亚与古巴和尼加拉瓜断绝外交关系，并要求两国驻哥伦比亚外交人员在24小时内离境。",
+   "regions": [
+    "拉美"
+   ]
+  },
+  {
+   "title": "古特雷斯发表告别演说：联合国虽不完美，却不可或缺",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748949.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T08:13:38.000Z",
+   "summary": "中新社联合国12月14日电 (记者 王帆)联合国秘书长古特雷斯14日在联大发表告别演说时表示，自己将怀着沉重的心情离开联合国。联合国虽不完美，却不可或缺。",
+   "regions": []
+  },
+  {
+   "title": "【地震 M4.8】48 km E of Ossora, Russia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T08:08:11.754Z",
+   "summary": "美国地质调查局官方监测：48 km E of Ossora, Russia发生 4.8 级地震，震源深度 未知。",
+   "regions": [
+    "俄罗斯",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "中国外交部：中方愿与美方构建建设性战略稳定关系",
+   "link": "https://sputniknews.cn/20261215/1074668012.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T08:07:40.000Z",
+   "summary": "俄罗斯卫星通讯社北京12月15日电 中国外交部发言人郭嘉昆12月15日在例行记者会上表示，中方愿同美方共同构建基于尊重、公平、对等的建设性战略稳定关系。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄罗斯学者：让“全球南方”成为全球经济治理的重要力量",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749000.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T07:57:59.000Z",
+   "summary": "人民网北京12月15日电 (记者邓洁)12月14日至15日，二十国集团(G20)领导人第二十一次峰会在美国迈阿密举行。莫斯科国立国际关系学院国际问题研究所首席研究员丹尼斯·库兹涅佐夫接受人民网记者采访表示，俄罗斯和中国在G20、金砖国家等多…",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "泽连斯基：乌方愿遵守新年和圣诞节停火",
+   "link": "https://sputniknews.cn/20261215/1074667797.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T07:53:35.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 泽连斯基表示，乌克兰愿意遵守俄方提出的新年和圣诞节停火安排。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "如何“产得够、吃得好”？粮农组织前总干事：中国巴西经验很“香”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748990.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T07:51:07.000Z",
+   "summary": "联合国粮农组织前总干事若泽#8226;格拉济阿诺#8226;达席尔瓦12月14日在《中国日报》撰文称，粮食安全不仅是“产得够”，更是“买得起、吃得好”。巴西和中国的经验表明，国内生产与开放贸易相结合、并让每个家庭负担得起健康饮食，才是真正有…",
+   "regions": [
+    "拉美"
+   ]
+  },
+  {
+   "title": "世行前副行长：中国为全球能源安全作出切实贡献",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748984.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T07:43:23.000Z",
+   "summary": "全球洞察│世行前副行长：中国为全球能源安全作出切实贡献",
+   "regions": []
+  },
+  {
+   "title": "俄乌12月15日至16日将在白俄罗斯换俘",
+   "link": "https://sputniknews.cn/20261215/1074667594.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T07:20:09.000Z",
+   "summary": "俄罗斯卫星通讯社明斯克12月15日电 据白通社报道，俄罗斯与乌克兰之间最大规模的战俘交换预计于12月15日至16日在白俄罗斯与乌克兰交界处进行。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "马来西亚学者评析绍伊古资源储备倡议：西方掌控供应链是现有机制低效根源",
+   "link": "https://sputniknews.cn/20261215/1074667380.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T07:16:03.000Z",
+   "summary": "马来西亚努桑塔拉战略研究院高级研究员、地缘战略分析师阿兹米·哈桑（Azmi Hassan）教授就绍伊古的《资源储备与国家安全》一文接受俄罗斯卫星通讯社采访表示，全球供应链与应急机制低效的根源在于西方国家对关键资源的垄断，而俄罗斯推动金砖国家…",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "莫斯科市政府部长：莫斯科与中国贸易额同比增长32%",
+   "link": "https://sputniknews.cn/20261215/1074667246.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T07:00:16.000Z",
+   "summary": "莫斯科市政府部长、投资和工业政策局局长阿纳托利·加尔布佐夫向卫星通讯社表示，2026年前9个月，莫斯科与中国之间的双边贸易额较去年同期增长32%。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "媒体：英伟达暂停对中国交付多款合规AI芯片",
+   "link": "https://sputniknews.cn/20261215/1074666726.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T06:47:31.000Z",
+   "summary": "据西方媒体报道，英伟达据悉已暂停向中国市场交付多款满足美国出口管制要求的AI芯片，同时取消原定于本月开展的新品小批量发货计划。此举意味着这家企业长久以来试图拓宽对华销售的业务策略迎来重大转向。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "媒体：美防务商斥资6亿补无人机库存",
+   "link": "https://sputniknews.cn/20261215/1074667006.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T06:44:45.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿12月15日电 《华尔街日报》援引内部文件报道称，在与伊朗冲突导致库存消耗殆尽的背景下，美国通用原子公司秘密拨款6亿美元，用于恢复MQ-9“死神”模块化侦察打击无人机的生产。",
+   "regions": [
+    "中东",
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.6】97 km WSW of Abra Pampa, Argentina",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T06:43:48.868Z",
+   "summary": "美国地质调查局官方监测：97 km WSW of Abra Pampa, Argentina发生 4.6 级地震，震源深度 未知。",
+   "regions": [
+    "阿根廷",
+    "拉美"
+   ]
+  },
+  {
+   "title": "习近平会见德国总理默茨，专家称德国对华路径面临“艰难平衡”",
+   "link": "https://sputniknews.cn/20261215/1074666417.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T06:22:35.000Z",
+   "summary": "当地时间12月13日晚，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见德国总理默茨。习近平在会谈中明确提出，中欧经贸摩擦“是发展中的问题、前进中的矛盾”，希望德方推动欧盟同中方“相向而行”。默茨则回应称，德中、欧中应加强合作，“维护多…",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄科学家发现提高包装回收率的新方法",
+   "link": "https://sputniknews.cn/20261215/1074666580.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T06:22:34.000Z",
+   "summary": "由俄罗斯顿河国立技术大学科学家参与的科研团队研发出一种容器与包装回收新方法，有望提升再生塑料的质量。研究人员提出一种更具成本效益且更省力的方法，能够将塑料分解为高质量的“分子构建单元”。相关研究成果发表在学术期刊《Catalysts》上。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M5.3】52 km ENE of Ossora, Russia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T06:21:57.042Z",
+   "summary": "美国地质调查局官方监测：52 km ENE of Ossora, Russia发生 5.3 级地震，震源深度 未知。",
+   "regions": [
+    "俄罗斯",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "意大利记者批西方对俄遇难记者双标",
+   "link": "https://sputniknews.cn/20261215/1074665977.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T06:12:19.000Z",
+   "summary": "俄罗斯卫星通讯社罗马12月15日电 意大利战地记者、Visione TV电视台记者安德烈亚·卢契迪向卫星通讯社表示，西方机构在报道乌克兰冲突期间俄罗斯记者遇难事件时奉行双重标准，依据遇难者的国籍及所属媒体给予截然不同的对待。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "媒体：欧洲在弹药装备方面未达到北约要求",
+   "link": "https://sputniknews.cn/20261215/1074665866.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T05:56:20.000Z",
+   "summary": "据西方媒体援引多家防务企业高管及军事分析师的观点报道称，欧洲国家在弹药储备方面未能充分达到北约的要求。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄安全会议秘书：世卫组织物资储备较疫情高峰缩水近半",
+   "link": "https://sputniknews.cn/20261215/1074665578.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T05:38:50.000Z",
+   "summary": "俄罗斯联邦安全会议秘书谢尔盖·绍伊古表示，世界卫生组织物资储备在新冠疫情期间约为1.443亿美元，此后几乎减半，降至8000万至9000万美元，据专家估算，仅相当于俄罗斯一天的药品用量。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "古特雷斯发表告别演说：全球冲突不断增多，怀着沉重心情离任",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748898.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T05:24:45.000Z",
+   "summary": "中新网12月15日电 综合报道，当地时间12月14日，即将卸任的联合国秘书长古特雷斯在联合国大会发表告别演说，对当前国际局势深表忧虑，并称“怀着沉重的心情”离开联合国。",
+   "regions": []
+  },
+  {
+   "title": "【地震 M4.7】125 km WNW of Ternate, Indonesia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69t",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T05:15:06.871Z",
+   "summary": "美国地质调查局官方监测：125 km WNW of Ternate, Indonesia发生 4.7 级地震，震源深度 未知。",
+   "regions": [
+    "印尼",
+    "亚太"
+   ]
+  },
+  {
+   "title": "俄安全会议秘书：俄方提议金砖国家与上合组织建立资源储备",
+   "link": "https://sputniknews.cn/20261215/1074665136.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T05:10:00.000Z",
+   "summary": "俄罗斯联邦安全会议秘书绍伊古在为俄罗斯卫星通讯社撰写的署名文章《资源储备与国家安全》中表示，俄方提出倡议，由金砖国家和上海合作组织成员国建立资源储备，优先保障粮食、能源资源、关键材料、药品和生活必需品。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄安全会议秘书：现有区域储备无力应对全球性危机",
+   "link": "https://sputniknews.cn/20261215/1074664235.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T05:00:00.000Z",
+   "summary": "俄罗斯联邦安全会议秘书谢尔盖·绍伊古表示，欧盟、东盟和西非国家经济共同体等区域性组织的储备规模不足，无法应对大规模危机。",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "亚太"
+   ]
+  },
+  {
+   "title": "俄安全会议秘书绍伊古：金砖与上合需要自己的资源储备",
+   "link": "https://sputniknews.cn/20261215/1074660581.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T05:00:00.000Z",
+   "summary": "俄罗斯联邦安全会议秘书绍伊古为俄罗斯卫星通讯社撰写署名文章《资源储备与国家安全》。文章回顾了战略储备的历史，指出全球供应链脆弱、联合国储备机制效率低下，并提出由金砖国家和上合组织建立资源储备的倡议：全球南方和东方国家应优先储备粮食、能源、关…",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.3】27 km N of Murghob, Tajikistan",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69m",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T04:55:38.345Z",
+   "summary": "美国地质调查局官方监测：27 km N of Murghob, Tajikistan发生 4.3 级地震，震源深度 未知。",
+   "regions": [
+    "塔吉克斯坦",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "中国全海深钻探装备研制取得新突破",
+   "link": "https://sputniknews.cn/20261215/1074664527.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T04:43:34.000Z",
+   "summary": "据央视新闻报道，世界首套全海深海底取芯钻机系统——“海牛Ⅲ号”实现超深水钻探重大突破，将世界深海地质钻探最大作业水深推进至7742.5米。",
+   "regions": []
+  },
+  {
+   "title": "俄常驻联合国代表：袭击油气船只或引发环境灾难",
+   "link": "https://sputniknews.cn/20261215/1074663945.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T04:16:33.000Z",
+   "summary": "俄罗斯常驻联合国代表瓦西里•涅边贾表示，袭击运载油气资源的船只可能导致大规模环境灾难。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄远东和北极发展集团：中国企业积极投资俄远东和北极地区",
+   "link": "https://sputniknews.cn/20261215/1074663837.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T03:59:02.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯远东和北极发展集团董事总经理沙拉富季诺夫表示，俄远东地区和北极地区正在实现大约95个外国投资参与的项目，其中主要是中国公司的投资，其投资总额已经超过880亿元，并且还在不断增长。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄外长拉夫罗夫在海湖庄园招待会上与鲁比奥、马斯克、万斯及威特科夫交流",
+   "link": "https://sputniknews.cn/20261215/1074663682.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T03:52:41.000Z",
+   "summary": "据俄罗斯外交部官方发言人玛丽亚·扎哈罗娃发布的照片显示，俄罗斯外交部长谢尔盖·拉夫罗夫在海湖庄园的一场招待会上，与美国国务卿马尔科·鲁比奥、企业家埃隆·马斯克、美国副总统万斯以及美国总统特使史蒂文·威特科夫进行了交流。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "媒体：特朗普称泽连斯基是和平的主要障碍",
+   "link": "https://sputniknews.cn/20261215/1074663429.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T03:48:16.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿12月15日电 据《华盛顿邮报》报道，美国总统特朗普在二十国集团峰会上向欧洲方面表示，由于泽连斯基的要求过于激进，乌克兰问题调解受到阻碍。",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】7 km N of Avenal, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478421",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T03:38:57.500Z",
+   "summary": "美国地质调查局官方监测：7 km N of Avenal, CA发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "俄联盟动画电影制片厂与多家中国公司签署合作备忘录",
+   "link": "https://sputniknews.cn/20261215/1074663298.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T03:36:03.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯联盟动画电影制片厂对卫星通讯社表示，联盟动画电影制片厂在莫斯科国际创意产业周期间与多家中国公司签署了合作备忘录。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄旅游运营商协会：今年俄赴华旅游需求增长近50%",
+   "link": "https://sputniknews.cn/20261215/1074663198.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T03:23:02.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯旅游运营商协会副主席、Russian Express旅行社社长塔拉斯·科比夏诺夫表示，2026年俄罗斯游客赴华旅游需求增长48%。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "韩国呼吁利用北方海路在该国建立液化气产业集群",
+   "link": "https://sputniknews.cn/20261215/1074663034.html",
+   "source": "卫星社中文",
+   "time": "2026-12-15T03:10:47.000Z",
+   "summary": "据行业刊物《Insight Energy News》报道，韩国专家呼吁利用北海航线的扩张，在韩国打造液化天然气产业集群，发展港口基础设施，并吸引国际贸易商。",
+   "regions": [
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "全球媒体聚焦丨全球治理倡议为G20建立公平秩序提供基础框架",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748809.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-15T03:06:40.000Z",
+   "summary": "尼日利亚主流媒体《蓝图报》(Blueprint)网站12月13日刊发印度学者维贾伊·普拉沙德(Vijay Prashad)的文章《G20会议对全球南方意味着什么？》。文章认为，当前世界面临战争、贸易紧张和发展压力，G20迈阿密峰会将检验世界…",
+   "regions": [
+    "亚太",
+    "非洲"
+   ]
+  },
+  {
    "title": "South Korea launches free homegrown AI services",
    "link": "https://news.cgtn.com/news/2026-12-15/South-Korea-launches-free-homegrown-AI-services-1ST30dopSHC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
    "source": "CGTN国际",
    "time": "2026-12-15T02:58:35.000Z",
    "summary": "South Korea rolled out a nationwide free artificial intelligence (AI) initiative on Tuesday, making domestically develop…",
    "regions": []
+  },
+  {
+   "title": "【地震 M4.8】68 km E of Ossora, Russia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699",
+   "source": "USGS地震台网",
+   "time": "2026-12-15T02:54:13.684Z",
+   "summary": "美国地质调查局官方监测：68 km E of Ossora, Russia发生 4.8 级地震，震源深度 未知。",
+   "regions": [
+    "俄罗斯",
+    "俄乌"
+   ]
   },
   {
    "title": "China to boost domestic demand, employment in 2027",
@@ -790,6 +2988,51 @@
  ],
  "tw": [
   {
+   "title": "上海市政府代表团抵达台北参加“2026上海台北城市论坛”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749387.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T16:04:50.000Z",
+   "summary": "新华社台北12月15日电(记者周文其、李寒芳)上海市副市长卢山率上海市政府代表团15日搭机抵达台北，将出席16日举办的“2026上海台北城市论坛”。",
+   "regions": [
+    "台海",
+    "上海"
+   ]
+  },
+  {
+   "title": "女子与两任丈夫、未成年儿子组团制毒，香港捣破罕见家庭式制毒工场",
+   "link": "https://www.chinanews.com.cn/dwq/2026/12-15/10749384.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T15:25:56.000Z",
+   "summary": "香港警方15日表示，大埔警区反三合会行动组14日采取行动，在一处私人住宅内捣破一个家庭式制毒工场，检获66粒怀疑依托咪酯烟弹及约3公升怀疑液态依托咪酯，涉案毒品市值约60万港元，拘捕4名互相具有亲属关系的涉案人士，案件仍在调查中。",
+   "regions": []
+  },
+  {
+   "title": "香港智能建造研发中心主任李泽湘：建设北都应推“小步快跑”、先行试点",
+   "link": "https://www.chinanews.com.cn/dwq/2026/12-15/10749375.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T14:39:55.000Z",
+   "summary": "中新网香港12月15日电 (记者 邱兆翔)“在北部都会区(简称‘北都’)推行教育、人才、科创、产业、体制机制一体化模式，需要采用‘小步快跑’的方法，在大规模铺开之前推出先行试点，快速试错，把整套模式跑通后再逐步推广。”香港智能建造研发中心主…",
+   "regions": []
+  },
+  {
+   "title": "台防务部门“教召”改“一年一召” 被质疑扰民且不公",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749275.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T12:55:32.000Z",
+   "summary": "中新社台北12月15日电 台防务部门近日宣布，2027年起，“教召”将由现行每两年一次调整为每年召训一次。新制发布后争议不断，舆论质疑其影响民众生计与生活，更直指所谓“防务负担”分配不公。",
+   "regions": [
+    "台海"
+   ]
+  },
+  {
+   "title": "学习贯彻党的二十届五中全会精神中央宣讲团在香港宣讲",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749265.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T12:30:14.000Z",
+   "summary": "新华社香港12月15日电(朱涵、奚天麒)14日至15日，学习贯彻党的二十届五中全会精神中央宣讲团在香港特区为中央驻港机构和中资企业代表、香港特区管治团队和社会各界人士进行了两场宣讲，并赴深水埗东社区客厅调研及交流。",
+   "regions": []
+  },
+  {
    "title": "（寻味中华｜技艺）传承百年匠心 漳州八宝印泥受两岸民众喜爱",
    "link": "https://www.chinanews.com.cn/cul/2026/12-15/10748799.shtml",
    "source": "中新网滚动",
@@ -802,6 +3045,506 @@
   }
  ],
  "cn": [
+  {
+   "title": "习近平同美国总统特朗普举行会晤",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749418.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T23:25:22.000Z",
+   "summary": "新华社快讯：习近平同美国总统特朗普举行会晤。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "心血管病预防从孩子抓起是治本之策",
+   "link": "https://www.chinanews.com.cn/jk/2026/12-16/10749416.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T23:23:50.000Z",
+   "summary": "近日，由国家体育总局青少司指导、国家体育总局运动医学研究所主办，应急管理部应急总医院支持的“全国儿童青少年心血管健康调查与干预项目”正扎实推进，一支跨医疗、体育、教育的团队走进全国多座城市的校园，致力于把心血管疾病的防线，从医院病房前移到少…",
+   "regions": []
+  },
+  {
+   "title": "充电宝乘机新规征求意见 3C认证的旧充电宝还能上飞机吗？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749413.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T23:16:58.000Z",
+   "summary": "坐飞机随身带充电宝，已经是很多旅客出行的习惯。不少人还有印象，2025年6月底，国内航班就开始核验充电宝的3C标识。时隔一年多，一份新的征求意见稿再次把充电宝乘机规则带入公众视野。",
+   "regions": []
+  },
+  {
+   "title": "“学AI短剧”低门槛高收益？如此“致富课”靠谱吗",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749412.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T23:12:52.000Z",
+   "summary": "花几百元报个班，学会做AI短剧，业余时间接单月入过万，一些短视频平台上的培训广告让不少人动了心，抱着增加收入的希望付费报名。但不少网友表示，自己缴费后，却发现课程听不懂、老师联系不上、赚钱承诺也落了空，一些人想退出课程，还要面对后续分期缴费…",
+   "regions": []
+  },
+  {
+   "title": "习言道｜合力实现全球能源共享富足的美好愿景",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749407.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T23:09:30.000Z",
+   "summary": "当地时间12月15日，国家主席习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话中指出——",
+   "regions": []
+  },
+  {
+   "title": "习近平会见巴西总统卢拉",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749408.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T22:57:59.000Z",
+   "summary": "新华社美国迈阿密12月15日电(记者万方 乔继红)当地时间12月15日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见巴西总统卢拉。",
+   "regions": [
+    "美洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "中方代表“全球治理之友小组”就人工智能发展提三点建议",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749396.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T22:20:49.000Z",
+   "summary": "中新社联合国12月15日电 当地时间15日，中国常驻联合国代表傅聪在纽约联合国总部举行的第81届联大人工智能主题会议上代表“全球治理之友小组”作共同发言，就人工智能发展提出三点建议。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "胎压勿乱调、油门别狠踩、智驾快关掉 雪天开车指南请收好",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749401.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T22:19:23.000Z",
+   "summary": "近期我国中东部迎来雨雪冰冻天气，多地出现暴雪、冻雨，路面极易积雪结冰，开车出行的风险随之上升。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749400.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T22:16:53.000Z",
+   "summary": "新华社美国迈阿密12月15日电",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749398.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T22:12:49.000Z",
+   "summary": "新华社美国迈阿密12月15日电",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "习近平继续出席二十国集团领导人第二十一次峰会",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749397.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T22:02:44.000Z",
+   "summary": "新华社美国迈阿密12月15日电(记者朱基钗 刘亚南)当地时间12月15日，国家主席习近平在迈阿密继续出席二十国集团领导人第二十一次峰会，围绕“能源富足”和“创新”议题发表重要讲话。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "英国接棒成为二十国集团新一任轮值主席国",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749395.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T21:14:17.000Z",
+   "summary": "当地时间12月15日下午，二十国集团领导人第二十一次峰会在美国迈阿密闭幕。英国正式接棒成为二十国集团新一任轮值主席国。",
+   "regions": [
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "我国将深入实施“三北”工程集中攻坚行动",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749385.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T15:38:21.000Z",
+   "summary": "15日，记者从国家林业和草原局了解到，“三北”工程攻坚战启动三年来，取得明显成效，下一步将深入实施“三北”工程集中攻坚行动。",
+   "regions": []
+  },
+  {
+   "title": "杭州公安深化高效能治理 截至11月底刑事警情同比下降4.35%",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749377.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T14:35:05.000Z",
+   "summary": "中新网杭州12月15日电 (钱晨菲)15日，杭州市政府新闻办举行杭州公安“深化高效能治理 建设更高水平平安杭州”新闻发布会。截至11月底，该市刑事警情、治安警情同比分别下降4.35%、8.72%，社会治安形势持续向好。",
+   "regions": [
+    "杭州"
+   ]
+  },
+  {
+   "title": "云南德宏发现中国植物新记录物种中缅藏瓜",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749379.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T14:35:03.000Z",
+   "summary": "中新网昆明12月15日电 (罗婕)近日，研究人员在云南铜壁关省级自然保护区采集到兼具花、叶、果实的完整葫芦科植物标本，经中国科学院西双版纳热带植物园研究员谭运洪鉴定确认，该物种为中国新记录植物——中缅藏瓜。",
+   "regions": [
+    "昆明",
+    "西双版纳"
+   ]
+  },
+  {
+   "title": "甘肃会宁地震震中见闻：受灾民众生活保障有力有序",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749364.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T14:14:52.000Z",
+   "summary": "中新社甘肃会宁12月15日电 (记者 冯志军 邢翀)15日午后，雪过天晴，甘肃省白银市会宁县老君坡镇柳家岔村70岁的村民殷自业与家人围坐在安置帐篷的火炉旁吃饭。桌上是热气腾腾的饺子，帐篷一角摆放着各类生活物资。",
+   "regions": [
+    "白银",
+    "甘肃"
+   ]
+  },
+  {
+   "title": "青岛自贸片区启用全自动化港外集装箱堆场 作业综合效率大幅提升",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749358.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T14:11:30.000Z",
+   "summary": "中新网青岛12月15日电 (张孝鹏)海丰航运智能仓储物流基地(捷丰自动化堆场)项目15日在中国(山东)自贸试验区青岛片区(简称“青岛自贸片区”)投产启用。该堆场在中国国内首创全自动化港外集装箱堆场模式，可实现24小时连续运转，单口作业效率达…",
+   "regions": [
+    "青岛",
+    "山东"
+   ]
+  },
+  {
+   "title": "西藏芒康：以工代赈带动民众务工2684人次 实现劳务增收3290万元",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749357.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T14:11:28.000Z",
+   "summary": "中新网拉萨12月15日电 (李林)15日，西藏昌都市芒康县委宣传部介绍，2026年，芒康县紧扣巩固拓展脱贫攻坚成果同乡村振兴有效衔接，获评西藏自治区以工代赈项目建设重点县。全年获批实施项目15个、总投资8731万元(人民币，下同)，完成投资…",
+   "regions": [
+    "拉萨",
+    "西藏"
+   ]
+  },
+  {
+   "title": "广东近期频繁受冷空气影响 全省最低气温降至5.8℃",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749356.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T14:11:26.000Z",
+   "summary": "中新网广州12月15日电 (记者 王坚)广东15日受冷空气补充影响，全省日平均气温继续下降1℃至4℃，全省最低气温5.8℃。广东省气象局预计，未来全省冷空气频繁补充，气温小幅波动下降。",
+   "regions": [
+    "广州",
+    "广东"
+   ]
+  },
+  {
+   "title": "第五届赣商大会的变与不变",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749355.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T14:11:24.000Z",
+   "summary": "中新网南昌12月15日电 题：第五届赣商大会的变与不变",
+   "regions": [
+    "南昌"
+   ]
+  },
+  {
+   "title": "零下16℃开竿 160余名中外钓友在黑龙江虎林“冰上竞钓”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749367.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T14:08:38.000Z",
+   "summary": "中新网鸡西12月15日电(王妮娜 尹烨 叶金鑫)12月15日，中国黑龙江虎林国际冰钓邀请赛在黑龙江省虎林市红星湖开赛。来自中国、俄罗斯、孟加拉国、摩洛哥等8个国家的160余名选手齐聚冰湖，在零下16℃的严寒中展开长达4小时的耐力与技巧较量。…",
+   "regions": [
+    "俄乌",
+    "黑龙江"
+   ]
+  },
+  {
+   "title": "未 “冰” 绸缪 广东仁新高速开展抗低温冰冻实战演练",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749325.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T13:25:51.000Z",
+   "summary": "中新网广州12月15日电 (记者 蔡敏婕)12月以来，强冷空气接连南下，南粤多地最低气温跌至个位数，高速公路防冰进入关键期。2026年广东省高速公路抗低温冰冻实战应急演练15日在仁新高速上演。",
+   "regions": [
+    "广州",
+    "广东"
+   ]
+  },
+  {
+   "title": "中国儿基会、中国妇基会携手爱心力量驰援甘肃地震灾区",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749320.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T13:23:53.000Z",
+   "summary": "中新网北京12月15日电 (记者 余湛奕)12月14日凌晨，甘肃白银市会宁县发生5.8级地震。记者15日获悉，全国妇联第一时间通过甘肃省妇联了解受灾情况，专门召开会议部署相关工作。党组书记梁惠玲要求，甘肃省妇联组织要在当地党委和政府的统一领…",
+   "regions": [
+    "北京",
+    "白银"
+   ]
+  },
+  {
+   "title": "黑龙江“冷水鱼冬捕季”系列活动12月27日启幕 为期60天",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749333.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T13:23:21.000Z",
+   "summary": "中新网哈尔滨12月15日电 (记者 王妮娜)12月15日，“开局起步‘十五五’奋力谱写中国式现代化黑龙江新篇章”系列主题新闻发布会在哈尔滨举行。记者从会上获悉，黑龙江深入实施冷水渔业振兴行动，打好春育、夏放、秋捞、冬捕“四季牌”，推动冷水鱼…",
+   "regions": [
+    "哈尔滨",
+    "黑龙江"
+   ]
+  },
+  {
+   "title": "“桥乡”浙江绍兴为古桥立法",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749298.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T13:20:37.000Z",
+   "summary": "中新社浙江绍兴12月15日电 (项菁)浙江绍兴15日召开《绍兴市古桥保护条例》(以下简称条例)实施新闻发布会。条例近日经浙江省十四届人大常委会第二十七次会议审议批准，将于2027年1月1日起正式施行。这也是中国首部针对全市域各类古桥保护的地…",
+   "regions": [
+    "浙江"
+   ]
+  },
+  {
+   "title": "寒潮来袭桂北线路覆冰 广西电网启动今冬首次直流融冰",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749314.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T13:19:21.000Z",
+   "summary": "中新网桂林12月15日电(陆冬琦 龙金迎)12月15日11时47分，广西桂林市资源县的金紫山上，110千伏金中旺线覆冰厚度持续增长，线路最大覆冰厚度超过18毫米，覆冰比值达0.6。南方电网广西电网公司启动今冬首次直流融冰作业。指令下达，11…",
+   "regions": [
+    "桂林",
+    "广西"
+   ]
+  },
+  {
+   "title": "一“鱼”当先促同心共富 浙江三地民建探山海协作新路",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749313.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T13:19:19.000Z",
+   "summary": "中新网台州12月15日电(蓝伊旎)12月15日至16日，建德、莲都、椒江三地民建中共二十届五中全会精神专题学习会暨山海同心促共富活动在浙江台州椒江举办，三地民建共同探索山海协作新路。",
+   "regions": [
+    "浙江"
+   ]
+  },
+  {
+   "title": "万亿“新”产业？云南算力金属胜“算”有多少",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749307.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T13:17:47.000Z",
+   "summary": "中新网昆明12月15日电 (刘丽慧)铟，这个很多人陌生的金属，正在经历一场价值重估。2020年每吨不到100万元，2026年一度涨到每吨450万元左右，六年暴涨350%。",
+   "regions": [
+    "昆明",
+    "云南"
+   ]
+  },
+  {
+   "title": "对49国单方面免签延长至2028年底 世界纷纷点赞中国这份“邀请函”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749330.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T13:13:13.000Z",
+   "summary": "【中国那些事儿】对49国单方面免签延长至2028年底 世界纷纷点赞中国这份“邀请函”",
+   "regions": []
+  },
+  {
+   "title": "我国加速推进人工智能赋能科学研究",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749311.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T13:03:24.000Z",
+   "summary": "央视网消息(新闻联播)：当前，人工智能前沿技术的快速突破正加速其在科研各领域的深度应用。我国持续强化顶层部署、统筹研发力量、拓展科研场景，助力人工智能改变科研范式，为科学研究注入新动能。",
+   "regions": []
+  },
+  {
+   "title": "警车分批转移 宁夏西吉寒夜紧急安置356名受灾群众",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749297.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T12:59:18.000Z",
+   "summary": "甘肃会宁5.8级地震造成宁夏固原市西吉县震湖乡、田坪乡等多个乡镇不同程度受损，群众受灾。西吉县迅速启动应急响应，连夜开展受灾群众转移安置工作。",
+   "regions": [
+    "固原",
+    "甘肃"
+   ]
+  },
+  {
+   "title": "西藏昌都：干热河谷出好果 康巴蜜桔迎丰收",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749294.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T12:57:32.000Z",
+   "summary": "中新网拉萨12月15日电 (赵元天 贡嘎来松)近日，西藏自治区昌都市芒康县木许乡澜沧江干热河谷迎来康巴蜜桔丰收季，金灿灿的蜜桔挂满枝头，果农忙着采摘、分选、打包，一派繁忙的丰收景象。小小的康巴蜜桔，成为带动当地民众增收的“甜蜜果”。",
+   "regions": [
+    "拉萨",
+    "西藏"
+   ]
+  },
+  {
+   "title": "西藏强化药检能力建设 筑牢用药安全屏障赋能藏药产业发展",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749289.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T12:57:30.000Z",
+   "summary": "中新网拉萨12月15日电 (贡嘎来松)15日，西藏自治区人民政府新闻办公室召开“党的二十届四中全会精神在西藏的生动实践”系列主题第八场新闻发布会，介绍西藏药品检验检测能力建设情况。据西藏自治区药监局介绍，当地持续推进药品检验检测体系建设，夯…",
+   "regions": [
+    "拉萨",
+    "西藏"
+   ]
+  },
+  {
+   "title": "空间价值与功能活力并重 北京西城推动城市有机更新",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749290.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T12:57:28.000Z",
+   "summary": "中新网北京12月15日电 (记者 徐婧)西单连廊全线贯通，护城河、莲花河滨水夜景示范带精彩亮相……2026年，北京西城一批城市更新代表性示范项目落地见效。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "面向“十五五” 浙江如何建设教育强省？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749277.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T12:55:06.000Z",
+   "summary": "中新网杭州12月15日电 题：面向“十五五” 浙江如何建设教育强省？",
+   "regions": [
+    "杭州",
+    "浙江"
+   ]
+  },
+  {
+   "title": "广州技能活动周收官 以赛为媒聚英才",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749287.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T12:53:48.000Z",
+   "summary": "中新网广州12月15日电 (记者 王坚)2026年广州市技能活动周15日落幕。该活动通过“市级活动＋区级专场”联动模式，把竞赛舞台、产业需求和民众体验连成一片，为广州高质量发展注入技能动能。",
+   "regions": [
+    "广州"
+   ]
+  },
+  {
+   "title": "甘肃会宁震区仍可能发生余震 冬季地震避险应对指南请收好",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749274.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T12:47:13.000Z",
+   "summary": "12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，造成重大人员伤亡。当晚，甘肃省举行的新闻发布会上介绍，结合区域构造、历史地震活动、地震序列类型等特征，综合分析认为，震区近几日仍存在发生4至5级地震的可能。",
+   "regions": [
+    "白银",
+    "甘肃"
+   ]
+  },
+  {
+   "title": "帐篷搭好火炉生起 地震受灾群众安置工作有序推进",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749273.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T12:44:37.000Z",
+   "summary": "2026年12月14日5时13分，甘肃白银市会宁县发生5.8级地震。从昨晚到今天，消防救援人员持续在受灾较为严重的老君坡镇、平头川镇开展安置工作，他们搭建临时帐篷、搬运生活物资、排查安全隐患，为受灾群众提供临时住所和生活保障。",
+   "regions": [
+    "白银",
+    "甘肃"
+   ]
+  },
+  {
+   "title": "牢记嘱托，勇担使命 为推进中国式现代化凝心聚力——第一届民主党派、无党派人士“四新”、“三好”评选表彰活动倡议书",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749269.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T12:43:29.000Z",
+   "summary": "新华社北京12月15日电",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "受权发布丨关于表彰第一届民主党派、无党派人士“四新”、“三好”先进集体、先进个人、履职尽责优秀成果的决定",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749267.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T12:32:22.000Z",
+   "summary": "新华社北京12月15日电",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "赵乐际对阿尔及利亚进行正式友好访问",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749224.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T12:28:58.000Z",
+   "summary": "中新社北京12月15日电 应阿尔及利亚国民议会议长布费德什邀请，全国人大常委会委员长赵乐际12日至14日对阿尔及利亚进行正式友好访问，在阿尔及尔会见阿尔及利亚总统特本，同民族院议长纳斯里、国民议会议长布费德什分别举行会谈。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "智能融雪装置护航武汉铁路运输安全通畅",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749263.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T12:08:55.000Z",
+   "summary": "中新网武汉12月15日电 (郭可心 徐玥 王梦媛)武汉15日迎来今冬首场大范围雨雪冰冻天气，降温导致辖区铁路线路极易出现道岔积雪、设备结冰等安全隐患，给铁路运输安全畅通带来严峻考验。面对首轮冰冻雨雪“大考”，中国铁路武汉局集团有限公司武汉电…",
+   "regions": [
+    "武汉"
+   ]
+  },
+  {
+   "title": "鱼虾水草上太空 重庆大学太空生态实验取得新进展",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749262.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T12:08:03.000Z",
+   "summary": "中新网重庆12月15日电 (记者 钟旖 周毅)重庆大学15日对外发布消息称，该校太空生态实验科研工作取得新进展。",
+   "regions": [
+    "重庆"
+   ]
+  },
+  {
+   "title": "北京将打造“中轴线上”文化IP 推出文旅线路和系列文化活动",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749260.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T12:04:49.000Z",
+   "summary": "中新网北京12月15日电 (记者 徐婧)北京市西城区文化和旅游局党组书记、局长孙丽莉在15日举行的新闻发布会上介绍，该区将携手东城区共同打造“中轴线上”文化IP，策划推出中轴线主题文旅线路，设计制作文旅资源地图，开展阅读、演艺等文化活动，做…",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "福建省首个省市县三级司检融合涉外法治驿站启用",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749240.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T12:00:01.000Z",
+   "summary": "中新社福州12月15日电 (记者 闫旭)福建省首个省市县三级司法行政机关、边检机关融合的“蒲公英”涉外法治驿站，15日在福州市罗源县启用。",
+   "regions": [
+    "福州",
+    "福建"
+   ]
+  },
+  {
+   "title": "河北加快构建雄安新区现代教育体系",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749241.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T11:50:46.000Z",
+   "summary": "中新社石家庄12月15日电 (陈林 庞超 孟静)河北省政府新闻办15日举行新闻发布会通报，“十五五”时期，河北将加快构建雄安新区现代教育体系。",
+   "regions": [
+    "石家庄",
+    "河北"
+   ]
+  },
+  {
+   "title": "全国总工会下拨350万元支持甘肃、宁夏开展抢险救灾工作",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749232.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T11:42:32.000Z",
+   "summary": "中新网北京12月15日电 (记者 余湛奕)12月14日，甘肃省白银市会宁县发生5.8级地震。记者15日获悉，全国总工会于今日下拨350万元工会救灾资金，支持甘肃、宁夏工会开展抢险救灾工作。资金主要用于慰问受灾职工群众和抢险救灾人员。(完)",
+   "regions": [
+    "北京",
+    "白银"
+   ]
+  },
+  {
+   "title": "“海牛Ⅲ号”全海深海底取芯钻机系统海试成功 最大作业水深7742.5米刷新世界纪录",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749229.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T11:37:15.000Z",
+   "summary": "中新网上海12月15日电(杨海燕 何宝新)据中国船舶集团有限公司第七〇四研究所12月15日发布的消息，由湖南科技大学牵头，中国船舶集团有限公司第七〇四研究所与中天科技海缆股份有限公司联合研制的世界首套全海深海底取芯钻机系统——“海牛Ⅲ号”于…",
+   "regions": [
+    "上海",
+    "湖南"
+   ]
+  },
+  {
+   "title": "宁波舟山港新增百万箱级铁路港站",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749223.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T11:19:55.000Z",
+   "summary": "中新网宁波12月15日电(奚金燕 徐朦晰 胡俊 扁旭阳)据浙江省海港集团15日消息，宁波舟山港铁路穿山港站年集装箱作业量已首次突破100万标准箱，与年作业量再超100万标准箱的铁路北仑港站共同构成宁波舟山港“双百万”铁路港站格局。",
+   "regions": [
+    "宁波",
+    "浙江"
+   ]
+  },
   {
    "title": "自荐信找实习行得通吗？大学生解锁互联网求职新路径",
    "link": "https://www.chinanews.com.cn/sh/2026/12-15/10748804.shtml",
@@ -1096,6 +3839,351 @@
  ],
  "econ": [
   {
+   "title": "AI漫剧“抽卡师”：在“盲盒”里找镜头的人",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749420.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T23:31:43.000Z",
+   "summary": "技术几个月就迭代一次 但审美和判断力不会过时",
+   "regions": []
+  },
+  {
+   "title": "11月社零增速小幅回升，未来能否延续？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749415.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T23:22:34.000Z",
+   "summary": "澎湃新闻记者 滕晗",
+   "regions": []
+  },
+  {
+   "title": "田畴织“网”，菜香出山 看山地农业如何稳产增收？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749414.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T23:20:16.000Z",
+   "summary": "田畴织“网” 菜香出山｜惠水县以高标准农田建设夯实山地农业稳产增收底盘",
+   "regions": []
+  },
+  {
+   "title": "11月国民经济成绩单公布 “新”在哪里？“优”在何处？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749411.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T23:09:32.000Z",
+   "summary": "国家统计局15日公布消息，11月份，我国经济运行总体平稳，动能向新、结构向优态势明显。如何看待11月国民经济成绩单？“新”在哪里？“优”在何处？",
+   "regions": []
+  },
+  {
+   "title": "巴西前11个月农牧业产品出口达1646亿美元",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749393.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T20:45:32.000Z",
+   "summary": "中新社圣保罗12月15日电 (记者 林春茵)巴西农业部15日公布，今年1月至11月，巴西农牧业产品出口额达1646亿美元，同比增长6%，实现贸易顺差约1457亿美元。其中，11月出口额达154亿美元，同比增长16.3%，出口额和出口量均创历…",
+   "regions": [
+    "美洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "尼泊尔本财年前4个月对华出口额同比增逾两倍",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749392.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T20:44:02.000Z",
+   "summary": "中新社加德满都12月15日电 (记者 崔楠)尼泊尔中央银行15日发布的宏观经济与金融形势报告显示，2026/27财年前4个月，按尼泊尔卢比计算，尼泊尔对华商品出口额同比增长236.9%，自华商品进口额同比增长23.9%。",
+   "regions": []
+  },
+  {
+   "title": "泰国加快推进汽车减排 应对PM2.5污染",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749386.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-15T15:42:37.000Z",
+   "summary": "中新社曼谷12月15日电 (梁峻祥 李映民)针对近期PM2.5污染提前加重的情况，泰国政府加快推进交通领域减排措施。泰国内阁15日批准两项总额约128亿泰铢的车辆更新补贴计划，鼓励民众淘汰老旧汽车、购买电动摩托车，以减少交通污染排放。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "HAIC2026在京举行 展示光合AI计算全栈解决方案",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749376.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T14:36:35.000Z",
+   "summary": "中新网北京12月15日电 (记者 刘亮)15日，由国家先进计算产业创新中心指导的光合组织2026人工智能创新大会(HAIC2026)在北京国家会议中心举行。大会重点展示光合AI计算全栈解决方案及生态伙伴创新成果。",
+   "regions": []
+  },
+  {
+   "title": "从“做成一单”到“做成一条通道” 海南文昌航天数据出海提速",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749381.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T14:35:01.000Z",
+   "summary": "中新网海南澄迈12月15日电 题：从“做成一单”到“做成一条通道” 海南文昌航天数据出海提速",
+   "regions": []
+  },
+  {
+   "title": "北京怀柔将打造“智慧科学城” 提升创新生态水平",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749352.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T14:13:32.000Z",
+   "summary": "中新网北京12月15日电 (记者 杜燕)北京怀柔将构建一个以数据为驱动、以智能为核心、以服务为导向的“智慧怀柔科学城”数智化平台。目前，平台项目已取得立项批复，2027年将正式启动建设，计划2028年上线运行，将打造会思考的科学城、不打烊的…",
+   "regions": []
+  },
+  {
+   "title": "探访北京丽泽城市航站楼：2027年投用 解锁“轻装出行”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749362.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T14:13:00.000Z",
+   "summary": "中新网北京12月15日电 (记者 陈杭 刘超)五线交汇、24分钟直达北京大兴国际机场、行李可提前托运……北京丽泽城市航站楼(简称丽泽航站楼)主体封顶在即，记者15日走进这座“扎”入地下的枢纽施工现场了解到，项目主体结构已完成99%，内部机电…",
+   "regions": []
+  },
+  {
+   "title": "牛津智能发布估值智能体 探索估值智能化新路径",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749363.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T14:12:54.000Z",
+   "summary": "中新网杭州12月15日电 (钱晨菲)15日，浙江清华长三角研究院主办的2026创新合作伙伴大会在杭州举行，牛津智能估值智能体OxValue Agent正式发布。",
+   "regions": []
+  },
+  {
+   "title": "海南谋划 “十五五” 民政服务设施建设：建得成、争得来、落得实",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749361.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T14:12:32.000Z",
+   "summary": "中新网海口12月15日电 (记者 王子谦)民生无小事，枝叶总关情。“十五五”是高标准建设海南自贸港的关键时期，民政服务连着养老、扶弱、殡葬等民生关切，服务设施应该怎么建、资金从哪来、政策怎么落地？",
+   "regions": []
+  },
+  {
+   "title": "北京怀柔打造东西贯通长城文旅带 推进农文商旅体科深度融合",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749359.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T14:11:34.000Z",
+   "summary": "中新网北京12月15日电 (记者 杜燕)北京市怀柔区积极打造东西贯通长城文旅带，推进农文商旅体科深度融合。目前，长城文旅带串联怀柔区16处景区、800余家精品民宿及近千家特色业态，逐步形成全域联动的文旅发展格局。“十五五”时期，怀柔区将推动…",
+   "regions": []
+  },
+  {
+   "title": "黑龙江粮食产量连续三年破800亿公斤 连续17年居中国首位",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749349.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T14:08:30.000Z",
+   "summary": "中新社哈尔滨12月15日电 (记者 王妮娜)“田间地头，大型农机在北斗导航高精度定位下实现‘厘米级’精准作业，植保无人机自动开展病虫害精准飞防，联合收获机集中连片收获，农业加快由‘看天种地’向‘看屏种地’转变。”黑龙江省农业农村厅厅长庞海涛…",
+   "regions": []
+  },
+  {
+   "title": "中国记协发布关于主流媒体优质IP培养十项举措",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749343.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T13:52:55.000Z",
+   "summary": "中新网杭州12月15日电(记者 上官云)15日，2026中国新媒体大会开幕式暨主论坛在杭州举行。会上，中华全国新闻工作者协会(以下简称“中国记协”)关于主流媒体优质IP培养的十项举措正式发布，签约仪式同步举行。",
+   "regions": [
+    "杭州"
+   ]
+  },
+  {
+   "title": "中新网评：羽绒降价羽绒服却越卖越贵，合理吗？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749339.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T13:41:16.000Z",
+   "summary": "中新网北京12月15日电(记者 查志远 实习生 张丽丽)你有多久没有买羽绒服了？身上穿着的羽绒服是今年的最新款吗？近期，北方多地迎来新一轮降雪天气，气温显著下降，羽绒服成了出门刚需。",
+   "regions": []
+  },
+  {
+   "title": "G20与多极化浪潮下的全球治理——巴西学者解读G20迈阿密峰会",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749317.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T13:31:52.000Z",
+   "summary": "二十国集团(G20)领导人第二十一次峰会于当地时间12月14日在美国迈阿密拉开帷幕。为期两天的会议上，G20领导人面临一项核心任务：加强对话、搭建合作机制，建设性应对多极化时代全球治理面临的重重挑战。维护和平的国际环境，是实现经济繁荣与社会…",
+   "regions": [
+    "美洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "促进民营经济发展，中央经济工作会议释放有力信号",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749272.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T13:31:36.000Z",
+   "summary": "民营经济，推进中国式现代化的生力军，实现高质量发展的重要基础。推动经济持续向新向优向好发展，如何更好激发民营企业的信心活力？",
+   "regions": []
+  },
+  {
+   "title": "（经济观察）中国民企发债规模走高 企业积蓄发展动力",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749328.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T13:24:03.000Z",
+   "summary": "中新社北京12月15日电 (陶思阅)根据中国央行最新发布的数据，前11个月的社会融资规模增量中，债券、股票等直接融资占比约54%，已超信贷占比，融资方式正从银行信贷主导向多元市场融资拓展。",
+   "regions": []
+  },
+  {
+   "title": "云南多个高海拔地区降雪 公路部门全力除雪保通",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749319.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T13:22:21.000Z",
+   "summary": "中新网昆明12月15日电 (罗婕)云南省气象局消息，14日20时至15日20时，该省迪庆藏族自治州、怒江傈僳族自治州北部、丽江市北部高海拔地区有中雪局部大雪，昭通市北部高海拔地区有雨夹雪或小雪。降雪导致部分路段积雪，多地公路部门第一时间启动…",
+   "regions": []
+  },
+  {
+   "title": "天津发布首批制造业中试平台培育建设名单 29家载体集中亮相",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749295.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T13:20:01.000Z",
+   "summary": "中新网天津12月15日电 (孙翼飞)15日，天津集中发布首批29家天津市制造业中试平台培育建设名单，服务领域涵盖传统、新兴和未来产业，基本覆盖天津12条重点产业链，初步形成覆盖全面、支撑有力的中试服务供给体系。",
+   "regions": []
+  },
+  {
+   "title": "“中国糖都”广西崇左迎来糖料蔗机械化采收高峰期",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749318.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T13:19:23.000Z",
+   "summary": "中新网崇左12月15日电 (赵霓虹)12月15日，随着广西宁明东亚糖业有限公司顺利开榨，“中国糖都”广西崇左市13家糖厂全部投入生产，迎来糖料蔗机械化采收高峰期，该市400多万亩糖料蔗种植基地里，甘蔗联合收割机来回穿梭，分步式除杂中心有序运…",
+   "regions": []
+  },
+  {
+   "title": "触达更多群体 报告称新茶饮带来中国新消费",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749312.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T13:19:17.000Z",
+   "summary": "中新网上海12月15日电 (记者 郑莹莹)上海新茶饮产业发展圆桌会议15日在沪举办。当天发布的《2026新茶饮产业发展研究报告》显示，新茶饮带来新消费，推动中国茶产业迎来新发展。",
+   "regions": []
+  },
+  {
+   "title": "安永合伙人：可持续发展正在从企业的“加分项”变为“必修课”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749309.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T13:19:15.000Z",
+   "summary": "中新网北京12月15日电 (记者 阮煜琳)安永大中华区(安永)15日在北京、上海、香港三地共同发布以“持善守心智行致远”为主题的《安永大中华区2026财年环境、社会和治理报告》(以下简称《报告》)，系统披露安永在环境、社会与治理领域的实践。",
+   "regions": []
+  },
+  {
+   "title": "黑龙江整省推进定制农业 “我在龙江有亩田”服务面积超190万亩",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749306.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T13:17:29.000Z",
+   "summary": "中新网哈尔滨12月15日电 (记者 王妮娜)12月15日，“开局起步‘十五五’ 奋力谱写中国式现代化黑龙江新篇章”系列主题新闻发布会在哈尔滨举行。黑龙江省农业农村厅在会上发布消息：黑龙江率先在全国整省推进定制农业，擦亮“我在龙江有亩田”省级…",
+   "regions": []
+  },
+  {
+   "title": "江西科技型企业贷款余额突破6000亿元",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749305.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T13:17:27.000Z",
+   "summary": "中新网南昌12月15日电 (朱莹)江西省科技厅党组成员、副厅长储怡士15日在南昌举行的新闻发布会上介绍，截至今年9月末，江西省科技型企业贷款余额达6046.45亿元，同比增长24.12%，高出全省各项贷款平均增速近18个百分点。",
+   "regions": []
+  },
+  {
+   "title": "迈向科技新时代·展望2027②",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749308.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T13:01:52.000Z",
+   "summary": "上观时评｜迈向科技新时代·展望2027②",
+   "regions": []
+  },
+  {
+   "title": "2026年11月份我国经济运行总体平稳、向新向优态势明显",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749292.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T12:56:12.000Z",
+   "summary": "数说中国丨2026年11月份我国经济运行总体平稳、向新向优态势明显",
+   "regions": []
+  },
+  {
+   "title": "海南：博鳌零碳示范区已形成可复制推广路径",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749278.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T12:55:56.000Z",
+   "summary": "中新网海口12月15日电 (李华忠 王骞)海南省住房和城乡建设厅15日介绍，锚定碳达峰碳中和目标，海南扎实推进建筑绿色低碳转型。目前，博鳌零碳示范区已形成可复制推广的城市建成区绿色降碳改造路径，城镇新建民用建筑全面执行绿色建筑标准，新建星级…",
+   "regions": []
+  },
+  {
+   "title": "今冬中国用电负荷首创冬季新高",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749276.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T12:55:22.000Z",
+   "summary": "中新社北京12月15日电 (记者 王梦瑶)据中国国家能源局消息，12月15日，中国最大电力负荷达到14.53亿千瓦，今冬首次突破历史度冬极值。目前，全国各地电力供应平稳有序，燃料供应充足，电煤库存可用30天。",
+   "regions": []
+  },
+  {
+   "title": "宁夏出台九条措施规范劳务派遣参保",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749280.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-15T12:53:56.000Z",
+   "summary": "中新网银川12月15日电 (记者 于晶)12月15日，记者从宁夏回族自治区人力资源和社会保障厅获悉，该单位印发《落实劳务派遣人员缴纳社会保险若干措施》(宁人社规字〔2026〕9号)，从参保登记、经费保障、数据稽核、监察执法、信用惩戒等方面提…",
+   "regions": [
+    "银川",
+    "宁夏"
+   ]
+  },
+  {
+   "title": "广东明确到2030年产业链供应链韧性大幅提升",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749284.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T12:53:52.000Z",
+   "summary": "中新社广州12月15日电 (记者 孙秋霞)《中共广东省委办公厅 广东省人民政府办公厅关于加快推进传统制造业优化升级的意见》(以下简称意见)15日公布，意见明确，到2030年广东传统制造业提质增效明显，产业链供应链韧性和安全水平大幅提升。",
+   "regions": []
+  },
+  {
+   "title": "搭建青年对话平台 国际青年创新大会举行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749286.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T12:53:50.000Z",
+   "summary": "中新网北京12月15日电 以“科创无界·智领全球”为主题的第四届国际青年创新大会(YSS)日前在北京举行。来自全球多地的学者、产业领袖、投资机构代表和青年科创人士围绕人工智能协同治理、绿色能源与算力融合、青年就业转型及跨境科创合作等议题展开…",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "“技术惠民、科技向善”，标注创新大国的民生温度",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749279.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T12:50:41.000Z",
+   "summary": "日前召开的中央经济工作会议在部署加强民生保障和促进共同富裕时，提出一个值得关注的表述：“坚持技术惠民、科技向善，维护社会公平，提高劳动报酬和居民收入‘两个比重’。”",
+   "regions": []
+  },
+  {
+   "title": "从前11个月“成绩单”看中国经济“稳中有进”向新向优",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749271.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T12:40:07.000Z",
+   "summary": "央视网消息：国家统计局发布的最新数据显示，全年全国粮食产量14447亿斤，比上年增加149.4亿斤，增长1.0%，连续3年稳定在1.4万亿斤以上。",
+   "regions": []
+  },
+  {
+   "title": "（近观中国）为世界经济谋增长，习近平这12个字意味深长",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749264.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T12:34:35.000Z",
+   "summary": "中新社美国迈阿密12月15日电 题：为世界经济谋增长，习近平这12个字意味深长",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "拾光纪·“贸易畅通对全球经济‘肌体’健康至关重要”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10749248.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-15T12:29:36.000Z",
+   "summary": "当地时间12月14日，习近平主席在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话中指出，保护主义保护不出新产业、新就业，也保护不出竞争力。贸易畅通对全球经济“肌体”健康至关重要。",
+   "regions": []
+  },
+  {
+   "title": "“投资龙江-向北开放推介会”在哈尔滨举办 丽商共寻对俄合作机遇",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749259.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T12:04:25.000Z",
+   "summary": "中新网哈尔滨12月15日电 (韩雪)12月15日，由黑龙江省工商联主办的“投资龙江——向北开放投资合作推介会”在哈尔滨太阳岛花园酒店举行。活动以“山海携手向北开放 丽商聚力赋能龙江”为主题，吸引来自全国多地丽水商会、丽商企业家、黑龙江省内商…",
+   "regions": []
+  },
+  {
+   "title": "天津智慧供热提前蓄热应对降温 280余家供热企业全覆盖监测",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749237.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T12:01:59.000Z",
+   "summary": "中新网天津12月15日电 (薛淳月)天津市城市管理委员会主任胡学春15日介绍，针对近期降温，天津依托智慧供热监管平台和“高位曲线调度”机制提前升温蓄热，对全市280余家供热企业全覆盖监测，对14座热电厂、576座供热站实时监测，参数偏离即时…",
+   "regions": []
+  },
+  {
+   "title": "北京顺义将加快建设临空经济先行区和产城融合国际新城",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749252.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-15T12:00:09.000Z",
+   "summary": "中新网北京12月15日电 (记者 吕少威)记者15日从北京市顺义区两会新闻发布会上获悉，2027年顺义将加速形成“以港兴产、以产促城、港城一体”的港产城深度融合发展局面，加快建设临空经济先行区和产城融合国际新城，聚力培育壮大新质生产力。",
+   "regions": []
+  },
+  {
    "title": "各地打好供电服务“组合拳” 迎“寒”而上保障群众用电可靠",
    "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748833.shtml",
    "source": "中新网滚动",
@@ -1374,5 +4462,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-15T03:06:16.532Z"
+ "updatedAt": "2026-12-15T23:35:55.419Z"
 }
