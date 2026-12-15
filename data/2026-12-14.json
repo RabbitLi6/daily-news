@@ -2,6 +2,254 @@
  "date": "2026-12-14",
  "tech": [
   {
+   "title": "苹果为 Safari 浏览器新增全局隐私控制功能，用户可一键要求网站不售卖、共享个人信息",
+   "link": "https://www.ithome.com/1/041/838.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:56:41.000Z",
+   "summary": "IT之家 12 月 15 日消息，苹果在 iOS 27.3、iPadOS 27.3、macOS 27.3 以及 visionOS 27.3 中为 Safari 浏览器新增了一项“全局隐私控制（Global Privacy Control）”…",
+   "regions": []
+  },
+  {
+   "title": "或利好欧盟用户：苹果 iOS 27.2 上线应用替换功能，可迁移原应用数据与设置",
+   "link": "https://www.ithome.com/1/041/837.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:56:21.000Z",
+   "summary": "IT之家 12 月 15 日消息，推出 iOS / iPadOS 27.3 正式版的同时，苹果在 iOS 27.2 和 iPadOS 27.2 中新增了 App Replacement（应用替换）功能， 开发者可将现有用户转移至一款用途和功…",
+   "regions": []
+  },
+  {
+   "title": "英特尔示警：AI 逼近现有加密防线，RSA 等主流算法首当其冲",
+   "link": "https://www.ithome.com/1/041/815.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:56:12.000Z",
+   "summary": "IT之家 12 月 15 日消息，英特尔公司首席技术官普什卡尔 · 拉纳德（Pushkar Ranade）昨日（12 月 14 日）发布博文， 指出密码学领域正面临一种新的紧迫威胁。 IT之家援引博文介绍，在过去十余年时间里，业界一直在为量…",
+   "regions": []
+  },
+  {
+   "title": "称 GPT-6.3 Astra 数月就能做出媲美《GTA 6》规模的游戏，Epic Games 高管言论引争议",
+   "link": "https://www.ithome.com/1/041/836.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:52:05.000Z",
+   "summary": "IT之家 12 月 15 日消息，由首席执行官蒂姆 · 斯威尼（Tim Sweeney）领导的 Epic Games 认为，生成式 AI 将彻底颠覆整个游戏行业。该公司首席运营官丹尼尔 · 沃格尔（Daniel Vogel）对这项技术以及全…",
+   "regions": []
+  },
+  {
+   "title": "联想英特尔版 Legion Go Gen 2 掌机曝光：至高搭载锐炫 G3 Extreme 处理器",
+   "link": "https://www.ithome.com/1/041/835.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:51:41.000Z",
+   "summary": "IT之家 12 月 15 日消息，外媒 Windows Latest 当地时间昨日曝光了采用英特尔处理器的联想 (Lenovo) Legion Go Gen 2 掌机。联想此前在 2025 年推出了搭载 AMD 锐龙 Z2 系列处理器的 同…",
+   "regions": []
+  },
+  {
+   "title": "微软确认 2027 年起 Win11 新版本不再支持传统 BIOS，UEFI 成硬性要求",
+   "link": "https://www.ithome.com/1/041/834.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:44:31.000Z",
+   "summary": "IT之家 12 月 15 日消息，微软已证实，从 2027 年开始，Windows 操作系统的新预览版及未来版本将不再支持在传统 BIOS 的电脑上启动。尽管 Windows 11 官方一直要求使用现代的 UEFI 固件，但此前用户可以通过…",
+   "regions": []
+  },
+  {
+   "title": "史上最强量产 M 车型：宝马新世代纯电 M3 确认明年 1 月 6 日首秀",
+   "link": "https://www.ithome.com/1/041/833.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:43:39.000Z",
+   "summary": "IT之家 12 月 15 日消息，宝马确认，旗下首款纯电 M3 将在 2027 年拉斯维加斯 CES 展全球首发，时间和地点落在美东时间 1 月 6 日上午 10 时 15 分的拉斯维加斯会议中心。 据IT之家了解，动力系统无疑是新车最大的…",
+   "regions": []
+  },
+  {
+   "title": "IT早报 1215：苹果 Apple 智能现已面向中国用户正式推出；法拉第未来官宣退出整车制造业务；微信官宣支持“方言语音转文字”；恒大汽车正式从港股退市...",
+   "link": "https://www.ithome.com/1/041/832.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:39:31.000Z",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 15 日星期二，今天的重要科技资讯有： 1. 苹果 iOS 27.3 发布：Apple 智能中国首秀，增强 iPhone Duo 苹果今日向 iPhone 和 iPad 用户推送了 …",
+   "regions": []
+  },
+  {
+   "title": "甲骨文 2027 财年上半年归母净利润 95.55 亿美元，同比增长 5%",
+   "link": "https://www.ithome.com/1/041/822.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:36:12.000Z",
+   "summary": "IT之家 12 月 15 日消息，甲骨文今日发布 2027 财年（2026 年 6 月 1 日～2027 年 5 月 31 日）上半年（2026 年 6 月 1 日～2026 年 11 月 30 日）及第二财季（2026 年 9 月 1 日…",
+   "regions": []
+  },
+  {
+   "title": "每周锻炼 245 分钟超推荐时长 60%：五万人洞察，苹果 Apple Watch 用户全年活力在线",
+   "link": "https://www.ithome.com/1/041/821.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:31:27.000Z",
+   "summary": "IT之家 12 月 15 日消息，苹果公司昨日（12 月 14 日）发布博文，基于针对约 5 万名美国 Apple 健康研究参与者的数据，分析发现 Apple Watch 用户每天锻炼平均 35 分钟，相当于每周锻炼 245 分钟。 作为对…",
+   "regions": []
+  },
+  {
+   "title": "美国最高法院拒绝受理苹果上诉，Apple Watch 血氧专利纠纷落幕",
+   "link": "https://www.ithome.com/1/041/831.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:30:58.000Z",
+   "summary": "IT之家 12 月 15 日消息，当地时间周一，美国最高法院拒绝受理苹果公司针对美国贸易法庭一项裁决提出的上诉。该裁决源于苹果与丹纳赫（Danaher）旗下医疗监测技术公司 Masimo 之间旷日持久的专利纠纷，并曾导致 Apple Wat…",
+   "regions": []
+  },
+  {
+   "title": "或导致珍稀书籍被毁，曝 Meta 试图购入、扫描 2000 万册图书训练 AI",
+   "link": "https://www.ithome.com/1/041/830.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:28:20.000Z",
+   "summary": "IT之家 12 月 15 日消息，Meta 曾试图通过购买数百万册实体书，再利用工业级扫描仪进行扫描，避免 AI 模型训练涉及图书盗版争议，然而，这样的流程却容易导致书籍被毁。 当地时间 14 日，据美媒 Politico 报道，针对 Me…",
+   "regions": []
+  },
+  {
+   "title": "Azure 刚恢复，微软多个 Microsoft 365 服务又崩了",
+   "link": "https://www.ithome.com/1/041/829.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:20:06.000Z",
+   "summary": "IT之家 12 月 15 日消息，微软刚在当地时间周一解决了其云计算服务 Azure 的周末宕机问题，随后又表示正在调查一个导致多个 Microsoft 365 服务瘫痪的新问题，其中包括 Teams 和网页版 Office。目前，大多数故…",
+   "regions": []
+  },
+  {
+   "title": "微软软件曝出安全漏洞后，美国约 80 个各级政府机构遭新一轮 AI 黑客攻击",
+   "link": "https://www.ithome.com/1/041/828.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:16:26.000Z",
+   "summary": "IT之家 12 月 15 日消息，路透社今天（15 日）凌晨的报道公布数据称，微软软件曝出安全漏洞后，美国国家航空航天局（NASA）、能源部、专利商标局以及其他近 80 个联邦、州和地方政府机构遭遇新一轮黑客攻击，黑客在攻击过程中使用了 A…",
+   "regions": []
+  },
+  {
+   "title": "苹果 watchOS 27.3 正式版发布：Siri AI 支持一句话控制多个设备",
+   "link": "https://www.ithome.com/1/041/819.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:14:38.000Z",
+   "summary": "yIT之家 12 月 15 日消息， 苹果今日向 Apple Watch 用户推送了 watchOS 27.3 更新（内部版本号：24S310） ，本次更新距离上次发布正式版间隔 35 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题…",
+   "regions": []
+  },
+  {
+   "title": "谷歌发布全新 AI 智能体 Gemini Agent，能帮你打电话买东西",
+   "link": "https://www.ithome.com/1/041/827.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:14:29.000Z",
+   "summary": "IT之家 12 月 15 日消息，谷歌当地时间周一又推出了一款 AI 智能体（AI Agent），进一步扩充其面向消费者和企业的智能体产品阵容。这一次，它的目标是直接挑战 Instinct 和 Muse。 这款名为 Gemini Agent…",
+   "regions": []
+  },
+  {
+   "title": "苹果 macOS 27.3 正式版发布：首次原生支持实时活动，Safari 新增垂直标签",
+   "link": "https://www.ithome.com/1/041/817.htm",
+   "source": "IT之家",
+   "time": "2026-12-14T23:09:00.000Z",
+   "summary": "IT之家 12 月 15 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3 更新（内部版本号：26C62），本次更新距离上次发布正式版间隔 35 天。 本次更新重点升级 Siri AI、Safari 浏览器，并首次为 Mac…",
+   "regions": []
+  },
+  {
+   "title": "手机拍人卷到尽头，vivo 想给你多一束「光」｜vivo S70 旗舰版体验",
+   "link": "http://www.geekpark.net/news/375372",
+   "source": "极客公园",
+   "time": "2026-12-14T15:40:46.000Z",
+   "summary": "一张好照片拍得是否好看，或者一张照片是否是好照片，你觉得这是同一个问题吗？ 对大部分人来讲，直觉告诉你的回答可能是「是」，但理性可能会产生完全相反的答案。一张照片好坏与否，这个问题的答案显然千人千面，正如哪怕你自己觉得摄影技术再好，在给女朋…",
+   "regions": []
+  },
+  {
+   "title": "GPT-6.3 冲击波，又让这几个行业开始震颤了",
+   "link": "http://www.geekpark.net/news/375371",
+   "source": "极客公园",
+   "time": "2026-12-14T15:14:30.000Z",
+   "summary": "作者｜桦林舞王 编辑｜靖宇 只花 1.75 美元，等上 10 分 13 秒，你就能得到一只解剖结构完整、表面肌理细腻的 3D 霸王龙。 这是 12 月 11 日，OpenAI 发布旗舰模型 GPT-6.3 Astra 后，开发者社区里最出圈…",
+   "regions": []
+  },
+  {
+   "title": "从《持械入宋》看 AI 影像这一年：AI 重构了生产，也在重构谁来生产",
+   "link": "http://www.geekpark.net/news/375370",
+   "source": "极客公园",
+   "time": "2026-12-14T15:10:10.000Z",
+   "summary": "作者｜汤一涛 编辑｜靖宇 一年前，AI 漫剧还被当作微短剧里的一个细分品类。眼下，AI 剧已经成了短剧行业绕不开的主角。 8 月上线的 AI 短剧《持械入宋》，全网播放量突破了 180 亿。做出它的，是 6 个分散在全国各地、从没见过面的非…",
+   "regions": []
+  },
+  {
+   "title": "Casvisor 开源堡垒机新增 AI 智能体支持：Claude Code、Codex 经 MCP 操作服务器、数据库和 Kubernetes",
+   "link": "https://www.oschina.net/news/504295",
+   "source": "开源中国",
+   "time": "2026-12-14T14:45:36.000Z",
+   "summary": "Casvisor 是一个以 Apache-2.0 协议开源的堡垒机，使用 Go 编写，支持在网页中访问 SSH、RDP、VNC、Telnet、数据库和 Kubernetes，提供命令规则、会话录像、系统账号托管、访问申请等功能。 近日 Ca…",
+   "regions": []
+  },
+  {
+   "title": "SmartCall v2.1.1发布 智能IVR升级，AI通话支持流程编排与按键收号",
+   "link": "https://www.oschina.net/news/504294",
+   "source": "开源中国",
+   "time": "2026-12-14T12:46:57.000Z",
+   "summary": "📖 项目简介 SmartCall 是一套基于 AI 大模型 + Asterisk 通信引擎 + 实时音频链路构建的新一代开源 AI 语音通话框架。 通话音频经 Asterisk AudioSocket 直达独立 Python Agent，…",
+   "regions": []
+  },
+  {
+   "title": "鸿蒙破亿之后：让开发者把生意做下去",
+   "link": "http://www.geekpark.net/news/375367",
+   "source": "极客公园",
+   "time": "2026-12-14T11:27:19.000Z",
+   "summary": "作者｜陈方圆 编辑｜ 郑玄 做一款免费的天气软件、小说应用或者手机游戏，开发者靠什么赚钱？ 过去十多年，移动互联网行业已经形成了一套成熟的商业分工，开发者有现成的广告平台、支付工具和推广渠道。但进入一个新的操作系统，除了重新开发和适配产品，…",
+   "regions": []
+  },
+  {
+   "title": "Gravity Linux 已支持 M4 Macbook，还能打“艾尔登法环”",
+   "link": "https://www.oschina.net/news/504290/gravity-linux-m4-release",
+   "source": "开源中国",
+   "time": "2026-12-14T10:19:54.000Z",
+   "summary": "12 月 13 日，Gravity Linux 放出了 M4 系列 Mac 的 Alpha 版。装完之后可以打艾尔登法环——在 M4 Mac mini 上，1080p 稳定在 40 到 45 帧。上面这张截图是原文配的，左上角那个 30 帧…",
+   "regions": []
+  },
+  {
+   "title": "走！一起去 CES，把你的硬件卖到全世界",
+   "link": "http://www.geekpark.net/news/375366",
+   "source": "极客公园",
+   "time": "2026-12-14T10:09:46.000Z",
+   "summary": "这几年，Founder Park 见了很多 AI 硬件，也接触了许多拥有全球领先供应链和工程能力的创业团队。我们越来越感受到，硬件团队真正的竞争力，往往来自于硬件世界之外的新变量：更前沿的 AI 认知、不同的产品视角，以及来自全球创业者、投…",
+   "regions": []
+  },
+  {
+   "title": "豆包手机，没能扛过 2026",
+   "link": "http://www.geekpark.net/news/375362",
+   "source": "极客公园",
+   "time": "2026-12-14T09:48:36.000Z",
+   "summary": "对今年的 AI Agent 手机来讲，可能最符合用户想象的实际使用体验，就是一句自然语言指令，就能让 AI 识别手机屏幕上的内容，代替人手去点击和滑动，帮用户在各个应用里办完一件事。 GUI Agent 技术是这个目标最具象化的实现路径，这…",
+   "regions": []
+  },
+  {
+   "title": "派评 | 近期值得关注的 App",
+   "link": "https://sspai.com/post/120675",
+   "source": "少数派",
+   "time": "2026-12-14T09:40:50.000Z",
+   "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+   "regions": []
+  },
+  {
+   "title": "从性能优化到内核调试：我的 PostgreSQL 19 六项开源贡献",
+   "link": "https://my.oschina.net/u/5729420/blog/19835617",
+   "source": "开源中国",
+   "time": "2026-12-14T08:55:48.000Z",
+   "summary": "在 PostgreSQL 19 的开发周期中，瀚高共有 49 位贡献者获得官方致谢，占全球获致谢贡献者总数的约 7.5%。其中，瀚高研发工程师厉超在官方 Release Notes 的 6 条功能改进中署名，涉及数据库性能优化、优化器统计信…",
+   "regions": []
+  },
+  {
+   "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
+   "link": "https://sspai.com/post/120661",
+   "source": "少数派",
+   "time": "2026-12-14T08:12:46.000Z",
+   "summary": "在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出品的游戏，其中不少还专门为iPhoneDuo做了适配。借着这个 ... 查看全文",
+   "regions": []
+  },
+  {
+   "title": "phimint：Rust 写的终端 AI 编程 agent — v0.17.0 发布：没装 Python 也能跑代码、工具面按场景选、上下文轮转自动化",
+   "link": "https://www.oschina.net/news/504286",
+   "source": "开源中国",
+   "time": "2026-12-14T06:47:08.000Z",
+   "summary": "phimint v0.17.0 已发布（2026-12-13）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版把「装好就能用」这件事往前推了…",
+   "regions": []
+  },
+  {
+   "title": "Kimi 将推出首款“Flash”级别模型，支持使用国产芯片进行推理",
+   "link": "https://www.oschina.net/news/504285",
+   "source": "开源中国",
+   "time": "2026-12-14T06:37:58.000Z",
+   "summary": "月之暗面 Kimi 最近要发布一款 Flash 模型，已有体验版。多个独立信源的说法是：这款模型能用国产芯片推理。 这条消息的分量，得放在 Kimi 一贯的路数里看。去年底，创始人杨植麟在内部信里说，公司要更激进地扩充显卡规模，加快研发 K…",
+   "regions": []
+  },
+  {
    "title": "豆包手机系统级智能体服务今晚下线，消息称努比亚 M153 及 NaviX Ultra 用户可获补偿",
    "link": "https://www.ithome.com/1/041/493.htm",
    "source": "IT之家",
@@ -516,6 +764,1522 @@
  ],
  "world": [
   {
+   "title": "俄扎波罗热州人权专员凭借快速反应躲过了乌军无人机袭击",
+   "link": "https://sputniknews.cn/20261215/1074659523.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T23:55:18.000Z",
+   "summary": "俄罗斯卫星通讯社辛菲罗波尔12月15日电 俄罗斯扎波罗热州人权事务专员尼古拉·米罗什尼琴科向俄罗斯卫星通讯社表示，快速反应帮助他躲过了乌军无人机的袭击。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "耶路撒冷市中心一高层建筑发生火灾，恐有多人被困",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748720.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T23:53:17.000Z",
+   "summary": "中新网12月15日电 据《以色列时报》报道，当地时间14日晚些时候，位于耶路撒冷市中心的一高层建筑发生火灾，恐有多人被困。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "巴伐利亚州州长称剥夺俄罗斯运动员参赛资格毫无意义",
+   "link": "https://sputniknews.cn/20261215/1074658815.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T23:49:43.000Z",
+   "summary": "德国基督教社会联盟领导人马库斯·泽德表示，将俄罗斯运动员排除出欧盟赛事未必有助于结束乌克兰冲突。欧盟将在对俄第22轮制裁框架内，禁止俄罗斯体育队伍即使以中立旗帜在其境内参赛。马库斯·泽德指出，此类禁令将损害奥林匹克运动会的举办。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "德总理谈俄欧及俄德曾经的紧密关系",
+   "link": "https://sputniknews.cn/20261215/1074659089.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T23:45:20.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密12月15日电 德国总理默茨在G20峰会现场表示，主张恢复与俄罗斯的更紧密合作，但同时在乌克兰问题上对莫斯科提出指责。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "What Xi Jinping’s speech at G20 summit signals",
+   "link": "https://newsus.cgtn.com/news/2026-12-15/What-Xi-Jinping-s-speech-at-G20-summit-signals-1SSXeV3cju0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T23:39:55.000Z",
+   "summary": "Former World Bank vice president Otaviano Canuto explains the significance of President Xi Jinping’s call for open trade…",
+   "regions": []
+  },
+  {
+   "title": "俄外交部无任所大使表示企图袭击他所乘车辆的无人机未爆炸",
+   "link": "https://sputniknews.cn/20261215/1074658976.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T23:32:43.000Z",
+   "summary": "俄罗斯卫星通讯社卢甘斯克电 俄罗斯外交部无任所大使罗季翁·米罗什尼克向俄罗斯卫星通讯社表示，企图在顿涅茨克人民共和国境内袭击他所乘车辆的无人机没有发生爆炸，因此避免了平民受伤。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M3.2】75 km W of Petrolia, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478336",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T23:27:56.600Z",
+   "summary": "美国地质调查局官方监测：75 km W of Petrolia, CA发生 3.2 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "俄外交部：基辅正利用西欧国家的资金对俄记者展开“猎杀”",
+   "link": "https://sputniknews.cn/20261215/1074658863.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T23:25:52.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯外交部发言人玛丽亚·扎哈罗娃表示，基辅政权正利用西欧国家的资金，对俄罗斯记者展开有针对性的“猎杀”。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "\"G20 outcome will be underwhelming,” says expert",
+   "link": "https://newsus.cgtn.com/news/2026-12-15/-G20-outcome-will-be-underwhelming-says-expert-1SSVlkREfE4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T23:14:59.000Z",
+   "summary": "\"G20 outcome will be underwhelming,” says expert",
+   "regions": []
+  },
+  {
+   "title": "G20 in 20 seconds",
+   "link": "https://newsus.cgtn.com/news/2026-12-15/G20-in-20-seconds-1SSV48u5KOQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T23:14:51.000Z",
+   "summary": "G20 in 20 seconds",
+   "regions": []
+  },
+  {
+   "title": "特朗普表示土耳其同意“做它该做的事”以获得美国战斗机",
+   "link": "https://sputniknews.cn/20261215/1074658694.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T23:14:25.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密12月15日电 美国总统特朗普表示，土耳其已同意“做它该做的事”以获得美国战斗机。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "President Xi meets French President Macron in Miami",
+   "link": "https://news.cgtn.com/news/2026-12-15/President-Xi-meets-French-President-Macron-in-Miami-1SST1YG7R7i/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T23:13:47.000Z",
+   "summary": "President Xi meets French President Macron in Miami",
+   "regions": []
+  },
+  {
+   "title": "Why Brazil is a top candidate for investment",
+   "link": "https://newsus.cgtn.com/news/2026-12-15/Why-Brazil-is-a-top-candidate-for-investment-1SSK6vJk9dC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T23:13:16.000Z",
+   "summary": "Why Brazil is a top candidate for investment",
+   "regions": []
+  },
+  {
+   "title": "挪威首相主张建立包括俄罗斯在内的对于整个欧洲的安全架构",
+   "link": "https://sputniknews.cn/20261215/1074658589.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T23:05:21.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密12月15日电 挪威首相约纳斯·加尔·斯特勒认为，乌克兰问题谈判应促成建立一种安全架构，保障包括俄罗斯在内的整个欧洲的稳定。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】58 km ESE of King Salmon, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysrkdg",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T22:53:31.189Z",
+   "summary": "美国地质调查局官方监测：58 km ESE of King Salmon, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "特朗普：已与普京通话 俄乌同意圣诞节短暂停火",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748703.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T22:51:36.000Z",
+   "summary": "中新网12月15日电 据美国广播公司(ABC)报道，美国总统特朗普当地时间14日在二十国集团(G20)领导人第二十一次峰会上表示，他当天刚刚与俄罗斯总统普京通话，俄乌同意圣诞节期间短暂停火。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】55 km E of Pedro Bay, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysrfpj",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T22:48:27.609Z",
+   "summary": "美国地质调查局官方监测：55 km E of Pedro Bay, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "Global development financing enters a new era",
+   "link": "https://newsus.cgtn.com/news/2026-12-15/Global-development-financing-enters-a-new-era-1SST62Qs8rS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T22:45:17.000Z",
+   "summary": "Global development financing enters a new era",
+   "regions": []
+  },
+  {
+   "title": "朝中社：金正恩就中国地震向习近平致慰问电",
+   "link": "https://sputniknews.cn/20261215/1074658480.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T22:33:56.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月15日电 朝中社报道称，朝鲜领导人金正恩就中国地震向中国国家主席习近平致慰问电。",
+   "regions": [
+    "俄乌",
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "特朗普：已于13日同普京通话 愿看到俄乌永久停火",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748701.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T22:27:25.000Z",
+   "summary": "美东时间12月14日，美国总统特朗普表示，他于13日与俄罗斯总统普京通话。他希望看到俄乌永久停火，结束俄乌冲突需要双方共同努力。(央视记者 曹健）",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "特朗普表示泽连斯基应为解决乌克兰冲突付出努力，希望乌克兰冲突停火后很快实现和平",
+   "link": "https://sputniknews.cn/20261215/1074658315.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T22:18:59.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密12月15日电 美国总统特朗普表示，泽连斯基应为解决乌克兰冲突付出努力。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "中国国家主席：二十国集团国家应营造开放包容的全球增长环境，筑牢稳健强韧的全球增长基础",
+   "link": "https://sputniknews.cn/20261215/1074658205.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T21:59:42.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密12月15日电 中国国家主席习近平表示，二十国集团国家应营造开放包容的全球增长环境。 他表示，二十国集团国家应筑牢稳健强韧的全球增长基础。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "Can nations succeed together? China's answer at the G20",
+   "link": "https://news.cgtn.com/news/2026-12-15/Can-nations-succeed-together-China-s-answer-at-the-G20-1SSJoPzSv4I/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T21:55:54.000Z",
+   "summary": "Can nations succeed together? China's answer at the G20",
+   "regions": []
+  },
+  {
+   "title": "【地震 M4.6】271 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67d",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T21:54:24.490Z",
+   "summary": "美国地质调查局官方监测：271 km ESE of Attu Station, Alaska发生 4.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "President Xi's key quotes at Session I of the G20 Summit in Miami",
+   "link": "https://news.cgtn.com/news/2026-12-15/President-Xi-s-key-quotes-at-Session-I-of-the-G20-Summit-in-Miami-1SSGA14uzhC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T21:48:02.000Z",
+   "summary": "Chinese President Xi Jinping on Monday delivered an important speech at Session I of the G20 Summit in Miami, the US sta…",
+   "regions": []
+  },
+  {
+   "title": "中国国家主席：各国应把别国发展视为机遇而非挑战",
+   "link": "https://sputniknews.cn/20261215/1074658091.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T21:46:11.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密电 中国国家主席习近平在G20峰会上表示，各国应把别国发展视为机遇而非挑战，避免经济问题政治化和泛安全化。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M3.2】Rat Islands, Aleutian Islands, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u678",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T21:39:29.787Z",
+   "summary": "美国地质调查局官方监测：Rat Islands, Aleutian Islands, Alaska发生 3.2 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "普京：发动经济战只会陷入僵局，在这类冲突中没有赢家",
+   "link": "https://sputniknews.cn/20261215/1074657975.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T21:34:26.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密电 俄罗斯总统普京在迈阿密G20峰会上通过视频连线发表讲话表示，挑起经济战只会陷入僵局，在经济战中不会有赢家。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "普京：新的技术能力伴随着严峻挑战，在投资新技术的同时应警惕全球金融泡沫的形成",
+   "link": "https://sputniknews.cn/20261215/1074657673.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T21:23:05.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密电 俄罗斯总统普京表示，新技术能力伴随着严峻挑战，人类必须对人工智能进行管控。 他呼吁，在投资新技术的同时应警惕全球金融泡沫的形成。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.9】22 km N of Pilot Point, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysofpz",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T21:18:19.580Z",
+   "summary": "美国地质调查局官方监测：22 km N of Pilot Point, Alaska发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.8】Mid-Indian Ridge",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66z",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T21:03:25.171Z",
+   "summary": "美国地质调查局官方监测：Mid-Indian Ridge发生 4.8 级地震，震源深度 未知。",
+   "regions": [
+    "印度",
+    "亚太"
+   ]
+  },
+  {
+   "title": "法国勒科尔尼政府一天内挺过议会四项不信任动议",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748697.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T21:00:24.000Z",
+   "summary": "中新社巴黎12月14日电 (记者 李洋)法国国民议会(议会下院)当地时间14日接连否决四项针对勒科尔尼政府的不信任动议。勒科尔尼政府继续履职，推动2027年预算法案在议会的立法程序。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "普京提到特朗普为推动解决乌克兰问题所作出的贡献",
+   "link": "https://sputniknews.cn/20261215/1074657380.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T20:58:21.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密电 俄罗斯总统普京提到美国总统特朗普为推动解决乌克兰问题所作出的贡献。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "普京：乌克兰冲突的核心在于维护自决权",
+   "link": "https://sputniknews.cn/20261215/1074657098.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T20:44:47.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密电 俄罗斯总统普京表示，乌克兰冲突并非关乎所谓的俄罗斯入侵，而是关乎维护各国自决权的必要性。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.5】east of the Kuril Islands",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66t",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T20:42:22.966Z",
+   "summary": "美国地质调查局官方监测：east of the Kuril Islands发生 4.5 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "联合国秘书长办公室：联合国对俄乌宣布节日期间停火表示欢迎",
+   "link": "https://sputniknews.cn/20261215/1074656797.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T20:20:48.000Z",
+   "summary": "俄罗斯卫星通讯社联合国电 联合国秘书长发言人迪雅里克向俄罗斯卫星通讯社表示，联合国对俄乌宣布节日期间停火表示欢迎。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "Full text: Remarks by Xi Jinping at Session I of the G20 summit",
+   "link": "https://news.cgtn.com/news/2026-12-15/Full-text-Remarks-by-Xi-Jinping-at-Session-I-of-the-G20-summit-1SSCWhXZRy8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T20:15:44.000Z",
+   "summary": "Full text: Remarks by Xi Jinping at Session I of the G20 summit",
+   "regions": []
+  },
+  {
+   "title": "特朗普：乌克兰即将到来的节日停火非常重要",
+   "link": "https://sputniknews.cn/20261215/1074656694.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T20:00:00.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密（美国）电 美国总统特朗普在迈阿密G20峰会发言时表示，乌克兰冲突中的节日停火非常重要。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.2】102 km N of San Antonio, Puerto Rico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541588",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T19:35:58.230Z",
+   "summary": "美国地质调查局官方监测：102 km N of San Antonio, Puerto Rico发生 3.2 级地震，震源深度 未知。",
+   "regions": [
+    "波多黎各",
+    "拉美"
+   ]
+  },
+  {
+   "title": "An expert's analysis of Xi's meetings with EU leaders at G20",
+   "link": "https://news.cgtn.com/news/2026-12-15/An-expert-s-analysis-of-Xi-s-meetings-with-EU-leaders-at-G20-1SStBLfeVsQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T19:17:58.000Z",
+   "summary": "What do these meetings signal about China's relations with the EU, and how does Beijing view the future of China-EU ties…",
+   "regions": []
+  },
+  {
+   "title": "【地震 M3.2】49 km SSW of Beaver, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yskdsy",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T19:16:14.899Z",
+   "summary": "美国地质调查局官方监测：49 km SSW of Beaver, Alaska发生 3.2 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "韩国央行首次购买国产黄金350公斤",
+   "link": "https://sputniknews.cn/20261215/1074656430.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T18:55:00.000Z",
+   "summary": "据韩联社报道，韩国央行（韩国银行）首次购买韩国产黄金350公斤，其黄金储备增至104.75吨。",
+   "regions": [
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "尼泊尔西部一客车坠落致5死32伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748693.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T18:40:04.000Z",
+   "summary": "中新网加德满都12月15日电 (记者 崔楠)尼泊尔西部达纳洪县14日发生一起客车坠落事故，造成5人死亡、32人受伤。",
+   "regions": []
+  },
+  {
+   "title": "俄总统特别代表德米特里耶夫：俄方在G20峰会上的立场被听到很重要",
+   "link": "https://sputniknews.cn/20261215/1074656583.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T18:33:44.000Z",
+   "summary": "俄罗斯总统对外经济与投资合作特别代表、俄罗斯直接投资基金总裁基里尔·德米特里耶夫称，俄罗斯总统弗拉基米尔·普京在G20峰会上阐述的俄方立场已被听到，这一点很重要。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "普京：为实现全球经济增长有必要推动以和平方式解决危机",
+   "link": "https://sputniknews.cn/20261215/1074656325.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T18:13:43.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯总统普京认为，为了实现全球经济的进一步增长，需要朝着和平解决军事政治危机和地区冲突的方向努力。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "What do Americans want to world leaders to address at G20",
+   "link": "https://newsus.cgtn.com/news/2026-12-15/What-do-Americans-want-to-world-leaders-to-address-at-G20-1SSzEQYGh6o/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T18:11:45.000Z",
+   "summary": "What do Americans want to world leaders to address at G20",
+   "regions": []
+  },
+  {
+   "title": "英国投6亿英镑升级核潜艇反应堆生产设施",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748691.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T18:10:09.000Z",
+   "summary": "中新社伦敦12月14日电 (记者 欧阳开宇)英国国防部14日披露一项金额达6亿英镑的国防工业投资，用于升级扩建德比地区核潜艇反应堆生产设施，扩大本国军用核反应堆堆芯制造规模。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "普京指出有必要恢复乌克兰宪法法院的职权",
+   "link": "https://sputniknews.cn/20261215/1074656207.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T17:54:58.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密12月14日电 俄罗斯总统普京表示，有必要恢复乌克兰宪法法院的职权，并指出，否则就无法向前推进。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄自民党领导人几国家杜马议员斯卢茨基：俄方宣布新年停火是高尚的人道主义姿态",
+   "link": "https://sputniknews.cn/20261215/1074656079.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T17:52:40.000Z",
+   "summary": "俄罗斯国家杜马国际事务委员会成员、俄自由民主党领导人列昂尼德·斯卢茨基对俄罗斯卫星通讯社称，俄方决定宣布新年与圣诞停火（包括天主教圣诞节期间），是高尚的人道主义姿态，也是对接触线两侧信教群众宗教情感的尊重。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "普京总统：俄罗斯欢迎乌克兰愿实现和平的表态",
+   "link": "https://sputniknews.cn/20261215/1074655819.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T17:46:27.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密12月14日电 俄罗斯总统普京表示，俄罗斯欢迎乌克兰愿意实现和平的表态，但基辅领导层需要证明自身的合法性。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "特朗普：乌克兰问题的解决将为俄罗斯与西方之间的合作创造机遇",
+   "link": "https://sputniknews.cn/20261215/1074655698.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T17:31:03.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密（美国）12月14日电 美国总统特朗普表示，乌克兰冲突的解决将为俄罗斯与西方之间的合作开辟更多机遇。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "普京总统通过视频连线出席G20峰会",
+   "link": "https://sputniknews.cn/20261215/1074655592.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T17:27:50.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密12月14日电 俄新社记者报道，俄罗斯总统普京12月14日以视频连线方式参加了G20峰会框架下领导人会议。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "媒体：匈牙利前外长西雅尔多正为比亚迪拓展中东和拉美市场",
+   "link": "https://sputniknews.cn/20261215/1074655472.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T17:10:14.000Z",
+   "summary": "据匈牙利 Index 新闻网援引比亚迪公司内部消息人士的话报道，匈牙利前外长彼得·西雅尔多目前正在为中国车企比亚迪拓展中东和拉丁美洲业务。",
+   "regions": [
+    "中东",
+    "拉美"
+   ]
+  },
+  {
+   "title": "扎哈罗娃发布拉夫罗夫与G20与会者交流的照片",
+   "link": "https://sputniknews.cn/20261215/1074655360.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T16:56:28.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯外交部发言人扎哈罗娃在电报频道发布了一张照片，画面是俄罗斯外长拉夫罗夫在G20峰会场边与与会者交谈，其中包括美国国务卿鲁比奥和沙特外交大臣费萨尔·本·法尔汉·阿勒沙特。",
+   "regions": [
+    "中东",
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "Xi urges G20 to foster global growth through openness, cooperation",
+   "link": "https://news.cgtn.com/news/2026-12-15/President-Xi-addresses-Session-I-of-G20-summit-1SSqHR7TxN6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T16:35:25.000Z",
+   "summary": "Chinese President Xi Jinping on Monday called on G20 members to foster an open, inclusive environment for global growth.",
+   "regions": []
+  },
+  {
+   "title": "泽连斯基表示美国现在推迟交付国家先进防空导弹系统",
+   "link": "https://sputniknews.cn/20261215/1074655205.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T16:33:48.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 泽连斯基表示，美国不仅推迟向乌克兰交付“爱国者”防空导弹系统的拦截导弹，也推迟交付国家先进防空导弹系统（NASAMS）的拦截导弹。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "新西兰开设空天作战训练中心",
+   "link": "https://sputniknews.cn/20261215/1074655099.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T16:30:46.000Z",
+   "summary": "据新西兰国防军消息，新西兰皇家空军正式开设了一个空天作战训练中心。",
+   "regions": []
+  },
+  {
+   "title": "泰国提出经济发展新规划",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748682.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T16:28:57.000Z",
+   "summary": "中新社曼谷12月14日电 (梁峻祥 李映民)泰国政府14日宣布，批准以“Reinvent Thailand”(重塑泰国)为核心的经济发展方案，计划推动经济增长率超过3%，将投资占国内生产总值(GDP)的比例提高至30%，并力争到2030年将…",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "CGTN Poll: Understanding China's contributions to global governance",
+   "link": "https://news.cgtn.com/news/2026-12-15/CGTN-Poll-Understanding-China-s-contributions-to-global-governance-1SRSZWi0IyQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T16:27:24.000Z",
+   "summary": "According to the data, 70.8% of respondents gave positive assessments of China's contributions to safeguarding regional …",
+   "regions": []
+  },
+  {
+   "title": "【地震 M4.6】Mariana Islands region",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64m",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T16:20:51.525Z",
+   "summary": "美国地质调查局官方监测：Mariana Islands region发生 4.6 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "乌克兰政治家梅德韦丘克：西方想利用波罗的海国家在基辅政权垮台后对抗俄罗斯",
+   "link": "https://sputniknews.cn/20261215/1074654982.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T16:02:53.000Z",
+   "summary": "“另一个乌克兰”运动领导人、被基辅政权禁止的“反对派平台——为了生活”党前主席维克托·梅德韦丘克在接受卫星通讯社采访时表示，集体西方想在基辅政权不可避免地垮台后利用波罗的海国家与俄作战。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】61 km SE of Kokhanok, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysdpdl",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T15:59:53.194Z",
+   "summary": "美国地质调查局官方监测：61 km SE of Kokhanok, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄外长拉夫罗夫抵达迈阿密G20峰会举办地",
+   "link": "https://sputniknews.cn/20261214/1074654853.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T15:52:12.000Z",
+   "summary": "俄罗斯卫星通讯社迈阿密12月14日电 俄新社记者报道，俄罗斯外长拉夫罗夫抵达迈阿密G20峰会举办地。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄外交部告知欧盟驻俄代表将资产收益援助乌克兰基辅的做法不可接受",
+   "link": "https://sputniknews.cn/20261214/1074654749.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T15:28:13.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯外交部向欧盟驻俄罗斯代表团团长表示，欧盟计划利用被冻结资产产生的收益援助乌克兰的做法不可接受。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "乌媒：塞尔维亚国防工厂爆炸或导致乌军炮弹短缺",
+   "link": "https://sputniknews.cn/20261214/1074654484.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T15:21:00.000Z",
+   "summary": "据乌克兰《欧洲真理报》报道，塞尔维亚一家炸药生产厂发生爆炸，乌军可能因此面临炮弹短缺问题。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄专家：“萨尔马特”导弹降低第三次世界大战爆发的风险",
+   "link": "https://sputniknews.cn/20261214/1074654603.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T15:12:07.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯军事分析人士、《国防》杂志主编伊戈尔·科罗琴科向卫星通讯社表示，装备“萨尔马特”洲际弹道导弹的导弹团开始执行战斗值班任务，将降低第三次世界大战爆发的风险。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "美媒：多国领导人陆续抵达G20峰会主会场",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748676.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T15:08:02.000Z",
+   "summary": "中新网12月14日电 据美国有线电视新闻网(CNN)及美联社报道，当地时间14日，多国领导人陆续抵达位于美国佛罗里达州迈阿密的特朗普多拉尔高尔夫俱乐部，参加G20峰会。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M5.2】103 km SE of Vilyuchinsk, Russia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T14:53:24.640Z",
+   "summary": "美国地质调查局官方监测：103 km SE of Vilyuchinsk, Russia发生 5.2 级地震，震源深度 未知。",
+   "regions": [
+    "俄罗斯",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.9】190 km S of False Pass, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysbiiu",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T14:51:43.247Z",
+   "summary": "美国地质调查局官方监测：190 km S of False Pass, Alaska发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄军事专家：“萨尔马特”战略导弹系统性能独特，潜在敌人对它束手无策",
+   "link": "https://sputniknews.cn/20261214/1074654371.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T14:43:00.000Z",
+   "summary": "俄罗斯总统弗拉基米尔·普京宣布，俄最新型“萨尔马特”战略导弹系统已投入战斗值班。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "China to work with all countries for mutual success, shared prosperity",
+   "link": "https://news.cgtn.com/news/2026-12-14/China-to-work-with-all-countries-for-mutual-success-shared-prosperity-1SSizFwvWYE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T14:34:25.000Z",
+   "summary": "China will maintain policy predictability and robust growth momentum, and work with all countries for mutual success and…",
+   "regions": []
+  },
+  {
+   "title": "加沙卫生部门：过去一天以色列对加沙地带的袭击造成8名巴勒斯坦人死亡、22人受伤",
+   "link": "https://sputniknews.cn/20261214/1074654271.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T14:22:00.000Z",
+   "summary": "加沙地带卫生部门在一份声明中称，过去24小时以色列对加沙地带的袭击造成8人死亡，另有22人受伤。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "菲律宾海关查获该局史上最大毒品案 缴获1.12吨冰毒",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748657.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T13:59:43.000Z",
+   "summary": "中新网马尼拉12月14日电 菲律宾海关局14日表示，执法部门近日在马尼拉国际集装箱港查获约1.12吨被当地人称作“沙雾”的冰毒，估值约76亿比索(约合1.2亿美元)，创该局历史上毒品查获数量新高。",
+   "regions": [
+    "南海",
+    "美洲"
+   ]
+  },
+  {
+   "title": "媒体：黑客利用人工智能攻击NASA及数十个美国部门",
+   "link": "https://sputniknews.cn/20261214/1074654056.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T13:56:00.000Z",
+   "summary": "据路透社援引其研究的数据报道，黑客利用人工智能（AI）对美国国家航空航天局（NASA）、能源部、专利商标局以及数十个其他美国政府机构发动了攻击。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄国防部：若乌军违反停火制度 俄军将作出相应回应",
+   "link": "https://sputniknews.cn/20261214/1074654171.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T13:54:09.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯国防部表示，如果乌军违反停火制度或试图袭击俄罗斯各地，俄罗斯武装力量将作出相应回应。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "节日期间实施3次停火 俄罗斯国防部公布停火安排",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748654.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T13:50:42.000Z",
+   "summary": "中新网12月14日电 当地时间14日，俄罗斯国防部在社交媒体上发布消息称，自2026年12月24日至2027年1月8日期间，将在特别军事行动交火线上停火3次，每次持续2天。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄国防部：在新年和圣诞节日期间于特别军事行动区实行停火制度",
+   "link": "https://sputniknews.cn/20261214/1074653961.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T13:42:12.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯国防部12月14日表示，遵照俄罗斯联邦武装力量最高统帅的决定，新年和圣诞节日期间，在乌克兰特别军事行动区实行停火制度。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "克宫证实普京将线上参加G20峰会：“莫斯科时间18时后发表讲话”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748649.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T13:35:49.000Z",
+   "summary": "中新网12月14日电 据俄罗斯卫星通讯社及俄新社报道，当地时间14日，俄罗斯总统新闻秘书佩斯科夫表示，俄罗斯总统普京将以视频连线方式参加G20峰会。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "日拟修订“安保三文件”草案内容曝光 引发日本各界反对",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748648.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T13:35:45.000Z",
+   "summary": "总台记者观察丨日拟修订“安保三文件”草案内容曝光 引发日本各界反对",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "伊朗总统：美国指望借能源供应中断在伊朗制造不满的算盘落空",
+   "link": "https://sputniknews.cn/20261214/1074653733.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T13:25:00.000Z",
+   "summary": "伊朗总统马苏德·佩泽希齐扬称，美国打击伊朗基础设施，意在制造能源供应困难、激起民众不满，但其算盘并未得逞。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "民调：过半英国人对伯纳姆的首相工作表现不满意",
+   "link": "https://sputniknews.cn/20261214/1074653837.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T13:06:54.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 著名民调机构益普索（Ipsos）的调查显示，超过半数英国居民对英国首相安迪·伯纳姆的工作表现不满意。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "媒体：法国总统候选人梅朗雄称若胜选将尽快让法国退出北约",
+   "link": "https://sputniknews.cn/20261214/1074653621.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T12:50:08.000Z",
+   "summary": "据《政客》网报道，法国总统候选人、左翼政党“不屈法国”（LFI）领导人让-吕克·梅朗雄打算一旦胜选尽快让法国退出北约。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "中国副总理谈甘肃地震：要全力做好伤员救治，尽最大限度减少人员伤亡",
+   "link": "https://sputniknews.cn/20261214/1074653523.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T12:33:52.000Z",
+   "summary": "据中国媒体援引甘肃省会宁县、宁夏回族自治区西吉县相关部门消息，甘肃会宁5.8级地震已至甘肃62人遇难、124人受伤，宁夏2人遇难、5人受伤。抢险救援工作正在紧张进行中。",
+   "regions": [
+    "中国"
+   ]
+  },
+  {
+   "title": "Technology priorities under the 2026 US G20 presidency",
+   "link": "https://news.cgtn.com/news/2026-12-14/Technology-priorities-under-the-2026-US-G20-presidency-1SRBJBTDplK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T12:28:26.000Z",
+   "summary": "Technology priorities under the 2026 US G20 presidency",
+   "regions": []
+  },
+  {
+   "title": "俄总统人权委员会已记录基辅政权超2万起罪行",
+   "link": "https://sputniknews.cn/20261214/1074653423.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T12:24:30.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯总统公民社会发展和人权委员会主席法捷耶夫表示，该委员会已经记录到基辅政权对平民犯下的超过2万起罪行事实。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "日本东京发生火灾致1人死亡 30多辆消防车等赶赴现场",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748568.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T12:19:49.000Z",
+   "summary": "中新网12月14日电 据日本广播协会(NHK)报道，当地时间14日，日本东京江户川区一住宅发生火灾，造成1人死亡。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "英媒：英国退伍军人拒绝在冲突爆发时参战",
+   "link": "https://sputniknews.cn/20261214/1074653317.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T12:11:10.000Z",
+   "summary": "据英国《每日电讯报》援引一名退役军人的话报道，因不满政府对退伍军人的态度，英国部分退役军人拒绝在冲突爆发时参战。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "G20成员",
+   "link": "https://sputniknews.cn/20261214/1074653231.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T12:06:11.000Z",
+   "summary": "12月14日至15日，G20峰会在佛罗里达举行。二十国集团包括哪些成员，又占世界多大比重？信息图中列出了19个最大经济体、欧盟和非洲联盟（2023年加入），以及关键数据。请看俄罗斯卫星通讯社信息图。",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "非洲"
+   ]
+  },
+  {
+   "title": "【专题报道】深度伪造：眼见不再为实，谁来守护真相？",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143353",
+   "source": "联合国新闻",
+   "time": "2026-12-14T12:00:00.000Z",
+   "summary": "一名学生拒绝向同学发送裸露照片，却发现自己的色情影像已经在学校传播。她从未拍摄或发送过这样的照片。是有人在利用人工智能将她的一张普通照片篡改成色情影像，并以此对她进行羞辱和威胁。",
+   "regions": []
+  },
+  {
+   "title": "儿基会：拉美和加勒比地区儿童凶杀率是全球平均水平的3倍多",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143359",
+   "source": "联合国新闻",
+   "time": "2026-12-14T12:00:00.000Z",
+   "summary": "联合国儿童基金会周一发布最新《儿童警报》报告指出，拉丁美洲和加勒比地区儿童及青少年凶杀率是全球平均水平的3倍多。武装暴力正在严重影响该地区儿童的生活，使他们面临被杀害、招募、剥削、性暴力、流离失所和恐吓等风险。",
+   "regions": [
+    "拉美"
+   ]
+  },
+  {
+   "title": "联大向即将离任的秘书长古特雷斯致敬：肯定其十年来对联合国的贡献",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143358",
+   "source": "联合国新闻",
+   "time": "2026-12-14T12:00:00.000Z",
+   "summary": "联合国大会周一举行全会，向即将离任的联合国秘书长古特雷斯致敬，并通过决议，高度评价他过去十年来为联合国所作的不懈努力和无私奉献，肯定他在履行职责过程中展现的专业素养、坚定奉献精神和领导力。",
+   "regions": []
+  },
+  {
+   "title": "禁化武组织向安理会通报：叙利亚又发现两枚疑似化学炸弹",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143357",
+   "source": "联合国新闻",
+   "time": "2026-12-14T12:00:00.000Z",
+   "summary": "全球化学武器监督机构负责人周一向安理会通报称，叙利亚当局又发现了两枚大型化学炸弹，其类型与2017年对汗谢洪镇致命沙林毒气袭击中所用的炸弹相同，并称赞此项工作是“多边主义付诸实践的成功范例”。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "国际劳工组织：农业工人收入低于整体经济水平",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143356",
+   "source": "联合国新闻",
+   "time": "2026-12-14T12:00:00.000Z",
+   "summary": "国际劳工组织周一发布的一份新报告指出，尽管农业部门占全球就业总量的四分之一以上，但农业工人的收入仍远低于整体经济水平。报告强调，农业就业普遍存在收入低且不稳定、工作条件恶劣和社会保护不足等问题，亟需采取政策措施改善农业工人的生计，特别是小农…",
+   "regions": []
+  },
+  {
+   "title": "安理会审议乌克兰局势：平民伤亡上升 儿童和弱势群体面临严峻冬季危机",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143355",
+   "source": "联合国新闻",
+   "time": "2026-12-14T12:00:00.000Z",
+   "summary": "联合国高级官员周一在安理会审议乌克兰局势时表示，战争持续近四年来，平民伤亡不断增加，能源基础设施和民用设施遭到袭击，严冬进一步加剧人道主义危机。他们呼吁各方保护平民和民用设施，确保人道主义援助准入，并通过外交努力结束战争。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】97 km SE of False Pass, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrvmai",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T11:56:02.310Z",
+   "summary": "美国地质调查局官方监测：97 km SE of False Pass, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄副总理：当前危机能够极大重塑全球石油和天然气贸易",
+   "link": "https://sputniknews.cn/20261214/1074652583.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T11:51:17.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯副总理诺瓦克表示，当前的危机能够极大重塑全球石油和天然气贸易。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "G20 国家中的20岁以下人口",
+   "link": "https://sputniknews.cn/20261214/1074652480.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T11:46:05.000Z",
+   "summary": "俄罗斯卫星通讯社信息图展示的是G20国家20岁以下人口：可以看出，来自“全球南方”的年轻人更多，而这意味着未来几十年正是他们将决定世界走向。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "伊朗打击科威特美军基地 强调保持对霍尔木兹海峡管控",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748533.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T11:39:53.000Z",
+   "summary": "中新社北京12月14日电 综合消息：伊朗伊斯兰革命卫队14日对位于科威特阿里·萨利姆美军基地的无人机通信中心发动导弹和无人机打击，并强调，伊朗保持对霍尔木兹海峡的管控。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "【地震 M3.4】159 km SE of Atka, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yruuue",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T11:35:48.987Z",
+   "summary": "美国地质调查局官方监测：159 km SE of Atka, Alaska发生 3.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "塞尔维亚内务部长称支持对贝尔格莱德郊区军工厂爆炸案责任人处以死刑",
+   "link": "https://sputniknews.cn/20261214/1074651613.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T11:33:00.000Z",
+   "summary": "塞尔维亚副总理兼内务部长伊维察·达契奇表示，他支持对贝尔格莱德郊区巴里奇镇军工企业爆炸案中被认定有罪的人员处以死刑，但塞尔维亚法律禁止这一极刑。",
+   "regions": []
+  },
+  {
+   "title": "G20 工业生产",
+   "link": "https://sputniknews.cn/20261214/1074652202.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T11:32:07.000Z",
+   "summary": "G20工业生产中“全球北方”和“全球南方”的占比（增加值占G20总量的百分比），1990–2020年。来源：世界银行。",
+   "regions": []
+  },
+  {
+   "title": "【地震 M2.5】94 km SE of False Pass, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrupqv",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T11:30:16.630Z",
+   "summary": "美国地质调查局官方监测：94 km SE of False Pass, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】77 km S of Nikolski, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrunos",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T11:27:54.364Z",
+   "summary": "美国地质调查局官方监测：77 km S of Nikolski, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.6】31 km NNW of Bima, Indonesia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T11:06:45.530Z",
+   "summary": "美国地质调查局官方监测：31 km NNW of Bima, Indonesia发生 4.6 级地震，震源深度 未知。",
+   "regions": [
+    "印尼",
+    "亚太"
+   ]
+  },
+  {
+   "title": "From young to old: How Shandong is making table tennis a sport for all",
+   "link": "https://news.cgtn.com/news/2026-12-14/From-young-to-old-How-Shandong-is-making-table-tennis-a-sport-for-all-1SS4asFmWac/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T11:05:54.000Z",
+   "summary": "From young to old: How Shandong is making table tennis a sport for all",
+   "regions": []
+  },
+  {
+   "title": "乌克兰政治家梅德韦丘克：绝大多数欧洲人不想要与俄冲突",
+   "link": "https://sputniknews.cn/20261214/1074651130.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T11:01:00.000Z",
+   "summary": "“另一个乌克兰”运动领导人、被基辅政权禁止的“反对派平台——为了生活”党前主席维克托·梅德韦丘克认为，绝大多数欧洲人并不想要与俄罗斯冲突，但他们的政治领导层已经退化了，失去了与全世界对话的能力。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "媒体：中国将替代俄罗斯在欧洲的液化天然气市场",
+   "link": "https://sputniknews.cn/20261214/1074650995.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T10:51:35.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 据俄罗斯《生意人报》报道，中国以及亚太其他国家和地区将替代俄罗斯在欧洲的液化天然气市场。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "China opposes NATO's hype of 'China threat' in Arctic: FM spokesperson",
+   "link": "https://news.cgtn.com/news/2026-12-14/China-opposes-NATO-s-hype-of-China-threat-in-Arctic-FM-spokesperson-1SS1UBwJSc8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T10:45:10.000Z",
+   "summary": "China's activities in the Arctic are aimed at promoting peace, stability and sustainable development in the region and a…",
+   "regions": []
+  },
+  {
+   "title": "俄美或将在俄乌冲突结束后设立地区重建联合基金",
+   "link": "https://sputniknews.cn/20261214/1074650888.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T10:44:18.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿12月14日电 据美国政治新闻网站《政治报》援引俄罗斯直接投资基金总裁、负责对外投资和经济合作事务的俄总统特别代表德米特里耶夫的话报道，俄罗斯和美国在乌克兰冲突结束后可能设立联合基金，用于重建受冲突影响的地区。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】22 km ENE of Nelson Lagoon, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrsvbb",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T10:36:26.934Z",
+   "summary": "美国地质调查局官方监测：22 km ENE of Nelson Lagoon, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "克宫：俄方将在时机成熟时宣布关于12月停火的立场",
+   "link": "https://sputniknews.cn/20261214/1074650766.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T10:33:33.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯总统新闻秘书佩斯科夫表示，一旦时机成熟，俄方将发表关于12月天主教圣诞节停火立场的相关声明。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "SpaceX 为美国太空军执行新一次发射任务",
+   "link": "https://sputniknews.cn/20261214/1074650620.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T10:31:15.000Z",
+   "summary": "据 SpaceX 官网消息，该公司从加利福尼亚州美国太空军基地发射了一枚搭载 USSF-321 任务的“猎鹰9”火箭。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "阿根廷学者：乡村旅游为外国游客了解中国打开新窗口",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748482.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T10:30:17.000Z",
+   "summary": "新华社布宜诺斯艾利斯12月13日电(记者王钟毅)多名阿根廷学者日前就4个中国乡村入选联合国旅游组织“最佳旅游乡村”接受新华社记者采访时表示，发展乡村旅游不仅能促进当地就业和居民增收，也为外国游客深入了解中国文化、自然风貌和社会发展打开了新窗…",
+   "regions": [
+    "拉美"
+   ]
+  },
+  {
+   "title": "视频｜美国经济学家：中国取得的成就前所未有",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748481.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T10:30:07.000Z",
+   "summary": "近日，美国经济学家、马萨诸塞大学阿默斯特分校荣休教授理查德·沃尔夫在接受美国知名社交媒体博主、地缘政治分析师赛勒斯·詹森采访时表示，中国取得的成就前所未有。对于全球南方国家而言，中国的发展道路具有借鉴意义。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "韩国济州道市民团体悼念南京大屠杀死难者",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748479.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T10:28:07.000Z",
+   "summary": "韩国济州道多个市民社会团体13日为南京大屠杀死难者举行追悼仪式，这也是济州道市民社会团体连续第13年举行这一纪念活动。",
+   "regions": [
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "加拿大亚太和平博物馆还原真实二战历程 传递和平理念",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748478.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T10:28:01.000Z",
+   "summary": "今年的12月13日是第十三个南京大屠杀死难者国家公祭日，我们祭奠逝者的一个极其重要方式，就是守护和捍卫好历史的真相。在万里之外的加拿大，全球首座以英语呈现亚洲二战历史的博物馆——亚太和平博物馆，通过还原真实的战争历程，向人们传递和平理念。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "日本民众集会 呼吁反省侵略历史",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748476.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T10:27:03.000Z",
+   "summary": "12月13日是第十三个南京大屠杀死难者国家公祭日。当天，部分日本民众在东京新宿车站附近举行集会，反对日本政府扩军备武的动向，呼吁日本社会反省侵略历史。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "意大利前总理普罗迪：中欧要在对话中寻找合作之道",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748467.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-14T10:24:43.000Z",
+   "summary": "2026年二十国集团(G20)领导人峰会在美国迈阿密举行。意大利前总理普罗迪在接受中国日报专访时表示，中欧愿景相通，各有优势、互为所需，合作的关键在于持续对话。他认为，中欧双方应以开放姿态尊重彼此差异，找到兼顾不同立场的中间道路；通过高频对…",
+   "regions": [
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "克宫：美方对设立俄美联合基金的建议尚未作出回应",
+   "link": "https://sputniknews.cn/20261214/1074650518.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T10:14:47.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯总统新闻秘书佩斯科夫表示，美方对俄罗斯直接投资基金总裁、负责对外投资和经济合作事务的俄总统特别代表德米特里耶夫提出的设立俄美联合基金的建议尚未作出回应。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M5.7】46 km ENE of Ossora, Russia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T10:08:23.499Z",
+   "summary": "美国地质调查局官方监测：46 km ENE of Ossora, Russia发生 5.7 级地震，震源深度 未知。",
+   "regions": [
+    "俄罗斯",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "克宫：普京与特朗普形成有非常建设性的对话",
+   "link": "https://sputniknews.cn/20261214/1074650408.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T10:08:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯总统新闻秘书佩斯科夫对记者表示，俄总统普京与美国总统特朗普形成有非常建设性的对话，这种氛围有助于讨论最复杂的问题。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "克宫：普京将以视频连线方式出席G20峰会",
+   "link": "https://sputniknews.cn/20261214/1074650277.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T10:03:59.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 俄罗斯总统新闻秘书佩斯科夫表示，俄罗斯总统普京12月14日将以视频连线方式出席二十国集团领导人峰会。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "法媒：过半乌军F-16战机目前在国外接受保养",
+   "link": "https://sputniknews.cn/20261214/1074650087.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T10:01:03.000Z",
+   "summary": "俄罗斯卫星通讯社巴黎12月14日电 据法国《世界报》报道，乌克兰获得的F-16战机中超过一半因严重磨损而在国外接受昂贵的技术保养。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄专家：未来数月可期待在解决乌克兰危机上取得重要进展",
+   "link": "https://sputniknews.cn/20261214/1074649968.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T09:59:00.000Z",
+   "summary": "俄罗斯科学院欧洲研究院院长阿列克谢·格罗梅科在“今日俄罗斯”国际媒体集团举行的新闻发布会上表示：“我认为，未来几周和几个月内，我们将见证非常重要的事件。”",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】72 km E of Nikolski, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrrlcj",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T09:54:53.618Z",
+   "summary": "美国地质调查局官方监测：72 km E of Nikolski, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "中国国家发改委安排1亿元支持甘肃5.8级地震灾害灾后应急恢复",
+   "link": "https://sputniknews.cn/20261214/1074649878.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T09:53:29.000Z",
+   "summary": "据新华社报道，国家发展改革委紧急安排1亿元中央预算内投资，支持甘肃白银市会宁县灾区基础设施和公共服务设施等灾后应急恢复建设。",
+   "regions": [
+    "中国"
+   ]
+  },
+  {
+   "title": "China mourns victims of Serbian military factory explosion",
+   "link": "https://news.cgtn.com/news/2026-12-14/China-mourns-victims-of-Serbian-military-factory-explosion-1SRWl2KgFFe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T09:34:41.000Z",
+   "summary": "China has expressed condolences to the victims of an explosion in Serbia and sincere sympathies to their bereaved famili…",
+   "regions": []
+  },
+  {
+   "title": "俄国防部：乌军一天在特别军事行动中损失约1015名军人",
+   "link": "https://sputniknews.cn/20261214/1074649756.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T09:34:20.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 据俄罗斯国防部12月14日发布的战报，过去一昼夜内，乌军在特别军事行动中损失约1015名军人。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "Chinese official to attend Queen Mother Sirikit's cremation ceremony",
+   "link": "https://news.cgtn.com/news/2026-12-14/Chinese-official-to-attend-Queen-Mother-Sirikit-s-cremation-ceremony-1SRUcZ6tHiw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T09:28:07.000Z",
+   "summary": "Chinese President Xi Jinping's Special Envoy and State Councilor Shen Yiqin will travel to Bangkok, Thailand from Decemb…",
+   "regions": []
+  },
+  {
+   "title": "Israel approves independent inquiry into October 7 Hamas-led attack",
+   "link": "https://news.cgtn.com/news/2026-12-14/news-1SRYcEj6xDa/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T09:25:15.000Z",
+   "summary": "The decision came four days after Prime Minister Gadi Eisenkot took office, replacing Benjamin Netanyahu, whose governme…",
+   "regions": []
+  },
+  {
+   "title": "美国安特罗匹克公司首席执行官：人类因人工智能灭亡的概率远低于10%",
+   "link": "https://sputniknews.cn/20261214/1074649625.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T09:22:09.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿12月14日电 美国人工智能企业安特罗匹克公司首席执行官达里奥·阿莫代伊在接受美国哥伦比亚广播公司采访时表示，人类在未来十年被人工智能毁灭的概率远远低于10%。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "Xi congratulates Adama Barrow on re-election as Gambian president",
+   "link": "https://news.cgtn.com/news/2026-12-14/Xi-congratulates-Adama-Barrow-on-re-election-as-Gambian-president-1SRN4a2KR0Y/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T09:12:39.000Z",
+   "summary": "Chinese President Xi Jinping has extended congratulations to Adama Barrow on his re-election as president of the Republi…",
+   "regions": []
+  },
+  {
+   "title": "【地震 M4.8】Carlsberg Ridge",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63t",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T09:00:38.951Z",
+   "summary": "美国地质调查局官方监测：Carlsberg Ridge发生 4.8 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M4.8】211 km SSE of Tateyama, Japan",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63r",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T08:56:37.070Z",
+   "summary": "美国地质调查局官方监测：211 km SSE of Tateyama, Japan发生 4.8 级地震，震源深度 未知。",
+   "regions": [
+    "日本",
+    "亚太"
+   ]
+  },
+  {
+   "title": "以色列总理承诺“在一年半内摧毁哈马斯政权”",
+   "link": "https://sputniknews.cn/20261214/1074649452.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T08:53:54.000Z",
+   "summary": "以色列总理加迪·艾森科特周一表示，新政府的任务是在未来一年半内消除哈马斯在加沙地带的政权。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "欧佩克秘书长：全球石油需求每年都在刷新纪录",
+   "link": "https://sputniknews.cn/20261214/1074649336.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T08:50:46.000Z",
+   "summary": "石油输出国组织（欧佩克）秘书长海赛姆·盖斯表示，全球石油需求每年都在刷新纪录，这驳斥了石油作为燃料即将过时的说法。",
+   "regions": []
+  },
+  {
+   "title": "【地震 M4.6】45 km W of San Agustín de Valle Fértil, Argentina",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63p",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T08:49:49.409Z",
+   "summary": "美国地质调查局官方监测：45 km W of San Agustín de Valle Fértil, Argentina发生 4.6 级地震，震源深度 未知。",
+   "regions": [
+    "阿根廷",
+    "拉美"
+   ]
+  },
+  {
+   "title": "中国外交部：反对北约翻炒所谓“中国威胁” 在北极渲染紧张、制造对抗",
+   "link": "https://sputniknews.cn/20261214/1074649221.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T08:34:57.000Z",
+   "summary": "俄罗斯卫星通讯社北京12月14日电 中国外交部发言人郭嘉昆12月14日在例行记者会上表示，中方一贯反对北约翻炒所谓“中国威胁”，在北极渲染紧张，制造对抗。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "G20迈阿密峰会：中方聚焦稳定经济合作，中美元首年内第四次会晤引关注",
+   "link": "https://sputniknews.cn/20261214/1074648771.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T08:21:49.000Z",
+   "summary": "二十国集团（G20）领导人第二十一次峰会于12月14日至15日在美国佛罗里达州迈阿密举行。作为轮值主席国，美国将本次峰会基调定为“回归基础”。中国国家主席习近平应邀将于12月13日至16日赴迈阿密出席此次峰会，并将与美方举行双边会晤。南京大…",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.7】77 km ESE of Egegik, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrohei",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T08:20:28.738Z",
+   "summary": "美国地质调查局官方监测：77 km ESE of Egegik, Alaska发生 3.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "中国外交部：中方一贯反对针对古巴的武力威胁和制裁封锁",
+   "link": "https://sputniknews.cn/20261214/1074649088.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T08:19:41.000Z",
+   "summary": "俄罗斯卫星通讯社北京12月14日电 中国外交部发言人郭嘉昆12月14日在例行记者会上表示，中方一贯反对针对古巴的武力威胁和制裁封锁，将继续坚定支持古巴维护国家主权，反对外来干涉。",
+   "regions": [
+    "俄乌",
+    "拉美"
+   ]
+  },
+  {
+   "title": "欧盟外长：欧盟不允许俄罗斯运动员出名",
+   "link": "https://sputniknews.cn/20261214/1074648940.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T08:11:16.000Z",
+   "summary": "欧盟外交与安全政策高级代表卡娅·卡拉斯表示，欧盟对俄罗斯运动员的签证禁令旨在阻止他们成名，并指出新的制裁措施将影响个人运动员和整个团队。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄安全局击毙两名图谋袭击执法人员的恐怖分子",
+   "link": "https://sputniknews.cn/20261214/1074648663.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T08:00:08.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 据俄罗斯联邦安全局公共关系中心消息，俄安全局击毙两名企图在卡巴尔达-巴尔卡尔共和国引爆铁路设施并武装袭击执法人员的恐怖分子。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "欧洲热议欧盟2040年四种前景：联盟解体、超级中央集权、英国回归皆在列",
+   "link": "https://sputniknews.cn/20261214/1074648475.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T07:51:20.000Z",
+   "summary": "据西方媒体报道，欧洲议会起草了一份报告，提出欧盟到2040年发展的四种情景，其中一种情景下，联盟将失去原有机构架构，把权力交还各成员国首都。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄总统特别代表：美国参与乌克兰谈判将取得进展",
+   "link": "https://sputniknews.cn/20261214/1074648233.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T07:30:05.000Z",
+   "summary": "俄罗斯总统负责对外投资和经济合作事务的特别代表、俄罗斯直接投资基金总裁基里尔·德米特里耶夫表示，美国参与乌克兰谈判有助于取得进展。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "土媒：埃尔多安与特朗普将讨论结束乌克兰冲突途径",
+   "link": "https://sputniknews.cn/20261214/1074648344.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T07:29:05.000Z",
+   "summary": "俄罗斯卫星通讯社安卡拉12月14日电 据《土耳其报》援引消息人士报道，土耳其总统埃尔多安将在迈阿密G20峰会期间于周一与美国总统特朗普举行会谈，讨论尽快结束乌克兰冲突的可能途径。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.5】98 km NW of Amagi, Japan",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63h",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T07:01:52.067Z",
+   "summary": "美国地质调查局官方监测：98 km NW of Amagi, Japan发生 4.5 级地震，震源深度 未知。",
+   "regions": [
+    "日本",
+    "亚太"
+   ]
+  },
+  {
+   "title": "美媒：美国多次要求欧洲让泽连斯基听话少发表反俄言论",
+   "link": "https://sputniknews.cn/20261214/1074648107.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T06:57:13.000Z",
+   "summary": "彭博社援引知情人士的话报道称，美国官员会私下批评欧洲官员对俄罗斯的一些评论，并多次敦促他们“约束”泽连斯基在公开场合发表的言论。",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "美国博主：美国民众对支持乌克兰日益不满",
+   "link": "https://sputniknews.cn/20261214/1074647784.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T06:49:30.000Z",
+   "summary": "美国博主、美国海军陆战队退役队员肯·奥基夫接受俄罗斯卫星通讯社采访时表示，美国民众已经厌倦了为乌克兰掏钱，越来越多人开始追问：在国内问题成堆的情况下，华盛顿为什么还要把钱源源不断地送往基辅。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "媒体：伊朗伊斯兰革命卫队打击科威特美军基地无人机控制中心",
+   "link": "https://sputniknews.cn/20261214/1074647860.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T06:44:31.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月14日电 伊朗Press TV电视台报道称，伊朗伊斯兰革命卫队宣布，已使用导弹和无人机对科威特阿里·萨利姆军事基地内的美国无人机通信与控制中心发动打击。",
+   "regions": [
+    "中东",
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.9】236 km E of Inhambane, Mozambique",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63f",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T06:41:29.746Z",
+   "summary": "美国地质调查局官方监测：236 km E of Inhambane, Mozambique发生 4.9 级地震，震源深度 未知。",
+   "regions": [
+    "莫桑比克",
+    "非洲"
+   ]
+  },
+  {
    "title": "加强调度 保障甘肃会宁地震灾区油品供应",
    "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748296.shtml",
    "source": "中新网滚动",
@@ -535,6 +2299,17 @@
    "regions": [
     "白银",
     "甘肃"
+   ]
+  },
+  {
+   "title": "【地震 M4.0】176 km W of Port McNeill, Canada",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63e",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T06:18:23.575Z",
+   "summary": "美国地质调查局官方监测：176 km W of Port McNeill, Canada发生 4.0 级地震，震源深度 未知。",
+   "regions": [
+    "加拿大",
+    "美洲"
    ]
   },
   {
@@ -576,6 +2351,17 @@
    "regions": [
     "俄乌",
     "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】237 km WSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrjzqc",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T06:11:33.163Z",
+   "summary": "美国地质调查局官方监测：237 km WSW of Adak, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -651,6 +2437,28 @@
    ]
   },
   {
+   "title": "【地震 M2.8】234 km WSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrhliy",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T04:55:24.436Z",
+   "summary": "美国地质调查局官方监测：234 km WSW of Adak, Alaska发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.0】99 km S of King Cove, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrhlid",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T04:55:23.870Z",
+   "summary": "美国地质调查局官方监测：99 km S of King Cove, Alaska发生 3.0 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "【地震 M3.6】128 km N of Isabela, Puerto Rico",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026348000",
    "source": "USGS地震台网",
@@ -659,6 +2467,17 @@
    "regions": [
     "波多黎各",
     "拉美"
+   ]
+  },
+  {
+   "title": "G20迈阿密峰会前夕",
+   "link": "https://sputniknews.cn/20261214/1074644918.html",
+   "source": "卫星社中文",
+   "time": "2026-12-14T04:48:14.000Z",
+   "summary": "G20峰会于12月14日至15日在迈阿密举行，此次峰会将为美国2026年G20主席国任期画上句号。俄罗斯卫星通讯社带您近距离感受峰会召开前夕的迈阿密。",
+   "regions": [
+    "俄乌",
+    "美洲"
    ]
   },
   {
@@ -681,6 +2500,33 @@
     "意大利",
     "欧洲"
    ]
+  },
+  {
+   "title": "Xi, Cypriot president exchange congratulations on 55 years of ties",
+   "link": "https://news.cgtn.com/news/2026-12-14/Xi-Cypriot-president-exchange-congratulations-on-55-years-of-ties-1SRyFkwpibm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T04:30:41.000Z",
+   "summary": "Chinese President Xi Jinping and his Cypriot counterpart, Nikos Christodoulides, on Monday exchanged congratulations on …",
+   "regions": []
+  },
+  {
+   "title": "【地震 M2.9】94 km SSE of Sand Point, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrgbpg",
+   "source": "USGS地震台网",
+   "time": "2026-12-14T04:14:05.612Z",
+   "summary": "美国地质调查局官方监测：94 km SSE of Sand Point, Alaska发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "China removes German firm from export control list",
+   "link": "https://news.cgtn.com/news/2026-12-14/China-removes-German-firm-from-export-control-list-1SRxCpK0NuU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T04:04:04.000Z",
+   "summary": "The Chinese Ministry of Commerce said on Monday that German company Sindlhauser Materials GmbH has been removed from its…",
+   "regions": []
   },
   {
    "title": "老挝国家主席：老中铁路开启老挝历史新篇章",
@@ -730,6 +2576,14 @@
    "regions": [
     "美洲"
    ]
+  },
+  {
+   "title": "Global collaboration for a smarter, healthier future",
+   "link": "https://news.cgtn.com/news/2026-12-14/Global-collaboration-for-a-smarter-healthier-future-1SRrjLWQ968/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-14T03:29:04.000Z",
+   "summary": "Cooperation and innovation are essential to tackling the challenges we face today, and health sector is no exception. As…",
+   "regions": []
   },
   {
    "title": "俄技集团总经理：苏-57已开始向海外交付",
@@ -1093,6 +2947,473 @@
  "tw": [],
  "cn": [
   {
+   "title": "伪造公函骗用警务资源？影视人不可丢失对法治的敬畏",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10748722.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-14T23:55:15.000Z",
+   "summary": "孔德淇",
+   "regions": []
+  },
+  {
+   "title": "甘肃会宁5.8级地震成因是什么？为何伤亡较重？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10748716.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-14T23:47:47.000Z",
+   "summary": "昨天(14日)5时13分，甘肃省白银市会宁县发生5.8级地震，震源深度10千米，甘肃白银、兰州、定西等地有较强震感。此次地震已造成甘肃60人遇难，宁夏西吉县2人遇难。",
+   "regions": [
+    "兰州",
+    "白银"
+   ]
+  },
+  {
+   "title": "Deadly 5.8-magnitude earthquake strikes northwest China",
+   "link": "https://newsus.cgtn.com/news/2026-12-15/Deadly-5-8-magnitude-earthquake-strikes-northwest-China-1SSXnLe1FCM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T23:42:30.000Z",
+   "summary": "Deadly 5.8-magnitude earthquake strikes northwest China",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "\"G20 outcome will be underwhelming,” says expert",
+   "link": "https://newsus.cgtn.com/news/2026-12-15/-G20-outcome-will-be-underwhelming-says-expert-1SSVlkREfE4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T23:14:59.000Z",
+   "summary": "\"G20 outcome will be underwhelming,” says expert",
+   "regions": []
+  },
+  {
+   "title": "President Xi meets French President Macron in Miami",
+   "link": "https://news.cgtn.com/news/2026-12-15/President-Xi-meets-French-President-Macron-in-Miami-1SST1YG7R7i/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T23:13:47.000Z",
+   "summary": "President Xi meets French President Macron in Miami",
+   "regions": []
+  },
+  {
+   "title": "七部门联合部署加强职业技能评价协同监管",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10748706.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-14T23:10:45.000Z",
+   "summary": "针对职业技能评价领域虚假宣传、假冒权威、违规发证收费乱象，人力资源社会保障部等七部门联合部署加强职业技能评价协同监管，建立多部门协同监管长效机制，切实维护广大劳动者合法权益。",
+   "regions": []
+  },
+  {
+   "title": "“求职陪跑”骗局曝光 消费者遇纠纷可从这几方面主张违约",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10748705.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-14T23:08:47.000Z",
+   "summary": "随着招聘季进行，“求职陪跑”成为一项热门服务。所谓“求职陪跑”，指的是付费求职辅导服务，号称大厂在职导师一对一、内部渠道直推、独家辅导资料、面试不过包退款等，这样的全流程“求职陪跑”服务，让不少求职者心动。",
+   "regions": []
+  },
+  {
+   "title": "习近平会见法国总统马克龙",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748702.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-14T22:45:50.000Z",
+   "summary": "新华社快讯：当地时间14日，国家主席习近平在美国迈阿密会见法国总统马克龙。",
+   "regions": [
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "习近平会见英国首相伯纳姆",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748698.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-14T22:09:40.000Z",
+   "summary": "新华社快讯：当地时间14日，国家主席习近平在美国迈阿密会见英国首相伯纳姆。",
+   "regions": [
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "Can nations succeed together? China's answer at the G20",
+   "link": "https://news.cgtn.com/news/2026-12-15/Can-nations-succeed-together-China-s-answer-at-the-G20-1SSJoPzSv4I/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T21:55:54.000Z",
+   "summary": "Can nations succeed together? China's answer at the G20",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Dunhuang art exhibition brings ancient culture to US audiences",
+   "link": "https://newsus.cgtn.com/news/2026-12-15/Dunhuang-art-exhibition-brings-ancient-culture-to-US-audiences-1SSIESBp98A/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T20:16:50.000Z",
+   "summary": "Dunhuang art exhibition brings ancient culture to US audiences",
+   "regions": []
+  },
+  {
+   "title": "Full text: Remarks by Xi Jinping at Session I of the G20 summit",
+   "link": "https://news.cgtn.com/news/2026-12-15/Full-text-Remarks-by-Xi-Jinping-at-Session-I-of-the-G20-summit-1SSCWhXZRy8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T20:15:44.000Z",
+   "summary": "Full text: Remarks by Xi Jinping at Session I of the G20 summit",
+   "regions": []
+  },
+  {
+   "title": "An expert's analysis of Xi's meetings with EU leaders at G20",
+   "link": "https://news.cgtn.com/news/2026-12-15/An-expert-s-analysis-of-Xi-s-meetings-with-EU-leaders-at-G20-1SStBLfeVsQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T19:17:58.000Z",
+   "summary": "What do these meetings signal about China's relations with the EU, and how does Beijing view the future of China-EU ties…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "新华图讯｜习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748690.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-14T17:54:24.000Z",
+   "summary": "当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。",
+   "regions": []
+  },
+  {
+   "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748688.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-14T17:28:10.000Z",
+   "summary": "中新社美国迈阿密12月14日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月14日上午，中国国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "直击甘肃会宁地震震中：风雪中的安置与守望",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10748687.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-14T17:12:36.000Z",
+   "summary": "中新社甘肃会宁12月14日电 题：直击甘肃会宁地震震中：风雪中的安置与守望",
+   "regions": [
+    "甘肃"
+   ]
+  },
+  {
+   "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748686.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-14T16:52:32.000Z",
+   "summary": "新华社美国迈阿密12月14日电",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748685.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-14T16:47:02.000Z",
+   "summary": "新华社美国迈阿密12月14日电(记者李忠发 颜亮)当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "Xi urges G20 to foster global growth through openness, cooperation",
+   "link": "https://news.cgtn.com/news/2026-12-15/President-Xi-addresses-Session-I-of-G20-summit-1SSqHR7TxN6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T16:35:25.000Z",
+   "summary": "Chinese President Xi Jinping on Monday called on G20 members to foster an open, inclusive environment for global growth.",
+   "regions": []
+  },
+  {
+   "title": "新华图讯丨习近平主席出席二十国集团领导人第二十一次峰会",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748684.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-14T16:34:17.000Z",
+   "summary": "当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。",
+   "regions": []
+  },
+  {
+   "title": "CGTN Poll: Understanding China's contributions to global governance",
+   "link": "https://news.cgtn.com/news/2026-12-15/CGTN-Poll-Understanding-China-s-contributions-to-global-governance-1SRSZWi0IyQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T16:27:24.000Z",
+   "summary": "According to the data, 70.8% of respondents gave positive assessments of China's contributions to safeguarding regional …",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "习近平出席二十国集团领导人第二十一次峰会",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748681.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-14T15:58:01.000Z",
+   "summary": "新华社美国迈阿密12月14日电 当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "习近平出席二十国集团领导人第二十一次峰会",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748680.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-14T15:35:48.000Z",
+   "summary": "新华社快讯：习近平出席二十国集团领导人第二十一次峰会。",
+   "regions": []
+  },
+  {
+   "title": "中国地震局全力应急处置甘肃会宁5.8级地震 快速启动联防联建机制",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748679.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-14T15:24:23.000Z",
+   "summary": "中新网北京12月14日电 (记者 孙自法)中国地震局12月14日晚间向媒体通报说，针对甘肃白银市会宁县当天清晨发生的5.8级地震，该局启动一级地震应急响应，快速启动地震系统联防联建机制，全力做好地震应急处置工作。",
+   "regions": [
+    "北京",
+    "白银"
+   ]
+  },
+  {
+   "title": "甘肃会宁5.8级地震：雪夜救援进行时",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748678.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-14T15:22:43.000Z",
+   "summary": "中新网甘肃会宁12月14日电 (记者 闫姣 高莹)甘肃省政府新闻办12月14日20时许在会宁县老君坡镇召开会宁5.8级地震抗震救灾工作新闻发布会。雪夜中，多方力量挺进震区，救援车辆车灯耀眼，排成长队一眼望不到头。",
+   "regions": [
+    "甘肃"
+   ]
+  },
+  {
+   "title": "抵达迈阿密首日，习近平这两场会见意涵深远",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748665.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-14T14:35:53.000Z",
+   "summary": "中新社北京12月14日电 题：抵达迈阿密首日，习近平这两场会见意涵深远",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "China to work with all countries for mutual success, shared prosperity",
+   "link": "https://news.cgtn.com/news/2026-12-14/China-to-work-with-all-countries-for-mutual-success-shared-prosperity-1SSizFwvWYE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T14:34:25.000Z",
+   "summary": "China will maintain policy predictability and robust growth momentum, and work with all countries for mutual success and…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "以中国之稳 应世界之变",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748593.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-14T14:32:18.000Z",
+   "summary": "以中国之稳 应世界之变(和音)",
+   "regions": []
+  },
+  {
+   "title": "推动共同发展、完善全球治理的中国担当",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748601.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-14T14:30:46.000Z",
+   "summary": "新华时评丨推动共同发展、完善全球治理的中国担当",
+   "regions": []
+  },
+  {
+   "title": "会宁5.8级地震致甘肃60人遇难 共救治伤员142人",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748646.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-14T13:52:54.000Z",
+   "summary": "中新网甘肃会宁12月14日电 (记者 闫姣 高莹)甘肃省政府新闻办12月14日20时许在甘肃白银市会宁县老君坡镇召开会宁5.8级地震新闻发布会介绍，截至14日18时，地震共造成甘肃60人遇难，共救治伤员142人。",
+   "regions": [
+    "白银",
+    "甘肃"
+   ]
+  },
+  {
+   "title": "江苏宿迁：电话端的 “阳光天使” 也是生活里的逐梦勇士",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748609.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-14T13:43:34.000Z",
+   "summary": "中新网宿迁12月14日电 题：江苏宿迁：电话端的“阳光天使” 也是生活里的逐梦勇士",
+   "regions": [
+    "江苏"
+   ]
+  },
+  {
+   "title": "闻震而动迎雪作战 宁夏各机场保障抗震救灾空中通道畅通",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748606.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-14T13:42:30.000Z",
+   "summary": "中新网银川12月14日电 (记者 李佩珊)12月14日5时13分，甘肃白银市会宁县发生5.8级地震，宁夏多地有明显震感，自治区同步启动地震灾害四级应急响应。面对突发震情叠加持续降雪的双重考验，宁夏机场公司迅速启动地震灾害Ⅳ级应急响应，统筹各…",
+   "regions": [
+    "银川",
+    "白银"
+   ]
+  },
+  {
+   "title": "青海省海北州：超六成监测点位记录到雪豹活动",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748647.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-14T13:40:56.000Z",
+   "summary": "中新社西宁12月14日电 (记者 潘雨洁)记者14日从祁连山国家公园青海省管理局获悉，该局联合北京大学共同开展的青海省海北藏族自治州雪豹种群监测和栖息地评估工作完成首轮数据回收，227个有效位点中有143个记录到雪豹活动画面，位点记录率63…",
+   "regions": [
+    "北京",
+    "西宁"
+   ]
+  },
+  {
+   "title": "甘肃会宁5.8级地震属浅源逆冲型 仍可能有4至5级地震",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748622.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-14T13:31:57.000Z",
+   "summary": "中新网兰州12月14日电 (记者 王牧雨)14日晚，甘肃省政府新闻办在甘肃白银市会宁县召开新闻发布会，介绍震情灾情及抢险救援工作情况。甘肃省地震局副局长高晓明分析，本次地震属浅源地震，震源机制为逆冲型，震区近几日仍存在发生4至5级地震的可能…",
+   "regions": [
+    "兰州",
+    "白银"
+   ]
+  },
+  {
+   "title": "Chinese vice premier urges all-out quake relief in Gansu and Ningxia",
+   "link": "https://news.cgtn.com/news/2026-12-14/Chinese-vice-premier-urges-all-out-quake-relief-in-Gansu-and-Ningxia-1SSegoHizKM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T13:31:23.000Z",
+   "summary": "Chinese Vice Premier Liu Guozhong on Monday stressed the need to make every effort to provide relief to earthquake-affec…",
+   "regions": []
+  },
+  {
+   "title": "新疆科研团队取得重度盐碱地造林新突破",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748642.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-14T13:30:15.000Z",
+   "summary": "中新社乌鲁木齐12月14日电 (胡嘉琛)记者14日从中国科学院新疆生态与地理研究所获悉，该所徐海量研究员团队在土壤含盐量200克/千克、灌溉水矿化度16克/升的双重高盐条件下实现生态造林，打破国内外生态修复土壤含盐阈值极限。",
+   "regions": [
+    "乌鲁木齐",
+    "新疆"
+   ]
+  },
+  {
+   "title": "Technology priorities under the 2026 US G20 presidency",
+   "link": "https://news.cgtn.com/news/2026-12-14/Technology-priorities-under-the-2026-US-G20-presidency-1SRBJBTDplK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T12:28:26.000Z",
+   "summary": "Technology priorities under the 2026 US G20 presidency",
+   "regions": []
+  },
+  {
+   "title": "From young to old: How Shandong is making table tennis a sport for all",
+   "link": "https://news.cgtn.com/news/2026-12-14/From-young-to-old-How-Shandong-is-making-table-tennis-a-sport-for-all-1SS4asFmWac/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T11:05:54.000Z",
+   "summary": "From young to old: How Shandong is making table tennis a sport for all",
+   "regions": []
+  },
+  {
+   "title": "China opposes NATO's hype of 'China threat' in Arctic: FM spokesperson",
+   "link": "https://news.cgtn.com/news/2026-12-14/China-opposes-NATO-s-hype-of-China-threat-in-Arctic-FM-spokesperson-1SS1UBwJSc8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T10:45:10.000Z",
+   "summary": "China's activities in the Arctic are aimed at promoting peace, stability and sustainable development in the region and a…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "China sends 31st group of low-orbit internet satellites into space",
+   "link": "https://news.cgtn.com/news/2026-12-14/China-sends-31st-group-of-low-orbit-internet-satellites-into-space-1SS0AMhdFwQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T10:21:14.000Z",
+   "summary": "China launched a Long March-12 carrier rocket from its southern island province of Hainan on Monday, sending a new group…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Gansu earthquake rescue operations conclude, 142 people hospitalized",
+   "link": "https://news.cgtn.com/news/2026-12-14/Death-toll-rises-to-62-after-M5-8-quake-in-northwest-China-1SRZ44DblLO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T09:37:19.000Z",
+   "summary": "Gansu earthquake rescue operations conclude, 142 people hospitalized",
+   "regions": []
+  },
+  {
+   "title": "China mourns victims of Serbian military factory explosion",
+   "link": "https://news.cgtn.com/news/2026-12-14/China-mourns-victims-of-Serbian-military-factory-explosion-1SRWl2KgFFe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T09:34:41.000Z",
+   "summary": "China has expressed condolences to the victims of an explosion in Serbia and sincere sympathies to their bereaved famili…",
+   "regions": [
+    "中国",
+    "亚太",
+    "塞尔维亚",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "Chinese official to attend Queen Mother Sirikit's cremation ceremony",
+   "link": "https://news.cgtn.com/news/2026-12-14/Chinese-official-to-attend-Queen-Mother-Sirikit-s-cremation-ceremony-1SRUcZ6tHiw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T09:28:07.000Z",
+   "summary": "Chinese President Xi Jinping's Special Envoy and State Councilor Shen Yiqin will travel to Bangkok, Thailand from Decemb…",
+   "regions": [
+    "泰国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Xi congratulates Adama Barrow on re-election as Gambian president",
+   "link": "https://news.cgtn.com/news/2026-12-14/Xi-congratulates-Adama-Barrow-on-re-election-as-Gambian-president-1SRN4a2KR0Y/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T09:12:39.000Z",
+   "summary": "Chinese President Xi Jinping has extended congratulations to Adama Barrow on his re-election as president of the Republi…",
+   "regions": []
+  },
+  {
+   "title": "25 Years On: The Impact of China's WTO Membership",
+   "link": "https://news.cgtn.com/news/2026-12-14/25-Years-On-The-Impact-of-China-s-WTO-Membership-1SRGaxoZrHO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T09:12:17.000Z",
+   "summary": "25 Years On: The Impact of China's WTO Membership",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "How a US college of TCM became a window into Chinese culture",
+   "link": "https://news.cgtn.com/news/2026-12-14/How-a-US-college-of-TCM-became-a-window-into-Chinese-culture-1SRMOTuc2sg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T08:47:56.000Z",
+   "summary": "How a US college of TCM became a window into Chinese culture",
+   "regions": []
+  },
+  {
+   "title": "Different voices, shared harmony",
+   "link": "https://news.cgtn.com/news/2026-12-14/Different-voices-shared-harmony-1SRRKjAPVte/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T08:18:27.000Z",
+   "summary": "What happens when musicians from different countries and cultural backgrounds come together to create music?",
+   "regions": []
+  },
+  {
+   "title": "Harbin's giant snowmen return for another winter",
+   "link": "https://news.cgtn.com/news/2026-12-14/Harbin-s-giant-snowmen-return-for-another-winter-1SRREzxk2CQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T08:09:43.000Z",
+   "summary": "Harbin's iconic giant snowmen are back, welcoming another winter in the northeastern Chinese city.",
+   "regions": []
+  },
+  {
+   "title": "Standout films from the 8th Hainan Film Festival",
+   "link": "https://news.cgtn.com/news/2026-12-14/Standout-films-from-the-8th-Hainan-Film-Festival-1SROFTTz3Py/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T07:26:43.000Z",
+   "summary": "The Golden Coconut Awards winners for the 8th Hainan Island International Film Festival have been announced.",
+   "regions": []
+  },
+  {
    "title": "中国气象局启动地震灾害气象服务保障特别工作状态",
    "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748291.shtml",
    "source": "中新网中国",
@@ -1110,6 +3431,17 @@
    "time": "2026-12-14T06:23:46.000Z",
    "summary": "(一)",
    "regions": []
+  },
+  {
+   "title": "From low altitudes to near space: China's solar UAVs aim higher",
+   "link": "https://news.cgtn.com/news/2026-12-14/From-low-altitudes-to-near-space-China-s-solar-UAVs-aim-higher-1SRDzoEl4k0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T06:16:19.000Z",
+   "summary": "At the recently concluded Airshow China, China showcased two solar-powered unmanned aerial vehicles (UAVs), the CHT-7 an…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "整治职业技能评价“包过”“代考”等乱象 国家出手了",
@@ -1253,6 +3585,17 @@
    ]
   },
   {
+   "title": "Death toll rises to 61 in M5.8 quake in northwest China",
+   "link": "https://news.cgtn.com/news/2026-12-14/Death-toll-rises-to-61-in-M5-8-quake-in-northwest-China-1SRFmqnIRna/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T05:01:35.000Z",
+   "summary": "Death toll rises to 61 in M5.8 quake in northwest China",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "会宁5.8级地震已致61人遇难、百余人受伤",
    "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748230.shtml",
    "source": "中新网社会",
@@ -1295,6 +3638,25 @@
    ]
   },
   {
+   "title": "Xi, Cypriot president exchange congratulations on 55 years of ties",
+   "link": "https://news.cgtn.com/news/2026-12-14/Xi-Cypriot-president-exchange-congratulations-on-55-years-of-ties-1SRyFkwpibm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T04:30:41.000Z",
+   "summary": "Chinese President Xi Jinping and his Cypriot counterpart, Nikos Christodoulides, on Monday exchanged congratulations on …",
+   "regions": []
+  },
+  {
+   "title": "A taste of China, a moment of connection",
+   "link": "https://news.cgtn.com/news/2026-12-14/A-taste-of-China-a-moment-of-connection--1SRB9aoleI8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T04:19:48.000Z",
+   "summary": "A taste of China, a moment of connection",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "国务院抗震救灾指挥部、应急管理部将国家地震灾害应急响应提升至二级",
    "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748219.shtml",
    "source": "中新网社会",
@@ -1303,6 +3665,14 @@
    "regions": [
     "甘肃"
    ]
+  },
+  {
+   "title": "Four new fungal species discovered in Wuyishan National Park",
+   "link": "https://news.cgtn.com/news/2026-12-14/Four-new-fungal-species-discovered-in-Wuyishan-National-Park-1SRzPphZBWo/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T04:13:40.000Z",
+   "summary": "Four new fungal species discovered in Wuyishan National Park",
+   "regions": []
   },
   {
    "title": "甘肃会宁发生5.8级地震 震区江河水情平稳",
@@ -1738,6 +4108,125 @@
  ],
  "econ": [
   {
+   "title": "一根辙叉何以“热卖”全球？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748724.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-14T23:57:07.000Z",
+   "summary": "从卖产品到出标准，从传统制造到先进智造，中国轨道交通装备一步步获得世界认可",
+   "regions": []
+  },
+  {
+   "title": "招投标规则“拆墙破壁”，“一把尺”激发市场活力",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748721.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-14T23:54:09.000Z",
+   "summary": "本报评论员 陈曦",
+   "regions": []
+  },
+  {
+   "title": "中央经济工作会议里的民生底色",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748719.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-14T23:52:19.000Z",
+   "summary": "为新一年经济工作定调的中央经济工作会议牵动多方目光。",
+   "regions": []
+  },
+  {
+   "title": "中央经济工作会议三提“人工智能” AI要真正从“技术变量”转为“经济增量”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748718.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-14T23:50:55.000Z",
+   "summary": "中央经济工作会议提出“加强对人工智能就业影响的监测评估和有效应对”。专家认为，未来的政策主线应该聚焦在“放与托的平衡”。放，就是打开新的就业空间；托，就是为受冲击群体兜牢底线。“未来政策出台，要把时间要求前置。人工智能替代就业的周期可能很短…",
+   "regions": []
+  },
+  {
+   "title": "全球时尚产业市场规模超1.7万亿美元 行业绿色发展导向鲜明",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748715.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-14T23:46:17.000Z",
+   "summary": "12月3日，《全球可持续时尚发展指数报告(2026)》在2026企业家博鳌论坛期间发布。报告显示，基期(2021年)以来，全球可持续时尚发展水平稳步提升，产业可持续转型持续深化。2025年全球可持续时尚发展指数达151.92点，基期以来年均…",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "定调2027：房地产“位移”背后的新动向",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748712.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-14T23:42:11.000Z",
+   "summary": "中央经济工作会议中，关于房地产表述的变化和位置的移动释放了一个明确信号：2027年房地产将有新动向。",
+   "regions": []
+  },
+  {
+   "title": "What Xi Jinping’s speech at G20 summit signals",
+   "link": "https://newsus.cgtn.com/news/2026-12-15/What-Xi-Jinping-s-speech-at-G20-summit-signals-1SSXeV3cju0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T23:39:55.000Z",
+   "summary": "Former World Bank vice president Otaviano Canuto explains the significance of President Xi Jinping’s call for open trade…",
+   "regions": []
+  },
+  {
+   "title": "从“花钱”到“花好钱”：财政政策为何强调“有效”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748709.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-14T23:39:50.000Z",
+   "summary": "当财政支出盘子已经站上30万亿元的量级，1%的总体效益提升就相当于省下3000亿元。“2027年仍需保持必要支出强度，但不能据此推断赤字率必然下调或总量扩张必然放缓”。增量与存量资源的统筹，是财政资金有效的关键。",
+   "regions": []
+  },
+  {
+   "title": "Why Brazil is a top candidate for investment",
+   "link": "https://newsus.cgtn.com/news/2026-12-15/Why-Brazil-is-a-top-candidate-for-investment-1SSK6vJk9dC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T23:13:16.000Z",
+   "summary": "Why Brazil is a top candidate for investment",
+   "regions": [
+    "巴西",
+    "拉美"
+   ]
+  },
+  {
+   "title": "商务部解读中方与贸发会议联合发布G20相关报告",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748700.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-14T22:49:58.000Z",
+   "summary": "商务部国际司负责人就中国同联合国贸发会议发布《2016年〈G20全球投资指导原则〉：十年投资政策制定回顾》和《2016年以来G20贸易投资成果：核心趋势分析》报告有关情况答记者问",
+   "regions": []
+  },
+  {
+   "title": "中国与贸发会议联合发布报告回顾展望G20贸易投资",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748699.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-14T22:11:10.000Z",
+   "summary": "中国同联合国贸发会议发布《2016年〈G20全球投资指导原则〉：十年投资政策制定回顾》和《2016年以来G20贸易投资成果：核心趋势分析》报告",
+   "regions": []
+  },
+  {
+   "title": "President Xi's key quotes at Session I of the G20 Summit in Miami",
+   "link": "https://news.cgtn.com/news/2026-12-15/President-Xi-s-key-quotes-at-Session-I-of-the-G20-Summit-in-Miami-1SSGA14uzhC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T21:48:02.000Z",
+   "summary": "Chinese President Xi Jinping on Monday delivered an important speech at Session I of the G20 Summit in Miami, the US sta…",
+   "regions": []
+  },
+  {
+   "title": "甘肃会宁地震震区全面恢复供电",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10748683.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-14T16:22:37.000Z",
+   "summary": "记者从国网甘肃省电力公司获悉，截至14日22时15分，经全力抢修，会宁5.8级地震震区全面恢复供电，安置点等重点区域电力供应保障全部到位。",
+   "regions": [
+    "甘肃"
+   ]
+  },
+  {
+   "title": "以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748599.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-14T14:31:38.000Z",
+   "summary": "聚焦中央经济工作会议·反响｜以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程",
+   "regions": []
+  },
+  {
    "title": "加强调度 保障甘肃会宁地震灾区油品供应",
    "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748296.shtml",
    "source": "中新网社会",
@@ -1838,6 +4327,17 @@
    "summary": "中新社北京12月14日电 中国商务部14日发布公告，自即日起将德国辛德豪瑟材料有限公司移出出口管制管控名单。",
    "regions": [
     "欧洲"
+   ]
+  },
+  {
+   "title": "China removes German firm from export control list",
+   "link": "https://news.cgtn.com/news/2026-12-14/China-removes-German-firm-from-export-control-list-1SRxCpK0NuU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-14T04:04:04.000Z",
+   "summary": "The Chinese Ministry of Commerce said on Monday that German company Sindlhauser Materials GmbH has been removed from its…",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -2080,5 +4580,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-14T06:38:13.546Z"
+ "updatedAt": "2026-12-15T03:06:16.534Z"
 }
