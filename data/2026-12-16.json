@@ -330,6 +330,22 @@
    "regions": []
   },
   {
+   "title": "Go Port Forward 全新v2.0.0发布",
+   "link": "https://www.oschina.net/news/504357",
+   "source": "开源中国",
+   "time": "2026-12-16T13:41:42.000Z",
+   "summary": "Go Port Forward 自v1发布以来，陆陆续续收到很多网友们的建议，经过层层筛选，我们重新设计和实现了v2版本。因为个人资源有限，可能还有很多功能测试不到位的地方，欢迎大家提出 issues ，同时也欢迎爱玩的朋友PR。 v2.0…",
+   "regions": []
+  },
+  {
+   "title": "Verre 0.7.3 发布，新增原生会话管理、GPU 语音识别与弱网远程压缩分页",
+   "link": "https://www.oschina.net/news/504356",
+   "source": "开源中国",
+   "time": "2026-12-16T13:40:46.000Z",
+   "summary": "开源 AI 编程命令行客户端 Verre 已发布 0.7.3（涵盖 0.6.8 至 0.7.3 多轮更新）。Verre 基于 Rust 和系统原生 WebView（Tauri 2），主程序约 14 MB，无需 Electron 或 Node…",
+   "regions": []
+  },
+  {
    "title": "Zynoo 推出全铝磁轴键盘 U75：三段式分裂空格，首发价 849 元",
    "link": "https://www.ithome.com/1/043/148.htm",
    "source": "IT之家",
@@ -1316,6 +1332,14 @@
    "regions": []
   },
   {
+   "title": "G20 highlights in 20 seconds",
+   "link": "https://newsus.cgtn.com/news/2026-12-17/G20-highlights-in-20-seconds-1SWfuBuewgg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T23:18:02.000Z",
+   "summary": "G20 highlights in 20 seconds",
+   "regions": []
+  },
+  {
    "title": "雨雪冰冻来袭 这些风险需警惕！",
    "link": "https://www.chinanews.com.cn/sh/2026/12-17/10750076.shtml",
    "source": "中新网滚动",
@@ -1766,6 +1790,14 @@
    ]
   },
   {
+   "title": "Xi's new proposals at G20 summit address international concerns: FM",
+   "link": "https://news.cgtn.com/news/2026-12-17/China-promotes-multilateralism-global-growth-through-G20-says-FM-1SVIq3rE0ec/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T17:21:01.000Z",
+   "summary": "Chinese President Xi Jinping attended the 21st G20 summit and put forward a series of new initiatives and proposals in r…",
+   "regions": []
+  },
+  {
    "title": "【地震 M2.5】22 km W of Salamatof, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yvxyib",
    "source": "USGS地震台网",
@@ -1892,6 +1924,14 @@
    ]
   },
   {
+   "title": "China’s clean energy and AI push takes center stage at G20",
+   "link": "https://newsus.cgtn.com/news/2026-12-16/China-s-clean-energy-and-AI-push-takes-center-stage-at-G20-1SUuKCcERWw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T15:40:39.000Z",
+   "summary": "China’s clean energy and AI push takes center stage at G20",
+   "regions": []
+  },
+  {
    "title": "普京总统指示签署俄罗斯-巴西移交被判刑人员条约",
    "link": "https://sputniknews.cn/20261216/1074691811.html",
    "source": "卫星社中文",
@@ -1943,6 +1983,14 @@
     "中东",
     "美洲"
    ]
+  },
+  {
+   "title": "Xi's key quotes on building community with shared future in cyberspace",
+   "link": "https://news.cgtn.com/news/2026-12-16/Xi-s-key-quotes-on-building-community-with-shared-future-in-cyberspace-1SVvP3idcHe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T14:46:26.000Z",
+   "summary": "Xi's key quotes on building community with shared future in cyberspace",
+   "regions": []
   },
   {
    "title": "亚洲国家在俄罗斯对外贸易中占比四分之三",
@@ -2174,6 +2222,14 @@
    ]
   },
   {
+   "title": "European experts back Xi's call for stronger China-EU ties at G20",
+   "link": "https://news.cgtn.com/news/2026-12-16/European-experts-back-Xi-s-call-for-stronger-China-EU-ties-at-G20-1SVhTtLrz7a/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T12:49:03.000Z",
+   "summary": "In the span of two days, Xi held four meetings with five European leaders, during which he stressed that China attaches …",
+   "regions": []
+  },
+  {
    "title": "莫斯科市旅游委员会：中国位列赴莫斯科商务游客来源国前四位",
    "link": "https://sputniknews.cn/20261216/1074688071.html",
    "source": "卫星社中文",
@@ -2211,6 +2267,50 @@
    "summary": "Voyage 1 Global DMC公司董事会主席纳文·昆杜在全球会奖旅游大会（Meet Global MICE Congress）期间表示，尽管西方国家拥有地理优势，并在货币和人口方面拥有掌控力，但金砖国家实力更强，能够左右全球国内生产…",
    "regions": [
     "亚太"
+   ]
+  },
+  {
+   "title": "蒂尔克敦促加纳总统不要签署反同性恋等性少数群体法案",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143374",
+   "source": "联合国新闻",
+   "time": "2026-12-16T12:00:00.000Z",
+   "summary": "联合国人权事务高级专员蒂尔克周三表示，他对加纳议会于12月14日通过一项严厉的反同性恋、双性恋、跨性别者和性别奇异者法案深感震惊，并敦促加纳总统不要签署该法案。",
+   "regions": []
+  },
+  {
+   "title": "以色列军方袭击戈兰高地联合国阵地，两名尼泊尔维和人员遇难",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143373",
+   "source": "联合国新闻",
+   "time": "2026-12-16T12:00:00.000Z",
+   "summary": "联合国秘书长古特雷斯在举行其最后一次正式记者会时向记者表示，周三凌晨，两名尼泊尔维和人员在位于以色列与叙利亚边境的一片非军事区戈兰高地的阵地遭到以色列国防军的炮击，不幸遇难。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "人权高专：必须加强人工智能监管 确保人权和人类控制",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143372",
+   "source": "联合国新闻",
+   "time": "2026-12-16T12:00:00.000Z",
+   "summary": "联合国人权事务高级专员蒂尔克周三在日内瓦举行的人权论坛关于“具有自主行为能力的人工智能”会议上表示，不受监管的人工智能可能加剧不平等和不公正，并带来网络安全、隐私和武器应用等方面的风险。人工智能的发展必须以人权原则为基础。",
+   "regions": []
+  },
+  {
+   "title": "联合国：持久和平需要政治领导、全社会参与和国际合作",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143371",
+   "source": "联合国新闻",
+   "time": "2026-12-16T12:00:00.000Z",
+   "summary": "联合国主管政治和建设和平事务副秘书长迪卡洛周三在安理会关于“领导力与伙伴关系：确保和平持久”的公开辩论中表示，持久和平需要国家领导人的政治决心、全社会的参与以及区域和国际伙伴关系。她强调，安理会必须保持团结，持续参与和平进程，推动各方履行承…",
+   "regions": []
+  },
+  {
+   "title": "卸任记者会古特雷斯强调：战争不能成为常态，《联合国宪章》永不过期",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143370",
+   "source": "联合国新闻",
+   "time": "2026-12-16T12:00:00.000Z",
+   "summary": "联合国秘书长古特雷斯周三在纽约总部举行年终记者会，不出意外的话这也是他以秘书长身份举行的最后一次记者会。他回顾了过去十年的国际形势，指出武装冲突、地缘政治分歧和国际法遭受冲击等问题日益突出，并强调，面对全球挑战，国际合作和多边主义比以往任何…",
+   "regions": [
+    "美洲"
    ]
   },
   {
@@ -2298,6 +2398,14 @@
     "上海",
     "白银"
    ]
+  },
+  {
+   "title": "Embracing the Future: A post-90s boss reviving an old Chinese factory",
+   "link": "https://news.cgtn.com/news/2026-12-16/Embracing-the-Future-A-post-90s-boss-reviving-an-old-Chinese-factory-1SVkiBC734Q/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T10:50:21.000Z",
+   "summary": "Having studied finance abroad and spent time working as a consultant in Beijing, he made the surprising choice of headin…",
+   "regions": []
   },
   {
    "title": "甘肃会宁地震：灾区中小学校恢复教学",
@@ -2439,6 +2547,14 @@
    ]
   },
   {
+   "title": "Business to G20: Keep trade open, reject protectionism",
+   "link": "https://news.cgtn.com/news/2026-12-16/Business-to-G20-Keep-trade-open-reject-protectionism-1SV5kXepk2Y/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T09:47:21.000Z",
+   "summary": "Business to G20: Keep trade open, reject protectionism",
+   "regions": []
+  },
+  {
    "title": "【地震 M5.0】277 km SSW of Severo-Kuril’sk, Russia",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ia",
    "source": "USGS地震台网",
@@ -2472,6 +2588,14 @@
    ]
   },
   {
+   "title": "First Wi-Fi equipped C919 delivered to China Eastern Airlines",
+   "link": "https://news.cgtn.com/news/2026-12-16/First-Wi-Fi-equipped-C919-delivered-to-China-Eastern-Airlines-1SVc2bkERt6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T09:24:35.000Z",
+   "summary": "First Wi-Fi equipped C919 delivered to China Eastern Airlines",
+   "regions": []
+  },
+  {
    "title": "斯里兰卡外长：斯方有意进口俄罗斯石油",
    "link": "https://sputniknews.cn/20261216/1074686178.html",
    "source": "卫星社中文",
@@ -2501,6 +2625,14 @@
     "美洲",
     "非洲"
    ]
+  },
+  {
+   "title": "China ready to lift cooperation with Algeria to new level",
+   "link": "https://news.cgtn.com/news/2026-12-16/China-ready-to-lift-cooperation-with-Algeria-to-new-level-1SUXoIjisG4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T09:13:19.000Z",
+   "summary": "China is ready to work with Algeria to elevate bilateral cooperation in various fields to a new level under the guidance…",
+   "regions": []
   },
   {
    "title": "【地震 M2.5】41 km E of Chignik, Alaska",
@@ -2588,6 +2720,14 @@
    ]
   },
   {
+   "title": "G20: China calls for deeper global sci-tech cooperation for all",
+   "link": "https://news.cgtn.com/news/2026-12-16/G20-China-calls-for-deeper-global-sci-tech-cooperation-for-all--1SUArMz6iwU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T08:46:21.000Z",
+   "summary": "G20: China calls for deeper global sci-tech cooperation for all",
+   "regions": []
+  },
+  {
    "title": "俄外交部：联大将于12月16日就俄方“打击美化纳粹主义”决议举行表决",
    "link": "https://sputniknews.cn/20261216/1074685329.html",
    "source": "卫星社中文",
@@ -2606,6 +2746,14 @@
    "regions": [
     "亚太"
    ]
+  },
+  {
+   "title": "A scroll that carries more than words — it carries friendship",
+   "link": "https://news.cgtn.com/news/2026-12-16/A-scroll-that-carries-more-than-words-it-carries-friendship-1SV9PFJDRXG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T08:18:39.000Z",
+   "summary": "A scroll that carries more than words — it carries friendship",
+   "regions": []
   },
   {
    "title": "俄经济发展部长：俄方立场在G20成果文件中得到考虑",
@@ -2773,6 +2921,22 @@
    ]
   },
   {
+   "title": "CGTN Within the Turning Tide Poster: New Momentum, Complete Chain",
+   "link": "https://news.cgtn.com/news/2026-12-16/CGTN-Within-the-Turning-Tide-Poster-New-Momentum-Complete-Chain-1SV2TXEdWYo/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T06:18:10.000Z",
+   "summary": "CGTN Documentary has launched a series of new-media products in conjunction with its three-episode documentary Within th…",
+   "regions": []
+  },
+  {
+   "title": "China defeats Iran to regain mixed team taekwondo world cup title",
+   "link": "https://news.cgtn.com/news/2026-12-16/China-defeats-Iran-to-regain-mixed-team-taekwondo-world-cup-title-1SUMRrt2JZC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T06:07:27.000Z",
+   "summary": "China defeats Iran to regain mixed team taekwondo world cup title",
+   "regions": []
+  },
+  {
    "title": "澳总理四度回避AUKUS备用计划提问",
    "link": "https://sputniknews.cn/20261216/1074683293.html",
    "source": "卫星社中文",
@@ -2783,6 +2947,14 @@
     "美洲",
     "亚太"
    ]
+  },
+  {
+   "title": "30 days to go until the start of the 2027 Changchun Winter Universiade",
+   "link": "https://news.cgtn.com/news/2026-12-16/30-days-to-go-until-the-start-of-the-2027-Changchun-Winter-Universiade-1SUMlqHthWE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T06:06:24.000Z",
+   "summary": "30 days to go until the start of the 2027 Changchun Winter Universiade",
+   "regions": []
   },
   {
    "title": "媒体：纽约州总检察长对英伟达展开调查",
@@ -2806,6 +2978,30 @@
    ]
   },
   {
+   "title": "Rise Week 2026: From Shanghai Tower to resilient city construction",
+   "link": "https://news.cgtn.com/news/2026-12-16/Rise-Week-2026-From-Shanghai-Tower-to-resilient-city-construction-1SUYbWxHlqE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T05:37:19.000Z",
+   "summary": "Rise Week 2026: From Shanghai Tower to resilient city construction",
+   "regions": []
+  },
+  {
+   "title": "Xi Jinping's key quotes on energy at Session II of G20 summit in Miami",
+   "link": "https://news.cgtn.com/news/2026-12-16/Xi-Jinping-s-key-quotes-on-energy-at-Session-II-of-G20-summit-in-Miami-1SUNr9Ec4Uw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T05:25:56.000Z",
+   "summary": "Chinese President Xi Jinping on Tuesday delivered an important speech, focused on energy, at the second session of the 2…",
+   "regions": []
+  },
+  {
+   "title": "Xi Jinping's key quotes on innovation at G20 summit in Miami",
+   "link": "https://news.cgtn.com/news/2026-12-16/Xi-Jinping-s-key-quotes-on-innovation-at-G20-summit-in-Miami-1SUSSZW4L0A/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T05:24:51.000Z",
+   "summary": "Chinese President Xi Jinping on Tuesday delivered an important speech at Session III of the 21st G20 summit in Miami, th…",
+   "regions": []
+  },
+  {
    "title": "大陆国台办：支持金门共用厦门翔安机场",
    "link": "https://sputniknews.cn/20261216/1074683032.html",
    "source": "卫星社中文",
@@ -2814,6 +3010,14 @@
    "regions": [
     "台海"
    ]
+  },
+  {
+   "title": "Full text of President Xi's remarks at Session III of 21st G20 summit",
+   "link": "https://news.cgtn.com/news/2026-12-16/Full-text-of-President-Xi-s-remarks-at-Session-III-of-21st-G20-summit-1SUOxayKQes/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T05:16:35.000Z",
+   "summary": "Chinese President Xi Jinping on Tuesday delivered a speech at the third session of the 21st G20 summit in Miami under th…",
+   "regions": []
   },
   {
    "title": "【地震 M5.0】150 km ENE of Santa Cruz das Flores, Portugal",
@@ -2858,6 +3062,14 @@
    ]
   },
   {
+   "title": "China calls for making innovation benefit all humanity at G20 summit",
+   "link": "https://news.cgtn.com/news/2026-12-16/China-calls-for-making-innovation-benefit-all-humanity-at-G20-summit-1SUTCWAGbTi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T03:53:51.000Z",
+   "summary": "China calls for making innovation benefit all humanity at G20 summit",
+   "regions": []
+  },
+  {
    "title": "【地震 M3.4】231 km SE of Chiniak, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuxedx",
    "source": "USGS地震台网",
@@ -2869,6 +3081,14 @@
    ]
   },
   {
+   "title": "Full text of President Xi's remarks at Session II of 21st G20 Summit",
+   "link": "https://news.cgtn.com/news/2026-12-16/Full-text-of-President-Xi-s-remarks-at-Session-II-of-21st-G20-Summit-1SUJ9C1FTqg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T03:45:30.000Z",
+   "summary": "Chinese President Xi Jinping on Tuesday delivered a speech at the second session of the 21st G20 Summit in Miami under t…",
+   "regions": []
+  },
+  {
    "title": "【地震 M4.3】south of the Fiji Islands",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gw",
    "source": "USGS地震台网",
@@ -2878,6 +3098,14 @@
     "斐济",
     "亚太"
    ]
+  },
+  {
+   "title": "Key takeaways: Xi's remarks on energy, innovation on second day of G20",
+   "link": "https://news.cgtn.com/news/2026-12-16/Key-takeaways-Xi-s-remarks-on-energy-innovation-on-second-day-of-G20-1SUElUMC2ha/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T03:40:36.000Z",
+   "summary": "Chinese President Xi Jinping on Tuesday called for enhancing global energy cooperation and building a clean and beautifu…",
+   "regions": []
   },
   {
    "title": "全球首艘风帆助力甲醇双燃料32.5万吨矿砂船交付",
@@ -2896,6 +3124,14 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "Chinese envoy to UN calls for inclusive, equitable AI governance",
+   "link": "https://news.cgtn.com/news/2026-12-16/Chinese-envoy-to-UN-calls-for-inclusive-equitable-AI-governance-1SUHVpC29tC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T03:33:15.000Z",
+   "summary": "The Group of Friends of Global Governance on Tuesday called for inclusive and equitable artificial intelligence (AI) gov…",
+   "regions": []
   },
   {
    "title": "绍伊古倡议金砖上合建立资源储备，专家：全球南方国家应打破西方主导格局",
@@ -2965,6 +3201,22 @@
    "regions": [
     "亚太"
    ]
+  },
+  {
+   "title": "Doral Declaration released at 21st G20 Summit",
+   "link": "https://news.cgtn.com/news/2026-12-16/Doral-Declaration-released-at-21st-G20-Summit-1SUPqJFHl0k/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T03:20:56.000Z",
+   "summary": "The Doral Declaration was released on Tuesday at the 21st G20 Summit.",
+   "regions": []
+  },
+  {
+   "title": "China calls for strengthening global energy cooperation at G20 summit",
+   "link": "https://news.cgtn.com/news/2026-12-16/China-calls-for-strengthening-global-energy-cooperation-at-G20-summit-1SUQThvpY9q/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-16T03:20:10.000Z",
+   "summary": "At the G20 summit's session on \"Energy Abundance,\" China proposed stronger cooperation on energy accessibility, security…",
+   "regions": []
   },
   {
    "title": "“错误不能重演” 日本和平人士走进七三一部队遗址",
@@ -3290,6 +3542,17 @@
    "regions": []
   },
   {
+   "title": "Mainland: 'Taiwan independence' and cross-Strait peace incompatible",
+   "link": "https://news.cgtn.com/news/2026-12-16/Mainland-Taiwan-independence-and-cross-Strait-peace-incompatible-1SVp53CRx1C/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T11:46:15.000Z",
+   "summary": "Mainland: 'Taiwan independence' and cross-Strait peace incompatible",
+   "regions": [
+    "台湾",
+    "台海"
+   ]
+  },
+  {
    "title": "国台办发布会聚焦“双城论坛”、台艺文人士大陆参会受威胁等热点",
    "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749917.shtml",
    "source": "中新网中国",
@@ -3299,6 +3562,18 @@
     "台海",
     "北京",
     "上海"
+   ]
+  },
+  {
+   "title": "China's homegrown C919 to begin regular flights between Shanghai-Macao",
+   "link": "https://news.cgtn.com/news/2026-12-16/China-s-homegrown-C919-to-begin-regular-flights-between-Shanghai-Macao-1SVdi3SwWS4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T11:22:27.000Z",
+   "summary": "China's homegrown C919 to begin regular flights between Shanghai-Macao",
+   "regions": [
+    "中国",
+    "亚太",
+    "澳门"
    ]
   },
   {
@@ -3401,6 +3676,17 @@
    ]
   },
   {
+   "title": "Mainland vows firm response if 'Taiwan independence' crosses red line",
+   "link": "https://news.cgtn.com/news/2026-12-16/-Mainland-vows-firm-response-if-Taiwan-independence-crosses-red-line-1SUUNdKWfW8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T06:40:00.000Z",
+   "summary": "A Chinese mainland spokesperson on Wednesday warned that the mainland will take resolute measures and deal a crushing bl…",
+   "regions": [
+    "台湾",
+    "台海"
+   ]
+  },
+  {
    "title": "Hong Kong briefing highlights CPC plenum spirit",
    "link": "https://news.cgtn.com/news/2026-12-16/Hong-Kong-briefing-highlights-CPC-plenum-spirit-1STJIRCENtS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
    "source": "CGTN中国",
@@ -3470,6 +3756,25 @@
    "source": "中新网社会",
    "time": "2026-12-16T23:06:18.000Z",
    "summary": "雨雪冰冻来袭 这些风险需警惕！| 气象灾害防御明白卡",
+   "regions": []
+  },
+  {
+   "title": "Flying drones is a popular hobby for many Chinese kids",
+   "link": "https://newsus.cgtn.com/news/2026-12-17/Flying-drones-is-a-popular-hobby-for-many-Chinese-kids--1SW1owBJl9m/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T20:02:44.000Z",
+   "summary": "Many children in China are starting to learn to drone technology at a young age. Flying drones has become a popular hobb…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Xi's new proposals at G20 summit address international concerns: FM",
+   "link": "https://news.cgtn.com/news/2026-12-17/China-promotes-multilateralism-global-growth-through-G20-says-FM-1SVIq3rE0ec/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T17:21:01.000Z",
+   "summary": "Chinese President Xi Jinping attended the 21st G20 summit and put forward a series of new initiatives and proposals in r…",
    "regions": []
   },
   {
@@ -3555,6 +3860,33 @@
    ]
   },
   {
+   "title": "President Xi Jinping leaves Miami after G20 summit",
+   "link": "https://news.cgtn.com/news/2026-12-16/President-Xi-leaves-Miami-after-G20-summit-1SVtS8Uv8GI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T15:00:24.000Z",
+   "summary": "Chinese President Xi Jinping on Wednesday left Miami, the US state of Florida, after attending the 21st G20 Leaders' Sum…",
+   "regions": []
+  },
+  {
+   "title": "Xi's key quotes on building community with shared future in cyberspace",
+   "link": "https://news.cgtn.com/news/2026-12-16/Xi-s-key-quotes-on-building-community-with-shared-future-in-cyberspace-1SVvP3idcHe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T14:46:26.000Z",
+   "summary": "Xi's key quotes on building community with shared future in cyberspace",
+   "regions": []
+  },
+  {
+   "title": "How does China deal with green energy fluctuations?",
+   "link": "https://news.cgtn.com/news/2026-12-16/How-does-China-deal-with-green-energy-fluctuations--1SVkiPTrVM4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T14:25:41.000Z",
+   "summary": "How does China deal with green energy fluctuations?",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "习言道｜中美元首一年四会，一条主线贯穿始终",
    "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750055.shtml",
    "source": "中新网中国",
@@ -3562,6 +3894,28 @@
    "summary": "中新网12月16日电 题：中美元首一年四会，一条主线贯穿始终",
    "regions": [
     "美洲"
+   ]
+  },
+  {
+   "title": "How China's G20 proposals address the energy access gap",
+   "link": "https://news.cgtn.com/news/2026-12-16/How-China-s-G20-proposals-address-the-energy-access-gap-1SVmX7Ll2Ew/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T14:17:48.000Z",
+   "summary": "China's proposals on global energy cooperation place particular emphasis on the needs of developing countries, where lim…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Decoding China's bronze civilization",
+   "link": "https://news.cgtn.com/news/2026-12-16/Decoding-China-s-bronze-civilization-1SVyikfcyd2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T14:15:32.000Z",
+   "summary": "Decoding China's bronze civilization",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -3845,6 +4199,14 @@
    ]
   },
   {
+   "title": "Premier Li urges efforts to advance comprehensive rural revitalization",
+   "link": "https://news.cgtn.com/news/2026-12-16/Premier-Li-urges-efforts-to-advance-comprehensive-rural-revitalization-1SVuz2Q7RHW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T12:43:58.000Z",
+   "summary": "Chinese Premier Li Qiang has emphasized advancing work related to agriculture, rural areas and farmers as part of the br…",
+   "regions": []
+  },
+  {
    "title": "青海构建两级联动示范体系 探索高原城市更新路径",
    "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749969.shtml",
    "source": "中新网社会",
@@ -4044,6 +4406,14 @@
    "source": "中新网中国",
    "time": "2026-12-16T11:27:28.000Z",
    "summary": "中新社记者 孙秋霞",
+   "regions": []
+  },
+  {
+   "title": "Xi stresses fostering virtue, nurturing youth through education",
+   "link": "https://news.cgtn.com/news/2026-12-16/Xi-stresses-fostering-virtue-through-education-1SVlYUV6e8U/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T11:13:27.000Z",
+   "summary": "Chinese President Xi Jinping has underscored efforts to foster virtue through education in the new era and nurture a new…",
    "regions": []
   },
   {
@@ -4337,11 +4707,46 @@
    ]
   },
   {
+   "title": "When ice meets water on Qinghai Lake",
+   "link": "https://news.cgtn.com/news/2026-12-16/When-ice-meets-water-on-Qinghai-Lake--1SVcPFMsWT6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T09:28:49.000Z",
+   "summary": "When ice meets water on Qinghai Lake",
+   "regions": []
+  },
+  {
+   "title": "First Wi-Fi equipped C919 delivered to China Eastern Airlines",
+   "link": "https://news.cgtn.com/news/2026-12-16/First-Wi-Fi-equipped-C919-delivered-to-China-Eastern-Airlines-1SVc2bkERt6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T09:24:35.000Z",
+   "summary": "First Wi-Fi equipped C919 delivered to China Eastern Airlines",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Folk contemporary: Chinese dance meets the world",
+   "link": "https://news.cgtn.com/news/2026-12-16/Folk-contemporary-Chinese-dance-meets-the-world-1SVfthP4Ln2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T09:23:48.000Z",
+   "summary": "What happens when a centuries-old Chinese dance's breath and movement steps onto one of New York’s most revered dance st…",
+   "regions": []
+  },
+  {
    "title": "时政新闻眼丨G20峰会首日，习近平为“全球增长”开良方",
    "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749809.shtml",
    "source": "中新网中国",
    "time": "2026-12-16T09:21:59.000Z",
    "summary": "当地时间12月14日上午，伴随迈阿密和煦的海风，二十国集团(G20)领导人第二十一次峰会拉开帷幕。",
+   "regions": []
+  },
+  {
+   "title": "Earthquake survivor: 'Our house collapsed, but rescue came very fast'",
+   "link": "https://news.cgtn.com/news/2026-12-16/Earthquake-survivor-Our-house-collapsed-but-rescue-came-very-fast--1SVbqfZhjCo/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T09:21:27.000Z",
+   "summary": "Earthquake survivor: 'Our house collapsed, but rescue came very fast'",
    "regions": []
   },
   {
@@ -4355,11 +4760,32 @@
    ]
   },
   {
+   "title": "China ready to lift cooperation with Algeria to new level",
+   "link": "https://news.cgtn.com/news/2026-12-16/China-ready-to-lift-cooperation-with-Algeria-to-new-level-1SUXoIjisG4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T09:13:19.000Z",
+   "summary": "China is ready to work with Algeria to elevate bilateral cooperation in various fields to a new level under the guidance…",
+   "regions": [
+    "中国",
+    "亚太",
+    "阿尔及利亚",
+    "非洲"
+   ]
+  },
+  {
    "title": "多地探索老旧小区自主更新、原拆原建 告别“老破小” 原地住新房",
    "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749815.shtml",
    "source": "中新网社会",
    "time": "2026-12-16T09:12:18.000Z",
    "summary": "多地探索老旧小区自主更新、原拆原建",
+   "regions": []
+  },
+  {
+   "title": "Chinese mainland to share new airport in Xiamen with Kinmen",
+   "link": "https://news.cgtn.com/news/2026-12-16/Chinese-mainland-to-share-new-airport-in-Xiamen-with-Kinmen-1SVaBzIlpM4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T09:07:48.000Z",
+   "summary": "Chinese mainland to share new airport in Xiamen with Kinmen",
    "regions": []
   },
   {
@@ -4476,6 +4902,17 @@
    ]
   },
   {
+   "title": "G20: China calls for deeper global sci-tech cooperation for all",
+   "link": "https://news.cgtn.com/news/2026-12-16/G20-China-calls-for-deeper-global-sci-tech-cooperation-for-all--1SUArMz6iwU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T08:46:21.000Z",
+   "summary": "G20: China calls for deeper global sci-tech cooperation for all",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "全国首个全流程智能执法辅助系统在穗上线",
    "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749793.shtml",
    "source": "中新网社会",
@@ -4569,6 +5006,14 @@
    ]
   },
   {
+   "title": "A scroll that carries more than words — it carries friendship",
+   "link": "https://news.cgtn.com/news/2026-12-16/A-scroll-that-carries-more-than-words-it-carries-friendship-1SV9PFJDRXG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T08:18:39.000Z",
+   "summary": "A scroll that carries more than words — it carries friendship",
+   "regions": []
+  },
+  {
    "title": "2026中国新媒体大会在浙江杭州开幕",
    "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749766.shtml",
    "source": "中新网社会",
@@ -4620,6 +5065,158 @@
    "regions": [
     "武汉"
    ]
+  },
+  {
+   "title": "'Once Upon a Time in the Middle East' joins Oscar shortlist",
+   "link": "https://news.cgtn.com/news/2026-12-16/-Once-Upon-a-Time-in-the-Middle-East-joins-Oscar-shortlist-1SV7KFH2ZfG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T07:22:28.000Z",
+   "summary": "Chinese film \"Once Upon a Time in the Middle East\" was named among the 15 films in the Best International Feature Film c…",
+   "regions": []
+  },
+  {
+   "title": "Drigu Tso Lake: The jewel of Xizang's southern grasslands",
+   "link": "https://news.cgtn.com/news/2026-12-16/Drigu-Tso-Lake-The-jewel-of-Xizang-s-southern-grasslands-1SUWHTFO21q/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T07:17:26.000Z",
+   "summary": "Nestled at an altitude of roughly 4,600 meters, Drigu Tso Lake, also known as Zhegu Lake, is a mesmerizing lake in Comai…",
+   "regions": []
+  },
+  {
+   "title": "CGTN Within the Turning Tide Poster: New Momentum, Complete Chain",
+   "link": "https://news.cgtn.com/news/2026-12-16/CGTN-Within-the-Turning-Tide-Poster-New-Momentum-Complete-Chain-1SV2TXEdWYo/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T06:18:10.000Z",
+   "summary": "CGTN Documentary has launched a series of new-media products in conjunction with its three-episode documentary Within th…",
+   "regions": []
+  },
+  {
+   "title": "China defeats Iran to regain mixed team taekwondo world cup title",
+   "link": "https://news.cgtn.com/news/2026-12-16/China-defeats-Iran-to-regain-mixed-team-taekwondo-world-cup-title-1SUMRrt2JZC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T06:07:27.000Z",
+   "summary": "China defeats Iran to regain mixed team taekwondo world cup title",
+   "regions": [
+    "伊朗",
+    "中东",
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "30 days to go until the start of the 2027 Changchun Winter Universiade",
+   "link": "https://news.cgtn.com/news/2026-12-16/30-days-to-go-until-the-start-of-the-2027-Changchun-Winter-Universiade-1SUMlqHthWE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T06:06:24.000Z",
+   "summary": "30 days to go until the start of the 2027 Changchun Winter Universiade",
+   "regions": []
+  },
+  {
+   "title": "Cats vs. migratory birds: Who's watching whom?",
+   "link": "https://news.cgtn.com/news/2026-12-16/Cats-vs-migratory-birds-Who-s-watching-whom--1SUYbdTz8Uo/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T05:33:56.000Z",
+   "summary": "Cats vs. migratory birds: Who's watching whom?",
+   "regions": []
+  },
+  {
+   "title": "Experts: Global development challenges call for stronger cooperation",
+   "link": "https://news.cgtn.com/news/2026-12-16/Experts-Global-development-challenges-call-for-stronger-cooperation-1STSfMDpPNK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T05:30:08.000Z",
+   "summary": "Experts: Global development challenges call for stronger cooperation",
+   "regions": []
+  },
+  {
+   "title": "Full text of President Xi's remarks at Session III of 21st G20 summit",
+   "link": "https://news.cgtn.com/news/2026-12-16/Full-text-of-President-Xi-s-remarks-at-Session-III-of-21st-G20-summit-1SUOxayKQes/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T05:16:35.000Z",
+   "summary": "Chinese President Xi Jinping on Tuesday delivered a speech at the third session of the 21st G20 summit in Miami under th…",
+   "regions": []
+  },
+  {
+   "title": "Chinese mainland supports Kinmen sharing Xiamen's new airport",
+   "link": "https://news.cgtn.com/news/2026-12-16/Chinese-mainland-supports-Kinmen-sharing-Xiamen-s-new-airport-1SUUx8h5bzO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T05:05:01.000Z",
+   "summary": "The Chinese mainland supports Kinmen sharing the use of a new airport in the coastal city of Xiamen, a mainland spokespe…",
+   "regions": []
+  },
+  {
+   "title": "China Tech Weekly: Airshow China, compressed-air storage, AI model",
+   "link": "https://news.cgtn.com/news/2026-12-16/China-Tech-Weekly-Airshow-China-compressed-air-storage-AI-model-1SUROt5Njva/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T04:46:01.000Z",
+   "summary": "China Tech Weekly: Airshow China, compressed-air storage, AI model",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Gansu quake-hit area shifts focus to winter resettlement",
+   "link": "https://news.cgtn.com/news/2026-12-16/Gansu-quake-hit-area-shifts-focus-to-winter-resettlement-1SUFDblvJug/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T04:41:59.000Z",
+   "summary": "Gansu quake-hit area shifts focus to winter resettlement",
+   "regions": []
+  },
+  {
+   "title": "Safety in China: Feeling safe, even after dark",
+   "link": "https://news.cgtn.com/news/2026-12-16/Safety-in-China-Feeling-safe-even-after-dark-1SUUJ2TU1Co/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T04:34:32.000Z",
+   "summary": "CGTN's Ioana Gomoi and Daniel Boar, a former Romanian deputy-mayor, explore what it feels like to live in Beijing and ex…",
+   "regions": [
+    "中国",
+    "亚太",
+    "罗马尼亚",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "Chinese deep-sea drilling system sets record in Pacific sea trial",
+   "link": "https://news.cgtn.com/news/2026-12-16/Chinese-deep-sea-drilling-system-sets-record-in-Pacific-sea-trial-1SUPMK3w1oY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T04:01:55.000Z",
+   "summary": "A Chinese-developed seabed drilling system has set a world record for ultra-deep-water geological drilling, reaching a w…",
+   "regions": [
+    "太平洋",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Full text of President Xi's remarks at Session II of 21st G20 Summit",
+   "link": "https://news.cgtn.com/news/2026-12-16/Full-text-of-President-Xi-s-remarks-at-Session-II-of-21st-G20-Summit-1SUJ9C1FTqg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T03:45:30.000Z",
+   "summary": "Chinese President Xi Jinping on Tuesday delivered a speech at the second session of the 21st G20 Summit in Miami under t…",
+   "regions": []
+  },
+  {
+   "title": "Key takeaways: Xi's remarks on energy, innovation on second day of G20",
+   "link": "https://news.cgtn.com/news/2026-12-16/Key-takeaways-Xi-s-remarks-on-energy-innovation-on-second-day-of-G20-1SUElUMC2ha/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T03:40:36.000Z",
+   "summary": "Chinese President Xi Jinping on Tuesday called for enhancing global energy cooperation and building a clean and beautifu…",
+   "regions": []
+  },
+  {
+   "title": "Chinese envoy to UN calls for inclusive, equitable AI governance",
+   "link": "https://news.cgtn.com/news/2026-12-16/Chinese-envoy-to-UN-calls-for-inclusive-equitable-AI-governance-1SUHVpC29tC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T03:33:15.000Z",
+   "summary": "The Group of Friends of Global Governance on Tuesday called for inclusive and equitable artificial intelligence (AI) gov…",
+   "regions": []
+  },
+  {
+   "title": "Trailer | The Other Side of the Mountain",
+   "link": "https://news.cgtn.com/news/2026-12-16/Trailer-The-Other-Side-of-the-Mountain-1SUG6UdUWmQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T03:25:07.000Z",
+   "summary": "Trailer | The Other Side of the Mountain",
+   "regions": []
   },
   {
    "title": "China's vision for a world of shared energy abundance at the G20",
@@ -4987,6 +5584,14 @@
    ]
   },
   {
+   "title": "Embracing the Future: A post-90s boss reviving an old Chinese factory",
+   "link": "https://news.cgtn.com/news/2026-12-16/Embracing-the-Future-A-post-90s-boss-reviving-an-old-Chinese-factory-1SVkiBC734Q/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T10:50:21.000Z",
+   "summary": "Having studied finance abroad and spent time working as a consultant in Beijing, he made the surprising choice of headin…",
+   "regions": []
+  },
+  {
    "title": "封关一年，海南安全服务保障科考船出海超2000航次",
    "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749891.shtml",
    "source": "中新网滚动",
@@ -5032,6 +5637,14 @@
    "source": "中新网滚动",
    "time": "2026-12-16T09:47:28.000Z",
    "summary": "财政部、海关总署、税务总局近日联合发布公告，自2027年1月1日起，将对小汽车、摩托车、游艇、其他贵重首饰和珠宝玉石、烟花爆竹5个品目的消费税征收环节进行调整。消息一出，不少人的第一反应是，税从生产端挪到零售端，东西会不会变贵？据专家分析，…",
+   "regions": []
+  },
+  {
+   "title": "Business to G20: Keep trade open, reject protectionism",
+   "link": "https://news.cgtn.com/news/2026-12-16/Business-to-G20-Keep-trade-open-reject-protectionism-1SV5kXepk2Y/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T09:47:21.000Z",
+   "summary": "Business to G20: Keep trade open, reject protectionism",
    "regions": []
   },
   {
@@ -5203,6 +5816,17 @@
    "regions": []
   },
   {
+   "title": "What happens to soybeans imported into China?",
+   "link": "https://news.cgtn.com/news/2026-12-16/What-happens-to-soybeans-imported-into-China--1SV55VDtCz6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T08:14:52.000Z",
+   "summary": "What happens to soybeans imported into China?",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "巨型风电叶片出海 陆海联通畅达",
    "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749764.shtml",
    "source": "中新网财经",
@@ -5326,7 +5950,23 @@
    "time": "2026-12-16T06:01:14.000Z",
    "summary": "中新网珠海12月16日电 (记者 孙秋霞)走进格力电器金湾智能制造工厂，一条480米长的空调外机总装线上，86个自动化工位同步运转，1000余台自研智能装备协同作业。工业大脑智慧中心屏幕上，订单流、信息流、物流、资金流实时跳动，一个订单从生…",
    "regions": []
+  },
+  {
+   "title": "Xi Jinping's key quotes on energy at Session II of G20 summit in Miami",
+   "link": "https://news.cgtn.com/news/2026-12-16/Xi-Jinping-s-key-quotes-on-energy-at-Session-II-of-G20-summit-in-Miami-1SUNr9Ec4Uw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T05:25:56.000Z",
+   "summary": "Chinese President Xi Jinping on Tuesday delivered an important speech, focused on energy, at the second session of the 2…",
+   "regions": []
+  },
+  {
+   "title": "Xi Jinping's key quotes on innovation at G20 summit in Miami",
+   "link": "https://news.cgtn.com/news/2026-12-16/Xi-Jinping-s-key-quotes-on-innovation-at-G20-summit-in-Miami-1SUSSZW4L0A/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-16T05:24:51.000Z",
+   "summary": "Chinese President Xi Jinping on Tuesday delivered an important speech at Session III of the 21st G20 summit in Miami, th…",
+   "regions": []
   }
  ],
- "updatedAt": "2026-12-17T01:30:01.715Z"
+ "updatedAt": "2026-12-17T07:42:30.465Z"
 }
