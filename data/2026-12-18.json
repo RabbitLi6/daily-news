@@ -2,6 +2,54 @@
  "date": "2026-12-18",
  "tech": [
   {
+   "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+   "link": "https://www.ithome.com/1/044/345.htm",
+   "source": "IT之家",
+   "time": "2026-12-18T16:46:18.000Z",
+   "summary": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。 该模型定价与上下文配置如下： 输入：每百万 Tokens 1.5 美元 （IT…",
+   "regions": []
+  },
+  {
+   "title": "Epic 喜加一：《速速上菜！》游戏免费领取",
+   "link": "https://www.ithome.com/1/044/344.htm",
+   "source": "IT之家",
+   "time": "2026-12-18T16:05:11.000Z",
+   "summary": "IT之家 12 月 19 日消息，Epic 今日送出的游戏是《速速上菜！》，限免截至 12 月 20 日 0:00。 领取链接： 《速速上菜！》 IT之家附《速速上菜！》游戏简介： 快拉上你的“最佳损友”来《速速上菜》开餐厅啦！ 速速上菜！…",
+   "regions": []
+  },
+  {
+   "title": "华为鸿蒙 HarmonyOS 7.0.0（API 26.0.0/1）设备量占比突破 90%",
+   "link": "https://www.ithome.com/1/044/343.htm",
+   "source": "IT之家",
+   "time": "2026-12-18T16:01:03.000Z",
+   "summary": "IT之家 12 月 19 日消息，华为开发者官网昨日更新了存量设备 API 版本使用数量参考（数据约 15 天进行一次更新，开发者可根据占比来为应用合理定义需要兼容的 API 版本）。 截至 2026 年 12 月 16 日，Harmony…",
+   "regions": []
+  },
+  {
+   "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
+   "link": "https://www.ithome.com/1/044/341.htm",
+   "source": "IT之家",
+   "time": "2026-12-18T15:16:18.000Z",
+   "summary": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了此前已发布的多语言情感语音模型 IndexTTS 2.5，该模型的训练基于华为昇腾 NPU 实现。 该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、…",
+   "regions": []
+  },
+  {
+   "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
+   "link": "https://www.ithome.com/1/044/340.htm",
+   "source": "IT之家",
+   "time": "2026-12-18T15:13:06.000Z",
+   "summary": "IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告， 92% 的欧洲受访者认为应主动放缓 AI 发展速度 ，先落地社…",
+   "regions": []
+  },
+  {
+   "title": "OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台",
+   "link": "https://www.ithome.com/1/044/339.htm",
+   "source": "IT之家",
+   "time": "2026-12-18T15:12:55.000Z",
+   "summary": "IT之家 12 月 18 日消息，OpenCode 母公司 Anomaly 今日宣布推出免费 PDF 阅读与编辑工具 Darkline 并开源，支持 macOS、Windows、Linux 和 Web 平台，同时提供命令行工具（CLI）和 …",
+   "regions": []
+  },
+  {
    "title": "地平线星空 Starry 6P 舱驾融合芯片与咖咖虾量产落地，全新风云 T9L 全球首搭",
    "link": "https://www.ithome.com/1/044/338.htm",
    "source": "IT之家",
@@ -1332,6 +1380,298 @@
  ],
  "world": [
   {
+   "title": "【地震 M5.5】central Mid-Atlantic Ridge",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
+   "source": "USGS地震台网",
+   "time": "2026-12-18T19:42:55.555Z",
+   "summary": "美国地质调查局官方监测：central Mid-Atlantic Ridge发生 5.5 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "专家：欧洲不太可能有能力对俄罗斯开战",
+   "link": "https://sputniknews.cn/20261219/1074732129.html",
+   "source": "卫星社中文",
+   "time": "2026-12-18T19:31:14.000Z",
+   "summary": "美国国防部前高级安全政策分析师迈克尔·马卢夫向俄罗斯卫星通讯社表示，尽管欧洲精英已明确表示想与俄罗斯开战，但他们的国家经济“濒临衰退”，民众对这样的冲突也缺乏意愿。",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄阿穆尔天然气化工综合体正继续推进2027年投产筹备工作",
+   "link": "https://sputniknews.cn/20261219/1074725588.html",
+   "source": "卫星社中文",
+   "time": "2026-12-18T19:01:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月18日电 据俄罗斯阿穆尔天然气化工综合体消息，该综合体正继续为2027年投产进行筹备工作，已完成‌气相聚乙烯装置挤出设备的测试。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "刘慈欣小说《三体》首个直译自中文原著的俄语版本将在俄罗斯发布",
+   "link": "https://sputniknews.cn/20261219/1074728228.html",
+   "source": "卫星社中文",
+   "time": "2026-12-18T18:32:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月18日电 俄罗斯出版集团Eksmo总经理叶夫根尼·卡皮耶夫在莫斯科举行的新闻发布会上接受卫星通讯社采访时表示，12月22日，圣彼得堡将举行刘慈欣小说《三体》首个直译自中文原著的俄语版本发布会。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "梅德韦杰夫：俄未来或建类似“星链”卫星群",
+   "link": "https://sputniknews.cn/20261219/1074731961.html",
+   "source": "卫星社中文",
+   "time": "2026-12-18T18:31:07.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月18日电 俄罗斯联邦安全会议副主席、“统一俄罗斯”党主席德米特里·梅德韦杰夫表示，俄罗斯将在不久的将来建立一个与“星链”能力相当的卫星星座。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.3】south of the Fiji Islands",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u751",
+   "source": "USGS地震台网",
+   "time": "2026-12-18T18:29:01.169Z",
+   "summary": "美国地质调查局官方监测：south of the Fiji Islands发生 4.3 级地震，震源深度 未知。",
+   "regions": [
+    "斐济",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M4.5】123 km WSW of Gorontalo, Indonesia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
+   "source": "USGS地震台网",
+   "time": "2026-12-18T18:03:22.303Z",
+   "summary": "美国地质调查局官方监测：123 km WSW of Gorontalo, Indonesia发生 4.5 级地震，震源深度 未知。",
+   "regions": [
+    "印尼",
+    "亚太"
+   ]
+  },
+  {
+   "title": "伊朗议员：即使在遭受核打击的情况下伊朗皮卡克斯山的设施也不会受损",
+   "link": "https://sputniknews.cn/20261219/1074731505.html",
+   "source": "卫星社中文",
+   "time": "2026-12-18T18:00:00.000Z",
+   "summary": "伊朗议会国家安全与外交政策委员会成员阿拉丁·布鲁杰迪表示，即使在遭受核打击的情况下被美国认为伊朗储存浓缩铀的皮卡克斯山的设施也不会受损。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄国家原子能集团：基辅政权的犯罪行径使扎波罗热核电站局势依然严峻",
+   "link": "https://sputniknews.cn/20261219/1074731624.html",
+   "source": "卫星社中文",
+   "time": "2026-12-18T17:53:31.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月18日电 俄罗斯国家原子能集团公司12月18日表示，基辅政权持续不断的挑衅和犯罪行径使扎波罗热核电站局势依然严峻。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】11 km ESE of Talkeetna, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yzrkjf",
+   "source": "USGS地震台网",
+   "time": "2026-12-18T17:51:17.603Z",
+   "summary": "美国地质调查局官方监测：11 km ESE of Talkeetna, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "普京出席莫斯科大剧院250周年庆祝晚会：精神是俄社会团结基石",
+   "link": "https://sputniknews.cn/20261219/1074731384.html",
+   "source": "卫星社中文",
+   "time": "2026-12-18T17:22:09.000Z",
+   "summary": "莫斯科大剧院250周年庆祝晚会12月18日举行。俄罗斯总统普京在晚会上表示，精神根基是俄罗斯人民团结、社会凝聚力与向心力的基础，俄国防实力以及经济和社会领域的发展能力同样植根于此。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄原子能集团：俄方与国际原子能机构部门间磋商将于12月21日举行",
+   "link": "https://sputniknews.cn/20261219/1074731090.html",
+   "source": "卫星社中文",
+   "time": "2026-12-18T17:20:39.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月18日电 俄罗斯国家原子能集团公司12月18日表示，俄国家原子能集团公司总经理利哈乔夫与国际原子能机构总干事格罗西将于12月21日在加里宁格勒主持召开俄罗斯-国际原子能机构部门间磋商。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "外媒：泽连斯基已不再奢求争取特朗普的青睐",
+   "link": "https://sputniknews.cn/20261219/1074730985.html",
+   "source": "卫星社中文",
+   "time": "2026-12-18T17:12:43.000Z",
+   "summary": "据外媒援引七名知情人士的消息报道，弗拉基米尔·泽连斯基因对改善与美国总统唐纳德·特朗普关系的努力感到失望，在二十国集团（G20）峰会后改变了与特朗普的沟通策略。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.2】12 km SW of Estacion Coahuila, B.C., MX",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591824",
+   "source": "USGS地震台网",
+   "time": "2026-12-18T16:40:36.870Z",
+   "summary": "美国地质调查局官方监测：12 km SW of Estacion Coahuila, B.C., MX发生 3.2 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M2.8】9 km NE of Gilroy, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480211",
+   "source": "USGS地震台网",
+   "time": "2026-12-18T16:36:57.590Z",
+   "summary": "美国地质调查局官方监测：9 km NE of Gilroy, CA发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "胡塞武装表示已对沙特阿拉伯的石油和能源设施发动一系列袭击",
+   "link": "https://sputniknews.cn/20261219/1074730599.html",
+   "source": "卫星社中文",
+   "time": "2026-12-18T16:20:00.000Z",
+   "summary": "胡塞武装控制的萨巴通讯社报道，也门“安萨尔真主”运动（胡塞武装）袭击了沙特的五处石油、能源和军事基础设施。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "中国就日本“安保三文件”涉华表述向日方提出严正交涉",
+   "link": "https://sputniknews.cn/20261219/1074730823.html",
+   "source": "卫星社中文",
+   "time": "2026-12-18T16:16:53.000Z",
+   "summary": "中国外交部周五发布消息称，针对日本政府日前通过的安保三文件中的涉华表述，中方已向日方提出严正交涉。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M2.9】77 km N of San Juan, Puerto Rico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541793",
+   "source": "USGS地震台网",
+   "time": "2026-12-18T16:14:50.740Z",
+   "summary": "美国地质调查局官方监测：77 km N of San Juan, Puerto Rico发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "波多黎各",
+    "拉美"
+   ]
+  },
+  {
+   "title": "俄军总参谋长：于俄边境- 30天、30万人集群 北约为此在做准备",
+   "link": "https://sputniknews.cn/20261219/1074730711.html",
+   "source": "卫星社中文",
+   "time": "2026-12-18T16:12:42.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月18日电 俄罗斯联邦武装力量总参谋长格拉西莫夫表示，北约新的战备体系规定，要有能力在1个月内于俄罗斯边境附近组建一支最高30万人的部队集群。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "韩国强烈抗议日本新版安保文件有关独岛主张",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751441.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-18T16:03:34.000Z",
+   "summary": "中新社首尔12月19日电 (记者 金旭)韩国外交部当地时间18日强烈抗议日本通过新版“安保三文件”有关独岛(日本称“竹岛”)主权的不当主张，强调日本的防卫与安保政策应坚持和平宪法精神，朝着有助于维护地区和平与稳定的方向推进。",
+   "regions": [
+    "朝鲜半岛",
+    "亚太"
+   ]
+  },
+  {
+   "title": "俄人民阵线：60%以上的印度和中国两国公民希望来俄罗斯旅游",
+   "link": "https://sputniknews.cn/20261219/1074729519.html",
+   "source": "卫星社中文",
+   "time": "2026-12-18T16:00:00.000Z",
+   "summary": "俄罗斯人民阵线记录显示，邻国和远邻国家对俄罗斯旅游表现出浓厚的兴趣。俄罗斯人民阵线执行委员会主席米哈伊尔·库兹涅佐夫表示，在接受民意调查的印度和中国两国公民中，有65%的人希望到俄罗斯旅游。",
+   "regions": [
+    "俄乌",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】15 km NNW of Old Harbor, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yznpep",
+   "source": "USGS地震台网",
+   "time": "2026-12-18T15:56:54.514Z",
+   "summary": "美国地质调查局官方监测：15 km NNW of Old Harbor, Alaska发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "塞尔维亚军工厂爆炸事故遇难人数上升至16人",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751440.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-18T15:50:31.000Z",
+   "summary": "当地时间12月18日，塞尔维亚看守政府内务部紧急情况管理部门负责人卢卡·乔希奇在紧急情况指挥部会议上通报称，塞尔维亚军工厂爆炸事故遇难人数上升至16人。",
+   "regions": []
+  },
+  {
+   "title": "中方回应日本通过新版“安保三文件”：坚决反对，已提出严正交涉",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-18/10751439.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-18T15:45:39.000Z",
+   "summary": "中新社北京12月18日电 针对日本政府通过新版“安保三文件”，中国外交部发言人18日答记者问时表示，中方对此强烈不满、坚决反对，已向日方提出严正交涉。",
+   "regions": [
+    "亚太",
+    "北京"
+   ]
+  },
+  {
+   "title": "普京12月22日将在圣彼得堡出席欧亚经济委员会最高理事会会议",
+   "link": "https://sputniknews.cn/20261218/1074730500.html",
+   "source": "卫星社中文",
+   "time": "2026-12-18T15:45:29.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月18日电 克里姆林宫新闻处表示，俄罗斯总统普京12月22日将在圣彼得堡出席欧亚经济委员会最高理事会会议，此次会议将由哈萨克斯坦总统托卡耶夫主持。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "基辅政权正在效仿日本军国主义者对人施以酷刑并进行人体医学实验",
+   "link": "https://sputniknews.cn/20261218/1074730127.html",
+   "source": "卫星社中文",
+   "time": "2026-12-18T15:38:09.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月18日电 乌克兰新纳粹分子罪行国际公开法庭主席、特别军事行动历史中心主任马克西姆·格里戈里耶夫表示，乌克兰政权在暴行、杀戮、酷刑以及针对包括妇女和儿童在内的人群进行医学实验等方面，正在效仿日本军国主义者的做法。",
+   "regions": [
+    "俄乌",
+    "亚太"
+   ]
+  },
+  {
+   "title": "俄外交部：俄方将就美国在日本部署导弹武器向华盛顿提出交涉",
+   "link": "https://sputniknews.cn/20261218/1074730029.html",
+   "source": "卫星社中文",
+   "time": "2026-12-18T15:37:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月18日电 俄罗斯外交部发言人扎哈罗娃表示，莫斯科将就美国在日本部署导弹武器一事公开向华盛顿提出交涉。",
+   "regions": [
+    "俄乌",
+    "美洲",
+    "亚太"
+   ]
+  },
+  {
+   "title": "哈萨克斯坦应对原核试验场遗留问题获联大决议支持",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751438.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-18T15:33:16.000Z",
+   "summary": "中新社阿斯塔纳12月18日电 (记者 单璐)哈萨克斯坦外交部18日发布消息称，联合国大会于当地时间17日通过了关于该国塞米巴拉金斯克地区恢复与发展问题的决议。这是自1997年联大在哈方倡议下通过首项相关决议以来，第12次就该地区通过决议。",
+   "regions": []
+  },
+  {
    "title": "北约借助冲突在大欧亚地区周边制造不稳定地带",
    "link": "https://sputniknews.cn/20261218/1074728343.html",
    "source": "卫星社中文",
@@ -1351,6 +1691,17 @@
    "summary": "俄罗斯卫星通讯社莫斯科12月18日电 俄罗斯鞑靼斯坦共和国投资发展署署长米努林娜在“中国（山东）—上合组织国家推动地方经贸合作圆桌（视频）会”上表示，鞑靼斯坦共和国向中国山东省企业家提议就18个行业方向183个联合投资项目开展合作。",
    "regions": [
     "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】129 km NE of Chalkyitsik, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72t",
+   "source": "USGS地震台网",
+   "time": "2026-12-18T15:07:02.453Z",
+   "summary": "美国地质调查局官方监测：129 km NE of Chalkyitsik, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -2368,6 +2719,17 @@
    ]
   },
   {
+   "title": "【地震 M3.4】283 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyumwh",
+   "source": "USGS地震台网",
+   "time": "2026-12-18T06:24:21.494Z",
+   "summary": "美国地质调查局官方监测：283 km ESE of Attu Station, Alaska发生 3.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "日本民众在首相官邸前举行抗议集会 反对修订“安保三文件”",
    "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750961.shtml",
    "source": "中新网国际",
@@ -2486,6 +2848,28 @@
    "summary": "俄罗斯卫星通讯社莫斯科12月18日电 俄罗斯国家技术集团旗下“高精度综合体”控股公司发言人表示，“野牛”（Zubr）空中目标毁伤系统最远可击落1公里外的敌方无人机。",
    "regions": [
     "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】23 km ENE of Honaunau-Napoopoo, Hawaii",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75086302",
+   "source": "USGS地震台网",
+   "time": "2026-12-18T04:12:15.720Z",
+   "summary": "美国地质调查局官方监测：23 km ENE of Honaunau-Napoopoo, Hawaii发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国夏威夷",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.9】19 km SSE of Waimea, Hawaii",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv74000269",
+   "source": "USGS地震台网",
+   "time": "2026-12-18T04:12:15.360Z",
+   "summary": "美国地质调查局官方监测：19 km SSE of Waimea, Hawaii发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国夏威夷",
+    "美洲"
    ]
   },
   {
@@ -3183,6 +3567,27 @@
   }
  ],
  "cn": [
+  {
+   "title": "我国成功发射遥感五十号05星",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751444.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-18T18:07:04.000Z",
+   "summary": "新华社太原12月19日电(李国利、李宸)12月19日1时12分，我国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号05星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
+   "regions": [
+    "太原"
+   ]
+  },
+  {
+   "title": "中方回应日本通过新版“安保三文件”：坚决反对，已提出严正交涉",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-18/10751439.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-18T15:45:39.000Z",
+   "summary": "中新社北京12月18日电 针对日本政府通过新版“安保三文件”，中国外交部发言人18日答记者问时表示，中方对此强烈不满、坚决反对，已向日方提出严正交涉。",
+   "regions": [
+    "亚太",
+    "北京"
+   ]
+  },
   {
    "title": "新疆留学生规模较2023年增长3.5倍",
    "link": "https://www.chinanews.com.cn/ydyl/2026/12-18/10751430.shtml",
@@ -5204,5 +5609,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-18T15:33:19.676Z"
+ "updatedAt": "2026-12-18T20:16:30.643Z"
 }
