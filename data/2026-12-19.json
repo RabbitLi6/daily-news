@@ -2,6 +2,62 @@
  "date": "2026-12-19",
  "tech": [
   {
+   "title": "Epic 喜加一：《1000xRESIST》游戏免费领取",
+   "link": "https://www.ithome.com/1/044/633.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T16:05:13.000Z",
+   "summary": "IT之家 12 月 20 日消息，Epic 今日送出的游戏是《1000xRESIST》， 限免截至 12 月 21 日 0:00 。 领取链接： 《1000xRESIST》 IT之家附《1000xRESIST》游戏简介： 《1000xRES…",
+   "regions": []
+  },
+  {
+   "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
+   "link": "https://www.ithome.com/1/044/632.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T15:40:38.000Z",
+   "summary": "12 月 19 日消息，万万没想到， 程序员还没来得及转行学汽修，AI 已经先学会了。 爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等…",
+   "regions": []
+  },
+  {
+   "title": "科乐美 Style 商城遭未授权访问：最多约 224 万条注册信息或外泄，可追溯至 2003 年",
+   "link": "https://www.ithome.com/1/044/631.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T15:33:38.000Z",
+   "summary": "IT之家 12 月 19 日消息，据科乐美数码娱乐 12 月 17 日公告，旗下日本在线商城“科乐美 Style”于 12 月 16 日遭第三方未授权访问，最多约 224 万条 注册信息存在外泄可能。 IT之家从公告获悉，可能涉及的注册信息…",
+   "regions": []
+  },
+  {
+   "title": "《白银之城》就公测问题致歉并发放补偿：送自选五星与抽卡资源，华为鸿蒙适配与云游戏开发中",
+   "link": "https://www.ithome.com/1/044/630.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T15:31:54.000Z",
+   "summary": "IT之家 12 月 19 日消息，《白银之城》官方今日发布致歉信，就游戏上线后的体验问题向玩家道歉，并公布补偿方案与多项优化计划。相关补偿已于 18:00 通过游戏内邮件发放。 此次发放的补偿包括【助手简历集 ·5 星】与【无心谜题集 ·5…",
+   "regions": []
+  },
+  {
+   "title": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵",
+   "link": "https://www.ithome.com/1/044/629.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T15:19:39.000Z",
+   "summary": "IT之家 12 月 19 日消息，特斯拉 CEO 马斯克今日发文称，二手特斯拉的价格正在快速上涨。其猜测，搭载 AI4 系统的 Model S 或 X 最终会超过其新车时的原价，因为它们已不再生产。一辆状况良好的原版特斯拉 Roadster…",
+   "regions": []
+  },
+  {
+   "title": "神舟战神 T10 游戏本新增 i7-13650HX + RTX 5070Ti 配置：16GB 内存 +1TB SSD，首发 10999 元",
+   "link": "https://www.ithome.com/1/044/628.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T15:19:12.000Z",
+   "summary": "IT之家 12 月 19 日消息，神舟电脑京东自营店新上架了一款搭载英特尔酷睿 i7-13650HX 处理器 + RTX 5070Ti 显卡的战神 T10 游戏本，定价为 10999 元。 京东 神舟（HASEE）战神 T10 16 英寸游…",
+   "regions": []
+  },
+  {
+   "title": "NEXON《洛奇英雄传：反抗命运》预告片发布：2027 年 1 月 7 日开启公测",
+   "link": "https://www.ithome.com/1/044/627.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T15:10:11.000Z",
+   "summary": "IT之家 12 月 19 日消息，NEXON 于 12 月 18 日发布了《洛奇英雄传：反抗命运》公测预告片，宣布游戏将于 2027 年 1 月 7 日 11:00 开启公测，持续至 1 月 14 日 16:59，面向 PC 和 PS5 玩…",
+   "regions": []
+  },
+  {
    "title": "我国建成世界最大规模强流质子超导直线加速器，CiADS 超导直线加速器全线真空贯通",
    "link": "https://www.ithome.com/1/044/618.htm",
    "source": "IT之家",
@@ -1148,6 +1204,264 @@
  ],
  "world": [
   {
+   "title": "【地震 M2.6】4 km SSE of Pāhala, Hawaii",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75086972",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T22:08:29.060Z",
+   "summary": "美国地质调查局官方监测：4 km SSE of Pāhala, Hawaii发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国夏威夷",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.5】105 km SSE of Lata, Solomon Islands",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bu",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T21:56:15.341Z",
+   "summary": "美国地质调查局官方监测：105 km SSE of Lata, Solomon Islands发生 4.5 级地震，震源深度 未知。",
+   "regions": [
+    "所罗门群岛",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M3.7】0 km SSE of Santo Domingo, Puerto Rico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bp",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T21:39:26.150Z",
+   "summary": "美国地质调查局官方监测：0 km SSE of Santo Domingo, Puerto Rico发生 3.7 级地震，震源深度 未知。",
+   "regions": [
+    "波多黎各",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M5.8】34 km ESE of Erciş, Turkey",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T21:36:22.332Z",
+   "summary": "美国地质调查局官方监测：34 km ESE of Erciş, Turkey发生 5.8 级地震，震源深度 未知。",
+   "regions": [
+    "土耳其",
+    "中东"
+   ]
+  },
+  {
+   "title": "【地震 M4.7】181 km SSW of Severo-Kuril’sk, Russia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bi",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T20:53:19.061Z",
+   "summary": "美国地质调查局官方监测：181 km SSW of Severo-Kuril’sk, Russia发生 4.7 级地震，震源深度 未知。",
+   "regions": [
+    "俄罗斯",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.2】18 km WNW of Kalkan, Turkey",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bh",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T20:43:15.855Z",
+   "summary": "美国地质调查局官方监测：18 km WNW of Kalkan, Turkey发生 4.2 级地震，震源深度 未知。",
+   "regions": [
+    "土耳其",
+    "中东"
+   ]
+  },
+  {
+   "title": "【地震 M2.9】58 km S of Whites City, New Mexico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yxrret",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T20:08:45.093Z",
+   "summary": "美国地质调查局官方监测：58 km S of Whites City, New Mexico发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "墨西哥",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.2】220 km E of Levuka, Fiji",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b9",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T19:28:57.656Z",
+   "summary": "美国地质调查局官方监测：220 km E of Levuka, Fiji发生 4.2 级地震，震源深度 未知。",
+   "regions": [
+    "斐济",
+    "亚太"
+   ]
+  },
+  {
+   "title": "俄外交部：俄方一年半内已从乌方接回逾5100名被俘人员",
+   "link": "https://sputniknews.cn/20261220/1074739017.html",
+   "source": "卫星社中文",
+   "time": "2026-12-19T18:52:00.000Z",
+   "summary": "俄罗斯外交部无任所大使罗季翁·米罗什尼克表示，过去一年半来，俄方已接回5158名被乌方俘虏的人员。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】94 km N of Yakutat, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b5",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T18:44:32.409Z",
+   "summary": "美国地质调查局官方监测：94 km N of Yakutat, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.5】Kermadec Islands, New Zealand",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b4",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T18:29:59.491Z",
+   "summary": "美国地质调查局官方监测：Kermadec Islands, New Zealand发生 4.5 级地震，震源深度 未知。",
+   "regions": [
+    "新西兰",
+    "亚太"
+   ]
+  },
+  {
+   "title": "法国赛峰集团旗下一处设施起火 现场存放危险物质 火灾已被扑灭造成5人受伤",
+   "link": "https://sputniknews.cn/20261220/1074738892.html",
+   "source": "卫星社中文",
+   "time": "2026-12-19T18:27:00.000Z",
+   "summary": "俄罗斯卫星通讯社巴黎12月19日电 法国下莱茵省省政府表示，法国莫尔赛姆市赛峰集团（Safran）一家航空企业发生的大规模火灾已被扑灭，事故造成5人受伤，该企业内曾存放危险物质。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "罗马尼亚国防部：罗马尼亚在黑海上空击落一架进入其领空的无人机",
+   "link": "https://sputniknews.cn/20261220/1074738789.html",
+   "source": "卫星社中文",
+   "time": "2026-12-19T18:01:00.000Z",
+   "summary": "俄罗斯卫星通讯社基希讷乌12月19日电 罗马尼亚国防部表示，罗马尼亚F-16战斗机在黑海上空击落了一架进入该国领空的无人机。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】8 km WSW of Manhattan Beach, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592392",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T17:31:46.660Z",
+   "summary": "美国地质调查局官方监测：8 km WSW of Manhattan Beach, CA发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "德国政界人士：默茨已成为乌克兰实现和平的最大障碍",
+   "link": "https://sputniknews.cn/20261220/1074738681.html",
+   "source": "卫星社中文",
+   "time": "2026-12-19T17:29:00.000Z",
+   "summary": "德国选择党（AfD）联邦议院党团副主席马库斯·弗龙迈尔表示，以总理弗里德里希·默茨为首的德国政府已成为和平解决乌克兰冲突的最大障碍。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.4】271 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7au",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T17:08:49.681Z",
+   "summary": "美国地质调查局官方监测：271 km ESE of Attu Station, Alaska发生 4.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "朝鲜谴责联合国大会涉朝“人权决议”",
+   "link": "https://sputniknews.cn/20261220/1074738573.html",
+   "source": "卫星社中文",
+   "time": "2026-12-19T16:36:32.000Z",
+   "summary": "朝中社报道，#朝鲜#外务省发言人发表谈话，强烈谴责并坚决反对联合国大会通过的所谓朝鲜人权决议，称其严重侵犯国家尊严和主权，是不可容忍的政治挑衅。",
+   "regions": [
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "法国政府债务2027年将在国内生产总值中占比122% 将达3.8万亿欧元",
+   "link": "https://sputniknews.cn/20261220/1074737382.html",
+   "source": "卫星社中文",
+   "time": "2026-12-19T16:29:00.000Z",
+   "summary": "俄罗斯卫星通讯社巴黎12月19日电 据法国12月19日通过的预算案，法国2027年的政府债务将达到国内生产总值的122%，比此前计划的水平高出13.9个百分点，债务总额可能达到3.8万亿欧元。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.8】7 km SSE of Parkfield, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480661",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T16:23:17.540Z",
+   "summary": "美国地质调查局官方监测：7 km SSE of Parkfield, CA发生 3.8 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "巴黎学生游行遭禁后指责法国当局采取镇压措施",
+   "link": "https://sputniknews.cn/20261219/1074738306.html",
+   "source": "卫星社中文",
+   "time": "2026-12-19T15:59:00.000Z",
+   "summary": "法兰西岛大区高校学生联合组织（Interfac d’Ile-de-France）发表公报，批评法国当局禁止学生在巴黎举行从共和国广场至民族广场的游行，并指责当局采取镇压措施。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】52 km E of Pedro Bay, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbjomx",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T15:56:20.596Z",
+   "summary": "美国地质调查局官方监测：52 km E of Pedro Bay, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "专家：欧洲炒作俄威胁是为政客保权",
+   "link": "https://sputniknews.cn/20261219/1074738406.html",
+   "source": "卫星社中文",
+   "time": "2026-12-19T15:38:25.000Z",
+   "summary": "美国空军退役中校、美国国防部前分析师卡伦·克维亚特科夫斯基向俄罗斯卫星通讯社解释说，欧洲精英之所以不断兜售“俄罗斯即将入侵”的叙事，纯粹是因为“战争和散布恐惧是政客保住权力的工具”。",
+   "regions": [
+    "俄乌",
+    "欧洲",
+    "美洲"
+   ]
+  },
+  {
+   "title": "媒体：孟加拉国一场抗议活动中活动人士与执法人员发生冲突造成3人死亡",
+   "link": "https://sputniknews.cn/20261219/1074738189.html",
+   "source": "卫星社中文",
+   "time": "2026-12-19T15:32:39.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月19日电 孟加拉国《达卡论坛报》报道，孟加拉国前执政党“人民联盟”的成员与执法人员在达卡专区戈巴尔甘杰县发生冲突，造成3人死亡、30多人受伤，该党目前被禁止在孟加拉国开展活动。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】57 km S of Whites City, New Mexico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7aj",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T15:19:09.282Z",
+   "summary": "美国地质调查局官方监测：57 km S of Whites City, New Mexico发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "墨西哥",
+    "美洲"
+   ]
+  },
+  {
    "title": "日本国会前爆发最大规模反政府集会，5万人参加",
    "link": "https://sputniknews.cn/20261219/1074738061.html",
    "source": "卫星社中文",
@@ -1177,6 +1491,28 @@
    "regions": [
     "斐济",
     "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M4.3】132 km N of Lae, Papua New Guinea",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ae",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T14:39:20.993Z",
+   "summary": "美国地质调查局官方监测：132 km N of Lae, Papua New Guinea发生 4.3 级地震，震源深度 未知。",
+   "regions": [
+    "巴布亚新几内亚",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M4.2】61 km WNW of La Ligua, Chile",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ad",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T14:38:21.762Z",
+   "summary": "美国地质调查局官方监测：61 km WNW of La Ligua, Chile发生 4.2 级地震，震源深度 未知。",
+   "regions": [
+    "智利",
+    "拉美"
    ]
   },
   {
@@ -2270,6 +2606,16 @@
   }
  ],
  "cn": [
+  {
+   "title": "“2027立春除夕春节连一块了”上热搜 专家称不罕见",
+   "link": "https://www.chinanews.com.cn/cul/2026/12-19/10751823.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-19T15:27:24.000Z",
+   "summary": "中新网北京12月19日电(记者 上官云)转眼之间，新的一年似乎已近在眼前。近日，“2027立春除夕春节连一块了”登上热搜，有人感叹时光匆匆，也有人期待不久之后的春节。",
+   "regions": [
+    "北京"
+   ]
+  },
   {
    "title": "今天，我们为什么需要社区景点？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751821.shtml",
@@ -4146,5 +4492,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-19T15:19:35.537Z"
+ "updatedAt": "2026-12-19T22:25:34.731Z"
 }
