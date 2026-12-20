@@ -2,6 +2,142 @@
  "date": "2026-12-19",
  "tech": [
   {
+   "title": "中国首个 20% 浓度皮下注射人免疫球蛋白上市：支持居家用药，单次治疗时间缩短至 0.5-2 小时",
+   "link": "https://www.ithome.com/1/044/651.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T23:58:38.000Z",
+   "summary": "IT之家 12 月 20 日消息，据科技日报报道，国产首款 20% 浓度皮下注射人免疫球蛋白于 12 月 19 日上市。 IT之家从报道获悉，该药今年 6 月获得国家药品监督管理局上市许可批准，适用于 2 岁及以上原发性免疫缺陷病（PID）…",
+   "regions": []
+  },
+  {
+   "title": "SpaceX 星舰完成堆叠迎接第 16 次试飞，有望首次实现“筷子”双回收",
+   "link": "https://www.ithome.com/1/044/650.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T23:55:52.000Z",
+   "summary": "IT之家 12 月 20 日消息，在计划于当地时间 12 月 20 日进行的试飞前，SpaceX 星舰已完成堆叠，以完整姿态矗立在发射台上。 Space.com 记者乔什 · 迪纳（Josh Dinner）拍摄的照片显示，当地时间 12 月…",
+   "regions": []
+  },
+  {
+   "title": "OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码",
+   "link": "https://www.ithome.com/1/044/649.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T23:48:39.000Z",
+   "summary": "IT之家 12 月 20 日消息，OpenAI 迄今为止能力最强的 AI 模型才发布一周，人们就已经发现了一些令人不安的用途。从还原被碎纸机粉碎的文件，到在看不到手机屏幕的情况下推断出解锁密码，GPT-6.3 Astra 大幅提升的视觉推理…",
+   "regions": []
+  },
+  {
+   "title": "微软 IIS 漏洞惹祸：美国司法部确认警报系统遭黑客入侵、国务院关停多套系统火速打补丁",
+   "link": "https://www.ithome.com/1/044/648.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T23:38:30.000Z",
+   "summary": "IT之家 12 月 20 日消息，综合路透社及福克斯新闻报道，美国司法部于当地时间周三证实，一个正在逐步淘汰的旧版紧急警报系统遭到黑客入侵，目前已经将该系统关闭。 据报道，安全研究机构 Gambit Security 最先发现此次入侵事件，…",
+   "regions": []
+  },
+  {
+   "title": "卡普空希望加快《鬼武者》系列新作推出节奏，玩家不用再等 20 年",
+   "link": "https://www.ithome.com/1/044/647.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T23:36:04.000Z",
+   "summary": "IT之家 12 月 20 日消息，距离上一部正传作品问世整整 20 年后，《鬼武者》系列终于凭借《鬼武者：剑之道》迎来了正统续作。 目前，该作销量已突破 200 万份，这对卡普空以及《鬼武者》系列未来的发展而言，无疑都是好消息。如今，卡普空…",
+   "regions": []
+  },
+  {
+   "title": "美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元",
+   "link": "https://www.ithome.com/1/044/646.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T23:30:11.000Z",
+   "summary": "IT之家 12 月 20 日消息，据路透社报道，美国《新闻周刊》（Newsweek）当地时间周四在曼哈顿联邦法院对 OpenAI 提起拟议集体诉讼，指控该公司未经授权使用其新闻作品训练大语言模型。 围绕 AI 模型训练使用受版权保护的内容这…",
+   "regions": []
+  },
+  {
+   "title": "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”",
+   "link": "https://www.ithome.com/1/044/645.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T23:28:25.000Z",
+   "summary": "IT之家 12 月 20 日消息，据外媒 The Information 报道，Anthropic 在当地时间周五进一步限制了旗下 AI 助手 Claude 帮助用户研究如何训练自有大语言模型（LLM）的能力，随即引发依赖 Anthropi…",
+   "regions": []
+  },
+  {
+   "title": "IT早报 1220：尊界刹车踏板调查结果出炉三大车型全部召回；顺丰同城回应王自如订单遭掉包；微软确认推进 Win11 优化；27.88 万元起新蔚来 ET5T 发布...",
+   "link": "https://www.ithome.com/1/044/644.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T23:28:03.000Z",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 20 日星期日，今天的重要科技资讯有： 1. 尊界 V800 汽车制动踏板总成支架断裂问题调查情况公布：结构强度设计存在问题 断裂的主要原因是，尊界 V800 制动踏板总成基于同平台…",
+   "regions": []
+  },
+  {
+   "title": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
+   "link": "https://www.ithome.com/1/044/643.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T23:24:06.000Z",
+   "summary": "IT之家 12 月 20 日消息，在 AI 技术突飞猛进、展现出巨大潜力的同时，越来越多的人发出警告，称这些系统可能在不久的将来迅速脱离人类的控制。如今，谷歌旗下 AI 实验室 DeepMind 的一名核心成员也加入了呼吁放缓 AI 研发步…",
+   "regions": []
+  },
+  {
+   "title": "智能家居厂商 Shelly 云端服务遭黑客攻击，平台用户账号数据库遭泄露",
+   "link": "https://www.ithome.com/1/044/642.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T23:22:21.000Z",
+   "summary": "IT之家 12 月 20 日消息，智能家居厂商 Shelly 发布公告，称其云端服务 Shelly Cloud 遭遇网络攻击，攻击者可能获取了用户电子邮箱地址以及 Shelly 设备的 IP 地址。 ▲ Shelly 的摄像头产品 综合 S…",
+   "regions": []
+  },
+  {
+   "title": "魅族 5G 新设备入网：万志强确认为魅族小方块，Powered by FlymeAIOS",
+   "link": "https://www.ithome.com/1/044/641.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T23:21:46.000Z",
+   "summary": "IT之家 12 月 20 日消息，魅族新设备近日完成入网， 相关页面显示其支持 5G 。前星纪魅族中国区 CMO 万志强回应称， 新机为魅族小方块，5G Powered by FlymeAIOS，快量产了 。 参考IT之家此前报道， 在 9…",
+   "regions": []
+  },
+  {
+   "title": "买断版也逃不过：微软停用 Office 2016 在线视频插入功能",
+   "link": "https://www.ithome.com/1/044/640.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T23:15:44.000Z",
+   "summary": "IT之家 12 月 20 日消息，尽管微软目前主推 Microsoft 365 办公套件，但仍有不少旧版 Office 在使用中，其中就包括将于本月底结束支持的 Office Online Server（OOS）。如今，微软又宣布将停用 O…",
+   "regions": []
+  },
+  {
+   "title": "AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾",
+   "link": "https://www.ithome.com/1/044/639.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T23:11:04.000Z",
+   "summary": "IT之家 12 月 20 日消息，据外媒 NPR 报道，美国联邦航空管理局（FAA）一名空中交通管制员 Michael Rejent 近期通过举报人渠道，向美国国会公开批评航空管理局强推的 SMART 人工智能系统效能不佳。 根据披露文件，…",
+   "regions": []
+  },
+  {
+   "title": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
+   "link": "https://www.ithome.com/1/044/638.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T23:07:05.000Z",
+   "summary": "IT之家 12 月 20 日消息，当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示应用 ChatY2K。该应用采用一个拥有 200 亿参数的模型，据该公司介绍，其知识截…",
+   "regions": []
+  },
+  {
+   "title": "大神用 Rust 从零编写 Linux 平台第三方战网客户端 OpenBattlenet：支持《魔兽世界》自动登录、还能语音聊天",
+   "link": "https://www.ithome.com/1/044/637.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T23:00:44.000Z",
+   "summary": "IT之家 12 月 20 日消息，GE-Proton 和 Nobara Linux 开发者 Thomas Crider 现已推出开源项目 OpenBattlenet（openbnet），这是一款专为 Linux 系统打造的原生暴雪战网第三方…",
+   "regions": []
+  },
+  {
+   "title": "为躲避《GTA 6》更新断网一个月，PS5 玩家突然收到“游戏将在 15 分钟后到期”提示",
+   "link": "https://www.ithome.com/1/044/636.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T22:54:01.000Z",
+   "summary": "IT之家 12 月 20 日消息，支持实体版游戏的玩家一直认为，消费者对数字版游戏的所有权是有条件的。如今，距离《GTA 6》PS5 版发售已过去一个月，围绕 PlayStation 商店数字版游戏授权机制的争议再度浮现。一名 Reddit…",
+   "regions": []
+  },
+  {
+   "title": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
+   "link": "https://www.ithome.com/1/044/635.htm",
+   "source": "IT之家",
+   "time": "2026-12-19T22:49:10.000Z",
+   "summary": "IT之家 12 月 20 日消息，苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：Siri 智能体建模”（Machine Learning Research Engine…",
+   "regions": []
+  },
+  {
    "title": "Epic 喜加一：《1000xRESIST》游戏免费领取",
    "link": "https://www.ithome.com/1/044/633.htm",
    "source": "IT之家",
@@ -1204,6 +1340,110 @@
  ],
  "world": [
   {
+   "title": "美国务院：美国欢迎日本通过修订后的“安保三文件”",
+   "link": "https://sputniknews.cn/20261220/1074739455.html",
+   "source": "卫星社中文",
+   "time": "2026-12-19T23:59:09.000Z",
+   "summary": "当地时间12月19日，美国国务院发言人皮戈特发表声明说，美国欢迎日本通过修订后的“安保三文件”，美国对日本防卫的承诺依然坚如磐石。",
+   "regions": [
+    "美洲",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】32 km WNW of Karluk, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbzjqm",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T23:50:02.020Z",
+   "summary": "美国地质调查局官方监测：32 km WNW of Karluk, Alaska发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "法国内政部：抗议活动拘留人数升至662人",
+   "link": "https://sputniknews.cn/20261220/1074739347.html",
+   "source": "卫星社中文",
+   "time": "2026-12-19T23:35:00.000Z",
+   "summary": "俄罗斯卫星通讯社巴黎12月20电 法国内政部长努内兹对记者表示，12月19日反对生活成本上涨的抗议活动中，被拘留人数升至662人，较此前几乎翻倍。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄外交部驳斥日本大使“俄非铁板一块”言论",
+   "link": "https://sputniknews.cn/20261220/1074739245.html",
+   "source": "卫星社中文",
+   "time": "2026-12-19T23:23:58.000Z",
+   "summary": "关于日本驻俄罗斯大使武藤显在本月4日离任记者会上发表“俄罗斯并非铁板一块”等言论，指出普京政府内部围绕乌克兰局势等问题也存在多种意见一事，俄罗斯外交部发言人扎哈罗娃17日发表声明予以驳斥，表示“对这样的发言感到震惊”。",
+   "regions": [
+    "俄乌",
+    "亚太"
+   ]
+  },
+  {
+   "title": "普京：外国情报机构企图破坏俄罗斯主权",
+   "link": "https://sputniknews.cn/20261220/1074739133.html",
+   "source": "卫星社中文",
+   "time": "2026-12-19T23:21:22.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月20日电 俄罗斯总统普京表示，在外国情报机构企图破坏俄罗斯主权背景下，对俄罗斯安全机关工作的要求正在提高。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "土耳其发生5.5级地震 震源深度10千米",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751828.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-19T22:38:45.000Z",
+   "summary": "中新网12月20日电 据中国地震台网微博消息，中国地震台网正式测定：12月20日5时36分在土耳其(北纬38.95度，东经43.75度)发生5.5级地震，震源深度10千米。",
+   "regions": [
+    "中国"
+   ]
+  },
+  {
+   "title": "美国空军学院附近发生枪击案 致一名警察重伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751827.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-19T22:32:13.000Z",
+   "summary": "当地时间12月19日，位于科罗拉多州的美国空军学院附近发生一起枪击事件，造成一名警察受伤，另有一名嫌疑人死亡。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "美军在东太平洋打击一艘所谓“贩毒船”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751826.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-19T22:28:25.000Z",
+   "summary": "总台记者获悉，美军当地时间18日晚在东太平洋打击一艘所谓“贩毒船”，船上三名幸存者被附近一艘商船救起。",
+   "regions": []
+  },
+  {
+   "title": "【地震 M3.6】154 km WSW of Nikolski, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbwnvx",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T22:24:34.305Z",
+   "summary": "美国地质调查局官方监测：154 km WSW of Nikolski, Alaska发生 3.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.7】57 km SW of Port-Vila, Vanuatu",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bx",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T22:17:53.262Z",
+   "summary": "美国地质调查局官方监测：57 km SW of Port-Vila, Vanuatu发生 4.7 级地震，震源深度 未知。",
+   "regions": [
+    "瓦努阿图",
+    "亚太"
+   ]
+  },
+  {
    "title": "【地震 M2.6】4 km SSE of Pāhala, Hawaii",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75086972",
    "source": "USGS地震台网",
@@ -1226,6 +1466,17 @@
    ]
   },
   {
+   "title": "【地震 M3.7】0 km SSW of Magas Arriba, Puerto Rico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026353000",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T21:39:26.940Z",
+   "summary": "美国地质调查局官方监测：0 km SSW of Magas Arriba, Puerto Rico发生 3.7 级地震，震源深度 未知。",
+   "regions": [
+    "波多黎各",
+    "拉美"
+   ]
+  },
+  {
    "title": "【地震 M3.7】0 km SSE of Santo Domingo, Puerto Rico",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bp",
    "source": "USGS地震台网",
@@ -1245,6 +1496,17 @@
    "regions": [
     "土耳其",
     "中东"
+   ]
+  },
+  {
+   "title": "【地震 M4.4】102 km NE of Kuji, Japan",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bm",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T21:31:19.253Z",
+   "summary": "美国地质调查局官方监测：102 km NE of Kuji, Japan发生 4.4 级地震，震源深度 未知。",
+   "regions": [
+    "日本",
+    "亚太"
    ]
   },
   {
@@ -1277,6 +1539,17 @@
    "summary": "美国地质调查局官方监测：58 km S of Whites City, New Mexico发生 2.9 级地震，震源深度 未知。",
    "regions": [
     "墨西哥",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.9】289 km W of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbrxcc",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T20:05:30.306Z",
+   "summary": "美国地质调查局官方监测：289 km W of Adak, Alaska发生 3.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
     "美洲"
    ]
   },
@@ -2606,6 +2879,32 @@
   }
  ],
  "cn": [
+  {
+   "title": "正牌官网也会藏“毒”？国家安全部提示",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-20/10751831.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-19T23:10:15.000Z",
+   "summary": "正牌官网也会藏“毒”？",
+   "regions": []
+  },
+  {
+   "title": "直播：2026广州马拉松赛",
+   "link": "https://www.chinanews.com.cn/iframe/2026/12-20/10751830.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-19T22:59:33.000Z",
+   "summary": "",
+   "regions": [
+    "广州"
+   ]
+  },
+  {
+   "title": "2026，中国人能飞",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-20/10751829.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-19T22:47:42.000Z",
+   "summary": "2026",
+   "regions": []
+  },
   {
    "title": "“2027立春除夕春节连一块了”上热搜 专家称不罕见",
    "link": "https://www.chinanews.com.cn/cul/2026/12-19/10751823.shtml",
@@ -4492,5 +4791,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-19T22:25:34.731Z"
+ "updatedAt": "2026-12-20T01:15:30.005Z"
 }
