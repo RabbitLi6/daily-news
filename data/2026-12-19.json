@@ -290,6 +290,14 @@
    "regions": []
   },
   {
+   "title": "Z-BlogPHP 官方 AI 开发技能公测",
+   "link": "https://www.oschina.net/news/504405",
+   "source": "开源中国",
+   "time": "2026-12-19T13:49:37.000Z",
+   "summary": "现在用 AI 写代码的人越来越多。想给网站加个小功能，跟 AI 说几句，它就能给出一版代码。省事，但也有麻烦：AI 并不了解 Z-BlogPHP 的规矩。它写出来的插件，文件可能放错位置，数据库写法可能不安全，目录结构跟应用中心的要求对不上…",
+   "regions": []
+  },
+  {
    "title": "科大讯飞推出 AI 鼠标 AM60：磁吸录音 + 数字激光演示器，到手 657 元",
    "link": "https://www.ithome.com/1/044/606.htm",
    "source": "IT之家",
@@ -823,6 +831,14 @@
    "source": "IT之家",
    "time": "2026-12-19T05:51:17.000Z",
    "summary": "IT之家 12 月 19 日消息，英国《金融时报》公布 2026 年度人物，AI 公司 Anthropic 的首席执行官达里奥 · 阿莫迪（Dario Amodei）与其妹妹丹妮拉 · 阿莫迪（Daniela Amodei）共同当选。 IT…",
+   "regions": []
+  },
+  {
+   "title": "SonnetDB 5.3.0 发布，支持批写逐点回执与关系表分批迁移",
+   "link": "https://www.oschina.net/news/504402",
+   "source": "开源中国",
+   "time": "2026-12-19T05:50:58.000Z",
+   "summary": "SonnetDB 5.3.0 于 12 月 17 日正式发布。SonnetDB 是面向 .NET 应用的单节点多模型数据库。新版为时序写入增加了逐点回执，SonnetMQ 支持按消息 ID 查询发布位点，关系表迁移也可以保存进度并在重开后继…",
    "regions": []
   },
   {
@@ -1422,6 +1438,17 @@
    "regions": []
   },
   {
+   "title": "【地震 M3.3】155 km WSW of Nikolski, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ca",
+   "source": "USGS地震台网",
+   "time": "2026-12-19T22:24:34.753Z",
+   "summary": "美国地质调查局官方监测：155 km WSW of Nikolski, Alaska发生 3.3 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "【地震 M3.6】154 km WSW of Nikolski, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbwnvx",
    "source": "USGS地震台网",
@@ -1756,6 +1783,14 @@
    ]
   },
   {
+   "title": "5 trips, 50+ leaders hosted: President Xi's 2026 diplomacy",
+   "link": "https://news.cgtn.com/news/2026-12-19/5-trips-50-leaders-hosted-President-Xi-s-2026-diplomacy-1T02RWq5LJC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T14:47:04.000Z",
+   "summary": "5 trips, 50+ leaders hosted: President Xi's 2026 diplomacy",
+   "regions": []
+  },
+  {
    "title": "【地震 M4.9】294 km E of Levuka, Fiji",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7af",
    "source": "USGS地震台网",
@@ -1765,6 +1800,14 @@
     "斐济",
     "亚太"
    ]
+  },
+  {
+   "title": "Noted medical expert: Global health must be above geopolitical divides",
+   "link": "https://news.cgtn.com/news/2026-12-19/Noted-medical-expert-Global-health-must-be-above-geopolitical-divides-1T0C5dG8Cmk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T14:39:36.000Z",
+   "summary": "Noted medical expert: Global health must be above geopolitical divides",
+   "regions": []
   },
   {
    "title": "【地震 M4.3】132 km N of Lae, Papua New Guinea",
@@ -1809,6 +1852,30 @@
    ]
   },
   {
+   "title": "WAICO enters new phase of substantive operation",
+   "link": "https://news.cgtn.com/news/2026-12-19/WAICO-enters-new-phase-of-substantive-operation-1T0zLkKv5Cg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T14:21:03.000Z",
+   "summary": "The World Artificial Intelligence Cooperation Organization (WAICO) has entered a new phase of substantive operation foll…",
+   "regions": []
+  },
+  {
+   "title": "Fifth mass coral bleaching event forecast amid strong El Niño",
+   "link": "https://news.cgtn.com/news/2026-12-19/Fifth-mass-coral-bleaching-event-forecast-amid-strong-El-Ni-o-1T0y9CZHah2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T14:20:36.000Z",
+   "summary": "Fifth mass coral bleaching event forecast amid strong El Niño",
+   "regions": []
+  },
+  {
+   "title": "China steps up disaster relief push as super El Nino looms",
+   "link": "https://news.cgtn.com/news/2026-12-19/China-steps-up-disaster-relief-push-as-super-El-Nino-looms-1T0rK0xiHte/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T14:20:11.000Z",
+   "summary": "China steps up disaster relief push as super El Nino looms",
+   "regions": []
+  },
+  {
    "title": "【地震 M4.5】45 km S of Jurm, Afghanistan",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ac",
    "source": "USGS地震台网",
@@ -1828,6 +1895,14 @@
    "regions": [
     "美洲"
    ]
+  },
+  {
+   "title": "Protesters rally in Tokyo against revised security documents",
+   "link": "https://news.cgtn.com/news/2026-12-19/Protesters-rally-in-Tokyo-against-revised-security-documents-1T0uMu39zzi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T13:50:48.000Z",
+   "summary": "Large numbers of Japanese people held several rallies outside the Prime Minister's Office in Tokyo on Friday afternoon, …",
+   "regions": []
   },
   {
    "title": "战略引领，2026年中美元首互动的重要时刻",
@@ -1859,6 +1934,14 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "Japan's security overhaul draws fire at home and abroad",
+   "link": "https://news.cgtn.com/news/2026-12-19/Japan-s-security-overhaul-draws-fire-at-home-and-abroad-1T0cBDYdNnO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T13:16:38.000Z",
+   "summary": "Japan's cabinet on Friday approved the first overhaul of its three key security documents since 2022, sharply raising de…",
+   "regions": []
   },
   {
    "title": "【地震 M2.6】68 km ENE of Yakutat, Alaska",
@@ -1960,6 +2043,14 @@
    ]
   },
   {
+   "title": "Poll: Japan's neo-militarism could destabilize region, undermine peace",
+   "link": "https://news.cgtn.com/news/2026-12-19/Poll-Japan-s-neo-militarism-could-destabilize-region-undermine-peace-1T0nK3qf4li/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T12:21:47.000Z",
+   "summary": "On December 18, the Japanese government formally approved the updated versions of the country's three key security docum…",
+   "regions": []
+  },
+  {
    "title": "【地震 M2.5】15 km E of Kalaoa, Hawaii",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79z",
    "source": "USGS地震台网",
@@ -2020,6 +2111,14 @@
    ]
   },
   {
+   "title": "Nairobi water shortages deepen as dam levels fall",
+   "link": "https://newsaf.cgtn.com/news/2026-12-19/Nairobi-water-shortages-deepen-as-dam-levels-fall-1T0lP1Tj18k/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T11:28:51.000Z",
+   "summary": "The city requires about 950,000 cubic metres of water a day, but production stands at 710,000 cubic meters, leaving a da…",
+   "regions": []
+  },
+  {
    "title": "美媒：白宫正绕过国会推进向以色列提供价值70亿美元的武器",
    "link": "https://sputniknews.cn/20261219/1074735818.html",
    "source": "卫星社中文",
@@ -2054,6 +2153,14 @@
     "美洲",
     "亚太"
    ]
+  },
+  {
+   "title": "China renews anti-dumping duties on US, South Korea, EU rubber",
+   "link": "https://news.cgtn.com/news/2026-12-19/China-renews-anti-dumping-duties-on-US-South-Korea-EU-rubber-1T0i9V2ODoA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T10:47:32.000Z",
+   "summary": "The Ministry of Commerce announced on Saturday that it will extend anti-dumping duties on imports of ethylene propylene …",
+   "regions": []
   },
   {
    "title": "【地震 M3.2】43 km NW of Elfin Cove, Alaska",
@@ -2139,6 +2246,14 @@
    ]
   },
   {
+   "title": "IMF unlocks $755 million for DRC as Ebola outbreak spreads",
+   "link": "https://newsaf.cgtn.com/news/2026-12-19/IMF-unlocks-755-million-for-DRC-as-Ebola-outbreak-spreads-1T0i4O0zWc8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T10:10:52.000Z",
+   "summary": "The International Monetary Fund (IMF) on Friday approved about $755 million in financing for the Democratic Republic of …",
+   "regions": []
+  },
+  {
    "title": "【地震 M2.5】22 km ENE of Yakutat, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zaxzox",
    "source": "USGS地震台网",
@@ -2148,6 +2263,14 @@
     "美国阿拉斯加",
     "美洲"
    ]
+  },
+  {
+   "title": "Intl. experts: China's G20 vision brings certainty to a changing world",
+   "link": "https://news.cgtn.com/news/2026-12-19/Intl-experts-China-s-G20-vision-brings-certainty-to-a-changing-world-1T06l5f8WUU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T10:06:22.000Z",
+   "summary": "International observers have praised China's vision and proposals at the 21st G20 Summit, noting that Xi's remarks not o…",
+   "regions": []
   },
   {
    "title": "纪念福建船政创办160周年国际学术会议在福州开幕",
@@ -2228,6 +2351,14 @@
    ]
   },
   {
+   "title": "US says Somali refugees without permanent residence can be deported",
+   "link": "https://newsaf.cgtn.com/news/2026-12-19/US-says-Somali-refugees-without-permanent-residence-can-be-deported-1T0dG9Sjtkc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T09:01:24.000Z",
+   "summary": "The US State Department said Friday the determination would allow the Department of Homeland Security to begin removal p…",
+   "regions": []
+  },
+  {
    "title": "中华龙狮在印尼迎来新发展",
    "link": "https://www.chinanews.com.cn/hr/2026/12-19/10751531.shtml",
    "source": "中新网滚动",
@@ -2236,6 +2367,14 @@
    "regions": [
     "亚太"
    ]
+  },
+  {
+   "title": "'Avengers: Doomsday' China Premiere: Going to the movies a way of life",
+   "link": "https://news.cgtn.com/news/2026-12-19/-Avengers-Doomsday-China-Premiere-Going-to-the-movies-a-way-of-life-1T0atVl22Yg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T08:41:38.000Z",
+   "summary": "'Avengers: Doomsday' China Premiere: Going to the movies a way of life",
+   "regions": []
   },
   {
    "title": "【地震 M4.6】43 km SE of Astypálaia, Greece",
@@ -2258,6 +2397,14 @@
     "巴布亚新几内亚",
     "亚太"
    ]
+  },
+  {
+   "title": "UN Security Council extends peacekeeping mission's mandate in DR Congo",
+   "link": "https://newsaf.cgtn.com/news/2026-12-19/UN-Security-Council-extends-peacekeeping-mission-s-mandate-in-DR-Congo-1T07K9fL9kI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T08:18:56.000Z",
+   "summary": "Its authorized personnel ceiling remains unchanged at up to 11,500 military personnel, 600 military observers and staff …",
+   "regions": []
   },
   {
    "title": "高市早苗称日本专守防卫立场不变，欲坚决执行安保新战略",
@@ -2335,6 +2482,14 @@
    ]
   },
   {
+   "title": "Building bonds: Beyond China's coast",
+   "link": "https://news.cgtn.com/news/2026-12-19/Building-bonds-Beyond-China-s-coast-1SZMUXMn888/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T06:04:55.000Z",
+   "summary": "Building bonds: Beyond China's coast",
+   "regions": []
+  },
+  {
    "title": "【地震 M5.7】252 km SE of Masohi, Indonesia",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
    "source": "USGS地震台网",
@@ -2377,6 +2532,14 @@
     "危地马拉",
     "拉美"
    ]
+  },
+  {
+   "title": "China expedites a new batch of humanitarian assistance for Gaza",
+   "link": "https://news.cgtn.com/news/2026-12-19/China-expedites-a-new-batch-of-humanitarian-assistance-for-Gaza-1SYJcGCu2eA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T04:27:09.000Z",
+   "summary": "China expedites a new batch of humanitarian assistance for Gaza",
+   "regions": []
   },
   {
    "title": "外国人眼中的2026年俄语年度词汇为“发展”",
@@ -2511,6 +2674,14 @@
     "石嘴山",
     "宁夏"
    ]
+  },
+  {
+   "title": "Year in review: CPC steps up self-governance to benefit the people",
+   "link": "https://news.cgtn.com/news/2026-12-19/Year-in-review-CPC-steps-up-self-governance-to-benefit-the-people-1SZHxHTHZeM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-19T03:03:21.000Z",
+   "summary": "For the Communist Party of China (CPC), 2026 has been a year of historical reflection, institutional renewal and forward…",
+   "regions": []
   },
   {
    "title": "以政府计划给哈马斯设定四个月解除武装期限",
@@ -2729,6 +2900,18 @@
    "regions": []
   },
   {
+   "title": "At 27, Macao looks across the water for a new growth engine",
+   "link": "https://news.cgtn.com/news/2026-12-19/At-27-Macao-looks-across-the-water-for-a-new-growth-engine-1T0qxFr3KLK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T14:51:03.000Z",
+   "summary": "As Macao marks the 27th anniversary of its return to China, Hengqin has become both a physical extension of the SAR and …",
+   "regions": [
+    "中国",
+    "亚太",
+    "澳门"
+   ]
+  },
+  {
    "title": "AI赋能文创 穗台港澳青年共续中山精神",
    "link": "https://www.chinanews.com.cn/dwq/2026/12-19/10751783.shtml",
    "source": "中新网滚动",
@@ -2943,6 +3126,22 @@
    "regions": []
   },
   {
+   "title": "5 trips, 50+ leaders hosted: President Xi's 2026 diplomacy",
+   "link": "https://news.cgtn.com/news/2026-12-19/5-trips-50-leaders-hosted-President-Xi-s-2026-diplomacy-1T02RWq5LJC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T14:47:04.000Z",
+   "summary": "5 trips, 50+ leaders hosted: President Xi's 2026 diplomacy",
+   "regions": []
+  },
+  {
+   "title": "Noted medical expert: Global health must be above geopolitical divides",
+   "link": "https://news.cgtn.com/news/2026-12-19/Noted-medical-expert-Global-health-must-be-above-geopolitical-divides-1T0C5dG8Cmk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T14:39:36.000Z",
+   "summary": "Noted medical expert: Global health must be above geopolitical divides",
+   "regions": []
+  },
+  {
    "title": "怒江大峡谷多民族共庆千年“阔时”节",
    "link": "https://www.chinanews.com.cn/txy/2026/12-19/10751809.shtml",
    "source": "中新网滚动",
@@ -2963,6 +3162,14 @@
    ]
   },
   {
+   "title": "WAICO enters new phase of substantive operation",
+   "link": "https://news.cgtn.com/news/2026-12-19/WAICO-enters-new-phase-of-substantive-operation-1T0zLkKv5Cg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T14:21:03.000Z",
+   "summary": "The World Artificial Intelligence Cooperation Organization (WAICO) has entered a new phase of substantive operation foll…",
+   "regions": []
+  },
+  {
    "title": "中国建成世界最大规模强流质子超导直线加速器",
    "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751808.shtml",
    "source": "中新网中国",
@@ -2970,6 +3177,17 @@
    "summary": "中新社北京12月19日电 (记者 孙自法)记者19日从中国科学院近代物理研究所获悉，由该所承担建设的国家重大科技基础设施——加速器驱动嬗变研究装置(CiADS)近日迎来里程碑节点，其超导直线加速器顺利实现4K液氦低温下真空全线贯通，标志着世…",
    "regions": [
     "北京"
+   ]
+  },
+  {
+   "title": "China steps up disaster relief push as super El Nino looms",
+   "link": "https://news.cgtn.com/news/2026-12-19/China-steps-up-disaster-relief-push-as-super-El-Nino-looms-1T0rK0xiHte/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T14:20:11.000Z",
+   "summary": "China steps up disaster relief push as super El Nino looms",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -3127,6 +3345,14 @@
    ]
   },
   {
+   "title": "Chinese team sets superconductivity temperature record near 0 C",
+   "link": "https://news.cgtn.com/news/2026-12-19/Chinese-team-sets-superconductivity-temperature-record-near-0-C-1T0jdQ6sAsE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T13:16:19.000Z",
+   "summary": "Chinese team sets superconductivity temperature record near 0 C",
+   "regions": []
+  },
+  {
    "title": "宠物也能一起飞！外国网红博主在北京解锁出行新体验",
    "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751790.shtml",
    "source": "中新网社会",
@@ -3134,6 +3360,17 @@
    "summary": "【全球南方Z世代看北京】宠物也能一起飞！外国网红博主在北京解锁出行新体验",
    "regions": [
     "北京"
+   ]
+  },
+  {
+   "title": "China outlines priorities for 2027 rural work",
+   "link": "https://news.cgtn.com/news/2026-12-19/China-outlines-priorities-for-2027-rural-work-1T0iFBctXR6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T13:09:58.000Z",
+   "summary": "China outlines priorities for 2027 rural work",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -3430,6 +3667,39 @@
    ]
   },
   {
+   "title": "China launches new remote sensing satellite",
+   "link": "https://news.cgtn.com/news/2026-12-19/China-launches-new-remote-sensing-satellite-1T0c5Vm7S4E/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T10:08:52.000Z",
+   "summary": "China launches new remote sensing satellite",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "China releases probe results on luxury MPV brake pedal fractures",
+   "link": "https://news.cgtn.com/news/2026-12-19/China-releases-probe-results-on-luxury-MPV-brake-pedal-fractures-1T0bwnn7dSw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T10:07:38.000Z",
+   "summary": "China releases probe results on luxury MPV brake pedal fractures",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Intl. experts: China's G20 vision brings certainty to a changing world",
+   "link": "https://news.cgtn.com/news/2026-12-19/Intl-experts-China-s-G20-vision-brings-certainty-to-a-changing-world-1T06l5f8WUU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T10:06:22.000Z",
+   "summary": "International observers have praised China's vision and proposals at the 21st G20 Summit, noting that Xi's remarks not o…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "纪念福建船政创办160周年国际学术会议在福州开幕",
    "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751651.shtml",
    "source": "中新网中国",
@@ -3665,6 +3935,17 @@
    "regions": []
   },
   {
+   "title": "China's seniors show off their incredible fitness skills",
+   "link": "https://news.cgtn.com/news/2026-12-19/China-s-seniors-show-off-their-incredible-fitness-skills-1T06EBSTUhW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T08:43:04.000Z",
+   "summary": "China's seniors show off their incredible fitness skills",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "黄河宁夏段进入年度凌汛期",
    "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751617.shtml",
    "source": "中新网社会",
@@ -3722,6 +4003,14 @@
    ]
   },
   {
+   "title": "Harbin Ice-Snow World brings 'Frozen' to life",
+   "link": "https://news.cgtn.com/news/2026-12-19/Harbin-Ice-Snow-World-brings-Frozen-to-life-1T07MkB10vS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T07:42:23.000Z",
+   "summary": "The magic of Disney’s Frozen has come to life at the 28th Harbin Ice-Snow World.",
+   "regions": []
+  },
+  {
    "title": "习近平总书记关切事｜沃野千里产业兴",
    "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751572.shtml",
    "source": "中新网中国",
@@ -3771,12 +4060,44 @@
    ]
   },
   {
+   "title": "What's inside a city's 'invisible' power plant?",
+   "link": "https://news.cgtn.com/news/2026-12-19/What-s-inside-a-city-s-invisible-power-plant--1T022RoEmIw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T06:25:55.000Z",
+   "summary": "What's inside a city's 'invisible' power plant?",
+   "regions": []
+  },
+  {
+   "title": "From Kenya's fields to China's vision for modern agriculture",
+   "link": "https://news.cgtn.com/news/2026-12-19/From-Kenya-s-fields-to-China-s-vision-for-modern-agriculture-1SZZsb9PLtC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T06:23:07.000Z",
+   "summary": "From Kenya's fields to China's vision for modern agriculture",
+   "regions": [
+    "中国",
+    "亚太",
+    "肯尼亚",
+    "非洲"
+   ]
+  },
+  {
    "title": "“晒回本账单”刷屏社交平台 临近岁末，你的游园年卡回本了吗？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751571.shtml",
    "source": "中新网社会",
    "time": "2026-12-19T06:13:07.000Z",
    "summary": "临近岁末，你的游园年卡回本了吗",
    "regions": []
+  },
+  {
+   "title": "Building bonds: Beyond China's coast",
+   "link": "https://news.cgtn.com/news/2026-12-19/Building-bonds-Beyond-China-s-coast-1SZMUXMn888/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T06:04:55.000Z",
+   "summary": "Building bonds: Beyond China's coast",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "基层宣讲形式多样 推动全会精神深入人心",
@@ -3837,6 +4158,50 @@
    "time": "2026-12-19T05:07:07.000Z",
    "summary": "记者12月19日从最高人民检察院获悉，2026年1月至9月，全国检察机关共批准逮捕医保骗保犯罪1300余人，起诉3200余人，推动形成“不敢骗”的高压态势。",
    "regions": []
+  },
+  {
+   "title": "Missed the last high-speed train? You can charter one in China",
+   "link": "https://news.cgtn.com/news/2026-12-19/Missed-the-last-high-speed-train-You-can-charter-one-in-China-1SZUKvIMCze/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T04:51:46.000Z",
+   "summary": "Missed the last high-speed train? You can charter one in China",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Policy in action: How China strengthened people's well-being in 2026",
+   "link": "https://news.cgtn.com/news/2026-12-19/Policy-in-action-How-China-strengthened-people-s-well-being-in-2026-1SZLI9GuwCY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T04:41:08.000Z",
+   "summary": "\"Every detail of the people's lives matters. The well-being of the people is not only a family matter but also a matter …",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Xi Jinping's key remarks on agriculture, rural areas and farmers",
+   "link": "https://news.cgtn.com/news/2026-12-19/Xi-Jinping-s-key-remarks-on-agriculture-rural-areas-and-farmers-1SZNpur6Sc0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T04:40:28.000Z",
+   "summary": "China held the annual central rural work conference in Beijing from Thursday to Friday, focusing on advancing agricultur…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "China expedites a new batch of humanitarian assistance for Gaza",
+   "link": "https://news.cgtn.com/news/2026-12-19/China-expedites-a-new-batch-of-humanitarian-assistance-for-Gaza-1SYJcGCu2eA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T04:27:09.000Z",
+   "summary": "China expedites a new batch of humanitarian assistance for Gaza",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "赛场扎根日常 冰雪融入城市",
@@ -3945,6 +4310,17 @@
     "美洲",
     "石嘴山",
     "宁夏"
+   ]
+  },
+  {
+   "title": "Year in review: CPC steps up self-governance to benefit the people",
+   "link": "https://news.cgtn.com/news/2026-12-19/Year-in-review-CPC-steps-up-self-governance-to-benefit-the-people-1SZHxHTHZeM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T03:03:21.000Z",
+   "summary": "For the Communist Party of China (CPC), 2026 has been a year of historical reflection, institutional renewal and forward…",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -4301,6 +4677,14 @@
    "regions": []
   },
   {
+   "title": "Hungarian economist in Fujian: Why policy planning matters",
+   "link": "https://news.cgtn.com/news/2026-12-19/Hungarian-economist-in-Fujian-Why-policy-planning-matters-1T0gEoCIG1q/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T12:08:00.000Z",
+   "summary": "Hungarian economist in Fujian: Why policy planning matters",
+   "regions": []
+  },
+  {
    "title": "广东制造业优化升级：“老树”如何迸发新芽？",
    "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751722.shtml",
    "source": "中新网财经",
@@ -4365,6 +4749,17 @@
    "time": "2026-12-19T10:56:57.000Z",
    "summary": "央视网消息(新闻联播)：11月份，我国工业生产智能化、绿色化转型步伐加快，高端制造支撑明显，工业经济持续向新向优发展。",
    "regions": []
+  },
+  {
+   "title": "China renews anti-dumping duties on US, South Korea, EU rubber",
+   "link": "https://news.cgtn.com/news/2026-12-19/China-renews-anti-dumping-duties-on-US-South-Korea-EU-rubber-1T0i9V2ODoA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-19T10:47:32.000Z",
+   "summary": "The Ministry of Commerce announced on Saturday that it will extend anti-dumping duties on imports of ethylene propylene …",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "外媒：海南自贸港持续释放高水平开放红利",
@@ -4791,5 +5186,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-20T01:15:30.005Z"
+ "updatedAt": "2026-12-20T06:49:26.392Z"
 }

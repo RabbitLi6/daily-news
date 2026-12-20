@@ -154,6 +154,14 @@
    "regions": []
   },
   {
+   "title": "wlnmp 更新日志 261218（PHP 安全更新）",
+   "link": "https://www.oschina.net/news/504398",
+   "source": "开源中国",
+   "time": "2026-12-18T15:11:08.000Z",
+   "summary": "wlnmp 一键安装包 261218 更新内容如下： （更新）php8.2.37、php8.3.38、php8.4.29、php8.5.14 关于 wlnmp 从 2019 年初开始维护 wlnmp 一键安装包这个项目，起初只是为了在日常运…",
+   "regions": []
+  },
+  {
    "title": "地平线星空 Starry 6P 舱驾融合芯片与咖咖虾量产落地，全新风云 T9L 全球首搭",
    "link": "https://www.ithome.com/1/044/338.htm",
    "source": "IT之家",
@@ -6503,5 +6511,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-20T01:15:30.008Z"
+ "updatedAt": "2026-12-20T06:49:26.398Z"
 }
