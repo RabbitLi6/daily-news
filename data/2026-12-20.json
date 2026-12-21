@@ -482,6 +482,14 @@
    "regions": []
   },
   {
+   "title": "🔥Jync v2.7.6 · 金仓流式、事件前镜像与 ETL 工作流增强",
+   "link": "https://www.oschina.net/news/504410",
+   "source": "开源中国",
+   "time": "2026-12-20T09:49:34.000Z",
+   "summary": "本版概要 本版默认启用金仓 syslogical_output 流式复制，新增消息队列事件前镜像、项目级目标标识符大小写与 ETL 工作流节点/调度能力，并加固多引擎 CDC 与页面性能。 新增 金仓 syslogical_output 流…",
+   "regions": []
+  },
+  {
    "title": "Gemini Helium 等模型命名被网友吐槽，谷歌工程师承诺改进",
    "link": "https://www.ithome.com/1/044/786.htm",
    "source": "IT之家",
@@ -1546,6 +1554,17 @@
    ]
   },
   {
+   "title": "【地震 M3.7】7 km S of Guaymate, Dominican Republic",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026354000",
+   "source": "USGS地震台网",
+   "time": "2026-12-20T18:45:03.990Z",
+   "summary": "美国地质调查局官方监测：7 km S of Guaymate, Dominican Republic发生 3.7 级地震，震源深度 未知。",
+   "regions": [
+    "多米尼加",
+    "拉美"
+   ]
+  },
+  {
    "title": "【地震 M3.4】1 km WNW of Guaymate, Dominican Republic",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7gw",
    "source": "USGS地震台网",
@@ -1622,6 +1641,14 @@
     "俄乌",
     "欧洲"
    ]
+  },
+  {
+   "title": "Gerhard Stahl: Serving the people is a goal China and Germany share",
+   "link": "https://news.cgtn.com/news/2026-12-21/Gerhard-Stahl-Serving-the-people-is-a-goal-China-and-Germany-share-1T2feYIiOTS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-20T17:24:39.000Z",
+   "summary": "Gerhard Stahl: Serving the people is a goal China and Germany share",
+   "regions": []
   },
   {
    "title": "媒体：埃尔多安将与土耳其内阁讨论俄制S-400问题",
@@ -1732,6 +1759,22 @@
    ]
   },
   {
+   "title": "Chinese FM holds talks with Kazakh counterpart",
+   "link": "https://news.cgtn.com/news/2026-12-20/Chinese-FM-holds-talks-with-Kazakh-counterpart-1T2gZFdjbPy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-20T14:47:37.000Z",
+   "summary": "Chinese FM holds talks with Kazakh counterpart",
+   "regions": []
+  },
+  {
+   "title": "Chinese FM meets Uzbek counterpart",
+   "link": "https://news.cgtn.com/news/2026-12-20/Chinese-FM-meets-Uzbek-counterpart-1T2gOUh3uq4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-20T14:45:17.000Z",
+   "summary": "Chinese Foreign Minister Wang Yi met with Uzbek Foreign Minister Bakhtiyor Saidov in Quanzhou, southeast China's Fujian …",
+   "regions": []
+  },
+  {
    "title": "乌克兰经济崩溃已越过不可逆临界点",
    "link": "https://sputniknews.cn/20261220/1074744213.html",
    "source": "卫星社中文",
@@ -1741,6 +1784,14 @@
     "俄乌",
     "美洲"
    ]
+  },
+  {
+   "title": "Wang Yi: China ready to consolidate mutual trust with Kyrgyzstan",
+   "link": "https://news.cgtn.com/news/2026-12-20/Wang-Yi-China-ready-to-consolidate-mutual-trust-with-Kyrgyzstan-1T2gl2LS0A8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-20T14:42:36.000Z",
+   "summary": "China stands ready to work with Kyrgyzstan to consolidate political mutual trust, uphold mutual support, remove distract…",
+   "regions": []
   },
   {
    "title": "【地震 M4.5】101 km W of El Aguilar, Argentina",
@@ -1775,6 +1826,22 @@
     "俄乌",
     "美洲"
    ]
+  },
+  {
+   "title": "Ghana tests 5G ahead of 2027 rollout",
+   "link": "https://newsaf.cgtn.com/news/2026-12-20/Ghana-tests-5G-ahead-of-2027-rollout-1T1N4hM5hXW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-20T14:28:44.000Z",
+   "summary": "Ghana has begun a one-month live trial of 5G services across telecommunications networks in the country ahead of a plann…",
+   "regions": []
+  },
+  {
+   "title": "UN set to appoint interim secretary-general amid leadership deadlock",
+   "link": "https://newsaf.cgtn.com/news/2026-12-20/UN-set-to-appoint-interim-secretary-general-amid-leadership-deadlock-1T1Q2HT0Txm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-20T14:23:11.000Z",
+   "summary": "The United Nations is set to appoint a caretaker secretary-general as the search for António Guterres' replacement looks…",
+   "regions": []
   },
   {
    "title": "【地震 M2.7】27 km ESE of Skwentna, Alaska",
@@ -2058,6 +2125,14 @@
    ]
   },
   {
+   "title": "Experts warn of Japan's nuclear policy shift",
+   "link": "https://news.cgtn.com/news/2026-12-20/Experts-warn-of-Japan-s-nuclear-policy-shift-1T1RWtlGYF2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-20T10:13:44.000Z",
+   "summary": "Japan's latest revision of its national security policy has raised fresh concerns over its commitment to the Three Non-N…",
+   "regions": []
+  },
+  {
    "title": "俄总统新闻秘书：普京曾提醒特朗普其在G20峰会上发言可能引发紧张气氛",
    "link": "https://sputniknews.cn/20261220/1074742355.html",
    "source": "卫星社中文",
@@ -2078,6 +2153,14 @@
     "美国阿拉斯加",
     "美洲"
    ]
+  },
+  {
+   "title": "Coming soon: The purest pursuit, CGTN's new documentary on mathematics",
+   "link": "https://news.cgtn.com/news/2026-12-20/Coming-soon-The-purest-pursuit-CGTN-s-new-documentary-on-mathematics-1T1Tau5Nc08/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-20T09:55:54.000Z",
+   "summary": "From Newton's laws of motion to human being's exploration on the moon, mathematics has helped us decipher the workings o…",
+   "regions": []
   },
   {
    "title": "【地震 M4.7】southern Mid-Atlantic Ridge",
@@ -2149,6 +2232,14 @@
    "regions": [
     "国际"
    ]
+  },
+  {
+   "title": "US Senate blocks annual defense authorization bill",
+   "link": "https://news.cgtn.com/news/2026-12-20/news-1T1SaCZ8n6w/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-20T08:36:54.000Z",
+   "summary": "The US Senate on Sunday failed to advance the annual National Defense Authorization Act, dealing a setback to Republican…",
+   "regions": []
   },
   {
    "title": "俄罗斯2026年1-11月对华石油供应量增长17.5%",
@@ -2264,6 +2355,22 @@
    ]
   },
   {
+   "title": "Google engineer resigns over AI safety concerns",
+   "link": "https://news.cgtn.com/news/2026-12-20/Google-engineer-resigns-over-AI-safety-concerns-1T1IRqZ1RaU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-20T06:56:04.000Z",
+   "summary": "Another Google engineer has resigned over concerns about artificial intelligence (AI) safety, warning that AI models are…",
+   "regions": []
+  },
+  {
+   "title": "Concerns multiply at home and abroad as Japan rewrites security policy",
+   "link": "https://news.cgtn.com/news/2026-12-20/Concerns-multiply-at-home-and-abroad-as-Japan-rewrites-security-policy-1T1CbdE7g1q/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-20T06:26:01.000Z",
+   "summary": "Japan's cabinet has given the green light to updated versions of its three core security documents, marking a major shif…",
+   "regions": []
+  },
+  {
    "title": "乌军再次袭击克里米亚大桥，交通暂停",
    "link": "https://sputniknews.cn/20261220/1074740979.html",
    "source": "卫星社中文",
@@ -2292,6 +2399,14 @@
    "regions": [
     "甘肃"
    ]
+  },
+  {
+   "title": "A statue in Japan reflects lingering toxic legacy of militarism",
+   "link": "https://news.cgtn.com/news/2026-12-20/A-statue-in-Japan-reflects-lingering-toxic-legacy-of-militarism-1T1qYyCGULK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-20T05:59:38.000Z",
+   "summary": "Japan's Cabinet has approved revisions to the country's three key national security documents, marking another step in i…",
+   "regions": []
   },
   {
    "title": "【地震 M4.9】6 km E of Corinto, Nicaragua",
@@ -2324,6 +2439,14 @@
     "俄乌",
     "美洲"
    ]
+  },
+  {
+   "title": "Experts: Japan's revised security documents fuel military buildup",
+   "link": "https://news.cgtn.com/news/2026-12-20/Experts-Japan-s-revised-security-documents-fuel-military-buildup-1T1sYq1HuCs/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-20T04:57:02.000Z",
+   "summary": "Experts warned that Japan's latest revision of its three key security documents will accelerate military expansion under…",
+   "regions": []
   },
   {
    "title": "海上袭击事件激增至40年来最高水平，海上交通动脉沦为地缘政治靶心",
@@ -2468,6 +2591,14 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "India's draft rules aim to regulate kids' social media use, not ban it",
+   "link": "https://news.cgtn.com/news/2026-12-20/India-s-draft-rules-aim-to-regulate-kids-social-media-use-not-ban-it-1T1pfQ2GvJe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-20T03:21:04.000Z",
+   "summary": "India's child rights panel, the National Commission for Protection of Child Rights (NCPCR), said on Saturday that it doe…",
+   "regions": []
   },
   {
    "title": "【地震 M4.4】108 km W of San Antonio de los Cobres, Argentina",
@@ -2707,6 +2838,18 @@
    ]
   },
   {
+   "title": "Macao marks 27th anniversary of return to China",
+   "link": "https://news.cgtn.com/news/2026-12-20/Macao-marks-27th-anniversary-of-return-to-China-1T27NyAyqZy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-20T12:55:53.000Z",
+   "summary": "China's Macao Special Administrative Region (SAR) marked the 27th anniversary of its return to China on Sunday with a fl…",
+   "regions": [
+    "中国",
+    "亚太",
+    "澳门"
+   ]
+  },
+  {
    "title": "香港师生走读西安 沉浸式感受秦文明魅力",
    "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752089.shtml",
    "source": "中新网滚动",
@@ -2732,6 +2875,18 @@
    "summary": "中新网台北12月20日电 (记者 路梅)“纸载山河，墨叙新春——两岸名家迎新水墨画联展”20日在台北汉纸艺术空间开幕，展出两岸36位水墨名家作品。",
    "regions": [
     "台海"
+   ]
+  },
+  {
+   "title": "China's C919 launches first scheduled Shanghai-Macao service",
+   "link": "https://news.cgtn.com/news/2026-12-20/China-s-C919-launches-first-scheduled-Shanghai-Macao-service-1T1S8eKPGJG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-20T08:56:24.000Z",
+   "summary": "China's homegrown C919 passenger jet launched its first scheduled commercial service between Shanghai and Macao on Decem…",
+   "regions": [
+    "中国",
+    "亚太",
+    "澳门"
    ]
   },
   {
@@ -2770,6 +2925,30 @@
    "time": "2026-12-20T05:19:37.000Z",
    "summary": "原标题：一个负责任大国自信站在世界舞台中央",
    "regions": []
+  },
+  {
+   "title": "Macao marks 27th anniversary of its return to China",
+   "link": "https://news.cgtn.com/news/2026-12-20/Macao-marks-27th-anniversary-of-its-return-to-motherland-1T1uQE42hIA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-20T05:07:29.000Z",
+   "summary": "The government of the Macao Special Administrative Region (SAR) held a flag-raising ceremony at the Golden Lotus Square …",
+   "regions": [
+    "中国",
+    "亚太",
+    "澳门"
+   ]
+  },
+  {
+   "title": "China's C919 begins first scheduled passenger service to Macao",
+   "link": "https://news.cgtn.com/news/2026-12-20/China-s-C919-begins-first-scheduled-passenger-service-to-Macao-1T1gQhnwfD2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-20T03:23:31.000Z",
+   "summary": "China Eastern Airlines on Saturday launched the first scheduled passenger service to the Macao Special Administrative Re…",
+   "regions": [
+    "中国",
+    "亚太",
+    "澳门"
+   ]
   },
   {
    "title": "1st Wi-Fi equipped C919 arrives in Macao SAR",
@@ -2886,6 +3065,32 @@
    "regions": []
   },
   {
+   "title": "Gerhard Stahl: Serving the people is a goal China and Germany share",
+   "link": "https://news.cgtn.com/news/2026-12-21/Gerhard-Stahl-Serving-the-people-is-a-goal-China-and-Germany-share-1T2feYIiOTS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-20T17:24:39.000Z",
+   "summary": "Gerhard Stahl: Serving the people is a goal China and Germany share",
+   "regions": [
+    "中国",
+    "亚太",
+    "德国",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "From football camp to EVs: A Brazilian’s China connection",
+   "link": "https://news.cgtn.com/news/2026-12-21/From-football-camp-to-EVs-A-Brazilian-s-China-connection-1T24fsXXDmU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-20T17:10:16.000Z",
+   "summary": "From football camp to EVs: A Brazilian’s China connection",
+   "regions": [
+    "中国",
+    "亚太",
+    "巴西",
+    "拉美"
+   ]
+  },
+  {
    "title": "甘肃会宁震区搭建完成2200套板房",
    "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752138.shtml",
    "source": "中新网社会",
@@ -2926,6 +3131,38 @@
    "regions": [
     "泉州",
     "福建"
+   ]
+  },
+  {
+   "title": "Chinese FM holds talks with Kazakh counterpart",
+   "link": "https://news.cgtn.com/news/2026-12-20/Chinese-FM-holds-talks-with-Kazakh-counterpart-1T2gZFdjbPy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-20T14:47:37.000Z",
+   "summary": "Chinese FM holds talks with Kazakh counterpart",
+   "regions": []
+  },
+  {
+   "title": "Chinese FM meets Uzbek counterpart",
+   "link": "https://news.cgtn.com/news/2026-12-20/Chinese-FM-meets-Uzbek-counterpart-1T2gOUh3uq4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-20T14:45:17.000Z",
+   "summary": "Chinese Foreign Minister Wang Yi met with Uzbek Foreign Minister Bakhtiyor Saidov in Quanzhou, southeast China's Fujian …",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Wang Yi: China ready to consolidate mutual trust with Kyrgyzstan",
+   "link": "https://news.cgtn.com/news/2026-12-20/Wang-Yi-China-ready-to-consolidate-mutual-trust-with-Kyrgyzstan-1T2gl2LS0A8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-20T14:42:36.000Z",
+   "summary": "China stands ready to work with Kyrgyzstan to consolidate political mutual trust, uphold mutual support, remove distract…",
+   "regions": [
+    "中国",
+    "亚太",
+    "吉尔吉斯斯坦",
+    "欧洲"
    ]
   },
   {
@@ -3076,6 +3313,14 @@
    "regions": [
     "新疆"
    ]
+  },
+  {
+   "title": "Smart drones on patrol to keep homes warm",
+   "link": "https://news.cgtn.com/news/2026-12-20/Smart-drones-on-patrol-to-keep-homes-warm-1T1UQGv0S64/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-20T12:38:01.000Z",
+   "summary": "Smart drones on patrol to keep homes warm",
+   "regions": []
   },
   {
    "title": "聚焦生命健康前沿领域 良渚生命科技会议推动创新转化",
@@ -3288,6 +3533,17 @@
    ]
   },
   {
+   "title": "Exploring China on themed tourist trains",
+   "link": "https://news.cgtn.com/news/2026-12-20/-Exploring-China-on-themed-tourist-trains-1T1Kd4tu0KY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-20T10:12:28.000Z",
+   "summary": "Exploring China on themed tourist trains",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "网“罗”过往风华 吴罗织造技艺精品展在苏州开幕",
    "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752031.shtml",
    "source": "中新网社会",
@@ -3445,6 +3701,17 @@
    ]
   },
   {
+   "title": "China Weekly News Quiz: December 14-20, 2026",
+   "link": "https://news.cgtn.com/news/2026-12-20/China-Weekly-News-Quiz-December-14-20-2026-1T1H1OK3cQM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-20T08:14:57.000Z",
+   "summary": "Do you know what happened in China last week? Take our weekly news quiz to test your knowledge and get up to speed on th…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "中国公共关系发展大会举办 学者建言准确认识AI机遇挑战",
    "link": "https://www.chinanews.com.cn/gn/2026/12-20/10751985.shtml",
    "source": "中新网中国",
@@ -3509,6 +3776,14 @@
    "regions": [
     "北京"
    ]
+  },
+  {
+   "title": "Southern Tigers snap Royal Fighters' five-game winning streak in CBA",
+   "link": "https://news.cgtn.com/news/2026-12-20/Southern-Tigers-snap-Royal-Fighters-five-game-winning-streak-in-CBA-1T1t1skhvr2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-20T05:59:42.000Z",
+   "summary": "Southern Tigers snap Royal Fighters' five-game winning streak in CBA",
+   "regions": []
   },
   {
    "title": "两周时间上涨近3米 鄱阳湖水位重回12米",
@@ -3720,6 +3995,17 @@
    "regions": [
     "兰州",
     "白银"
+   ]
+  },
+  {
+   "title": "Trailer | How China evaluates governance performance",
+   "link": "https://news.cgtn.com/news/2026-12-20/Trailer-How-China-evaluates-governance-performance-1T1j9YqyHPG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-20T03:03:51.000Z",
+   "summary": "Trailer | How China evaluates governance performance",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -4384,5 +4670,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-21T00:20:05.727Z"
+ "updatedAt": "2026-12-21T06:00:20.264Z"
 }
