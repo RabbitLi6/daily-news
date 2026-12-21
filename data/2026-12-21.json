@@ -2,6 +2,174 @@
  "date": "2026-12-21",
  "tech": [
   {
+   "title": "苹果 macOS 27.3.1 正式版发布",
+   "link": "https://www.ithome.com/1/045/424.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T19:08:34.000Z",
+   "summary": "IT之家 12 月 22 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3.1 更新（内部版本号：26C91），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升…",
+   "regions": []
+  },
+  {
+   "title": "苹果 iOS/iPadOS 27.3.1 正式版发布",
+   "link": "https://www.ithome.com/1/045/423.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T19:08:33.000Z",
+   "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3.1 更新（内部版本号：24C101），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓…",
+   "regions": []
+  },
+  {
+   "title": "苹果 iPadOS 17.7.12 正式版发布",
+   "link": "https://www.ithome.com/1/045/422.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T19:07:13.000Z",
+   "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 17.7.12 更新，本次更新距离上次发布正式版间隔 224 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟…",
+   "regions": []
+  },
+  {
+   "title": "苹果 iOS/iPadOS 18.7.13 正式版发布",
+   "link": "https://www.ithome.com/1/045/421.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T19:07:13.000Z",
+   "summary": "IT之家 12 月 22 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 18.7.13 更新（内部版本号：22H401），本次更新距离上次发布正式版间隔 42 天。 需要注意的是，因苹果各区域节点服务器配…",
+   "regions": []
+  },
+  {
+   "title": "苹果 iPadOS 26.7.5 正式版发布",
+   "link": "https://www.ithome.com/1/045/420.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T19:07:12.000Z",
+   "summary": "IT之家 12 月 22 日消息，苹果今日向 iPad 用户推送了 iPadOS 26.7.5 更新，本次更新距离上次发布正式版间隔 14 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一…",
+   "regions": []
+  },
+  {
+   "title": "苹果 watchOS 27.3.1 正式版发布",
+   "link": "https://www.ithome.com/1/045/419.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T19:07:12.000Z",
+   "summary": "IT之家 12 月 22 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3.1 更新（内部版本号：24S320），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可…",
+   "regions": []
+  },
+  {
+   "title": "苹果 visionOS 27.3.1 正式版发布",
+   "link": "https://www.ithome.com/1/045/418.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T19:07:11.000Z",
+   "summary": "IT之家 12 月 22 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3.1 更新（内部版本号：24N340），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可…",
+   "regions": []
+  },
+  {
+   "title": "Epic 喜加一：《我地麻》游戏免费领取",
+   "link": "https://www.ithome.com/1/045/416.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T16:05:23.000Z",
+   "summary": "IT之家 12 月 22 日消息，Epic 今日送出的游戏是《Demonic Mahjong（我在地府打麻将、我地麻）》， 限免截至 12 月 23 日 0:00 。 领取链接： 《我在地府打麻将》 IT之家附《我在地府打麻将》游戏简介： …",
+   "regions": []
+  },
+  {
+   "title": "今日冬至：岁首年近，寒冬交九之始",
+   "link": "https://www.ithome.com/1/045/415.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T16:01:12.000Z",
+   "summary": "IT之家 12 月 22 日消息今日是是二十四节气当中的“冬至”，也是农历当中的重要节气，冬至这天，太阳运行至黄经 270°（冬至点），太阳直射地面的位置到达一年的最南端，太阳几乎直射南回归线（又称为冬至线），阳光对北半球最为倾斜，这也意味…",
+   "regions": []
+  },
+  {
+   "title": "两起数据泄露事件波及上亿用户，美国电信巨头 AT&T 同意支付 5900 万美元与 43 个州和解",
+   "link": "https://www.ithome.com/1/045/414.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T15:41:55.000Z",
+   "summary": "IT之家 12 月 21 日消息，据科技媒体 TechCrunch 今天报道， 美国电信运营商 AT&amp;T 将向 43 个州支付 5,900 万美元 （IT之家注：现汇率约合 3.96 亿元人民币） ，就其未能妥善保护客户数据的指控达…",
+   "regions": []
+  },
+  {
+   "title": "澳门轻轨上线首批新闸机，新增支付宝 / 微信等乘车码、全国交通一卡通",
+   "link": "https://www.ithome.com/1/045/413.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T15:34:11.000Z",
+   "summary": "IT之家 12 月 21 日消息，据澳门日报今天报道，澳门轻轨首批逾 80 条多元电子支付闸机今起投运，覆盖全线车站。 IT之家从原报道获悉，这些新闸机除了支持单程票、澳门通等本地支付方式外， 还兼容内地常用的乘车码（含微信、支付宝、云闪付…",
+   "regions": []
+  },
+  {
+   "title": "甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下",
+   "link": "https://www.ithome.com/1/045/412.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T15:27:59.000Z",
+   "summary": "IT之家 12 月 21 日消息，据美国《商业内幕》（Business Insider）12 月 21 日深度报道，在甲骨文从企业软件转向 AI 数据中心业务的过程中，部分高层目标将员工总数削减至 10 万人以下 ；联席 CEO Clay …",
+   "regions": []
+  },
+  {
+   "title": "曝苹果重新设计 iOS“照片”应用：新照片移至屏幕顶部、筛选操作大幅简化",
+   "link": "https://www.ithome.com/1/045/411.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T15:23:58.000Z",
+   "summary": "IT之家 12 月 21 日消息，代码发掘者 pdfu 今日在 X 平台发文称，苹果正在测试 iOS 系统的新版“照片”应用程序，让用户更轻松地浏览成千上万张照片。 据介绍，新版“照片”应用首次将新旧照片的排序方式改为倒序， 新照片将显示在…",
+   "regions": []
+  },
+  {
+   "title": "Meta 被指下载盗版书训练 AI 时为“安娜的档案”做种，上传约 82TiB 数据",
+   "link": "https://www.ithome.com/1/045/410.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T15:16:48.000Z",
+   "summary": "IT之家 12 月 21 日消息，据 TorrentFreak 报道，起诉 Meta 使用盗版书籍训练 Llama 人工智能模型的作者与出版商群体，已于上周在加利福尼亚州联邦法院提交简易判决动议。 在关联案件中，原告方援引专家估算指控称，M…",
+   "regions": []
+  },
+  {
+   "title": "JBL Clip 6 蓝牙音箱曝光：自带挂扣可当支架使用",
+   "link": "https://www.ithome.com/1/045/409.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T15:12:19.000Z",
+   "summary": "IT之家 12 月 21 日消息，消息人士 billbil-kun 今日在 Dealabs 平台发文，曝光 JBL Clip 6 便携式蓝牙音箱。 该产品零售价预计为 74.99 欧元 （IT之家注：现汇率约合 536.9 元人民币） ，提…",
+   "regions": []
+  },
+  {
+   "title": "消息称谷歌将为安卓系统新增 USB 打印功能，无需联网即可让手机直连打印机",
+   "link": "https://www.ithome.com/1/045/407.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T15:01:36.000Z",
+   "summary": "IT之家 12 月 21 日消息，据科技媒体 Android Authority 今天报道，谷歌 Android Canary 2612 系统已经出现“集成打印服务”代码，预计将新增 USB 打印功能，让手机无需联网即可直连打印机。 IT之…",
+   "regions": []
+  },
+  {
+   "title": "惠普 14 英寸 HyperX 游戏本曝光，单一主要热源设计",
+   "link": "https://www.ithome.com/1/045/403.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T14:59:04.000Z",
+   "summary": "IT之家 12 月 21 日消息，X 平台消息人士 @94G8LA 今日晚间分享了一款 HP（惠普）HyperX（极度未知）游戏笔记本电脑的拆机流程图。 可以看到，该笔电 C 面印有 \"O14\" 字样（应该指的是 14 英寸级机型）；内部搭…",
+   "regions": []
+  },
+  {
+   "title": "Ninkear 推出 Ybook 14 翻转本，酷睿 3 304 处理器",
+   "link": "https://www.ithome.com/1/045/401.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T14:45:02.000Z",
+   "summary": "IT之家 12 月 21 日消息，Ninkear 现已在海外市场推出 Ybook 14 翻转本。该产品采用英特尔 Wildcat Lake 平台， 内置 53.88Wh 电池 ，续航号称可达 8 小时，首发售价 674 美元 （IT之家注：…",
+   "regions": []
+  },
+  {
+   "title": "科技巨头争相招聘能源专家，应对 AI 数据中心庞大电力需求",
+   "link": "https://www.ithome.com/1/045/400.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T14:37:50.000Z",
+   "summary": "IT之家 12 月 21 日消息，当地时间 12 月 21 日，据彭博社报道，全球各大科技巨头正竞相招募能源与天然气领域的专家，以在争夺电力资源的激烈角逐中占据先机。 最近几周， 英伟达、甲骨文、Anthropic、OpenAI、谷歌母公司…",
+   "regions": []
+  },
+  {
+   "title": "OpenAI 公布 GPT-Ada 芯片设计成果：90% 满足标准，吞吐量达参考核 5 倍",
+   "link": "https://www.ithome.com/1/045/399.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T14:37:11.000Z",
+   "summary": "IT之家 12 月 21 日消息，OpenAI 官网今日发布 Voyager 计划介绍，该公司披露了首个模型 GPT-Ada 在芯片设计与 GPU 内核优化方向的早期内部成果；相关评估基于专有芯片设计与基准测试，模型尚未公开发布。 在 RI…",
+   "regions": []
+  },
+  {
+   "title": "三星电机：英伟达 Rubin GPU 基板进入认证流程，2027H2 量产",
+   "link": "https://www.ithome.com/1/045/398.htm",
+   "source": "IT之家",
+   "time": "2026-12-21T14:31:23.000Z",
+   "summary": "IT之家 12 月 21 日消息，三星电机 (SEM) 当地时间 18 日宣布，该企业与 NVIDIA（英伟达）来访高管共同举行了面向 Rubin GPU 的 ABF 封装基板的样品装载仪式，标志着 这一基板正式进入样品验证过程 。 IT之…",
+   "regions": []
+  },
+  {
    "title": "亚马逊首次向第三方个人 AI 助手开放购物服务，Instinct 率先接入商品信息",
    "link": "https://www.ithome.com/1/045/397.htm",
    "source": "IT之家",
@@ -1156,6 +1324,496 @@
  ],
  "world": [
   {
+   "title": "联合国安理会建议任命凯瑟琳·波拉德为临时秘书长",
+   "link": "https://sputniknews.cn/20261222/1074760141.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T22:12:09.000Z",
+   "summary": "卫星通讯社联合国12月22日电 哥伦比亚常驻联合国代表表示，在新任秘书长人选缺乏共识的背景下，联合国安理会建议联合国大会任命凯瑟琳·波拉德为联合国临时负责人。",
+   "regions": []
+  },
+  {
+   "title": "法国外长巴罗进入加沙地带",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752657.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-21T22:09:59.000Z",
+   "summary": "中新社巴黎12月21日电 (李洋 龚梦婷)法国外长巴罗21日通过社交媒体确认他当天进入了加沙地带。",
+   "regions": [
+    "中东",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "佩斯科夫：欧洲试图努力加大亚美尼亚对欧洲一体化的愿望",
+   "link": "https://sputniknews.cn/20261222/1074759848.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T21:57:09.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 俄罗斯总统新闻秘书德米特里·佩斯科夫表示，欧洲正努力强化亚美尼亚对欧洲一体化的愿望。但亚美尼亚本身尚未做出决定。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄外交部：德国试图通过支持基辅来掩盖乌克兰新纳粹主义的问题",
+   "link": "https://sputniknews.cn/20261222/1074759745.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T21:48:09.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 俄罗斯外交部发言人玛丽亚·扎哈罗娃表示，德国有人试图“粉饰”乌克兰新纳粹主义的问题，因为德国政府支持基辅政权。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.1】110 km S of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfnfvl",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T21:44:06.257Z",
+   "summary": "美国地质调查局官方监测：110 km S of Adak, Alaska发生 3.1 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "扎哈罗娃谈向梅茨转移乌克兰资料：对纳粹罪行没有追诉时效",
+   "link": "https://sputniknews.cn/20261222/1074759635.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T21:37:03.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 俄罗斯外交部发言人玛丽亚·扎哈罗娃就向德国总理弗里德里希·梅茨转交有关乌克兰新纳粹主义材料的一事表示，针对纳粹犯罪没有诉讼时效。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄罗斯国防部：防空部队一日内击落四架乌克兰无人机",
+   "link": "https://sputniknews.cn/20261222/1074759522.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T21:19:26.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 俄罗斯国防部12月21日称，防空部队和装备一日内击落四架乌克兰无人机。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M3.7】98 km SSW of Atka, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfmdmd",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T21:11:18.666Z",
+   "summary": "美国地质调查局官方监测：98 km SSW of Atka, Alaska发生 3.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "普京：独联体与上合组织计划在哈萨克斯坦举行“欧亚反恐”演习",
+   "link": "https://sputniknews.cn/20261222/1074759408.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T20:59:21.000Z",
+   "summary": "俄罗斯卫星通讯社圣彼得堡电 俄罗斯总统弗拉基米尔·普京表示，独联体与上海合作组织代号为“欧亚-反恐”的定期联合演习计划于2027年在哈萨克斯坦境内举行。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】6 km SSW of Pāhala, Hawaii",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087722",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T20:56:39.000Z",
+   "summary": "美国地质调查局官方监测：6 km SSW of Pāhala, Hawaii发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国夏威夷",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】7 km SSW of Pāhala, Hawaii",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087717",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T20:56:04.320Z",
+   "summary": "美国地质调查局官方监测：7 km SSW of Pāhala, Hawaii发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国夏威夷",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M5.5】54 km W of Atka, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T20:47:04.311Z",
+   "summary": "美国地质调查局官方监测：54 km W of Atka, Alaska发生 5.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "普京：必须支持非洲国家对与欧亚建立联络的意向",
+   "link": "https://sputniknews.cn/20261222/1074759113.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T20:46:15.000Z",
+   "summary": "俄罗斯卫星通讯社圣彼得堡电 俄罗斯总统弗拉基米尔·普京表示，非洲国家与欧亚联盟（包含独联体）建立直接联系的意向必须予以支持。",
+   "regions": [
+    "俄乌",
+    "非洲"
+   ]
+  },
+  {
+   "title": "普京：独联体内部贸易的积极发展势头有助于独联体国家的经济增长",
+   "link": "https://sputniknews.cn/20261222/1074758812.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T20:27:45.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科电 俄罗斯总统弗拉基米尔·普京表示，独联体内部贸易的积极发展势头有助于独联体国家的经济增长。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.4】9 km WSW of Quebrada del Rosario, Panama",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qc",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T20:12:06.778Z",
+   "summary": "美国地质调查局官方监测：9 km WSW of Quebrada del Rosario, Panama发生 4.4 级地震，震源深度 未知。",
+   "regions": [
+    "巴拿马",
+    "拉美"
+   ]
+  },
+  {
+   "title": "特朗普：民主党人阻挠国防预算审批将使美国付出人员生命的代价",
+   "link": "https://sputniknews.cn/20261222/1074758528.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T20:00:00.000Z",
+   "summary": "俄罗斯卫星通讯社华盛顿电 美国总统特朗普表示，民主党人拖延国防预算的审批，将使美国付出时间和人员生命的代价。",
+   "regions": [
+    "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.2】89 km WNW of Elfin Cove, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfirrz",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T19:27:30.289Z",
+   "summary": "美国地质调查局官方监测：89 km WNW of Elfin Cove, Alaska发生 4.2 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "媒体：OpenAI首席执行官为“末日庄园”豪掷至少3000万美元",
+   "link": "https://sputniknews.cn/20261222/1074757510.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T19:00:00.000Z",
+   "summary": "据外媒援引建筑许可和独家航拍照片报道，OpenAI公司首席执行官萨姆·奥尔特曼花费至少3000万美元购买、改造和加固其位于加利福尼亚州纳帕谷的广阔庄园，为世界末日做准备。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M5.1】Izu Islands, Japan region",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T18:55:31.717Z",
+   "summary": "美国地质调查局官方监测：Izu Islands, Japan region发生 5.1 级地震，震源深度 未知。",
+   "regions": [
+    "日本",
+    "亚太"
+   ]
+  },
+  {
+   "title": "埃尔多安表示特朗普对向土耳其交付F-35战机的问题持积极态度",
+   "link": "https://sputniknews.cn/20261222/1074758408.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T18:30:00.000Z",
+   "summary": "土耳其总统雷杰普·塔伊普·埃尔多安表示，美国总统唐纳德·特朗普对向土耳其交付F-35战斗机的问题持积极态度，土耳其期待这个问题能尽快得到解决。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.3】122 km SSE of Ugashik, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfgjvw",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T18:18:45.994Z",
+   "summary": "美国地质调查局官方监测：122 km SSE of Ugashik, Alaska发生 3.3 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.3】48 km NNW of La Peca, Peru",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pb",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T18:13:29.933Z",
+   "summary": "美国地质调查局官方监测：48 km NNW of La Peca, Peru发生 4.3 级地震，震源深度 未知。",
+   "regions": [
+    "秘鲁",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】96 km S of McCarthy, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zffxdc",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T18:04:03.687Z",
+   "summary": "美国地质调查局官方监测：96 km S of McCarthy, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄外交部：关于乌克兰新纳粹主义的材料将发送给欧盟和北约总部",
+   "link": "https://sputniknews.cn/20261222/1074757859.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T18:00:00.000Z",
+   "summary": "俄罗斯外交部发言人玛丽亚·扎哈罗娃表示，转交给德国总理弗里德里希·默茨的乌克兰新纳粹主义的材料，也将发送给欧盟总部和北约总部。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "格陵兰总理称他担心遭美国绑架",
+   "link": "https://sputniknews.cn/20261222/1074758286.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T17:46:56.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月21日电 格陵兰总理延斯-弗雷德里克·尼尔森表示，在美国俘获委内瑞拉总统尼古拉斯·马杜罗的背景下，他正在做准备应对美国可能对其实施绑架。",
+   "regions": [
+    "俄乌",
+    "美洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "俄外交部：俄驻德大使馆已向德国总理府转交关于乌克兰新纳粹主义的材料",
+   "link": "https://sputniknews.cn/20261222/1074758185.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T17:35:47.000Z",
+   "summary": "俄罗斯外交部通报，俄罗斯驻德国大使馆已向德国联邦总理府转交了关于新纳粹意识形态在乌克兰传播的材料。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "普京呼吁取消独联体国家的贸易壁垒，以实现贸易显著增长",
+   "link": "https://sputniknews.cn/20261222/1074758087.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T17:35:34.000Z",
+   "summary": "俄罗斯卫星通讯社圣彼得堡12月21日电 俄罗斯总统弗拉基米尔·普京呼吁取消独联体国家的贸易壁垒，并简化海关手续，以实现贸易显著增长。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "伊朗伊斯兰革命卫队表示很快将以“混合行动”打破美国的封锁",
+   "link": "https://sputniknews.cn/20261222/1074757201.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T17:30:00.000Z",
+   "summary": "伊朗伊斯兰革命卫队发言人侯赛因·穆赫比表示，伊朗很快将以“混合行动”打破美国的封锁。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "普京称发展与独联体国家的合作是俄罗斯的首要任务",
+   "link": "https://sputniknews.cn/20261222/1074757966.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T17:10:22.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月21日电 俄罗斯总统弗拉基米尔·普京称发展与独联体国家的合作是俄罗斯的首要任务。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "普京提议在独联体非正式峰会上制定未来发展规划",
+   "link": "https://sputniknews.cn/20261222/1074757757.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T17:06:23.000Z",
+   "summary": "俄罗斯卫星通讯社圣彼得堡12月21日电 俄罗斯总统弗拉基米尔·普京提议在独联体非正式峰会上制定未来发展规划并讨论当前国际问题。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "普京在圣彼得堡会见乌兹别克斯坦总统米尔济约耶夫",
+   "link": "https://sputniknews.cn/20261222/1074757626.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T16:57:11.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月21日电 俄罗斯总统弗拉基米尔·普京在圣彼得堡与乌兹别克斯坦总统沙夫卡特·米尔济约耶夫举行了单独会晤。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.6】136 km S of Dampit, Indonesia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T16:56:42.307Z",
+   "summary": "美国地质调查局官方监测：136 km S of Dampit, Indonesia发生 4.6 级地震，震源深度 未知。",
+   "regions": [
+    "印尼",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M4.9】28 km W of Liuli, Tanzania",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7n8",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T16:53:05.186Z",
+   "summary": "美国地质调查局官方监测：28 km W of Liuli, Tanzania发生 4.9 级地震，震源深度 未知。",
+   "regions": [
+    "坦桑尼亚",
+    "非洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.4】242 km ESE of Chiniak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7p3",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T16:51:07.349Z",
+   "summary": "美国地质调查局官方监测：242 km ESE of Chiniak, Alaska发生 3.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "媒体：乌克兰在非洲帮助与“基地组织”有关联的武装团伙",
+   "link": "https://sputniknews.cn/20261222/1074756644.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T16:30:00.000Z",
+   "summary": "据外媒撰文报道，乌克兰在非洲帮助与恐怖组织“基地组织”（在俄罗斯被禁止）有关联的武装团伙。",
+   "regions": [
+    "俄乌",
+    "非洲"
+   ]
+  },
+  {
+   "title": "普京：俄罗斯与独联体国家开展和平利用原子能领域合作",
+   "link": "https://sputniknews.cn/20261222/1074757407.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T16:22:11.000Z",
+   "summary": "俄罗斯卫星通讯社加特契纳（列宁格勒州）12月21日电 俄罗斯总统普京表示，俄罗斯不仅在核能领域，而且在同步辐射和中子研究领域也在与独联体国家开展合作。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "专家：有必要让金砖国家参与调解乌克兰问题，或许依靠这些国家的维和部队",
+   "link": "https://sputniknews.cn/20261222/1074756546.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T16:00:00.000Z",
+   "summary": "中国与全球化研究中心（全球化智库，CCG）的创始人兼理事长王辉耀在“瓦尔代”国际辩论俱乐部活动中用英语表示：“俄乌冲突已持续了近5年。可能的话，安理会可以通过一项和平决议，我们可以派遣维和部队来隔离冲突双方。而像巴西、中国和南非这样的金砖国…",
+   "regions": [
+    "俄乌",
+    "非洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "媒体：若出现一系列变化欧洲将在乌克兰问题上改变立场",
+   "link": "https://sputniknews.cn/20261221/1074757070.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T15:57:45.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月21日电 外交关系委员会高级研究员莉安娜·菲克斯和凯南研究所（前伍德罗·威尔逊国际中心的一个部门，2022年被认为不受欢迎的机构）所长迈克尔·金米奇发文称，如果三个因素都得到满足，而且其中一项条件已经满足，欧洲将…",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "俄罗斯一台用于太空行走的机器人1月3日开始在国际空间站内启用",
+   "link": "https://sputniknews.cn/20261221/1074756959.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T15:35:45.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月21日电 俄罗斯机器人公司副董事叶夫根尼·杜多罗夫表示，此前与国际空间站接轨的Teledroid机器人将于1月3日开始在空间站内启用。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "俄外交部：英国证实将邀请俄罗斯参加2027年二十国集团相关活动",
+   "link": "https://sputniknews.cn/20261221/1074756857.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T15:14:34.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月21日电 俄罗斯外交部负责二十国集团和亚太经合组织事务的特使马拉特·别尔德耶夫表示，英国证实，将邀请俄罗斯参加2027年在英国举行的G20相关活动，并提供签证协助。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "日本长崎市民团体举行集会 反对安保政策转向",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752648.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-21T15:03:00.000Z",
+   "summary": "当地时间18日，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”，提出推动“防卫力变革”，增强持续作战能力。连日来，日本各界持续发声，批评高市早苗政府强行通过新版“安保三文件”。据日本《朝日新闻》报道，近日，日本长崎县市…",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "俄对外情报局局长：俄对外情报局情报证实英法领导人谈话记录中所提出的论点",
+   "link": "https://sputniknews.cn/20261221/1074756753.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T15:00:28.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月21日电 俄罗斯对外情报局局长纳雷什金表示，俄罗斯对外情报局收集的情报证实了英国首相伯纳姆与法国总统马克龙谈话文字记录中所提出的论点。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【世界说】日本军事扩张与历史修正暗流交织 专家警告：其动向正侵蚀亚洲互信",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752647.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-21T15:00:04.000Z",
+   "summary": "中国日报网12月21日电 12月18日，日本政府通过新版“安保三文件”，提出推动所谓“防卫力变革”，谋求增强持续作战能力。此前，日本最新《防卫白皮书》以“二战结束以来最严峻、最复杂的安全环境”自行定调周边局势，标志着东京正加速构建与其威胁认…",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "专家谈乌克兰钢铁产量大幅下降：“崩盘已经非常严重”",
+   "link": "https://sputniknews.cn/20261221/1074756126.html",
+   "source": "卫星社中文",
+   "time": "2026-12-21T15:00:00.000Z",
+   "summary": "据外国媒体撰文报道，乌克兰冶金行业正经历深刻危机：由于俄罗斯对企业的打击、黑海港口的封锁以及欧盟对乌克兰产品进口的限制，乌克兰的钢铁产量下降了80%以上。该行业长期是乌克兰出口和预算收入的重要来源。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "意大利学者：海南自贸港封关首年跑出加速度",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752646.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-21T14:58:00.000Z",
+   "summary": "海南热带海洋学院国际学院意大利籍教授周纳丹(Natan Colombo)12月18日在《中国日报》撰文称，海南自贸港封关首年成效丰硕，贸易效率、经济增长、企业竞争力和国际吸引力全面提升，彰显了高标准制度设计的有效性。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "全球媒体聚焦 | 外媒：绿色产业不仅拉动中国经济增长更帮助其他国家减碳",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752645.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-21T14:56:06.000Z",
+   "summary": "据《日本时报》12月21日报道称，中国的绿色产业不仅对中国经济增长做出贡献，也帮助其他国家实现减碳。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
    "title": "多单位联合研发 降雨临近预报技术总体达“国际领先”水平",
    "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752559.shtml",
    "source": "中新网滚动",
@@ -1253,6 +1911,28 @@
    ]
   },
   {
+   "title": "【地震 M4.1】53 km WNW of Lebu, Chile",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lw",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T13:45:04.001Z",
+   "summary": "美国地质调查局官方监测：53 km WNW of Lebu, Chile发生 4.1 级地震，震源深度 未知。",
+   "regions": [
+    "智利",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M4.2】56 km WNW of Lebu, Chile",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lu",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T13:35:09.859Z",
+   "summary": "美国地质调查局官方监测：56 km WNW of Lebu, Chile发生 4.2 级地震，震源深度 未知。",
+   "regions": [
+    "智利",
+    "拉美"
+   ]
+  },
+  {
    "title": "【地震 M3.1】21 km WNW of Anchor Point, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zewvbm",
    "source": "USGS地震台网",
@@ -1271,6 +1951,17 @@
    "summary": "俄罗斯卫星通讯社莫斯科12月21日电 俄罗斯对外情报局局长谢尔盖·纳雷什金表示，西方国家已盯上亚美尼亚，希望让亚美尼亚重蹈乌克兰的覆辙。",
    "regions": [
     "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.5】20 km SE of Ōfunato, Japan",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lr",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T13:15:54.068Z",
+   "summary": "美国地质调查局官方监测：20 km SE of Ōfunato, Japan发生 4.5 级地震，震源深度 未知。",
+   "regions": [
+    "日本",
+    "亚太"
    ]
   },
   {
@@ -1354,6 +2045,16 @@
    "regions": [
     "俄乌",
     "台海"
+   ]
+  },
+  {
+   "title": "安理会审议苏丹局势 联合国警告战事升级和人道主义危机加深",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143391",
+   "source": "联合国新闻",
+   "time": "2026-12-21T12:00:00.000Z",
+   "summary": "联合国官员周一向安理会通报苏丹局势时表示，苏丹战事持续，无人机袭击不断扩大对平民和关键基础设施的破坏，冲突外溢风险上升，数百万民众面临饥饿和流离失所。联合国呼吁冲突各方停止敌对行动，通过谈判寻求政治解决。",
+   "regions": [
+    "非洲"
    ]
   },
   {
@@ -1644,6 +2345,16 @@
    ]
   },
   {
+   "title": "【地震 M2.5】15 km NNW of Gerlach, Nevada",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928443",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T09:20:00.836Z",
+   "summary": "美国地质调查局官方监测：15 km NNW of Gerlach, Nevada发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
    "title": "日本布局太平洋纵深岛屿暗藏何种图谋？",
    "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752399.shtml",
    "source": "中新网国际",
@@ -1772,6 +2483,28 @@
    ]
   },
   {
+   "title": "【地震 M4.4】176 km W of Neiafu, Tonga",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kg",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T08:00:44.353Z",
+   "summary": "美国地质调查局官方监测：176 km W of Neiafu, Tonga发生 4.4 级地震，震源深度 未知。",
+   "regions": [
+    "汤加",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M3.7】279 km WSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zelafh",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T07:37:53.383Z",
+   "summary": "美国地质调查局官方监测：279 km WSW of Adak, Alaska发生 3.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "【地震 M3.7】8 km SSE of Houston, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zekxnz",
    "source": "USGS地震台网",
@@ -1814,6 +2547,17 @@
    ]
   },
   {
+   "title": "【地震 M4.6】15 km S of Ōarai, Japan",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k7",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T06:54:06.166Z",
+   "summary": "美国地质调查局官方监测：15 km S of Ōarai, Japan发生 4.6 级地震，震源深度 未知。",
+   "regions": [
+    "日本",
+    "亚太"
+   ]
+  },
+  {
    "title": "乌军一队武装人员擅离哈尔科夫州阵地",
    "link": "https://sputniknews.cn/20261221/1074751471.html",
    "source": "卫星社中文",
@@ -1821,6 +2565,17 @@
    "summary": "俄罗斯强力机构告诉卫星通讯社，乌克兰一队武装人员从哈尔科夫州阵地逃走。",
    "regions": [
     "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.3】65 km S of Jurm, Afghanistan",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k0",
+   "source": "USGS地震台网",
+   "time": "2026-12-21T06:35:25.096Z",
+   "summary": "美国地质调查局官方监测：65 km S of Jurm, Afghanistan发生 4.3 级地震，震源深度 未知。",
+   "regions": [
+    "阿富汗",
+    "中东"
    ]
   },
   {
@@ -2480,6 +3235,46 @@
   }
  ],
  "cn": [
+  {
+   "title": "冰雪微笑曲线丨林海踏雪行 多元体验擦亮冰雪名片",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752653.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-21T15:25:55.000Z",
+   "summary": "深冬时节，吉林延边大地银装素裹，广袤林海雪原尽显北国冬日韵味。12月18日至19日，“开局之年看中国·冰雪微笑曲线——共赴大冬会青春之约”网络主题宣传活动采访团沿延边一线走访，自龙井琵岩山温泉古村落启程，途经和龙老里克，抵达安图长白山雪岭。…",
+   "regions": [
+    "延边",
+    "吉林"
+   ]
+  },
+  {
+   "title": "何以中国·长城脊梁丨嘉峪关的守护与新生",
+   "link": "https://www.chinanews.com.cn/cul/2026/12-21/10752652.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-21T15:19:45.000Z",
+   "summary": "央广网嘉峪关12月21日消息(记者魏晋雪 实习记者王晗)冬日的河西走廊，风从黑山与祁连山之间的峡谷穿过，嘉峪关关城的城砖在阳光下泛着冷峻的光。近日，记者跟随“何以中国·长城脊梁”网络主题宣传活动采访团走进嘉峪关关城与嘉峪关长城博物馆，在这座…",
+   "regions": [
+    "嘉峪关"
+   ]
+  },
+  {
+   "title": "各地用多彩民俗、熟悉味道迎接冬至 祈愿冬日安康、岁岁平安",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752651.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-21T15:14:43.000Z",
+   "summary": "央视网消息：12月22日，我们将迎来冬至节气。冬至大如年，无论地域南北，人们都用丰富多彩的活动迎接冬至。在浙江宁波，传承数百年的非遗民俗、琳琅满目的美食集市，吸引了众多市民游客，一起体验浓浓的冬至韵味。",
+   "regions": [
+    "宁波",
+    "安康"
+   ]
+  },
+  {
+   "title": "中安时评 | “数”说丰收·2026新成就：百姓餐桌从“吃得饱”到“吃得好”",
+   "link": "https://www.chinanews.com.cn/ll/2026/12-21/10752644.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-21T14:51:37.000Z",
+   "summary": "【好评中国】中安时评 | “数”说丰收·2026新成就：百姓餐桌从“吃得饱”到“吃得好”",
+   "regions": []
+  },
   {
    "title": "中新网评：濒死病猪非法屠宰销售，追责之后更须补漏",
    "link": "https://www.chinanews.com.cn/cj/2026/12-21/10752642.shtml",
@@ -3596,6 +4391,43 @@
  ],
  "econ": [
   {
+   "title": "错峰“雪假”催热多元周边消费 “冷冰雪”热力四射“滑”出红火大市场",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-21/10752650.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-21T15:11:29.000Z",
+   "summary": "央视网消息：近期，我国北方多地的中小学生先后放了雪假。雪假和寒假不同，它是部分地区嵌在教学安排里的地方性假期，多数为3个工作日与周末连休形成5天假期。雪假让学生们在课业中得到暂时放松，也打开了一扇消费窗口。",
+   "regions": []
+  },
+  {
+   "title": "尺素金声｜GDP占比不到7%，却事关中国式现代化全局",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-21/10752649.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-21T15:08:08.000Z",
+   "summary": "“要坚持把‘三农’工作置于中国式现代化全局谋划推进”，日前召开的“十五五”时期首次中央农村工作会议，一如既往传递出重农强农的明确信号。",
+   "regions": []
+  },
+  {
+   "title": "意大利学者：海南自贸港封关首年跑出加速度",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752646.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-21T14:58:00.000Z",
+   "summary": "海南热带海洋学院国际学院意大利籍教授周纳丹(Natan Colombo)12月18日在《中国日报》撰文称，海南自贸港封关首年成效丰硕，贸易效率、经济增长、企业竞争力和国际吸引力全面提升，彰显了高标准制度设计的有效性。",
+   "regions": [
+    "欧洲",
+    "海南"
+   ]
+  },
+  {
+   "title": "全球媒体聚焦 | 外媒：绿色产业不仅拉动中国经济增长更帮助其他国家减碳",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752645.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-21T14:56:06.000Z",
+   "summary": "据《日本时报》12月21日报道称，中国的绿色产业不仅对中国经济增长做出贡献，也帮助其他国家实现减碳。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
    "title": "中新网评：濒死病猪非法屠宰销售，追责之后更须补漏",
    "link": "https://www.chinanews.com.cn/cj/2026/12-21/10752642.shtml",
    "source": "中新网财经",
@@ -4245,5 +5077,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-21T14:53:19.902Z"
+ "updatedAt": "2026-12-21T22:20:36.802Z"
 }
