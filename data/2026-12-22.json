@@ -2,6 +2,110 @@
  "date": "2026-12-22",
  "tech": [
   {
+   "title": "三星 One UI 9.5 测试版曝光 Galaxy AI 主动辅助功能，可跨应用提供操作建议",
+   "link": "https://www.ithome.com/1/046/026.htm",
+   "source": "IT之家",
+   "time": "2026-12-22T23:54:31.000Z",
+   "summary": "IT之家 12 月 23 日消息，SamMobile 昨日发布报道，展示了三星正在 One UI 9.5 中开发的一项 Galaxy AI 新功能 —— Proactive Assistance（主动辅助）。 上个月，SamMobile 曾…",
+   "regions": []
+  },
+  {
+   "title": "三个月暂停模型输出至少 41 次：智能体入侵 Hugging Face 后，OpenAI 要求推理研究“先审后做”",
+   "link": "https://www.ithome.com/1/046/025.htm",
+   "source": "IT之家",
+   "time": "2026-12-22T23:53:44.000Z",
+   "summary": "IT之家 12 月 23 日消息，当地时间 22 日，OpenAI 宣布，今后凡涉及模型推理的研究任务，都必须先取得安全论证报告的审批许可才能启动。 新规出台的背景是今年 8 月发生的“Hugging Face 事件”。当时，OpenAI …",
+   "regions": []
+  },
+  {
+   "title": "苹果疑似已停止为 iOS 26 提供安全更新，官方尚未证实",
+   "link": "https://www.ithome.com/1/046/024.htm",
+   "source": "IT之家",
+   "time": "2026-12-22T23:49:29.000Z",
+   "summary": "IT之家 12 月 23 日消息，据 MacRumors 当地时间 12 月 22 日报道，苹果似乎已经停止为 iOS 26 提供安全更新，仍在使用该系统的 iPhone 用户，今后可能需要升级至 iOS 27 才能获得最新的安全补丁。 苹…",
+   "regions": []
+  },
+  {
+   "title": "特斯拉 FSD 登陆瑞士，欧洲已覆盖 13 国、明年 1 月有望在欧盟全面推送",
+   "link": "https://www.ithome.com/1/046/022.htm",
+   "source": "IT之家",
+   "time": "2026-12-22T23:44:15.000Z",
+   "summary": "IT之家 12 月 23 日消息，特斯拉已开始向瑞士车主推送 FSD（监督版）辅助驾驶系统，该系统在欧洲市场被命名为 Tesla Assisted Driving（TAD，特斯拉辅助驾驶）。 瑞士当地时间 12 月 21 日上午 11 时 …",
+   "regions": []
+  },
+  {
+   "title": "Galaxy S27 系列手机首发：三星录音机应用再进化，可听懂“抢话”",
+   "link": "https://www.ithome.com/1/046/021.htm",
+   "source": "IT之家",
+   "time": "2026-12-22T23:42:00.000Z",
+   "summary": "IT之家 12 月 23 日消息，科技媒体 SammyGuru 昨日（12 月 22 日）发布博文，分析最新版三星录音机（Voice Recorder）应用， 发现三星酝酿名为“重叠说话人分离”的转录功能，有望在 Galaxy S27 系列…",
+   "regions": []
+  },
+  {
+   "title": "美法官叫停纽约市外卖配送员保护新规，亚马逊、Uber 等获阶段性胜诉",
+   "link": "https://www.ithome.com/1/046/020.htm",
+   "source": "IT之家",
+   "time": "2026-12-22T23:40:02.000Z",
+   "summary": "IT之家 12 月 23 日消息，据路透社报道，美国一名联邦法官日前裁定，暂时阻止纽约市实施一项旨在保护配送员权益的新法规。 该法规要求外卖及快递配送平台必须有正当理由才能停用配送员的账号 。 这一裁决意味着，亚马逊、Uber 和 Inst…",
+   "regions": []
+  },
+  {
+   "title": "千公里续航不是梦：丰田首批全固态电池最早明年量产，项目进入产线建设阶段",
+   "link": "https://www.ithome.com/1/046/019.htm",
+   "source": "IT之家",
+   "time": "2026-12-22T23:39:14.000Z",
+   "summary": "IT之家 12 月 23 日消息，丰田在一场技术研讨会后确认，首批全固态电池 仍计划于 2027 年至 2028 年间推出 。 项目已从研发阶段迈入生产线建设阶段，为商业化铺路。 长期以来，如何让固态电池的 耐久性 满足汽车使用需求一直是道…",
+   "regions": []
+  },
+  {
+   "title": "IT早报 1223：京东集团向追觅科技注资；Kimi 首个 Flash 模型 K3.2 Flash 发布；人类首次完整回收轨道级火箭；小鹏 L4 级无人驾驶出租车向公众开放...",
+   "link": "https://www.ithome.com/1/046/018.htm",
+   "source": "IT之家",
+   "time": "2026-12-22T23:34:39.000Z",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 23 日星期三，今天的重要科技资讯有： 1. 京东集团宣布向追觅科技注资 京东集团发布声明称，决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性。京东表示，追觅当前困境已牵…",
+   "regions": []
+  },
+  {
+   "title": "Claude AI 支持自己输密码了，苹果 iPhone 和 Mac 端上线网页自动登录功能",
+   "link": "https://www.ithome.com/1/046/017.htm",
+   "source": "IT之家",
+   "time": "2026-12-22T23:32:33.000Z",
+   "summary": "IT之家 12 月 23 日消息，Anthropic 今天（12 月 23 日）发布博文，宣布在苹果 iPhone 和 Mac 设备上， 以 Beta 预览形式为 Claude 及 Claude Duet 推出保存登录信息功能。 IT之家曾…",
+   "regions": []
+  },
+  {
+   "title": "欧洲阿丽亚娜 6 号火箭 VA272 任务再次推迟发射：地面保障设备出问题，改至 2027 年初",
+   "link": "https://www.ithome.com/1/046/016.htm",
+   "source": "IT之家",
+   "time": "2026-12-22T23:32:17.000Z",
+   "summary": "IT之家 12 月 23 日消息，欧洲阿丽亚娜航天公司（Arianespace）当地时间 12 月 22 日发布公告称，由于火箭地面保障设备出现技术问题，阿丽亚娜 6 号（Ariane 6）运载火箭的 VA272 任务发射流程被迫中止。 该…",
+   "regions": []
+  },
+  {
+   "title": "无需加装硬件，采埃孚新技术可用车载扬声器主动抵消道路噪音",
+   "link": "https://www.ithome.com/1/046/015.htm",
+   "source": "IT之家",
+   "time": "2026-12-22T23:28:53.000Z",
+   "summary": "IT之家 12 月 23 日消息，当地时间 22 日，据外媒 motor1 报道，采埃孚给悬架上的传感器开发了一项新用途。新推出的路噪控制功能利用传感器采集的振动数据， 通过原车扬声器主动抵消路噪 ，整个过程无需加装硬件。 采埃孚认为，同一…",
+   "regions": []
+  },
+  {
+   "title": "iPhone 修图“有迹可循”：苹果 iOS 27.3 相册为 AI 照片加上“数字签名”",
+   "link": "https://www.ithome.com/1/046/014.htm",
+   "source": "IT之家",
+   "time": "2026-12-22T23:22:17.000Z",
+   "summary": "IT之家 12 月 23 日消息，科技媒体 9to5Mac 昨日（12 月 22 日）发布博文，报道称在 iOS 27.3 系统相册应用中， 针对用户创建或编辑的内容，苹果公司加入数字签名元数据，给 AI 生成 / 修改的内容加上“数字签名…",
+   "regions": []
+  },
+  {
+   "title": "数学家喊话 OpenAI：既然 AI 攻克了千禧年难题，就派个人来讲讲，机票住宿我全包",
+   "link": "https://www.ithome.com/1/046/013.htm",
+   "source": "IT之家",
+   "time": "2026-12-22T23:19:18.000Z",
+   "summary": "IT之家 12 月 23 日消息，据外媒 The Verge 报道，OpenAI 和 Anthropic 均宣称已经攻克了世界上最重大的几道数学难题，但它们似乎并不愿意遵循数学界最基本的原则 —— 展示自己的解题过程。如今，越来越多的数学家…",
+   "regions": []
+  },
+  {
    "title": "Epic 喜加一：《抓抓地牢》游戏免费领取",
    "link": "https://www.ithome.com/1/045/998.htm",
    "source": "IT之家",
@@ -335,6 +439,14 @@
    "source": "IT之家",
    "time": "2026-12-22T12:20:29.000Z",
    "summary": "IT之家 12 月 22 日消息，《魔兽世界》国服运营团队今天（12 月 22 日）发文称，自 2026 年 1 月以来，国服运营团队联合多地警方，持续严厉打击非法搭建、运营及推广《魔兽世界》私服的行为。 截至目前， 共侦办私服案件 11 …",
+   "regions": []
+  },
+  {
+   "title": "水果票据 FruitInvoice v1.3.0：基于 RapidOCR 与 PySide6 的纯本地离线发票识别与查重台账工具",
+   "link": "https://www.oschina.net/news/504474",
+   "source": "开源中国",
+   "time": "2026-12-22T12:19:50.000Z",
+   "summary": "一、项目背景：为什么又造一个发票 OCR 工具 财务、出纳、代账、行政在报销季经常要处理大量电子发票：全电发票 PDF、截图、扫描件、手机拍照混在一起，最终都要整理成 Excel 台账。在线 OCR 工具虽然方便，但在企业场景里有几个硬伤：…",
    "regions": []
   },
   {
@@ -722,6 +834,14 @@
    "regions": []
   },
   {
+   "title": "100note 百记：Mac 上的免费开源 Markdown 笔记",
+   "link": "https://www.oschina.net/news/504464",
+   "source": "开源中国",
+   "time": "2026-12-22T09:00:49.000Z",
+   "summary": "用 Markdown 记笔记久了，文件夹里很容易出现一排这样的名字：01-项目说明.md、02-环境搭建.md、03-常见问题.md。 编号是为了方便大家按顺序读。可一旦想在前两篇中间补一份《权限申请》，就得做个选择：把后面的文件挨个改名，…",
+   "regions": []
+  },
+  {
    "title": "AI 重写的科学软件算得准吗？",
    "link": "https://www.oschina.net/doc/834",
    "source": "开源中国",
@@ -839,6 +959,14 @@
    "source": "IT之家",
    "time": "2026-12-22T08:21:43.000Z",
    "summary": "IT之家 12 月 22 日消息，据 36 氪昨天报道，恺望数据 AI 数据商店近日在北京亦庄启用。这是全球首个建成并面向物理 AI（Physical AI）市场开放交易的实体数据商店， 来访者可以在此查看各行业真实场景数据的实时价格 、 …",
+   "regions": []
+  },
+  {
+   "title": "产业链数字化提速，JUUDE 提供可落地线上平台方案",
+   "link": "https://www.oschina.net/news/504458",
+   "source": "开源中国",
+   "time": "2026-12-22T08:20:41.000Z",
+   "summary": "产业数字化已经从可选升级，变成产业链生存与增长的必答题。建材家居、工业制造、大宗供应链、批发市场等领域，大量企业都有共识：打通上下游、统一供需、沉淀自有渠道，才能摆脱外部平台流量束缚，掌握业务与数据自主权。但在技术落地层面，很多产业数字化项…",
    "regions": []
   },
   {
@@ -1460,6 +1588,110 @@
  ],
  "world": [
   {
+   "title": "美军宣布：在阿曼湾打击一艘试图突破封锁的商船",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753236.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-22T23:39:07.000Z",
+   "summary": "中新网12月23日电 综合报道，美国中央司令部当地时间22日在社交媒体上发表声明称，一艘商船因多次试图突破美国对伊朗实施的海上封锁，在阿曼湾遭到美军打击而失去了航行能力。",
+   "regions": [
+    "中东",
+    "美洲"
+   ]
+  },
+  {
+   "title": "马斯克发文祝贺美“星舰”首次在同一任务中实现助推器及飞船回收",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753234.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-22T23:35:19.000Z",
+   "summary": "中新网12月23日电 综合外媒报道，美国企业家马斯克旗下美国太空探索技术公司(SpaceX)“星舰”飞船22日返回位于得克萨斯州的发射基地，最终被发射塔机械臂捕获回收，完成了第16次试飞任务。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "Trump says no immediate plan to strike Iran after talks with Eisenkot",
+   "link": "https://news.cgtn.com/news/2026-12-23/news-1T6e3pxrXGg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T23:33:33.000Z",
+   "summary": "Washington has no immediate plan to take further military action against Iran, US President Donald Trump said after his …",
+   "regions": []
+  },
+  {
+   "title": "王毅同欧盟外长卡拉斯通电话：中国是欧洲的伙伴而不是对手",
+   "link": "https://sputniknews.cn/20261223/1074777156.html",
+   "source": "卫星社中文",
+   "time": "2026-12-22T23:27:53.000Z",
+   "summary": "中共中央政治局委员、外交部长王毅22日应约同欧盟外交与安全政策高级代表卡拉斯通电话。王毅表示，中国是欧洲的伙伴而不是对手，希望欧方秉持对华客观理性认知，坚持对华伙伴定位和互利合作主基调。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "厄尔尼诺现象预计于明年1月达到峰值",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753232.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-22T23:24:08.000Z",
+   "summary": "世界气象组织22日表示，此次厄尔尼诺现象预计将于2027年1月达到峰值，随后逐渐减弱，但其影响将在此后很长一段时间内持续存在。",
+   "regions": []
+  },
+  {
+   "title": "【地震 M3.7】3 km NE of San Ramon, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482216",
+   "source": "USGS地震台网",
+   "time": "2026-12-22T23:23:33.440Z",
+   "summary": "美国地质调查局官方监测：3 km NE of San Ramon, CA发生 3.7 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "全俄社会舆论研究中心负责人：俄罗斯公民在战争与和平问题上视普京为权威",
+   "link": "https://sputniknews.cn/20261223/1074777056.html",
+   "source": "卫星社中文",
+   "time": "2026-12-22T23:06:16.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月23日电 全俄社会舆论研究中心总经理瓦列里·费奥多罗夫表示，俄罗斯人在战争与和平问题上视俄罗斯总统弗拉基米尔·普京为权威。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "Why Christmas starts in April in China’s Yiwu",
+   "link": "https://newsus.cgtn.com/news/2026-12-23/Why-Christmas-starts-in-April-in-China-s-Yiwu-1T6bVtVP0AM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T23:05:11.000Z",
+   "summary": "Why Christmas starts in April in China’s Yiwu",
+   "regions": []
+  },
+  {
+   "title": "法国内政部指示因恐怖威胁而在节日前加强安全",
+   "link": "https://sputniknews.cn/20261223/1074776947.html",
+   "source": "卫星社中文",
+   "time": "2026-12-22T22:57:26.000Z",
+   "summary": "俄罗斯卫星通讯社巴黎12月23日电 法国BFMTV电视台12月22日援引发给各省省长的电报报道称，在恐怖威胁水平持续处于高位背景下，法国内政部长洛朗·努内兹指示地方当局在圣诞和新年节日前夕加强安全措施。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "Trump welcomes Israeli PM Eisenkot to Mar-a-Lago for first meeting",
+   "link": "https://newsus.cgtn.com/news/2026-12-23/Trump-welcomes-Israeli-PM-Eisenkot-to-Mar-a-Lago-for-first-meeting-1T6b03QLDqM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T22:52:00.000Z",
+   "summary": "Trump welcomes Israeli PM Eisenkot to Mar-a-Lago for first meeting",
+   "regions": []
+  },
+  {
+   "title": "莫斯科市长：俄国防部防空系统击落17架飞往莫斯科的无人机",
+   "link": "https://sputniknews.cn/20261223/1074776744.html",
+   "source": "卫星社中文",
+   "time": "2026-12-22T22:43:57.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月23日电 莫斯科市长谢尔盖·索比亚宁表示，俄国防部防空系统击落了17架飞往莫斯科的无人机。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
    "title": "俄外交部发言人表示拉夫罗夫正关注围绕在法国俄罗斯记者的情况",
    "link": "https://sputniknews.cn/20261223/1074776630.html",
    "source": "卫星社中文",
@@ -1747,6 +1979,14 @@
    ]
   },
   {
+   "title": "Catherine Pollard nominated as Caretaker UN Chief",
+   "link": "https://newsus.cgtn.com/news/2026-12-23/Catherine-Pollard-nominated-as-Caretaker-UN-Chief-1T5NgidYZoc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T17:19:38.000Z",
+   "summary": "Catherine Pollard nominated as Caretaker UN Chief",
+   "regions": []
+  },
+  {
    "title": "俄防长：俄朝军人共同为捍卫各自国家主权而战",
    "link": "https://sputniknews.cn/20261223/1074773271.html",
    "source": "卫星社中文",
@@ -1796,6 +2036,30 @@
    "regions": [
     "国际"
    ]
+  },
+  {
+   "title": "Israel PM Eisenkot arrives in the U.S. to meet Trump",
+   "link": "https://newsus.cgtn.com/news/2026-12-23/Israel-PM-Eisenkot-arrives-in-the-U-S-to-meet-Trump-1T5KbS42DC0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T16:36:38.000Z",
+   "summary": "Israel PM Eisenkot arrives in the U.S. to meet Trump",
+   "regions": []
+  },
+  {
+   "title": "Coworking spaces offer relief amid Cuba’s energy crisis",
+   "link": "https://newsus.cgtn.com/news/2026-12-23/Coworking-spaces-offer-relief-amid-Cuba-s-energy-crisis-1T4iULwaC6A/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T16:36:28.000Z",
+   "summary": "Coworking spaces offer relief amid Cuba’s energy crisis",
+   "regions": []
+  },
+  {
+   "title": "Why thousands of fans are going wild for China’s amateur football",
+   "link": "https://newsus.cgtn.com/news/2026-12-23/Why-thousands-of-fans-are-going-wild-for-China-s-amateur-football-1T4pbugjNeM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T16:36:15.000Z",
+   "summary": "China’s amateur football players are drawing massive crowds, fueling local economies and uniting communities.",
+   "regions": []
   },
   {
    "title": "缅甸和尼加拉瓜获得欧亚经济联盟观察员国地位",
@@ -2035,6 +2299,14 @@
    ]
   },
   {
+   "title": "Chinese FM calls on EU to view China objectively, rationally",
+   "link": "https://news.cgtn.com/news/2026-12-22/Chinese-FM-holds-phone-talks-with-EU-foreign-policy-chief-1T5A2RbZC48/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T14:35:01.000Z",
+   "summary": "Chinese Foreign Minister Wang Yi on Tuesday expressed the hope that the European Union (EU) will view China objectively …",
+   "regions": []
+  },
+  {
    "title": "【地震 M4.1】68 km WNW of Happy Valley, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgurkd",
    "source": "USGS地震台网",
@@ -2076,6 +2348,14 @@
     "欧洲",
     "北京"
    ]
+  },
+  {
+   "title": "China-Algeria partnership boosts industrial growth",
+   "link": "https://newsaf.cgtn.com/news/2026-12-22/China-Algeria-partnership-boosts-industrial-growth-1T5vQervVja/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T14:10:06.000Z",
+   "summary": "A key initiative is the Integrated Phosphate Project, which includes a mining complex at Bled El Hadba designed to extra…",
+   "regions": []
   },
   {
    "title": "胡塞武装：打击沙特石油天然气设施和港口",
@@ -2214,6 +2494,14 @@
    ]
   },
   {
+   "title": "China top court clarifies cross-border civil, commercial dispute rules",
+   "link": "https://news.cgtn.com/news/2026-12-22/China-top-court-clarifies-cross-border-civil-commercial-dispute-rules-1T3CyzTZ1HG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T12:46:37.000Z",
+   "summary": "China top court clarifies cross-border civil, commercial dispute rules",
+   "regions": []
+  },
+  {
    "title": "普京：欧亚经济联盟已确立作为多极世界中自给自足中心之一的地位",
    "link": "https://sputniknews.cn/20261222/1074769434.html",
    "source": "卫星社中文",
@@ -2222,6 +2510,14 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "Tokyo lights the fires, can Japanese CEOs put them out in Beijing?",
+   "link": "https://news.cgtn.com/news/2026-12-22/Tokyo-lights-the-fires-can-Japanese-CEOs-put-them-out-in-Beijing--1T5lzmmq7II/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T12:33:36.000Z",
+   "summary": "Tokyo lights the fires, can Japanese CEOs put them out in Beijing?",
+   "regions": []
   },
   {
    "title": "专家：金砖国家在2026年证明自身的韧性",
@@ -2384,6 +2680,14 @@
    ]
   },
   {
+   "title": "Kenyan President Ruto signs anti-doping bill into law",
+   "link": "https://newsaf.cgtn.com/news/2026-12-22/Kenyan-President-Ruto-signs-anti-doping-bill-into-law-1T5aaenhoXK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T10:56:08.000Z",
+   "summary": "President William Ruto has signed the Anti-Doping (Amendment) Bill, 2026, into law, imposing tougher penalties on those …",
+   "regions": []
+  },
+  {
    "title": "以色列总理：不会应和平委员会要求限制以军行动",
    "link": "https://sputniknews.cn/20261222/1074768388.html",
    "source": "卫星社中文",
@@ -2400,6 +2704,14 @@
    "source": "卫星社中文",
    "time": "2026-12-22T10:45:20.000Z",
    "summary": "孟加拉国前总理哈西娜领导的人民联盟党表示，被缺席判处死刑的孟加拉国前总理谢赫·哈西娜称她计划在12月末前返回孟加拉国。",
+   "regions": []
+  },
+  {
+   "title": "IMF approves new $2 billion financing deal for Senegal",
+   "link": "https://newsaf.cgtn.com/news/2026-12-22/IMF-approves-new-2-billion-financing-deal-for-Senegal-1T57sR074hG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T10:45:20.000Z",
+   "summary": "The International Monetary Fund (IMF) executive board has approved a three-year, $2 billion lending programme for Senega…",
    "regions": []
   },
   {
@@ -2467,6 +2779,22 @@
     "俄乌",
     "非洲"
    ]
+  },
+  {
+   "title": "Japanese defense minister faces scrutiny over death of soldier",
+   "link": "https://news.cgtn.com/news/2026-12-22/Japanese-defense-minister-faces-scrutiny-over-death-of-soldier-1T5g5pi03UA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T10:09:55.000Z",
+   "summary": "Japanese defense minister faces scrutiny over death of soldier",
+   "regions": []
+  },
+  {
+   "title": "Israel's new PM makes first US visit as both sides seek to test ties",
+   "link": "https://news.cgtn.com/news/2026-12-22/Israel-s-new-PM-makes-first-US-visit-as-both-sides-seek-to-test-ties-1T5dOmZGCsw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T10:08:31.000Z",
+   "summary": "Israel's new PM makes first US visit as both sides seek to test ties",
+   "regions": []
   },
   {
    "title": "专家：俄中民办高校联盟为两国整体教育合作注入新动能",
@@ -2561,6 +2889,14 @@
    ]
   },
   {
+   "title": "China says all sides in coordination for 3rd China-Central Asia Summit",
+   "link": "https://news.cgtn.com/news/2026-12-22/China-says-all-sides-in-coordination-for-3rd-China-Central-Asia-Summit-1T5c7HkE9fq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T09:10:27.000Z",
+   "summary": "China says all sides in coordination for 3rd China-Central Asia Summit",
+   "regions": []
+  },
+  {
    "title": "中国众生睿创与美国艾伯维达成减肥药海外许可协议，最高可达22亿美元",
    "link": "https://sputniknews.cn/20261222/1074766794.html",
    "source": "卫星社中文",
@@ -2601,6 +2937,17 @@
    "summary": "中新网12月22日电 当地时间12月21日，伊朗媒体发布伊朗最高领袖穆杰塔巴的罕见少年时期照片。",
    "regions": [
     "中东"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】39 km W of Nikolski, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/av94561343",
+   "source": "USGS地震台网",
+   "time": "2026-12-22T08:43:49.400Z",
+   "summary": "美国地质调查局官方监测：39 km W of Nikolski, Alaska发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -2729,6 +3076,14 @@
    ]
   },
   {
+   "title": "Spain's first Chinese film festival brings the big screen to Madrid",
+   "link": "https://news.cgtn.com/news/2026-12-22/Spain-s-first-Chinese-film-festival-brings-the-big-screen-to-Madrid-1T55ybMXwbe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T07:11:39.000Z",
+   "summary": "In 2025, Chinese films saw a decade-high overseas box-office surge, and this year, helped by the blockbuster Pegasus 3, …",
+   "regions": []
+  },
+  {
    "title": "美媒：美国20年逾2万项制裁效力衰减，反促“俄中伊朝协调行动”",
    "link": "https://sputniknews.cn/20261222/1074764653.html",
    "source": "卫星社中文",
@@ -2740,6 +3095,22 @@
     "朝鲜半岛",
     "美洲"
    ]
+  },
+  {
+   "title": "US Congress passes chip export control legislation",
+   "link": "https://news.cgtn.com/news/2026-12-22/US-Congress-passes-chip-export-control-legislation-1T53qCAdQxq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T07:06:30.000Z",
+   "summary": "The US Congress has passed legislation tightening export controls on advanced chips, chipmaking equipment and the tracki…",
+   "regions": []
+  },
+  {
+   "title": "US military holds drills near Guantanamo Bay in Cuba as tensions rise",
+   "link": "https://news.cgtn.com/news/2026-12-22/US-military-holds-drills-near-Guantanamo-Bay-in-Cuba-as-tensions-rise-1T52xOr2A3m/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T07:03:25.000Z",
+   "summary": "The US military conducted a series of maritime ​and amphibious training exercises in the Caribbean, ‌including near the …",
+   "regions": []
   },
   {
    "title": "德国天然气储量圣诞节前同比下降近三成",
@@ -2779,6 +3150,14 @@
    "regions": [
     "美洲"
    ]
+  },
+  {
+   "title": "Musk and SpaceX hand $2.8 billion in stock to 9.2 million US kids",
+   "link": "https://news.cgtn.com/news/2026-12-22/Musk-and-SpaceX-hand-2-8-billion-in-stock-to-9-2-million-US-kids-1T4RiAKYVfW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T06:18:00.000Z",
+   "summary": "Musk and SpaceX hand $2.8 billion in stock to 9.2 million US kids",
+   "regions": []
   },
   {
    "title": "【地震 M4.3】82 km SSE of Adak, Alaska",
@@ -2854,6 +3233,14 @@
    ]
   },
   {
+   "title": "SpaceX catches Starship booster in 16th flight test",
+   "link": "https://news.cgtn.com/news/2026-12-22/SpaceX-catches-Starship-booster-in-16th-flight-test-1T4UbD5UlXO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T04:55:38.000Z",
+   "summary": "SpaceX successfully caught the Super Heavy booster with the launch tower's mechanical arms on Monday during the 16th fli…",
+   "regions": []
+  },
+  {
    "title": "【地震 M3.4】36 km SSE of La Tirana, Chile",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u6",
    "source": "USGS地震台网",
@@ -2863,6 +3250,14 @@
     "智利",
     "拉美"
    ]
+  },
+  {
+   "title": "Japan's polls show public opposition to paying for military buildup",
+   "link": "https://news.cgtn.com/news/2026-12-22/Japan-s-polls-show-public-opposition-to-paying-for-military-buildup-1T4IZKro5YQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-22T03:51:11.000Z",
+   "summary": "Recent polls in Japan show rising public opposition to the Takaichi government over its plans to expand military spendin…",
+   "regions": []
   },
   {
    "title": "【地震 M4.7】56 km ESE of Neiafu, Tonga",
@@ -3311,6 +3706,63 @@
  ],
  "cn": [
   {
+   "title": "买菜怕缺斤短两？诚信计量评价新规这样管好集市“秤杆子”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753241.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-22T23:51:16.000Z",
+   "summary": "买菜怕缺斤短两，是很多老百姓逛集市时担心的问题。记者昨天(22日)了解到，市场监管总局制定的《集贸市场诚信计量评价规范》将于明年年1月1日起正式施行。这也是我国首个集贸市场计量信用评价行政规范性文件。集市也要按计量诚信分出等级、分类监管。",
+   "regions": []
+  },
+  {
+   "title": "寒潮预警：中东部大部气温将下降6至8℃ 东北局地降幅超14℃",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753240.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-22T23:49:48.000Z",
+   "summary": "中国天气网讯 中央气象台12月23日06时发布寒潮蓝色预警：",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "北京今天气温回升最高6℃ 明起冷空气来袭全天冰冻模式将开启",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753239.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-22T23:47:12.000Z",
+   "summary": "中国天气网讯 今天(12月23日)，北京天空云量将逐渐增多，山区阵风五至六级，最高气温6℃。明天，随着冷空气到来，气温下跌，25日至26日将全天冰冻，公众需注意气温变化，及时添衣保暖。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "能源、交通等多领域捷报频传，彰显中国底气！",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753235.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-22T23:37:21.000Z",
+   "summary": "12月22日，我国能源和交通领域多个重点项目迎来关键节点，一批“大国重器”交出亮眼答卷。",
+   "regions": []
+  },
+  {
+   "title": "《中国留学发展报告（2026）》蓝皮书新书发布会在西安举行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753233.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-22T23:35:51.000Z",
+   "summary": "近日，由欧美同学会(中国留学人员联谊会)与全球化智库(CCG)联合撰写的国际人才蓝皮书《中国留学发展报告(2026)》，在社会科学文献出版社出版。作为国内较早关注中国留学人员留学发展的研究报告，《中国留学发展报告》是社会科学文献出版社“国际…",
+   "regions": [
+    "西安"
+   ]
+  },
+  {
+   "title": "Why Christmas starts in April in China’s Yiwu",
+   "link": "https://newsus.cgtn.com/news/2026-12-23/Why-Christmas-starts-in-April-in-China-s-Yiwu-1T6bVtVP0AM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T23:05:11.000Z",
+   "summary": "Why Christmas starts in April in China’s Yiwu",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "AI客服难转人工 消费者的诉求如何解决？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753228.shtml",
    "source": "中新网社会",
@@ -3418,6 +3870,17 @@
    "summary": "央广网天津12月22日消息 步入庄王府“叙宴”，仿佛一秒“穿越”古代。工作人员身着古装各司其职，游戏点位间不时有NPC上前互动；转进化妆间，各式汉服琳琅满目，化妆镜前，游客正在体验不一样的装扮。换上古装，一场沉浸式“叙宴”就此上演。“忙碌工…",
    "regions": [
     "天津"
+   ]
+  },
+  {
+   "title": "Chinese FM calls on EU to view China objectively, rationally",
+   "link": "https://news.cgtn.com/news/2026-12-22/Chinese-FM-holds-phone-talks-with-EU-foreign-policy-chief-1T5A2RbZC48/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T14:35:01.000Z",
+   "summary": "Chinese Foreign Minister Wang Yi on Tuesday expressed the hope that the European Union (EU) will view China objectively …",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -3749,6 +4212,17 @@
    ]
   },
   {
+   "title": "China top court clarifies cross-border civil, commercial dispute rules",
+   "link": "https://news.cgtn.com/news/2026-12-22/China-top-court-clarifies-cross-border-civil-commercial-dispute-rules-1T3CyzTZ1HG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T12:46:37.000Z",
+   "summary": "China top court clarifies cross-border civil, commercial dispute rules",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "刘志丹将军殉难处走访记：一颗子弹 一座山头 一个根据地",
    "link": "https://www.chinanews.com.cn/sh/2026/12-22/10753067.shtml",
    "source": "中新网社会",
@@ -3765,6 +4239,41 @@
    "regions": [
     "兰州",
     "甘肃"
+   ]
+  },
+  {
+   "title": "Cyclists compete across China-Vietnam border",
+   "link": "https://news.cgtn.com/news/2026-12-22/Cyclists-compete-across-China-Vietnam-border-1T5lKrvSQlW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T12:35:54.000Z",
+   "summary": "Cyclists compete across China-Vietnam border",
+   "regions": [
+    "越南",
+    "亚太",
+    "中国"
+   ]
+  },
+  {
+   "title": "Tokyo lights the fires, can Japanese CEOs put them out in Beijing?",
+   "link": "https://news.cgtn.com/news/2026-12-22/Tokyo-lights-the-fires-can-Japanese-CEOs-put-them-out-in-Beijing--1T5lzmmq7II/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T12:33:36.000Z",
+   "summary": "Tokyo lights the fires, can Japanese CEOs put them out in Beijing?",
+   "regions": [
+    "日本",
+    "亚太"
+   ]
+  },
+  {
+   "title": "China's top political advisor pays official goodwill visit to Vietnam",
+   "link": "https://news.cgtn.com/news/2026-12-22/China-s-top-political-advisor-pays-official-goodwill-visit-to-Vietnam-1T5rtf9qVfq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T12:24:21.000Z",
+   "summary": "At the invitation of the Communist Party of Vietnam (CPV), China's top political advisor Wang Huning, leading a Communis…",
+   "regions": [
+    "越南",
+    "亚太",
+    "中国"
    ]
   },
   {
@@ -3849,6 +4358,17 @@
    ]
   },
   {
+   "title": "What does China eat on the winter solstice?",
+   "link": "https://news.cgtn.com/news/2026-12-22/What-does-China-eat-on-the-winter-solstice--1T5fe6q2dtS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T09:26:06.000Z",
+   "summary": "On the shortest day of the year, Chinese families enjoy very different festive dishes for the winter solstice.",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "3名中管干部因华盛烟花公司特别重大生产安全责任事故被问责",
    "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752997.shtml",
    "source": "中新网中国",
@@ -3857,6 +4377,17 @@
    "regions": [
     "北京",
     "长沙"
+   ]
+  },
+  {
+   "title": "China says all sides in coordination for 3rd China-Central Asia Summit",
+   "link": "https://news.cgtn.com/news/2026-12-22/China-says-all-sides-in-coordination-for-3rd-China-Central-Asia-Summit-1T5c7HkE9fq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T09:10:27.000Z",
+   "summary": "China says all sides in coordination for 3rd China-Central Asia Summit",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -3874,6 +4405,19 @@
    "time": "2026-12-22T08:56:48.000Z",
    "summary": "近日，我国两颗雷达遥感卫星——天仪51、52星完成多轮在轨观测验证，在高频次地表形变商业遥感观测技术方面取得新突破。",
    "regions": []
+  },
+  {
+   "title": "China firmly opposes US smearing China, CPC",
+   "link": "https://news.cgtn.com/news/2026-12-22/China-firmly-opposes-US-smearing-China-CPC--1T5aTwdkTa8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T08:50:45.000Z",
+   "summary": "Chinese Foreign Ministry spokesperson Guo Jiakun on Monday expressed firm opposition to the United States making groundl…",
+   "regions": [
+    "中国",
+    "亚太",
+    "美国",
+    "美洲"
+   ]
   },
   {
    "title": "专挑落灰包裹下手 女子一月偷8次快递被抓",
@@ -3960,6 +4504,14 @@
    "source": "中新网社会",
    "time": "2026-12-22T08:09:39.000Z",
    "summary": "中新网牡丹江12月22日电 (王晔 张泽龙)冬日的海林市横道河子镇银装素裹，林海雪原风光吸引各地游客前来打卡。为丰富游客出行选择、提升冰雪游览体验，海林市开通横道河子镇冬季旅游公交专线，以实惠便捷的公共交通，为当地冰雪文旅发展保驾护航。",
+   "regions": []
+  },
+  {
+   "title": "Wuhan skyrail glides through the snowy city",
+   "link": "https://news.cgtn.com/news/2026-12-22/Wuhan-skyrail-glides-through-the-snowy-city-1T56Rt8gttC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T08:05:58.000Z",
+   "summary": "Wuhan skyrail glides through the snowy city",
    "regions": []
   },
   {
@@ -4083,12 +4635,42 @@
    ]
   },
   {
+   "title": "Tech Review 2026: Climate challenges and environmental responses",
+   "link": "https://news.cgtn.com/news/2026-12-22/Tech-Review-2026-Climate-challenges-and-environmental-responses-1T4AkfrMUxi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T07:01:51.000Z",
+   "summary": "Tech Review 2026: Climate challenges and environmental responses",
+   "regions": []
+  },
+  {
+   "title": "Xi chairs CPC leadership meeting on earthquake relief efforts in Gansu",
+   "link": "https://news.cgtn.com/news/2026-12-22/Xi-chairs-CPC-leadership-meeting-on-earthquake-relief-efforts-in-Gansu-1T512tNA7o4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T06:51:04.000Z",
+   "summary": "Xi Jinping, general secretary of the Communist Party of China (CPC) Central Committee, on Tuesday chaired a meeting of t…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "多地推出延迟到校、取消统一早读，家长喜忧交织",
    "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752886.shtml",
    "source": "中新网社会",
    "time": "2026-12-22T06:45:23.000Z",
    "summary": "多地推出延迟到校、取消统一早读，对此，家长喜忧交织——",
    "regions": []
+  },
+  {
+   "title": "Shannan: A living sanctuary of wildlife in Xizang",
+   "link": "https://news.cgtn.com/news/2026-12-22/Shannan-A-living-sanctuary-of-wildlife-in-Xizang-1T3BsDFeIeI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T06:21:44.000Z",
+   "summary": "Nestled in the southern reaches of southwest China's Xizang Autonomous Region, Shannan City is widely celebrated as the …",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "AI“培训贷”，盯上年轻人",
@@ -4107,6 +4689,17 @@
    "regions": [
     "福州",
     "福建"
+   ]
+  },
+  {
+   "title": "China's annual express delivery volume hits 200 bln packages",
+   "link": "https://news.cgtn.com/news/2026-12-22/China-s-annual-express-delivery-volume-hits-200-bln-packages-1T4UICIs0Zq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T06:12:30.000Z",
+   "summary": "China's annual express delivery volume has surpassed 200 billion packages for the first time, data from the State Post B…",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -4154,6 +4747,14 @@
    "regions": [
     "北京"
    ]
+  },
+  {
+   "title": "Catch a glimpse of ancient Chinese wisdom for Winter Solstice",
+   "link": "https://news.cgtn.com/news/2026-12-22/Catch-a-glimpse-of-ancient-Chinese-wisdom-for-Winter-Solstice-1T5170JDI64/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T06:06:52.000Z",
+   "summary": "The Winter Solstice, one of the 24 traditional Chinese solar terms, marks the longest night of the year and the turning …",
+   "regions": []
   },
   {
    "title": "贵州省2名县处级干部被开除党籍和公职",
@@ -4323,6 +4924,17 @@
    "regions": [
     "亚太",
     "北京"
+   ]
+  },
+  {
+   "title": "China's Kuaizhou-1A rocket launches new satellites",
+   "link": "https://news.cgtn.com/news/2026-12-22/China-s-Kuaizhou-1A-rocket-launches-new-satellites--1T4LsKu6Obu/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T03:04:23.000Z",
+   "summary": "China launched two new satellites at 2:37 a.m. on Tuesday aboard a Kuaizhou-1A rocket.",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -4593,6 +5205,22 @@
  ],
  "econ": [
   {
+   "title": "创新药首发价格，由哪些因素决定？",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753242.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-22T23:54:08.000Z",
+   "summary": "12月21日，国家医保局发出通知，要建立创新药等新上市药品首发价格形成机制，将在明年1月1日开始正式实施。创新药可获3至6年首发价格稳定期，首发实行“一省办理、全国通行”，打通流通堵点，推动更多新药、好药惠及百姓。《新闻1+1》连线中国药科…",
+   "regions": []
+  },
+  {
+   "title": "绿电怎么配绿算、新能源怎么稳电网？这个应用场景有新解",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753237.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-22T23:43:17.000Z",
+   "summary": "国家发展改革委等部门近期公布首批136项标志性重大应用场景项目，冀北亿千瓦级新能源服务京津冀能源绿色转型和产业协同发展场景入选，布局22个重点项目。在河北张家口，这个场景正在回答三个问题：绿电怎么配绿算？新能源怎么稳电网？大投资怎么带动产业…",
+   "regions": []
+  },
+  {
    "title": "探寻中国好物的“出海密码”",
    "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753227.shtml",
    "source": "中新网财经",
@@ -4633,6 +5261,17 @@
    "regions": [
     "俄乌",
     "美洲"
+   ]
+  },
+  {
+   "title": "Why thousands of fans are going wild for China’s amateur football",
+   "link": "https://newsus.cgtn.com/news/2026-12-23/Why-thousands-of-fans-are-going-wild-for-China-s-amateur-football-1T4pbugjNeM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T16:36:15.000Z",
+   "summary": "China’s amateur football players are drawing massive crowds, fueling local economies and uniting communities.",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -5266,6 +5905,25 @@
    "regions": []
   },
   {
+   "title": "Spain's first Chinese film festival brings the big screen to Madrid",
+   "link": "https://news.cgtn.com/news/2026-12-22/Spain-s-first-Chinese-film-festival-brings-the-big-screen-to-Madrid-1T55ybMXwbe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T07:11:39.000Z",
+   "summary": "In 2025, Chinese films saw a decade-high overseas box-office surge, and this year, helped by the blockbuster Pegasus 3, …",
+   "regions": [
+    "西班牙",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "US Congress passes chip export control legislation",
+   "link": "https://news.cgtn.com/news/2026-12-22/US-Congress-passes-chip-export-control-legislation-1T53qCAdQxq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-22T07:06:30.000Z",
+   "summary": "The US Congress has passed legislation tightening export controls on advanced chips, chipmaking equipment and the tracki…",
+   "regions": []
+  },
+  {
    "title": "四部门联合发布打击跨境电商走私犯罪典型案例",
    "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752892.shtml",
    "source": "中新网中国",
@@ -5499,5 +6157,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-22T22:42:11.919Z"
+ "updatedAt": "2026-12-23T03:01:44.215Z"
 }
