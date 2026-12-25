@@ -1276,6 +1276,205 @@
  ],
  "world": [
   {
+   "title": "【地震 M4.3】288 km WSW of Tual, Indonesia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8je",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T20:19:18.161Z",
+   "summary": "美国地质调查局官方监测：288 km WSW of Tual, Indonesia发生 4.3 级地震，震源深度 未知。",
+   "regions": [
+    "印尼",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】9 km ENE of Honaunau-Napoopoo, Hawaii",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75089382",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T19:59:57.530Z",
+   "summary": "美国地质调查局官方监测：9 km ENE of Honaunau-Napoopoo, Hawaii发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国夏威夷",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】60 km E of Cantwell, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmsvtl",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T19:29:48.651Z",
+   "summary": "美国地质调查局官方监测：60 km E of Cantwell, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.1】95 km W of El Aguilar, Argentina",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8j3",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T19:23:43.912Z",
+   "summary": "美国地质调查局官方监测：95 km W of El Aguilar, Argentina发生 4.1 级地震，震源深度 未知。",
+   "regions": [
+    "阿根廷",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M3.4】113 km NNE of Vieques, Puerto Rico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542213",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T19:15:47.080Z",
+   "summary": "美国地质调查局官方监测：113 km NNE of Vieques, Puerto Rico发生 3.4 级地震，震源深度 未知。",
+   "regions": [
+    "波多黎各",
+    "拉美"
+   ]
+  },
+  {
+   "title": "媒体：北约难以对被俄罗斯潜艇利用的GIUK缺口的通行情况保持监视",
+   "link": "https://sputniknews.cn/20261226/1074827581.html",
+   "source": "卫星社中文",
+   "time": "2026-12-25T19:00:00.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月25日电 法国《世界报》援引北约驻诺福克联合部队司令部负责规划事务的副参谋长让-马兰·德布雷的话报道，北约很难对GIUK海峡通道的通行情况保持监视，包括俄罗斯潜艇在内的舰艇利用这条通道驶入大西洋。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】29 km N of Cruz Bay, U.S. Virgin Islands",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542193",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T18:43:51.690Z",
+   "summary": "美国地质调查局官方监测：29 km N of Cruz Bay, U.S. Virgin Islands发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "英媒：近60%的英国官兵超重或肥胖",
+   "link": "https://sputniknews.cn/20261226/1074828152.html",
+   "source": "卫星社中文",
+   "time": "2026-12-25T18:40:00.000Z",
+   "summary": "据英国《每日邮报》援引英国国防部的数据报道，2026年英军共有8.39万名官兵达到超重或肥胖，约占英军总人数的60%。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.0】168 km NNW of The Valley, Anguilla",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026359000",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T18:16:33.730Z",
+   "summary": "美国地质调查局官方监测：168 km NNW of The Valley, Anguilla发生 4.0 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "摩尔多瓦外长：退出独联体的决定不可逆转",
+   "link": "https://sputniknews.cn/20261226/1074828038.html",
+   "source": "卫星社中文",
+   "time": "2026-12-25T18:12:00.000Z",
+   "summary": "摩尔多瓦副总理兼外长米哈伊·波普绍伊表示，摩尔多瓦退出独联体的决定已成定局，不可逆转。",
+   "regions": []
+  },
+  {
+   "title": "【地震 M4.0】157 km NW of Lorino, Russia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmppqc",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T17:51:28.311Z",
+   "summary": "美国地质调查局官方监测：157 km NW of Lorino, Russia发生 4.0 级地震，震源深度 未知。",
+   "regions": [
+    "俄罗斯",
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】22 km SW of Jal, New Mexico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8iv",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T17:42:06.325Z",
+   "summary": "美国地质调查局官方监测：22 km SW of Jal, New Mexico发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "墨西哥",
+    "美洲"
+   ]
+  },
+  {
+   "title": "媒体：德国政府在得到限制德国公民自由的权力后修改法律",
+   "link": "https://sputniknews.cn/20261226/1074827811.html",
+   "source": "卫星社中文",
+   "time": "2026-12-25T17:42:00.000Z",
+   "summary": "《世界报》报道，德国政府在为可能发生的冲突做准备的背景下正在修订法律，这些法律大幅限制公民的自由。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "乌克兰前总检察长：乌克兰的人口已减至2100万",
+   "link": "https://sputniknews.cn/20261226/1074827926.html",
+   "source": "卫星社中文",
+   "time": "2026-12-25T17:27:40.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月25日电 乌克兰前总检察长卢岑科表示，乌克兰的人口已减少至2100万。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】15 km WNW of Nikiski, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmogqn",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T17:13:30.306Z",
+   "summary": "美国地质调查局官方监测：15 km WNW of Nikiski, Alaska发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】5 km NW of Knik-Fairview, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmnweh",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T17:00:22.378Z",
+   "summary": "美国地质调查局官方监测：5 km NW of Knik-Fairview, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "中泰缅三国联合逮捕478名涉嫌诈骗人员",
+   "link": "https://sputniknews.cn/20261226/1074827472.html",
+   "source": "卫星社中文",
+   "time": "2026-12-25T16:54:29.000Z",
+   "summary": "新华社报道，中国、泰国、缅甸三国执法部门联合逮捕了478名涉嫌诈骗人员。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M2.9】3 km NE of San Ramon, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484056",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T16:53:39.800Z",
+   "summary": "美国地质调查局官方监测：3 km NE of San Ramon, CA发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】47 km E of Yakutat, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmnpwe",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T16:53:01.333Z",
+   "summary": "美国地质调查局官方监测：47 km E of Yakutat, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "【地震 M2.7】42 km E of Yakutat, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmmtgr",
    "source": "USGS地震台网",
@@ -1298,6 +1497,16 @@
    ]
   },
   {
+   "title": "【地震 M3.5】5 km SW of Alamo, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484086",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T16:22:26.040Z",
+   "summary": "美国地质调查局官方监测：5 km SW of Alamo, CA发生 3.5 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
    "title": "乌总理：乌克兰已收到世界银行提供的超14亿美元",
    "link": "https://sputniknews.cn/20261226/1074827374.html",
    "source": "卫星社中文",
@@ -1309,6 +1518,17 @@
    ]
   },
   {
+   "title": "【地震 M3.4】298 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jm",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T16:18:38.342Z",
+   "summary": "美国地质调查局官方监测：298 km ESE of Attu Station, Alaska发生 3.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "孟加拉国被禁政党人民联盟计划在前总理哈西娜回国前举行抗议活动",
    "link": "https://sputniknews.cn/20261226/1074827258.html",
    "source": "卫星社中文",
@@ -1316,6 +1536,17 @@
    "summary": "印度亚洲国际新闻社（ANI）报道称，孟加拉国遭禁的政党人民联盟（Awami League）表示，计划在该党领导人、孟加拉国前总理谢赫·哈西娜回国前举行抗议活动。",
    "regions": [
     "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M3.6】Rat Islands, Aleutian Islands, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jl",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T16:08:38.057Z",
+   "summary": "美国地质调查局官方监测：Rat Islands, Aleutian Islands, Alaska发生 3.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -1350,6 +1581,17 @@
    "regions": [
     "中东",
     "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M4.0】3 km N of Gugeşti, Romania",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ib",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T15:53:11.614Z",
+   "summary": "美国地质调查局官方监测：3 km N of Gugeşti, Romania发生 4.0 级地震，震源深度 未知。",
+   "regions": [
+    "罗马尼亚",
+    "欧洲"
    ]
   },
   {
@@ -1457,6 +1699,17 @@
    "time": "2026-12-25T14:48:52.000Z",
    "summary": "国际在线专稿：2026年，中国经济稳健前行，动能向新、结构向优的态势更趋明显，实现“十五五”良好开局。岁末，翻阅海外媒体的报道不难发现，从新一年的旅行计划到跨国企业未来数年的发展布局，国际舆论场上关于民生、经济、文旅的篇章，章章都有中国的身…",
    "regions": []
+  },
+  {
+   "title": "【地震 M4.5】74 km E of Kyzyl-Eshme, Kyrgyzstan",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8hq",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T14:46:42.817Z",
+   "summary": "美国地质调查局官方监测：74 km E of Kyzyl-Eshme, Kyrgyzstan发生 4.5 级地震，震源深度 未知。",
+   "regions": [
+    "吉尔吉斯斯坦",
+    "欧洲"
+   ]
   },
   {
    "title": "澳大利亚的圣诞节在洪水、火灾和大范围停电中度过",
@@ -1599,6 +1852,17 @@
    ]
   },
   {
+   "title": "【地震 M3.4】Rat Islands, Aleutian Islands, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jk",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T13:15:57.724Z",
+   "summary": "美国地质调查局官方监测：Rat Islands, Aleutian Islands, Alaska发生 3.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "伊朗宣布澳大利亚海军为恐怖组织",
    "link": "https://sputniknews.cn/20261225/1074825426.html",
    "source": "卫星社中文",
@@ -1668,6 +1932,17 @@
    "regions": [
     "中东",
     "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.4】south of Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmdyjy",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T12:02:44.613Z",
+   "summary": "美国地质调查局官方监测：south of Alaska发生 3.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
     "美洲"
    ]
   },
@@ -1884,6 +2159,17 @@
    "summary": "俄罗斯卫星通讯社塔什干12月25日电 乌兹别克斯坦总统米尔济约耶夫12月25日在向议会两院及全国人民发表的年度咨文中表示，塔什干将设立国际黄金交易所，乌兹别克斯坦将从黄金开采国转变为贵金属及金融服务市场中心。",
    "regions": [
     "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M3.0】62 km SSE of Sand Point, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlzxlu",
+   "source": "USGS地震台网",
+   "time": "2026-12-25T10:01:50.598Z",
+   "summary": "美国地质调查局官方监测：62 km SSE of Sand Point, Alaska发生 3.0 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -2853,6 +3139,16 @@
   }
  ],
  "cn": [
+  {
+   "title": "直播：连接燕郊、平谷 记者体验北京地铁22号线",
+   "link": "https://www.chinanews.com.cn/iframe/2026/12-26/10755109.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-25T21:31:28.000Z",
+   "summary": "",
+   "regions": [
+    "北京"
+   ]
+  },
   {
    "title": "“此行让我看到了一座伟大城市独特的一面！” 北京凭什么吸引着世界各地的年轻人",
    "link": "https://www.chinanews.com.cn/sh/2026/12-25/10755100.shtml",
@@ -5036,5 +5332,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-25T16:43:46.504Z"
+ "updatedAt": "2026-12-25T21:47:44.223Z"
 }
