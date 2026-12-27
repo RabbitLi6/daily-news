@@ -1131,6 +1131,17 @@
    ]
   },
   {
+   "title": "【地震 M2.6】38 km SE of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zouywo",
+   "source": "USGS地震台网",
+   "time": "2026-12-26T22:32:40.793Z",
+   "summary": "美国地质调查局官方监测：38 km SE of Adak, Alaska发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "【地震 M4.6】250 km E of Kuril’sk, Russia",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8qf",
    "source": "USGS地震台网",
@@ -1139,6 +1150,17 @@
    "regions": [
     "俄罗斯",
     "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】87 km SE of Unalaska, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zourop",
+   "source": "USGS地震台网",
+   "time": "2026-12-26T22:24:14.870Z",
+   "summary": "美国地质调查局官方监测：87 km SE of Unalaska, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -1224,6 +1246,17 @@
    ]
   },
   {
+   "title": "【地震 M2.8】88 km S of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zontbx",
+   "source": "USGS地震台网",
+   "time": "2026-12-26T18:56:13.280Z",
+   "summary": "美国地质调查局官方监测：88 km S of Adak, Alaska发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "古巴驻法国大使：在美国发动袭击的情况下古巴将拿起武器自卫，这将造成重大损失",
    "link": "https://sputniknews.cn/20261227/1074833880.html",
    "source": "卫星社中文",
@@ -1233,6 +1266,17 @@
     "欧洲",
     "美洲",
     "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】33 km ESE of Yakutat, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zomtav",
+   "source": "USGS地震台网",
+   "time": "2026-12-26T18:25:57.391Z",
+   "summary": "美国地质调查局官方监测：33 km ESE of Yakutat, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -1274,6 +1318,17 @@
    "summary": "俄罗斯国防部表示，俄罗斯武装力量打击了乌克兰切尔卡瑟的智能弹药军工企业。",
    "regions": [
     "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M3.5】272 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zokchh",
+   "source": "USGS地震台网",
+   "time": "2026-12-26T17:06:13.778Z",
+   "summary": "美国地质调查局官方监测：272 km ESE of Attu Station, Alaska发生 3.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -4029,5 +4084,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-27T09:45:16.557Z"
+ "updatedAt": "2026-12-27T16:46:12.484Z"
 }
