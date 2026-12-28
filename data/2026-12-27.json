@@ -634,6 +634,14 @@
    "regions": []
   },
   {
+   "title": "DBPanel 1.1.10 发布：网站过载保护、Node.js 托管和 DBStats 极速安装",
+   "link": "https://www.oschina.net/news/504564",
+   "source": "开源中国",
+   "time": "2026-12-27T07:38:23.000Z",
+   "summary": "网站防护拦扫描不难，难的是别误伤搜索引擎和正常顾客。页面被刷、Node.js 站点还要自己配反代、统计分析系统装完把内存打满——这些往往还要登录服务器自己处理。 DBPanel 1.1.10 把这几件事收进面板：网站防护可先观察再拦截，页面…",
+   "regions": []
+  },
+  {
    "title": "蔚来 ES9 完成第 5 万台新车交付，连续 6 个月位居 50 万级纯电车型销量第一",
    "link": "https://www.ithome.com/1/048/169.htm",
    "source": "IT之家",
@@ -895,6 +903,14 @@
    "source": "IT之家",
    "time": "2026-12-27T03:53:20.000Z",
    "summary": "IT之家 12 月 27 日消息，本月 25 日上午，比亚迪汽车宣布，比亚迪智能化发布会将于 12 月 27 日 19 时正式举行，届时将带来“智能化技术的焕新与进化”，更将“超越期待”。 据财联社报道，消息人士称，比亚迪将于今日发布智能化…",
+   "regions": []
+  },
+  {
+   "title": "《EdgeOne 自动部署》插件发布，Z-BlogPHP 接入 EdgeOne Makers",
+   "link": "https://www.oschina.net/news/504563",
+   "source": "开源中国",
+   "time": "2026-12-27T03:47:17.000Z",
+   "summary": "近日，社区开发者唐朝（豫唐网络）在 Z-Blog 应用中心发布《EdgeOne 自动部署》插件（ID：ytecn_edgeone_hook，版本 1.0），并配套开源 Hexo 模板 zblog-hexo-template。该方案将 Z-B…",
    "regions": []
   },
   {
@@ -1198,6 +1214,14 @@
    ]
   },
   {
+   "title": "Trump won't sign chips export control bill but will let it become law",
+   "link": "https://news.cgtn.com/news/2026-12-28/news-1TevEM70YJW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-27T23:20:43.000Z",
+   "summary": "US President Donald Trump said on Sunday he would allow a bill meant to curb China's access to advanced AI chips to beco…",
+   "regions": []
+  },
+  {
    "title": "俄大使馆：英国自2022年2月以来向基辅拨款355亿英镑",
    "link": "https://sputniknews.cn/20261228/1074845711.html",
    "source": "卫星社中文",
@@ -1492,6 +1516,17 @@
    ]
   },
   {
+   "title": "【地震 M4.0】91 km SW of Atka, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zqjibs",
+   "source": "USGS地震台网",
+   "time": "2026-12-27T18:42:52.035Z",
+   "summary": "美国地质调查局官方监测：91 km SW of Atka, Alaska发生 4.0 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "【地震 M2.6】15 km E of Brian Head, Utah",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80168836",
    "source": "USGS地震台网",
@@ -1732,6 +1767,14 @@
    ]
   },
   {
+   "title": "Lebanon slams Israeli strikes after Hezbollah chief killed",
+   "link": "https://news.cgtn.com/news/2026-12-27/Lebanon-slams-Israeli-strikes-after-Hezbollah-chief-killed-1TdLyNmEwnK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-27T14:13:00.000Z",
+   "summary": "Lebanese President Joseph Aoun on Sunday condemned Israeli strikes on the Doha al-Hoss area in Mount Lebanon and the Bek…",
+   "regions": []
+  },
+  {
    "title": "【地震 M4.5】68 km ESE of Maleyevsk, Kazakhstan",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8uh",
    "source": "USGS地震台网",
@@ -1806,6 +1849,14 @@
    ]
   },
   {
+   "title": "Fact Hunter launches 2026 media literacy guide",
+   "link": "https://news.cgtn.com/news/2026-12-27/Fact-Hunter-launches-2026-media-literacy-guide-1TdJVdI79lu/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-27T13:02:30.000Z",
+   "summary": "Fact Hunter, CGTN's global verification platform, has launched a year-end media literacy guide to help audiences recogni…",
+   "regions": []
+  },
+  {
    "title": "澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言",
    "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml",
    "source": "中新网国际",
@@ -1836,6 +1887,14 @@
     "印度",
     "亚太"
    ]
+  },
+  {
+   "title": "China concludes probe on US trade barrier practices",
+   "link": "https://news.cgtn.com/news/2026-12-27/China-concludes-probe-on-US-trade-barrier-practices-1TdIbXwD1wk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-27T12:28:28.000Z",
+   "summary": "China has concluded two investigations into US trade barrier practices and will make its final findings public in due co…",
+   "regions": []
   },
   {
    "title": "普京祝贺所有国家新年快乐 祝愿各国幸福安康与和平繁荣",
@@ -1899,6 +1958,14 @@
    ]
   },
   {
+   "title": "Sudan army reports gains in West Kordofan amid intensifying clashes",
+   "link": "https://newsaf.cgtn.com/news/2026-12-27/Sudan-army-reports-gains-in-West-Kordofan-amid-intensifying-clashes-1Tdv8KW6ynS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-27T11:10:14.000Z",
+   "summary": "Sudan's military and an allied armed group say they have pushed back Rapid Support Forces fighters in Abu Zabad, as figh…",
+   "regions": []
+  },
+  {
    "title": "美国AI企业“吸血”实体书引争议：为训练模型大量购书、扫描后丢弃",
    "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755638.shtml",
    "source": "中新网国际",
@@ -1960,6 +2027,14 @@
    ]
   },
   {
+   "title": "Cuban organizations reject US military threats",
+   "link": "https://news.cgtn.com/news/2026-12-27/Cuban-organizations-reject-US-military-threats-1TdvY03rt84/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-27T09:57:12.000Z",
+   "summary": "Three Cuban organizations on Saturday rejected threats of a possible US military intervention against the island nation …",
+   "regions": []
+  },
+  {
    "title": "俄外交部：目前没有谈论伊朗成为独联体正式成员国的问题",
    "link": "https://sputniknews.cn/20261227/1074836355.html",
    "source": "卫星社中文",
@@ -2001,6 +2076,22 @@
     "美国夏威夷",
     "美洲"
    ]
+  },
+  {
+   "title": "Africa Watch: Kenya's Trade Highway — Why does it matter?",
+   "link": "https://newsaf.cgtn.com/news/2026-12-27/Africa-Watch-Kenya-s-Trade-Highway-Why-does-it-matter--1TdtitfYvLO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-27T09:10:02.000Z",
+   "summary": "Kenya is accelerating the expansion of the Rironi–Mau Summit highway, a critical artery along the Northern Corridor that…",
+   "regions": []
+  },
+  {
+   "title": "Cameroon concert tragedy leaves nine young women dead in Yaounde",
+   "link": "https://newsaf.cgtn.com/news/2026-12-27/Cameroon-concert-tragedy-leaves-nine-young-women-dead-in-Yaounde-1TdqoLPKNKU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-27T09:03:45.000Z",
+   "summary": "A crowd crush at a stadium in Yaoundé, Cameroon, killed at least nine women and left families searching for missing rela…",
+   "regions": []
   },
   {
    "title": "俄“北部”集团军无人机分队在苏梅方向摧毁了乌军“星链”通信站",
@@ -2062,6 +2153,14 @@
    "regions": [
     "中东"
    ]
+  },
+  {
+   "title": "The Car Can Break, the Driver Must Return: Wang Xianzhong",
+   "link": "https://news.cgtn.com/news/2026-12-27/The-Car-Can-Break-the-Driver-Must-Return-Wang-Xianzhong-1TbN6jVgycw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-27T07:32:21.000Z",
+   "summary": "Wang Xianzhong, a race engineer with nearly 20 years of experience, provides technical support at the 2026 Taklimakan Ra…",
+   "regions": []
   },
   {
    "title": "真主党确认其参谋长在以色列空袭中身亡",
@@ -2246,6 +2345,14 @@
    ]
   },
   {
+   "title": "Hezbollah says its chief of staff, Abu Issa, killed in Israeli strike",
+   "link": "https://news.cgtn.com/news/2026-12-27/news-1TdaNEISCT6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-27T04:01:15.000Z",
+   "summary": "Hezbollah says its chief of staff, Abu Issa, killed in Israeli strike",
+   "regions": []
+  },
+  {
    "title": "沙特拦截胡塞武装巡航导弹 造成2死24伤",
    "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755502.shtml",
    "source": "中新网国际",
@@ -2278,6 +2385,14 @@
    ]
   },
   {
+   "title": "Cuban president says will neither surrender nor be caught off guard",
+   "link": "https://news.cgtn.com/news/2026-12-27/Cuban-president-says-will-neither-surrender-nor-be-caught-off-guard-1Td3ukM5Jhm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-27T03:22:58.000Z",
+   "summary": "Fully aware of the challenges and potential threat of aggression it faces, Cuba has been preparing for such a possibilit…",
+   "regions": []
+  },
+  {
    "title": "【地震 M2.8】46 km WNW of Queets, Washington",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rh",
    "source": "USGS地震台网",
@@ -2296,6 +2411,14 @@
    "regions": [
     "亚太"
    ]
+  },
+  {
+   "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+   "link": "https://news.cgtn.com/news/2026-12-27/Pro-Netanyahu-protesters-clash-with-Israeli-police-set-fires-1TcXzyKXJGo/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-27T03:02:49.000Z",
+   "summary": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+   "regions": []
   },
   {
    "title": "'At least 22': Analysis tracks wave of US military aircraft near Cuba",
@@ -2719,6 +2842,17 @@
    ]
   },
   {
+   "title": "China Weekly News Quiz: December 21-27, 2026",
+   "link": "https://news.cgtn.com/news/2026-12-27/China-Weekly-News-Quiz-December-21-27-2026-1TdGyGlr6ec/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-27T13:04:47.000Z",
+   "summary": "Do you know what happened in China last week? Take our weekly news quiz to test your knowledge and get up to speed on th…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "全国首次亚成体中华鲟海洋放归活动在浙江舟山举行",
    "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755693.shtml",
    "source": "中新网社会",
@@ -2867,6 +3001,14 @@
    ]
   },
   {
+   "title": "CMC honors military units, individuals for equipment support",
+   "link": "https://news.cgtn.com/news/2026-12-27/CMC-honors-military-units-individuals-for-equipment-support-1TdAlfZkn0k/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-27T12:09:09.000Z",
+   "summary": "The Central Military Commission (CMC) has issued a circular honoring 10 military units and 20 individuals for outstandin…",
+   "regions": []
+  },
+  {
    "title": "第十三届中国青年创青春大赛消费专项赛在沪闭幕 2.9万余名青年参与",
    "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755658.shtml",
    "source": "中新网社会",
@@ -2915,6 +3057,17 @@
    "summary": "中新网大兴安岭12月27日电 (王婷 孙晓寒 田德雨)12月27日，黑龙江大兴安岭呼玛县第四届醉美鹿鼎山·冰雪武侠情武侠文化周在江畔公园黑龙广场江段启幕。",
    "regions": [
     "黑龙江"
+   ]
+  },
+  {
+   "title": "China's daily token usage tops 1.2 quadrillion",
+   "link": "https://news.cgtn.com/news/2026-12-27/China-s-daily-token-usage-tops-1-2-quadrillion-1Tdvzwvkw92/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-27T11:23:32.000Z",
+   "summary": "China's daily token usage exceeded 1.2 quadrillion by the end of November 2026, according to the National Data Administr…",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -3183,6 +3336,14 @@
    "regions": []
   },
   {
+   "title": "The Car Can Break, the Driver Must Return: Wang Xianzhong",
+   "link": "https://news.cgtn.com/news/2026-12-27/The-Car-Can-Break-the-Driver-Must-Return-Wang-Xianzhong-1TbN6jVgycw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-27T07:32:21.000Z",
+   "summary": "Wang Xianzhong, a race engineer with nearly 20 years of experience, provides technical support at the 2026 Taklimakan Ra…",
+   "regions": []
+  },
+  {
    "title": "特写：“越冷越激情”的内蒙古西部城市",
    "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755570.shtml",
    "source": "中新网社会",
@@ -3191,6 +3352,17 @@
    "regions": [
     "呼和浩特",
     "内蒙古"
+   ]
+  },
+  {
+   "title": "China's childcare subsidies granted to 29 million in 2026",
+   "link": "https://news.cgtn.com/news/2026-12-27/China-s-childcare-subsidies-granted-to-29-million-in-2026-1TdkFpNCozC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-27T06:49:52.000Z",
+   "summary": "China's childcare subsidies granted to 29 million in 2026",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -3310,6 +3482,17 @@
    "regions": [
     "贺州",
     "广西"
+   ]
+  },
+  {
+   "title": "What China's 200 billionth parcel reveals about its computing push",
+   "link": "https://news.cgtn.com/news/2026-12-27/What-China-s-200-billionth-parcel-reveals-about-its-computing-push-1Td4zMjk0wM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-27T05:07:24.000Z",
+   "summary": "What China's 200 billionth parcel reveals about its computing push",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -3676,6 +3859,17 @@
    "regions": []
   },
   {
+   "title": "Trump won't sign chips export control bill but will let it become law",
+   "link": "https://news.cgtn.com/news/2026-12-28/news-1TevEM70YJW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-27T23:20:43.000Z",
+   "summary": "US President Donald Trump said on Sunday he would allow a bill meant to curb China's access to advanced AI chips to beco…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "今冬中国北方首船智利进口车厘子抵达天津港",
    "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
    "source": "中新网滚动",
@@ -3804,6 +3998,17 @@
    "time": "2026-12-27T12:38:00.000Z",
    "summary": "白酒企业一直是环保部门严格监测管理的重点。酿造废水有机物浓度高，是生活污水的几十倍；未经处理直排沟渠，会污染环境，影响居民正常生活。",
    "regions": []
+  },
+  {
+   "title": "China concludes probe on US trade barrier practices",
+   "link": "https://news.cgtn.com/news/2026-12-27/China-concludes-probe-on-US-trade-barrier-practices-1TdIbXwD1wk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-27T12:28:28.000Z",
+   "summary": "China has concluded two investigations into US trade barrier practices and will make its final findings public in due co…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "中国商务部：将适时公布对美两起贸易壁垒调查结论",
@@ -4229,5 +4434,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-28T01:27:33.189Z"
+ "updatedAt": "2026-12-28T08:38:48.416Z"
 }
