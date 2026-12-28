@@ -378,6 +378,14 @@
    "regions": []
   },
   {
+   "title": "MateOne v0.3.0 发布：13MB 开源多智能体工作台，免命令行一键运行、统一纳管 30 款 CLI 与真实 MCP，内置圆明园 3D 建模实战",
+   "link": "https://www.oschina.net/news/504562/mateone-0-3-0-released",
+   "source": "开源中国",
+   "time": "2026-12-26T09:33:03.000Z",
+   "summary": "MateOne v0.3.0 现已正式发布！项目采用 Apache-2.0 开源协议，前后端（Rust 执行面 + Java 21 企业控制面）同仓开源，个人单机零 Java 直接可用，零遥测、不强制登录，并已同步提供 GitHub + G…",
+   "regions": []
+  },
+  {
    "title": "借助 CT 无损检测与三维重建，国宝文物曾侯乙建鼓座首次确认群龙数量",
    "link": "https://www.ithome.com/1/047/934.htm",
    "source": "IT之家",
@@ -4084,5 +4092,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-27T21:13:43.889Z"
+ "updatedAt": "2026-12-28T01:27:33.191Z"
 }
