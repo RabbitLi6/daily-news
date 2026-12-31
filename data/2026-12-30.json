@@ -2,6 +2,126 @@
  "date": "2026-12-30",
  "tech": [
   {
+   "title": "微软资深程序员自曝“失业感”：写代码技能如今基本无用，全靠 AI 一句话生成",
+   "link": "https://www.ithome.com/1/050/078.htm",
+   "source": "IT之家",
+   "time": "2026-12-30T23:54:19.000Z",
+   "summary": "IT之家 12 月 31 日消息，当地时间 29 日，微软首席开发者布道师伯克 · 霍兰德发表了一篇题为《我对软件彻底失去兴趣了》的博文。在他看来，有 Anthropic 的 Claude Opus 等工具代写代码，做什么软件都不过是一句提…",
+   "regions": []
+  },
+  {
+   "title": "隔 12 天就“变笨”了：OpenAI GPT-6.3 Astra AI 被曝暗中“降智”",
+   "link": "https://www.ithome.com/1/050/077.htm",
+   "source": "IT之家",
+   "time": "2026-12-30T23:50:33.000Z",
+   "summary": "IT之家 12 月 31 日消息，开发者 @marcthecreatorr 今天（12 月 31 日）在 X 平台发布推文，分享了一段对比视频， 展示了 2026 年 12 月 18 日和 12 月 30 日（相隔 12 天）完成同一任务时…",
+   "regions": []
+  },
+  {
+   "title": "Meta 首席 AI 官汪滔贬低人类言论引发争议，《纽约时报》否认“断章取义”",
+   "link": "https://www.ithome.com/1/050/076.htm",
+   "source": "IT之家",
+   "time": "2026-12-30T23:46:04.000Z",
+   "summary": "IT之家 12 月 31 日消息，据《华尔街日报》报道，《纽约时报》12 月 29 日刊出 Meta 首席 AI 官汪滔（Alexandr Wang）今夏闭门活动的录音片段，其在谈话中称人类“太愚蠢”。汪滔随后在 X 上道歉，《纽约时报》则…",
+   "regions": []
+  },
+  {
+   "title": "Epic CEO 斯威尼：AI 制作的“低质”游戏无法撼动优质游戏的玩家地位",
+   "link": "https://www.ithome.com/1/050/075.htm",
+   "source": "IT之家",
+   "time": "2026-12-30T23:43:07.000Z",
+   "summary": "IT之家 12 月 31 日消息，尽管借助 AI“氛围编程”制作的低质量游戏正大量涌入市场，Epic Games CEO 蒂姆 · 斯威尼却并不担心。 当地时间 30 日，斯威尼在 X 上发文称，他不认为 AI 会让游戏行业走上重数量、轻质…",
+   "regions": []
+  },
+  {
+   "title": "砍掉滑动留按压：iOS 27.4 暗示苹果要给 iPhone 相机控制键“做减法”",
+   "link": "https://www.ithome.com/1/050/074.htm",
+   "source": "IT之家",
+   "time": "2026-12-30T23:34:39.000Z",
+   "summary": "IT之家 12 月 31 日消息，消息源 @itspdfu 昨日（12 月 30 日）在 X 平台发布推文，通过挖掘 iOS 27.4 Beta 预览版更新代码，发现多项关于未来 iPhone 的线索， 表明苹果公司正酝酿简化相机控制按钮（…",
+   "regions": []
+  },
+  {
+   "title": "《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克怒斥“地球最垃圾报纸”",
+   "link": "https://www.ithome.com/1/050/073.htm",
+   "source": "IT之家",
+   "time": "2026-12-30T23:34:06.000Z",
+   "summary": "IT之家 12 月 31 日消息，当地时间 30 日，《纽约时报》援引 5 名知情人士消息称，过去一年多来，SpaceX 的工程师和负责 AI 训练的数据标注人员 一直在对比 Grok 与 Anthropic 模型给出的答案 。其中 3 人…",
+   "regions": []
+  },
+  {
+   "title": "理想汽车旗下马赫心科技获 2 亿元追加投资，将不再为全资附属公司",
+   "link": "https://www.ithome.com/1/050/072.htm",
+   "source": "IT之家",
+   "time": "2026-12-30T23:24:53.000Z",
+   "summary": "IT之家 12 月 31 日消息，理想汽车 12 月 31 日在港交所发布公告，杭州经韬已于 12 月 30 日通过其关联基金送达行使通知，以 2 亿元认购旗下马赫心科技的额外新增注册资本。此次额外认购的资本将占马赫心科技经扩大注册资本的 …",
+   "regions": []
+  },
+  {
+   "title": "IT早报 1231：2027 首批国补资金下达；曝微信 iOS 灰测云备份聊天记录功能；谷歌承认两款最强 Gemini 4 模型被盗；格力推出家用冰箱十年免费包修服务...",
+   "link": "https://www.ithome.com/1/050/071.htm",
+   "source": "IT之家",
+   "time": "2026-12-30T23:24:48.000Z",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 31 日星期四，今天的重要科技资讯有： 1. 400 亿元！2027 年第一批“国补”资金正式下达 近日，国家发展改革委会同有关部门，下达 2027 年第一批超长期特别国债支持设备更…",
+   "regions": []
+  },
+  {
+   "title": "前微软高管：C# 扼杀 Win11 客户端开发，AI 时代应回归 Win32",
+   "link": "https://www.ithome.com/1/050/070.htm",
+   "source": "IT之家",
+   "time": "2026-12-30T23:22:14.000Z",
+   "summary": "IT之家 12 月 31 日消息，戴维 · 索贝斯基（David Sobeski）于 12 月 29 日在 X 平台发布推文， 认为 C#“扼杀”了 Windows 客户端开发，AI 时代应回归 Win32。 IT之家查询公开资料，索贝斯基…",
+   "regions": []
+  },
+  {
+   "title": "黑客盯上的不只谷歌最强 AI 模型？曝 Anthropic 也发现并挫败类似入侵企图",
+   "link": "https://www.ithome.com/1/050/069.htm",
+   "source": "IT之家",
+   "time": "2026-12-30T23:05:16.000Z",
+   "summary": "IT之家 12 月 31 日消息，当地时间 30 日，据路透社援引知情人士消息称，继谷歌 29 日披露 AI 模型代码失窃事件后，Anthropic 也 发现并挫败了多起类似的入侵企图 ，暂未发现有任何东西被盗。 经 Anthropic 排…",
+   "regions": []
+  },
+  {
+   "title": "正版 Win11 激活失败，微软客服竟用破解脚本救场",
+   "link": "https://www.ithome.com/1/050/068.htm",
+   "source": "IT之家",
+   "time": "2026-12-30T23:05:09.000Z",
+   "summary": "IT之家 12 月 31 日消息，科技媒体 Windows Latest 今天（12 月 31 日）发布博文，报道称一名 Windows 11 专业版用户称， 微软客服人员在远程协助中，使用了来自 GitHub 的 Windows 激活脚本…",
+   "regions": []
+  },
+  {
+   "title": "上市 7 年，腾讯国行任天堂 Switch 今日起停止维修服务",
+   "link": "https://www.ithome.com/1/050/067.htm",
+   "source": "IT之家",
+   "time": "2026-12-30T23:00:52.000Z",
+   "summary": "IT之家 12 月 31 日消息，根据腾讯 NintendoSwitch 公众号此前公布信息，今日起，国行 Nintendo Switch 及相关配件将不再提供官方维修服务。 国行 Nintendo Switch 将于 2026 年 12 …",
+   "regions": []
+  },
+  {
+   "title": "想用磁吸得靠手机壳：摩托罗拉首款宽折叠手机 Razr Flex 27 再曝",
+   "link": "https://www.ithome.com/1/050/066.htm",
+   "source": "IT之家",
+   "time": "2026-12-30T22:55:57.000Z",
+   "summary": "IT之家 12 月 31 日消息，消息源 Evan Blass 昨日（12 月 30 日）在 X 平台发布推文，分享了一组疑似官方的宣传图， 再次展示了摩托罗拉首款宽折叠手机 Razr Flex 27。 外观方面，根据曝光的宣传图，这款手机…",
+   "regions": []
+  },
+  {
+   "title": "微软发布“重大变更”预警，Mac 版 Office 不升级 MAU 明年 2 月将无法更新",
+   "link": "https://www.ithome.com/1/050/065.htm",
+   "source": "IT之家",
+   "time": "2026-12-30T22:48:25.000Z",
+   "summary": "IT之家 12 月 31 日消息，Microsoft 365 管理中心发布编号为 MC1610553 的安全公告，微软宣布已面向 Current Channel 通道的 Mac 版 Office 用户， 推送 Microsoft AutoU…",
+   "regions": []
+  },
+  {
+   "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
+   "link": "http://www.geekpark.net/news/376182",
+   "source": "极客公园",
+   "time": "2026-12-30T16:40:55.000Z",
+   "summary": "一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是， AI 将根据每个人的需求，一句话帮你生成 App 。 这种看似乌托邦的设想，其实一直有一个假设前提，手机…",
+   "regions": []
+  },
+  {
    "title": "4187 亿 GB！工信部披露我国今年前 11 个月移动互联网流量同比增长 16.7%",
    "link": "https://www.ithome.com/1/050/063.htm",
    "source": "IT之家",
@@ -31,6 +151,14 @@
    "source": "IT之家",
    "time": "2026-12-30T15:57:59.000Z",
    "summary": "IT之家 12 月 30 日消息，Wccftech 今日报道，索尼 PlayStation 6（PS6）芯片研发可能已经进入较为成熟的阶段。 AnandTech 论坛用户 SixPie 今日在 AMD 即将推出的 Alpha Trion（R…",
+   "regions": []
+  },
+  {
+   "title": "拓竹 CEO 陶冶回应大疆前员工竞业纠纷，晒出自己与大疆签的竞业协议、名单涉 202 家企业",
+   "link": "https://www.ithome.com/1/050/059.htm",
+   "source": "IT之家",
+   "time": "2026-12-30T15:39:52.000Z",
+   "summary": "IT之家 12 月 30 日消息，针对大疆前员工跳槽拓竹引发的竞业纠纷，拓竹 CEO 陶冶 12 月 30 日晚在知乎发文回应。 公开资料显示，陶冶曾在大疆工作约八年，先后担任动力系统部门经理、Mavic Pro 产品经理及消费级无人机事业…",
    "regions": []
   },
   {
@@ -322,6 +450,14 @@
    "regions": []
   },
   {
+   "title": "gpk119cb_1798638463",
+   "link": "http://www.geekpark.net/news/376175",
+   "source": "极客公园",
+   "time": "2026-12-30T12:23:59.000Z",
+   "summary": "x",
+   "regions": []
+  },
+  {
    "title": "联想 AI 主机 P7 正式版开售：80GB 内存、至高可运行 125B MoE 大模型，19999 元",
    "link": "https://www.ithome.com/1/050/011.htm",
    "source": "IT之家",
@@ -471,6 +607,14 @@
    "source": "IT之家",
    "time": "2026-12-30T10:52:56.000Z",
    "summary": "IT之家 12 月 30 日消息， 小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2 ，号称国内首个“真实场景开箱即用”具身模型。 IT之家注意到，小米创办人、董事长兼 CEO 雷军刚刚发文宣布， 小米计划于近期…",
+   "regions": []
+  },
+  {
+   "title": "投降还是重生，2027 年具身行业要回答的 7 个问题",
+   "link": "http://www.geekpark.net/news/376172",
+   "source": "极客公园",
+   "time": "2026-12-30T10:52:16.000Z",
+   "summary": "具身智能 现在太吵了。 行业里的人各自笃定，声音大的先被听见。最响的那些声音，往往离真实的进展最远。 真正在往前推的人，看的是谁在践行非共识，什么在真的往前走，以及谁心里有一张完整的图，而不是走一步看一步。 这些东西不会上热搜，但它们决定这…",
    "regions": []
   },
   {
@@ -1050,6 +1194,22 @@
    "regions": []
   },
   {
+   "title": "OpenAI 最强模型 GPT-Ada：能造芯片、重写内核，不向公众开放",
+   "link": "http://www.geekpark.net/news/376141",
+   "source": "极客公园",
+   "time": "2026-12-30T03:24:28.000Z",
+   "summary": "头图来源：OpenAI 官网 在爆出实验大模型「结婚生女儿」的奇闻之后，OpenAI 顺势推出了新模型。 当地时间 12 月 21 日，OpenAI 正式推出面向企业和科研机构的前沿合作计划 OpenAI Voyager，并同步发布了该计划…",
+   "regions": []
+  },
+  {
+   "title": "实测Kimi Flash：定价与 DeepSeek 拉平，月之暗面补齐小模型缺口",
+   "link": "http://www.geekpark.net/news/376140",
+   "source": "极客公园",
+   "time": "2026-12-30T03:22:05.000Z",
+   "summary": "头图来源：Kimi 公众号 前段时间，月之暗面要发 Flash 模型的消息一直在传，开发者圈里也有内测的消息。 今天上午，月之暗面正式通过 Kimi 公众号和官方博客发布 K3.2 Flash，这也是其第一款 Flash 模型。 模型支持 …",
+   "regions": []
+  },
+  {
    "title": "某厂子系阔直板曝光：测试 6.3 英寸-6.4 英寸左右阔屏，预计为小米 REDMI 旗下",
    "link": "https://www.ithome.com/1/049/570.htm",
    "source": "IT之家",
@@ -1314,6 +1474,14 @@
    "regions": []
   },
   {
+   "title": "Google 遭攻击，Carbon 等模型数据被盗；传 SpaceX 要布局「月链」卫星；腾讯推个人 AI 助手「小元」",
+   "link": "http://www.geekpark.net/news/376122",
+   "source": "极客公园",
+   "time": "2026-12-30T00:26:34.000Z",
+   "summary": "Google 遭受网络攻击，Hydrogen 、 Carbon 数据被盗 美国方面正在调查 Google 遭遇的网络攻击事件：黑客窃取了 Google 两款顶级 AI 模型的专有代码。这暴露出全球大型科技企业最宝贵的知识产权，极易成为网络入…",
+   "regions": []
+  },
+  {
    "title": "5 分钟即可完成检测，三星 Galaxy Buds3 Pro/4 Pro 助听器功能在美上线",
    "link": "https://www.ithome.com/1/049/457.htm",
    "source": "IT之家",
@@ -1340,6 +1508,247 @@
  ],
  "world": [
   {
+   "title": "特朗普签署法律禁止对军事行动进行投注",
+   "link": "https://sputniknews.cn/20261231/1074900495.html",
+   "source": "卫星社中文",
+   "time": "2026-12-30T23:55:33.000Z",
+   "summary": "白宫表示，美国总统唐纳德·特朗普签署了禁止对军事行动进行投注的法案。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "塞尔维亚政权更迭：巴尔干平衡格局面临新考验",
+   "link": "https://sputniknews.cn/20261231/1074887483.html",
+   "source": "卫星社中文",
+   "time": "2026-12-30T23:50:34.000Z",
+   "summary": "当地时间12月27日，塞尔维亚“学生再次获胜”公民团体宣布，贝尔格莱德大学化学教授拉多米尔·萨伊契奇赢得总统选举。武汉大学欧洲问题研究中心副主任刁莉在接受俄罗斯卫星通讯社采访时表示，塞尔维亚权力更迭是国内社会诉求驱动的政治轮换，并非地缘站队…",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "普京与特朗普通话40分钟 谈及俄乌局势、古巴等问题",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757642.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-30T23:39:32.000Z",
+   "summary": "中新网12月31日电 综合报道，当地时间12月30日，俄罗斯总统助理乌沙科夫表示，俄总统普京与美国总统特朗普当天通话，就俄乌局势、古巴等问题进行交谈。",
+   "regions": [
+    "俄乌",
+    "美洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "观看普京总统的新年致辞",
+   "link": "https://sputniknews.cn/20261231/1074900257.html",
+   "source": "卫星社中文",
+   "time": "2026-12-30T23:29:21.000Z",
+   "summary": "在 2027 年即将到来之际，俄罗斯总统弗拉基米尔·普京将按传统向国民发表新年致辞。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "金正恩：2027年要更加重视发展同中国的关系",
+   "link": "https://sputniknews.cn/20261231/1074900148.html",
+   "source": "卫星社中文",
+   "time": "2026-12-30T23:29:09.000Z",
+   "summary": "据央视新闻援引据朝媒消息，朝鲜劳动党总书记、国务委员长金正恩29日说，2027年要更加重视发展同中国的关系，使之成为更加健康、不断发展的国家间关系。",
+   "regions": [
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "俄国防部：特别军事行动区已停火",
+   "link": "https://sputniknews.cn/20261231/1074900030.html",
+   "source": "卫星社中文",
+   "time": "2026-12-30T23:27:50.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科12月31日电 俄罗斯国防部宣布，乌克兰特别军事行动区已进入停火状态。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "寒潮+大风双预警！部分地区降温将超18℃",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757632.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-30T23:14:50.000Z",
+   "summary": "中央气象台12月31日6时继续发布寒潮蓝色预警和大风蓝色预警，详情如下：",
+   "regions": []
+  },
+  {
+   "title": "金正恩：2027年要更加重视发展同中国的关系",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757630.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-30T23:00:15.000Z",
+   "summary": "据朝鲜方面30日消息，朝鲜劳动党总书记、国务委员长金正恩29日说，2027年要更加重视发展同中国的关系，使之成为更加健康、不断发展的国家间关系。",
+   "regions": [
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "美联储会议纪要：几乎所有官员预计未来将继续加息",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-30T22:44:00.000Z",
+   "summary": "中新社华盛顿12月30日电 (记者 沙晗汀)美国联邦储备委员会12月30日公布的2026年12月货币政策会议纪要显示，几乎所有与会官员均认为，进一步提高联邦基金利率目标区间可能是“合适的”。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "欧盟《反森林砍伐条例》正式实施",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757624.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-30T22:33:22.000Z",
+   "summary": "中新社布鲁塞尔12月30日电 (记者 德永健)经过数次延期和修改，欧盟《反森林砍伐条例》30日正式实施，要求投放欧盟市场的肉牛奶牛、咖啡、大豆等商品不得牵涉森林砍伐或森林退化。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】21 km NE of Willits, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485946",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T22:17:47.200Z",
+   "summary": "美国地质调查局官方监测：21 km NE of Willits, CA发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】75 km SSE of Unalaska, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zweahn",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T22:01:38.279Z",
+   "summary": "美国地质调查局官方监测：75 km SSE of Unalaska, Alaska发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.8】239 km WSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9gt",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T21:59:35.421Z",
+   "summary": "美国地质调查局官方监测：239 km WSW of Adak, Alaska发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.0】11 km NW of Rincón, Puerto Rico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542593",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T21:55:08.490Z",
+   "summary": "美国地质调查局官方监测：11 km NW of Rincón, Puerto Rico发生 3.0 级地震，震源深度 未知。",
+   "regions": [
+    "波多黎各",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】91 km SSE of Akutan, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwdtug",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T21:54:11.256Z",
+   "summary": "美国地质调查局官方监测：91 km SSE of Akutan, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.6】8 km NNE of Middlesboro, Kentucky",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/se60629871",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T21:29:21.840Z",
+   "summary": "美国地质调查局官方监测：8 km NNE of Middlesboro, Kentucky发生 2.6 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M4.0】110 km NE of Bāfq, Iran",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fs",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T21:28:06.345Z",
+   "summary": "美国地质调查局官方监测：110 km NE of Bāfq, Iran发生 4.0 级地震，震源深度 未知。",
+   "regions": [
+    "伊朗",
+    "中东"
+   ]
+  },
+  {
+   "title": "【地震 M4.6】central Mid-Atlantic Ridge",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fv",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T21:24:59.949Z",
+   "summary": "美国地质调查局官方监测：central Mid-Atlantic Ridge发生 4.6 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M3.3】81 km SSE of Akutan, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9gl",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T21:19:52.347Z",
+   "summary": "美国地质调查局官方监测：81 km SSE of Akutan, Alaska发生 3.3 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M4.5】5 km N of Ahuehuepan, Mexico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fb",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T20:41:46.170Z",
+   "summary": "美国地质调查局官方监测：5 km N of Ahuehuepan, Mexico发生 4.5 级地震，震源深度 未知。",
+   "regions": [
+    "墨西哥",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M5.4】62 km NNE of Hihifo, Tonga",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T20:25:18.091Z",
+   "summary": "美国地质调查局官方监测：62 km NNE of Hihifo, Tonga发生 5.4 级地震，震源深度 未知。",
+   "regions": [
+    "汤加",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】37 km W of Anchor Point, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwardo",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T20:21:05.641Z",
+   "summary": "美国地质调查局官方监测：37 km W of Anchor Point, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M5.1】South Indian Ocean",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T19:56:50.098Z",
+   "summary": "美国地质调查局官方监测：South Indian Ocean发生 5.1 级地震，震源深度 未知。",
+   "regions": [
+    "印度",
+    "亚太"
+   ]
+  },
+  {
    "title": "【地震 M2.8】36 km SSE of Mina, Nevada",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928712",
    "source": "USGS地震台网",
@@ -1358,6 +1767,17 @@
    "regions": [
     "波多黎各",
     "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】46 km SSW of Glacier View, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvybij",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T19:02:58.888Z",
+   "summary": "美国地质调查局官方监测：46 km SSW of Glacier View, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -1434,6 +1854,17 @@
    ]
   },
   {
+   "title": "【地震 M3.2】283 km ESE of Attu Station, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9g2",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T17:23:40.011Z",
+   "summary": "美国地质调查局官方监测：283 km ESE of Attu Station, Alaska发生 3.2 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "【地震 M4.4】70 km ENE of San Pedro de Atacama, Chile",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9dy",
    "source": "USGS地震台网",
@@ -1467,6 +1898,17 @@
    ]
   },
   {
+   "title": "【地震 M2.5】43 km SSW of Karluk, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvtdys",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T16:36:03.670Z",
+   "summary": "美国地质调查局官方监测：43 km SSW of Karluk, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "【地震 M3.2】96 km SSE of Akutan, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9dw",
    "source": "USGS地震台网",
@@ -1488,6 +1930,17 @@
    ]
   },
   {
+   "title": "【地震 M2.7】151 km SW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvsqle",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T16:20:26.784Z",
+   "summary": "美国地质调查局官方监测：151 km SW of Adak, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "美总统特朗普称其与俄总统普京进行通话 讨论俄乌战事",
    "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757621.shtml",
    "source": "中新网国际",
@@ -1495,6 +1948,17 @@
    "summary": "当地时间30日，美国总统特朗普称，他与俄罗斯总统普京刚刚进行了通话。双方讨论了有关俄乌战事的问题。",
    "regions": [
     "俄乌",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】89 km SSE of Akutan, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvscvo",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T16:08:32.606Z",
+   "summary": "美国地质调查局官方监测：89 km SSE of Akutan, Alaska发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
     "美洲"
    ]
   },
@@ -1539,6 +2003,17 @@
    "summary": "乌克兰最高拉达“人民公仆”党议会党团主席、乌方谈判代表阿拉哈米亚12月30日在社交媒体发布消息称，乌俄双方已就大规模被俘人员交换第三阶段达成最终协议，计划于2027年1月7日各自交换500名被俘人员。阿拉哈米亚说，在释放乌克兰平民的问题上也…",
    "regions": [
     "俄乌"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】67 km SE of Kokhanok, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvrmux",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T15:46:17.350Z",
+   "summary": "美国地质调查局官方监测：67 km SE of Kokhanok, Alaska发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -1590,6 +2065,17 @@
    "source": "USGS地震台网",
    "time": "2026-12-30T15:21:06.825Z",
    "summary": "美国地质调查局官方监测：23 km SSW of Egegik, Alaska发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.8】98 km SE of Akutan, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvqqkh",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T15:20:33.761Z",
+   "summary": "美国地质调查局官方监测：98 km SE of Akutan, Alaska发生 2.8 级地震，震源深度 未知。",
    "regions": [
     "美国阿拉斯加",
     "美洲"
@@ -1854,6 +2340,62 @@
    "summary": "联合国秘书长古特雷斯周三发表声明，呼吁也门胡塞事实上的当局立即无条件释放所有被任意拘留的联合国和人道主义人员，并允许对所有被拘留人员进行无障碍探视，提供适当的医疗护理，确保他们定期与家人联系。",
    "regions": [
     "中东"
+   ]
+  },
+  {
+   "title": "古特雷斯呼吁全面执行安理会决议 停止敌对行动并维护黎巴嫩主权",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143431",
+   "source": "联合国新闻",
+   "time": "2026-12-30T12:00:00.000Z",
+   "summary": "古特雷斯秘书长周三在联合国驻黎巴嫩临时部队的任务期限届满之际，再次呼吁各方全面执行安理会决议，停止敌对行动，确保以色列军队从“蓝线”以北所有地区撤出，并将黎巴嫩国家管辖权扩展至全部领土，所有武装团体解除武装。他同时强调，必须保障联黎部队缩编…",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "古特雷斯谴责莫桑比克北部暴力袭击事件",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143430",
+   "source": "联合国新闻",
+   "time": "2026-12-30T12:00:00.000Z",
+   "summary": "古特雷斯秘书长周三通过发言人发表声明，谴责非国家武装团体在莫桑比克北部各省扩大和加剧暴力行为，以及由此对平民造成的影响。",
+   "regions": []
+  },
+  {
+   "title": "【专题报道】十年岁月，深情道别：联合国人讲述他们眼中的古特雷斯",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143429",
+   "source": "联合国新闻",
+   "time": "2026-12-30T12:00:00.000Z",
+   "summary": "2026年12月31日是古特雷斯秘书长10年任期的最后一天，30日他来到纽约总部缅怀维和人员以身殉职的纪念墙区域最后一次以秘书长身份向这些为了联合国事业献身的工作人员敬献花圈，并随后与前来为他送别的联合国员工、外交官和其他人士告别。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "难民署：2026年全球至少4400人在海上迁移中死亡或失踪",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143428",
+   "source": "联合国新闻",
+   "time": "2026-12-30T12:00:00.000Z",
+   "summary": "联合国难民署周三发布数据显示，2026年全球六条主要海上迁移航线上至少有4400名难民和移民死亡或失踪，平均每周近90人。尽管经海路抵达的人数有所减少，但部分航线的死亡和失踪人数仍在上升。难民署指出，实际伤亡人数可能更高。",
+   "regions": []
+  },
+  {
+   "title": "刚果（金）埃博拉疫情确诊病例超1.4万例，死亡人数超7000人",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143427",
+   "source": "联合国新闻",
+   "time": "2026-12-30T12:00:00.000Z",
+   "summary": "据刚果（金）卫生部门统计，自本轮埃博拉疫情暴发以来，该国八个省份累计报告确诊病例超过1.4万例，死亡人数达7184人。",
+   "regions": [
+    "非洲"
+   ]
+  },
+  {
+   "title": "难民署和国际移民组织赞扬泰国营救240名难民和移民",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143426",
+   "source": "联合国新闻",
+   "time": "2026-12-30T12:00:00.000Z",
+   "summary": "联合国难民署和国际移民组织周三赞扬泰国当局成功营救甲米省近海岛屿上的240人，其中包括罗兴亚难民和孟加拉国公民，并呼吁为获救人员提供必要的人道主义援助和保护。",
+   "regions": [
+    "亚太"
    ]
   },
   {
@@ -3040,6 +3582,18 @@
  ],
  "tw": [
   {
+   "title": "受大雾影响 海南海口“三港”已停运",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757634.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-30T23:22:15.000Z",
+   "summary": "海口市交通运输局12月31日1时发布停运通告：受琼州海峡大雾影响，海口新海港、秀英港和铁路南港已停运，预计停运持续至12月31日中午，具体复运时间将通过“海口发布”“琼州海峡轮渡管家”“铁路轮渡”等微信公众号发布。",
+   "regions": [
+    "南海",
+    "海口",
+    "海南"
+   ]
+  },
+  {
    "title": "梅艳芳骨灰尚未找回，挚友与徒弟最新发文",
    "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757622.shtml",
    "source": "中新网滚动",
@@ -3373,6 +3927,62 @@
   }
  ],
  "cn": [
+  {
+   "title": "大风降温！北京今日最高气温-2℃ 阵风可达7至8级",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757645.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-30T23:55:07.000Z",
+   "summary": "今天北京有大风降温天气 最低气温将创立秋以来新低",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "十四届全国人大常委会举行第七十八次委员长会议 听取有关草案和议案审议情况汇报 赵乐际主持",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757644.shtml",
+   "source": "中新网中国",
+   "time": "2026-12-30T23:51:36.000Z",
+   "summary": "12月30日下午，十四届全国人大常委会第七十八次委员长会议在北京人民大会堂举行。赵乐际委员长主持。新华社记者张领摄 新华社北京12月30日电 十四届全国人大常委会第七十八次委员长会议30日下午在北京人民大会堂举行。赵乐际委员长主持。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "北上追雪 南下避寒 全国铁路今日启动元旦假期运输",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757635.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-30T23:23:51.000Z",
+   "summary": "元旦假期临近，全国铁路12月31日起启动元旦假期运输。铁路部门预计，元旦当日将迎来客流高峰，客流以旅游流、探亲流为主。在加大运力投放的同时，铁路升级雪具托运、车票与景区票务联动等特色服务，进一步激活冬日文旅消费市场。",
+   "regions": []
+  },
+  {
+   "title": "受大雾影响 海南海口“三港”已停运",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757634.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-30T23:22:15.000Z",
+   "summary": "海口市交通运输局12月31日1时发布停运通告：受琼州海峡大雾影响，海口新海港、秀英港和铁路南港已停运，预计停运持续至12月31日中午，具体复运时间将通过“海口发布”“琼州海峡轮渡管家”“铁路轮渡”等微信公众号发布。",
+   "regions": [
+    "南海",
+    "海口",
+    "海南"
+   ]
+  },
+  {
+   "title": "寒潮+大风双预警！部分地区降温将超18℃",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757632.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-30T23:14:50.000Z",
+   "summary": "中央气象台12月31日6时继续发布寒潮蓝色预警和大风蓝色预警，详情如下：",
+   "regions": []
+  },
+  {
+   "title": "事关收入，今天截止！个税专项附加扣除热点问题一文看懂",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757629.shtml",
+   "source": "中新网社会",
+   "time": "2026-12-30T22:48:28.000Z",
+   "summary": "2027年度个人所得税专项附加扣除信息确认",
+   "regions": []
+  },
   {
    "title": "梅艳芳骨灰尚未找回，挚友与徒弟最新发文",
    "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757622.shtml",
@@ -4710,6 +5320,22 @@
  ],
  "econ": [
   {
+   "title": "金饰克价一天降20元 这类产品销量大增",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757638.shtml",
+   "source": "中新网财经",
+   "time": "2026-12-30T23:30:45.000Z",
+   "summary": "近期，国际金价持续回落，带动国内金饰零售价回调，多个品牌金饰价格一日之间每克下调20元，成为年内低点，也带动了岁末黄金消费。",
+   "regions": []
+  },
+  {
+   "title": "以旧换新、贷款贴息，2027如何实施？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757633.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-30T23:17:46.000Z",
+   "summary": "新闻1＋1丨以旧换新、贷款贴息，2027如何实施？",
+   "regions": []
+  },
+  {
    "title": "拥抱“松弛感”、赛事市集成风景 2026年文旅发生新变化",
    "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757623.shtml",
    "source": "中新网财经",
@@ -5590,5 +6216,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-30T19:51:14.545Z"
+ "updatedAt": "2026-12-31T00:52:10.138Z"
 }
