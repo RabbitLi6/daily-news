@@ -26,6 +26,14 @@
    "regions": []
   },
   {
+   "title": "CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞",
+   "link": "https://www.oschina.net/news/504669",
+   "source": "开源中国",
+   "time": "2026-12-30T23:44:15.000Z",
+   "summary": "CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞 介绍 建议使用 CatchAdmin V5 的项目尽快升级。 旧版插件安装器在特定条件下可能允许未登录用户执行系统命令。V5.4.2 将插件管理器移入开发依赖，生产…",
+   "regions": []
+  },
+  {
    "title": "Epic CEO 斯威尼：AI 制作的“低质”游戏无法撼动优质游戏的玩家地位",
    "link": "https://www.ithome.com/1/050/075.htm",
    "source": "IT之家",
@@ -111,6 +119,14 @@
    "source": "IT之家",
    "time": "2026-12-30T22:48:25.000Z",
    "summary": "IT之家 12 月 31 日消息，Microsoft 365 管理中心发布编号为 MC1610553 的安全公告，微软宣布已面向 Current Channel 通道的 Mac 版 Office 用户， 推送 Microsoft AutoU…",
+   "regions": []
+  },
+  {
+   "title": "Hikyuu 3.0.5 发布，超高速开源量化交易框架",
+   "link": "https://www.oschina.net/news/504668",
+   "source": "开源中国",
+   "time": "2026-12-30T19:22:51.000Z",
+   "summary": "Hikyuu Quant Framework 基于 C++/Python 的开源量化研究框架：金融与交易正确性优先，策略与组合同构、可任意深度嵌套、部件自由替换的高性能量化引擎。内核是交易理论与金融语义的完整与正确 —— 不让一个「能跑通」…",
    "regions": []
   },
   {
@@ -1571,11 +1587,38 @@
    ]
   },
   {
+   "title": "【地震 M2.9】210 km WSW of Adak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwgvzb",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T23:26:40.225Z",
+   "summary": "美国地质调查局官方监测：210 km WSW of Adak, Alaska发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "寒潮+大风双预警！部分地区降温将超18℃",
    "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757632.shtml",
    "source": "中新网滚动",
    "time": "2026-12-30T23:14:50.000Z",
    "summary": "中央气象台12月31日6时继续发布寒潮蓝色预警和大风蓝色预警，详情如下：",
+   "regions": []
+  },
+  {
+   "title": "What can the world do beyond condemning the US strikes on Cuba?",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/What-can-the-world-do-beyond-condemning-the-US-strikes-on-Cuba--1TjttcVLLwI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T23:12:54.000Z",
+   "summary": "What can the world do beyond condemning the US strikes on Cuba?",
+   "regions": []
+  },
+  {
+   "title": "Trump’s 2026 menu: Venezuela starter, Iran main course, Cuba dessert",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/Trump-s-2026-menu-Venezuela-starter-Iran-main-course-Cuba-dessert-1Tjtuxej5Is/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T23:12:48.000Z",
+   "summary": "Trump’s 2026 menu: Venezuela starter, Iran main course, Cuba dessert",
    "regions": []
   },
   {
@@ -1589,12 +1632,162 @@
    ]
   },
   {
+   "title": "China’s FullGood Motor showcases retro-style vehicles at LA Auto Show",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/China-s-FullGood-Motor-showcases-retro-style-vehicles-at-LA-Auto-Show-1TjmfucEVMY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T22:51:17.000Z",
+   "summary": "China’s FullGood Motor showcases retro-style vehicles at LA Auto Show",
+   "regions": []
+  },
+  {
+   "title": "Helicopters deploy to help battle Hawaii fires",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/Helicopters-deploy-to-help-battle-Hawaii-fires-1Tjs275aXYI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T22:51:11.000Z",
+   "summary": "The Hawaii National Guard deployed three military helicopters on Tuesday, Dec. 29, to help battle the Kona wildfire on H…",
+   "regions": []
+  },
+  {
+   "title": "Tensions between Washington and Havana are escalating",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/Tensions-between-Washington-and-Havana-are-escalating-1TjmgtL3LBm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T22:51:05.000Z",
+   "summary": "Tensions between Washington and Havana are escalating",
+   "regions": []
+  },
+  {
+   "title": "Cubans recall the predawn US airstrike on the port area in Havana",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/Cubans-recall-the-predawn-US-airstrike-on-the-port-area-in-Havana-1Tjmho6r5pm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T22:51:01.000Z",
+   "summary": "Cubans recall the predawn US airstrike on the port area in Havana",
+   "regions": []
+  },
+  {
+   "title": "Caribbean nations worry over US military action in Cuba",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/Caribbean-nations-worry-over-US-military-action-in-Cuba-1Tjmih2X9qE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T22:50:56.000Z",
+   "summary": "Caribbean nations worry over US military action in Cuba",
+   "regions": []
+  },
+  {
+   "title": "Over 100 international law experts say attack on Cuba is unlawful",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/Over-100-international-law-experts-say-attack-on-Cuba-is-unlawful-1TjrPBgCul2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T22:50:51.000Z",
+   "summary": "More than 100 U.S.-based international law experts signed an open letter on Tuesday, Dec. 29, declaring the United State…",
+   "regions": []
+  },
+  {
+   "title": "US deadline looms ahead of proposed steep tariff hikes on Canada",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/US-deadline-looms-ahead-of-proposed-steep-tariff-hikes-on-Canada-1Tjmj6pdiAo/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T22:50:40.000Z",
+   "summary": "US deadline looms ahead of proposed steep tariff hikes on Canada",
+   "regions": []
+  },
+  {
+   "title": "Argentina’s potential data center boom",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/Argentina-s-potential-data-center-boom-1Tjmtt91mmI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T22:50:36.000Z",
+   "summary": "Argentina’s potential data center boom",
+   "regions": []
+  },
+  {
+   "title": "Data centers debated in Mexico",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/Data-centers-debated-in-Mexico-1TjmseUAxxu/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T22:50:30.000Z",
+   "summary": "Data centers debated in Mexico",
+   "regions": []
+  },
+  {
+   "title": "Peru weather raises Dengue fever concerns",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/Peru-weather-raises-Dengue-fever-concerns-1TjmrqclPHO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T22:50:24.000Z",
+   "summary": "Peru weather raises Dengue fever concerns",
+   "regions": []
+  },
+  {
+   "title": "Cubans on alert but calm amid heightened tensions with US",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/Cubans-on-alert-but-calm-amid-heightened-tensions-with-US-1TjmqqvID7y/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T22:50:20.000Z",
+   "summary": "Cubans on alert but calm amid heightened tensions with US",
+   "regions": []
+  },
+  {
+   "title": "History of US-Cuba relations, tensions",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/History-of-US-Cuba-relations-tensions-1Tjmpzosw00/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T22:50:05.000Z",
+   "summary": "History of US-Cuba relations, tensions",
+   "regions": []
+  },
+  {
+   "title": "Peruvians protest US action in Cuba",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/Peruvians-protest-US-action-in-Cuba-1TjmoE3cDQY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T22:49:58.000Z",
+   "summary": "Peruvians protest US action in Cuba",
+   "regions": []
+  },
+  {
+   "title": "Latin America reacts to U.S. airstrikes on Cuba",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/Latin-America-reacts-to-U-S-airstrikes-on-Cuba-1TjmnGSYpUc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T22:49:54.000Z",
+   "summary": "Latin America reacts to U.S. airstrikes on Cuba",
+   "regions": []
+  },
+  {
+   "title": "Mexicans protest US action in Cuba",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/Mexicans-protest-US-action-in-Cuba-1TjmlYa56Ni/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T22:49:49.000Z",
+   "summary": "Mexicans protest US action in Cuba",
+   "regions": []
+  },
+  {
+   "title": "A year of dazzling sporting achievements",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/A-year-of-dazzling-sporting-achievements-1TjmkUlpIQM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T22:49:45.000Z",
+   "summary": "A year of dazzling sporting achievements",
+   "regions": []
+  },
+  {
+   "title": "【地震 M3.9】Rat Islands, Aleutian Islands, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwfpph",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T22:49:25.566Z",
+   "summary": "美国地质调查局官方监测：Rat Islands, Aleutian Islands, Alaska发生 3.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "美联储会议纪要：几乎所有官员预计未来将继续加息",
    "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml",
    "source": "中新网国际",
    "time": "2026-12-30T22:44:00.000Z",
    "summary": "中新社华盛顿12月30日电 (记者 沙晗汀)美国联邦储备委员会12月30日公布的2026年12月货币政策会议纪要显示，几乎所有与会官员均认为，进一步提高联邦基金利率目标区间可能是“合适的”。",
    "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.8】79 km S of False Pass, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwfeel",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T22:36:10.529Z",
+   "summary": "美国地质调查局官方监测：79 km S of False Pass, Alaska发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
     "美洲"
    ]
   },
@@ -1635,6 +1828,17 @@
    "source": "USGS地震台网",
    "time": "2026-12-30T21:59:35.421Z",
    "summary": "美国地质调查局官方监测：239 km WSW of Adak, Alaska发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.3】107 km SE of Akutan, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwdwzu",
+   "source": "USGS地震台网",
+   "time": "2026-12-30T21:58:14.183Z",
+   "summary": "美国地质调查局官方监测：107 km SE of Akutan, Alaska发生 3.3 级地震，震源深度 未知。",
    "regions": [
     "美国阿拉斯加",
     "美洲"
@@ -2006,6 +2210,14 @@
    ]
   },
   {
+   "title": "Africa Watch: Africa's job dilemma — Why isn't work paying off?",
+   "link": "https://newsaf.cgtn.com/news/2026-12-30/Africa-Watch-Africa-s-job-dilemma-Why-isn-t-work-paying-off--1TiWU3GLfTG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T15:48:44.000Z",
+   "summary": "Across Africa, millions of young people are employed, but having a job doesn’t necessarily mean earning a decent living.…",
+   "regions": []
+  },
+  {
    "title": "【地震 M2.5】67 km SE of Kokhanok, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvrmux",
    "source": "USGS地震台网",
@@ -2133,6 +2345,22 @@
    ]
   },
   {
+   "title": "Ethiopia rejects Arab League's resolution on attacks against Sudan",
+   "link": "https://newsaf.cgtn.com/news/2026-12-30/Ethiopia-rejects-Arab-League-s-resolution-on-attacks-against-Sudan-1TiOLdd8VNe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T14:33:32.000Z",
+   "summary": "Ethiopia on Wednesday rejected a resolution by the Council of the League of Arab States accusing it of launching attacks…",
+   "regions": []
+  },
+  {
+   "title": "UN experts denounce US 'act of aggression' against Cuba, demand halt",
+   "link": "https://news.cgtn.com/news/2026-12-30/UN-experts-denounce-US-act-of-aggression-against-Cuba-demand-halt-1TiJ9bUGv0Q/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T14:32:23.000Z",
+   "summary": "Independent UN human rights experts on Wednesday strongly condemned US military strikes against Cuba, describing them as…",
+   "regions": []
+  },
+  {
    "title": "特朗普表示就乌克兰冲突问题与普京通电话",
    "link": "https://sputniknews.cn/20261230/1074898428.html",
    "source": "卫星社中文",
@@ -2142,6 +2370,14 @@
     "俄乌",
     "美洲"
    ]
+  },
+  {
+   "title": "Report says Belgium-Chile bid conflicts with BBNJ framework",
+   "link": "https://news.cgtn.com/news/2026-12-30/Report-says-Belgium-Chile-bid-conflicts-with-BBNJ-framework-1TiKvMoA7x6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T14:21:01.000Z",
+   "summary": "Report says Belgium-Chile bid conflicts with BBNJ framework",
+   "regions": []
   },
   {
    "title": "【地震 M4.3】37 km ESE of Khorugh, Tajikistan",
@@ -2166,6 +2402,14 @@
    ]
   },
   {
+   "title": "Somalia-China: 66 years of friendship in a new strategic era",
+   "link": "https://news.cgtn.com/news/2026-12-30/Somalia-China-66-years-of-friendship-in-a-new-strategic-era-1TiyWYXb4EE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T14:11:01.000Z",
+   "summary": "Somalia-China: 66 years of friendship in a new strategic era",
+   "regions": []
+  },
+  {
    "title": "俄专家：乌克兰当局已组织扎波罗热以南居民点内的妇女和儿童撤离",
    "link": "https://sputniknews.cn/20261230/1074898215.html",
    "source": "卫星社中文",
@@ -2185,6 +2429,22 @@
     "美国阿拉斯加",
     "美洲"
    ]
+  },
+  {
+   "title": "Trump and Putin discuss Ukraine conflict, prisoner swap in phone call",
+   "link": "https://news.cgtn.com/news/2026-12-30/news-1TiPC3A7No4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T13:50:24.000Z",
+   "summary": "Trump and Putin discuss Ukraine conflict, prisoner swap in phone call",
+   "regions": []
+  },
+  {
+   "title": "Within The Turning Tide EP3: Reshaping Chinese Manufacturing",
+   "link": "https://news.cgtn.com/news/2026-12-30/Within-The-Turning-Tide-EP3-Reshaping-Chinese-Manufacturing-1TgW3cD3d96/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T13:44:51.000Z",
+   "summary": "China's manufacturing sector is using motorsport to drive R&D through racing. Mass-produced cars can serve as a foundati…",
+   "regions": []
   },
   {
    "title": "俄人权事务代表在白俄罗斯-乌克兰边境迎接俄罗斯被俘人员",
@@ -2218,6 +2478,14 @@
    ]
   },
   {
+   "title": "M5.8 quake hits Chile-Argentina Border Region: GFZ",
+   "link": "https://news.cgtn.com/news/2026-12-30/news-1TiMUB7SIms/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T13:12:36.000Z",
+   "summary": "M5.8 quake hits Chile-Argentina Border Region: GFZ",
+   "regions": []
+  },
+  {
    "title": "【地震 M6.0】50 km WNW of San Antonio de los Cobres, Argentina",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
    "source": "USGS地震台网",
@@ -2237,6 +2505,14 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "Militants kill 12 soldiers in northern Cameroon",
+   "link": "https://newsaf.cgtn.com/news/2026-12-30/Militants-kill-12-soldiers-in-northern-Cameroon-1Tis1AGQgVO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T13:00:45.000Z",
+   "summary": "12 soldiers were killed in an ambush by suspected jihadists in northern Cameroon’s Lake Chad region over the weekend, th…",
+   "regions": []
   },
   {
    "title": "【地震 M2.5】11 km NNW of Laytonville, CA",
@@ -2399,6 +2675,16 @@
    ]
   },
   {
+   "title": "【现场直击】再见，古特雷斯秘书长！",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143433",
+   "source": "联合国新闻",
+   "time": "2026-12-30T12:00:00.000Z",
+   "summary": "2026年12月31日是联合国秘书长古特雷斯10年任期的最后一天。纽约联合国总部30日举行纪念活动，送别古特雷斯。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
    "title": "克宫：法国空军参谋长关于在乌上空拦截导弹的表态具有升级性质",
    "link": "https://sputniknews.cn/20261230/1074897338.html",
    "source": "卫星社中文",
@@ -2474,6 +2760,14 @@
    ]
   },
   {
+   "title": "Trump ends 2026 with low approval as voter dissatisfaction grows",
+   "link": "https://news.cgtn.com/news/2026-12-30/Trump-ends-2026-with-low-approval-as-voter-dissatisfaction-grows-1Tivt1otc3u/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T10:49:37.000Z",
+   "summary": "US President Donald Trump is ending 2026 with weak approval ratings, as several recent polls show widespread dissatisfac…",
+   "regions": []
+  },
+  {
    "title": "古巴外交官：古巴已做好应对包括持续军事打击在内任何情况的准备",
    "link": "https://sputniknews.cn/20261230/1074896501.html",
    "source": "卫星社中文",
@@ -2484,6 +2778,14 @@
     "美洲",
     "拉美"
    ]
+  },
+  {
+   "title": "China conducts patrols around Huangyan Dao, east of Taiwan Island",
+   "link": "https://news.cgtn.com/news/2026-12-30/China-conducts-military-law-enforcement-patrols-around-Huangyan-Dao-1TizYBzAUWA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T10:39:37.000Z",
+   "summary": "The Chinese military and the China Coast Guard (CCG) on Wednesday conducted readiness and law enforcement patrols, respe…",
+   "regions": []
   },
   {
    "title": "克宫：普京向金正恩致以新年祝贺",
@@ -2656,6 +2958,14 @@
    ]
   },
   {
+   "title": "China urges US to heed international calls to prevent Cuba escalation",
+   "link": "https://news.cgtn.com/news/2026-12-30/China-urges-US-to-heed-international-calls-to-prevent-Cuba-escalation-1Titbu72AmY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T09:08:33.000Z",
+   "summary": "China urges the United States to heed the strong call of the international community to prevent further escalation of te…",
+   "regions": []
+  },
+  {
    "title": "【地震 M2.5】19 km WNW of Ivanof Bay, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zveekk",
    "source": "USGS地震台网",
@@ -2699,6 +3009,14 @@
    ]
   },
   {
+   "title": "The journey: 25 years since China's WTO accession",
+   "link": "https://news.cgtn.com/news/2026-12-30/The-journey-25-years-since-China-s-WTO-accession-1TeNvgQeGOI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T08:48:14.000Z",
+   "summary": "The journey: 25 years since China's WTO accession",
+   "regions": []
+  },
+  {
    "title": "伊斯兰革命卫队：霍尔木兹海峡发生爆炸，数艘油轮起火",
    "link": "https://sputniknews.cn/20261230/1074895213.html",
    "source": "卫星社中文",
@@ -2714,6 +3032,14 @@
    "source": "中新网国际",
    "time": "2026-12-30T08:46:54.000Z",
    "summary": "新华社克罗地亚波热加12月29日电(记者马震)克罗地亚总理普连科维奇29日视察中国路桥工程有限责任公司承建的克罗地亚波热加—戈迪尼亚克快速路项目施工现场时表示，中国企业是可靠的合作伙伴。",
+   "regions": []
+  },
+  {
+   "title": "Icelandic PM to visit China",
+   "link": "https://news.cgtn.com/news/2026-12-30/Icelandic-PM-to-visit-China-1TiriRjUGY0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T08:45:54.000Z",
+   "summary": "At the invitation of Chinese Premier Li Qiang, Icelandic Prime Minister Kristrun Frostadottir will pay an official visit…",
    "regions": []
   },
   {
@@ -2832,6 +3158,38 @@
    ]
   },
   {
+   "title": "Google says hacker stole code of two Gemini AI models in data breach",
+   "link": "https://news.cgtn.com/news/2026-12-30/Google-says-hacker-stole-code-of-two-Gemini-AI-models-in-data-breach-1TigiE28eru/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T07:13:17.000Z",
+   "summary": "Google says hacker stole code of two Gemini AI models in data breach",
+   "regions": []
+  },
+  {
+   "title": "DPRK top leader strongly condemns US military attack on Cuba",
+   "link": "https://news.cgtn.com/news/2026-12-30/DPRK-top-leader-strongly-condemns-US-military-attack-on-Cuba-1Ti70J9zqqQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T07:08:24.000Z",
+   "summary": "Kim Jong Un, general secretary of the Workers' Party of Korea and president of the State Affairs of the Democratic Peopl…",
+   "regions": []
+  },
+  {
+   "title": "Report: Global warming and super El Niño heighten climate risks",
+   "link": "https://news.cgtn.com/news/2026-12-30/Report-Global-warming-and-super-El-Ni-o-heighten-climate-risks-1Tih30p8wWA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T07:07:57.000Z",
+   "summary": "Report: Global warming and super El Niño heighten climate risks",
+   "regions": []
+  },
+  {
+   "title": "New year, new hopes: Sharing wishes from China's Suzhou",
+   "link": "https://news.cgtn.com/news/2026-12-30/New-year-new-hopes-Sharing-wishes-from-China-s-Suzhou-1Tij1BxGoco/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T07:05:33.000Z",
+   "summary": "New year, new hopes: Sharing wishes from China's Suzhou",
+   "regions": []
+  },
+  {
    "title": "“不要对古巴动武！”多国民众走上街头，抗议美国军事行动",
    "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757256.shtml",
    "source": "中新网国际",
@@ -2854,6 +3212,14 @@
    ]
   },
   {
+   "title": "Over 100 intl. law experts say US attack on Cuba was 'unlawful'",
+   "link": "https://news.cgtn.com/news/2026-12-30/Over-100-intl-law-experts-say-US-attack-on-Cuba-was-unlawful--1Tii8efmA92/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T06:56:50.000Z",
+   "summary": "More than 100 US-based international ​law scholars, including those from institutions such as Harvard, Stanford ‌and Yal…",
+   "regions": []
+  },
+  {
    "title": "美媒：美国在打击古巴后陷入外交孤立",
    "link": "https://sputniknews.cn/20261230/1074893545.html",
    "source": "卫星社中文",
@@ -2874,6 +3240,14 @@
    "regions": [
     "朝鲜半岛"
    ]
+  },
+  {
+   "title": "Extreme weather leaves 20 dead, 4 missing in Bolivia over past week",
+   "link": "https://news.cgtn.com/news/2026-12-30/Extreme-weather-leaves-20-dead-4-missing-in-Bolivia-over-past-week-1ThXqMpOp6E/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T06:33:09.000Z",
+   "summary": "Extreme weather leaves 20 dead, 4 missing in Bolivia over past week",
+   "regions": []
   },
   {
    "title": "SpaceX拟部署605颗卫星打造“月链”地月通信网络，马斯克发声",
@@ -2956,6 +3330,14 @@
     "美国阿拉斯加",
     "美洲"
    ]
+  },
+  {
+   "title": "The US Monroe Doctrine: The costs of dominance close to home",
+   "link": "https://news.cgtn.com/news/2026-12-30/The-US-Monroe-Doctrine-The-costs-of-dominance-close-to-home-1ThWDbBrSPS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2026-12-30T04:53:57.000Z",
+   "summary": "The US military actions against Cuba embodies Trump administration's updated Monroe Doctrine, a policy driven by domesti…",
+   "regions": []
   },
   {
    "title": "【地震 M3.5】146 km SW of Nikolski, Alaska",
@@ -3618,6 +4000,17 @@
    "regions": []
   },
   {
+   "title": "Mainland: DPP's foreign-backed 'independence' bid is wishful thinking",
+   "link": "https://news.cgtn.com/news/2026-12-30/Mainland-DPP-s-foreign-backed-independence-bid-is-wishful-thinking-1TikajkorAY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T13:44:47.000Z",
+   "summary": "A Chinese mainland spokesperson said on Wednesday that \"Taiwan independence\" is a dead end and that the Democratic Progr…",
+   "regions": [
+    "台湾",
+    "台海"
+   ]
+  },
+  {
    "title": "国台办发布会聚焦特朗普涉台言论遭指责、武汉至台南航线复航等热点",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757517.shtml",
    "source": "中新网中国",
@@ -3682,6 +4075,19 @@
    ]
   },
   {
+   "title": "China conducts patrols around Huangyan Dao, east of Taiwan Island",
+   "link": "https://news.cgtn.com/news/2026-12-30/China-conducts-military-law-enforcement-patrols-around-Huangyan-Dao-1TizYBzAUWA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T10:39:37.000Z",
+   "summary": "The Chinese military and the China Coast Guard (CCG) on Wednesday conducted readiness and law enforcement patrols, respe…",
+   "regions": [
+    "台湾",
+    "台海",
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "中国海警位中国台湾岛以东海域依法开展常态化执法巡查",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757395.shtml",
    "source": "中新网中国",
@@ -3701,6 +4107,17 @@
     "台海",
     "上海",
     "拉萨"
+   ]
+  },
+  {
+   "title": "Mainland criticizes DPP bid to rename Taiwan-grown medicinal herbs",
+   "link": "https://news.cgtn.com/news/2026-12-30/Mainland-criticizes-DPP-bid-to-rename-Taiwan-grown-medicinal-herbs--1Ti9BZdONFK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T08:43:17.000Z",
+   "summary": "Mainland criticizes DPP bid to rename Taiwan-grown medicinal herbs",
+   "regions": [
+    "台湾",
+    "台海"
    ]
   },
   {
@@ -3976,12 +4393,33 @@
    "regions": []
   },
   {
+   "title": "A new attraction for panda lovers is rolling through Chongqing",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/A-new-attraction-for-panda-lovers-is-rolling-through-Chongqing--1TjpcTJjXeo/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T22:49:39.000Z",
+   "summary": "A new attraction for panda lovers is rolling through Chongqing",
+   "regions": []
+  },
+  {
    "title": "事关收入，今天截止！个税专项附加扣除热点问题一文看懂",
    "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757629.shtml",
    "source": "中新网社会",
    "time": "2026-12-30T22:48:28.000Z",
    "summary": "2027年度个人所得税专项附加扣除信息确认",
    "regions": []
+  },
+  {
+   "title": "China urges US to de-escalate tensions with Cuba",
+   "link": "https://newsus.cgtn.com/news/2026-12-31/China-urges-US-to-de-escalate-tensions-with-Cuba-1TjhaKGvhV6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T21:01:29.000Z",
+   "summary": "China urges US to de-escalate tensions with Cuba",
+   "regions": [
+    "中国",
+    "亚太",
+    "古巴",
+    "拉美"
+   ]
   },
   {
    "title": "梅艳芳骨灰尚未找回，挚友与徒弟最新发文",
@@ -4078,6 +4516,14 @@
    ]
   },
   {
+   "title": "Chinese leaders attend New Year gala featuring traditional opera",
+   "link": "https://news.cgtn.com/news/2026-12-30/Chinese-leaders-attend-New-Year-gala-featuring-traditional-opera-1TiTebLpFDy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T15:04:10.000Z",
+   "summary": "Chinese leaders attended a 2027 New Year gala featuring traditional opera on Wednesday evening in Beijing.",
+   "regions": []
+  },
+  {
    "title": "135件组文物讲述“丰采永定” 系统呈现北京建都源头与古都文脉",
    "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757602.shtml",
    "source": "中新网社会",
@@ -4117,6 +4563,17 @@
    "regions": [
     "广州",
     "中山"
+   ]
+  },
+  {
+   "title": "Care closer to home: China's health services in 2026",
+   "link": "https://news.cgtn.com/news/2026-12-30/Care-closer-to-home-China-s-health-services-in-2026-1TiLKWNghDW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T14:41:55.000Z",
+   "summary": "Care closer to home: China's health services in 2026",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -4179,6 +4636,32 @@
    "regions": []
   },
   {
+   "title": "Report says Belgium-Chile bid conflicts with BBNJ framework",
+   "link": "https://news.cgtn.com/news/2026-12-30/Report-says-Belgium-Chile-bid-conflicts-with-BBNJ-framework-1TiKvMoA7x6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T14:21:01.000Z",
+   "summary": "Report says Belgium-Chile bid conflicts with BBNJ framework",
+   "regions": [
+    "智利",
+    "拉美",
+    "比利时",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "Somalia-China: 66 years of friendship in a new strategic era",
+   "link": "https://news.cgtn.com/news/2026-12-30/Somalia-China-66-years-of-friendship-in-a-new-strategic-era-1TiyWYXb4EE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T14:11:01.000Z",
+   "summary": "Somalia-China: 66 years of friendship in a new strategic era",
+   "regions": [
+    "中国",
+    "亚太",
+    "索马里",
+    "非洲"
+   ]
+  },
+  {
    "title": "新年戏曲晚会在京举行 习近平等出席观看",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757573.shtml",
    "source": "中新网中国",
@@ -4229,6 +4712,17 @@
    "regions": [
     "邵阳",
     "湖南"
+   ]
+  },
+  {
+   "title": "Within The Turning Tide EP3: Reshaping Chinese Manufacturing",
+   "link": "https://news.cgtn.com/news/2026-12-30/Within-The-Turning-Tide-EP3-Reshaping-Chinese-Manufacturing-1TgW3cD3d96/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T13:44:51.000Z",
+   "summary": "China's manufacturing sector is using motorsport to drive R&D through racing. Mass-produced cars can serve as a foundati…",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -4294,6 +4788,28 @@
    ]
   },
   {
+   "title": "China's famous snow leopard family welcomes a new member",
+   "link": "https://news.cgtn.com/news/2026-12-30/China-s-famous-snow-leopard-family-welcomes-a-new-member--1TiCukdLieY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T13:07:23.000Z",
+   "summary": "China's famous snow leopard family welcomes a new member",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "China AI 2026: Domestic AI gains become global public good",
+   "link": "https://news.cgtn.com/news/2026-12-30/China-AI-2026-Domestic-AI-gains-become-global-public-good-1TiC8mAfVW8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T13:06:46.000Z",
+   "summary": "China AI 2026: Domestic AI gains become global public good",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "报告认为，比利时智利联合申办《海洋生物多样性协定》秘书处与协定制度设计不相容",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757515.shtml",
    "source": "中新网中国",
@@ -4312,6 +4828,17 @@
    "time": "2026-12-30T12:39:52.000Z",
    "summary": "国家卫生健康委等七部门近日发布的《基层卫生健康发展“十五五”规划》提出，每个街道要办好一所社区卫生服务中心，让老百姓在家门口就能得到靠谱诊疗。",
    "regions": []
+  },
+  {
+   "title": "Fun, Everywhere | China's winter wonders",
+   "link": "https://news.cgtn.com/news/2026-12-30/Fun-Everywhere-China-s-winter-wonders-1TiAfTP3aww/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T12:27:36.000Z",
+   "summary": "Fun, Everywhere | China's winter wonders",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "专家：慢病人群需警惕带状疱疹 早防是关键",
@@ -4719,6 +5246,21 @@
    "regions": []
   },
   {
+   "title": "China urges US to heed international calls to prevent Cuba escalation",
+   "link": "https://news.cgtn.com/news/2026-12-30/China-urges-US-to-heed-international-calls-to-prevent-Cuba-escalation-1Titbu72AmY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T09:08:33.000Z",
+   "summary": "China urges the United States to heed the strong call of the international community to prevent further escalation of te…",
+   "regions": [
+    "中国",
+    "亚太",
+    "美国",
+    "美洲",
+    "古巴",
+    "拉美"
+   ]
+  },
+  {
    "title": "成果转化，不只是个“技术活”",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757354.shtml",
    "source": "中新网中国",
@@ -4763,11 +5305,75 @@
    ]
   },
   {
+   "title": "The journey: 25 years since China's WTO accession",
+   "link": "https://news.cgtn.com/news/2026-12-30/The-journey-25-years-since-China-s-WTO-accession-1TeNvgQeGOI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T08:48:14.000Z",
+   "summary": "The journey: 25 years since China's WTO accession",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Truth behind Manila' 'Cyanide' allegation against Chinese fishermen",
+   "link": "https://news.cgtn.com/news/2026-12-30/Truth-behind-Manila-Cyanide-allegation-against-Chinese-fishermen--1Tih9KXf1nO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T08:46:36.000Z",
+   "summary": "Truth behind Manila' 'Cyanide' allegation against Chinese fishermen",
+   "regions": []
+  },
+  {
+   "title": "Icelandic PM to visit China",
+   "link": "https://news.cgtn.com/news/2026-12-30/Icelandic-PM-to-visit-China-1TiriRjUGY0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T08:45:54.000Z",
+   "summary": "At the invitation of Chinese Premier Li Qiang, Icelandic Prime Minister Kristrun Frostadottir will pay an official visit…",
+   "regions": [
+    "中国",
+    "亚太",
+    "冰岛",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "Cambodia, Thailand thank China for helping ease border tensions",
+   "link": "https://news.cgtn.com/news/2026-12-30/Cambodia-Thailand-thank-China-for-helping-ease-border-tensions-1Ti4X3N4zO8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T08:42:17.000Z",
+   "summary": "Cambodia, Thailand thank China for helping ease border tensions",
+   "regions": [
+    "泰国",
+    "亚太",
+    "中国",
+    "柬埔寨"
+   ]
+  },
+  {
+   "title": "Pakistani astronaut inspires young people with space journey",
+   "link": "https://news.cgtn.com/news/2026-12-30/Pakistani-astronaut-inspires-young-people-with-space-journey-1Th7hGMc5jO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T08:40:03.000Z",
+   "summary": "Pakistani astronaut inspires young people with space journey",
+   "regions": [
+    "巴基斯坦",
+    "亚太"
+   ]
+  },
+  {
    "title": "开放的中国永远充满机遇",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757267.shtml",
    "source": "中新网中国",
    "time": "2026-12-30T08:39:11.000Z",
    "summary": "开放的中国永远充满机遇(大国小家这一年)",
+   "regions": []
+  },
+  {
+   "title": "My 2026: A tape measure that reaches the world",
+   "link": "https://news.cgtn.com/news/2026-12-30/My-2026-A-tape-measure-that-reaches-the-world-1TfgYJViRBm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T08:17:31.000Z",
+   "summary": "My 2026: A tape measure that reaches the world",
    "regions": []
   },
   {
@@ -4789,6 +5395,17 @@
    ]
   },
   {
+   "title": "End‑of‑year glimpse: China's living heritage",
+   "link": "https://news.cgtn.com/news/2026-12-30/End-of-year-glimpse-China-s-living-heritage-1TinFVa5wQg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T07:56:17.000Z",
+   "summary": "As the year draws to a close, let's discover the living wonders of China's intangible cultural heritage.",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "《中国温室气体公报（2025年）》发布",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757309.shtml",
    "source": "中新网中国",
@@ -4796,6 +5413,17 @@
    "summary": "中新社北京12月30日电 (记者 陈溯)中国气象局12月30日发布的《中国温室气体公报(2025年)》显示，2025年瓦里关站二氧化碳年平均近地面浓度上升至427.3ppm(气体浓度单位，表示每百万个干洁空气分子中所含的该气体的分子数量)，…",
    "regions": [
     "北京"
+   ]
+  },
+  {
+   "title": "A New Year, a slower rhythm",
+   "link": "https://news.cgtn.com/news/2026-12-30/A-New-Year-a-slower-rhythm-1Tiogdv6L1C/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T07:53:03.000Z",
+   "summary": "What does the changing of the seasons sound like? Join CGTN reporter Ali at Beijing's historic Baoguo Temple for \"China …",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -4836,6 +5464,49 @@
     "中山",
     "广东"
    ]
+  },
+  {
+   "title": "Report: Global warming and super El Niño heighten climate risks",
+   "link": "https://news.cgtn.com/news/2026-12-30/Report-Global-warming-and-super-El-Ni-o-heighten-climate-risks-1Tih30p8wWA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T07:07:57.000Z",
+   "summary": "Report: Global warming and super El Niño heighten climate risks",
+   "regions": []
+  },
+  {
+   "title": "New year, new hopes: Sharing wishes from China's Suzhou",
+   "link": "https://news.cgtn.com/news/2026-12-30/New-year-new-hopes-Sharing-wishes-from-China-s-Suzhou-1Tij1BxGoco/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T07:05:33.000Z",
+   "summary": "New year, new hopes: Sharing wishes from China's Suzhou",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Eat well, move well, enjoy the year",
+   "link": "https://news.cgtn.com/news/2026-12-30/Eat-well-move-well-enjoy-the-year-1TicxzYCpa0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T06:38:58.000Z",
+   "summary": "Eat well, move well, enjoy the year",
+   "regions": []
+  },
+  {
+   "title": "Don't Trust Your Eyes | Creators in the Making",
+   "link": "https://news.cgtn.com/news/2026-12-30/Don-t-Trust-Your-Eyes-Creators-in-the-Making-1Ti7pFoAvDi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T06:25:26.000Z",
+   "summary": "One computer. 36 hours. What kind of story could you tell? At an AI filmmaking hackathon, young creators draw inspiratio…",
+   "regions": []
+  },
+  {
+   "title": "The sheep and the New Year wishes it bears",
+   "link": "https://news.cgtn.com/news/2026-12-30/The-sheep-and-the-New-Year-wishes-it-bears-1Ti1NB3mPo4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T04:56:37.000Z",
+   "summary": "The 2027 Chinese New Year marks the Year of the Sheep. In ancient times, 羊 (yáng), the Chinese character for sheep, was …",
+   "regions": []
   },
   {
    "title": "公安锅盔师：一炉酥香飞楚地 万家烟火系营生",
@@ -5098,6 +5769,25 @@
     "南海",
     "北京"
    ]
+  },
+  {
+   "title": "China's fusion device achieves new performance milestone",
+   "link": "https://news.cgtn.com/news/2026-12-30/China-s-fusion-device-achieves-new-performance-milestone-1Ti2pjvHy8g/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T03:05:35.000Z",
+   "summary": "China's fusion device achieves new performance milestone",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Chinese President Xi Jinping to deliver 2027 New Year message",
+   "link": "https://news.cgtn.com/news/2026-12-30/Chinese-President-Xi-Jinping-to-deliver-2027-New-Year-message-1Ti12mw6gZG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T03:01:52.000Z",
+   "summary": "Chinese President Xi Jinping to deliver 2027 New Year message",
+   "regions": []
   },
   {
    "title": "新华述评｜包容增长，让发展成果更多更公平惠及各国人民",
@@ -5587,6 +6277,17 @@
    "time": "2026-12-30T13:10:54.000Z",
    "summary": "新华社北京12月30日电(记者魏弘毅)国家发展改革委宏观经济研究院副院长徐强在新华社12月30日推出的“中国经济圆桌会”大型全媒体访谈节目中表示，中央经济工作会议部署“培育和激发内需潜力”，核心是破除卡点堵点，把超大规模市场潜力转化为发展势…",
    "regions": []
+  },
+  {
+   "title": "China economy 2026 in numbers",
+   "link": "https://news.cgtn.com/news/2026-12-30/China-economy-2026-in-numbers-1TiCSQxByY8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2026-12-30T13:09:49.000Z",
+   "summary": "China economy 2026 in numbers",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "在逐月抬升的数字里，看见中国科技加速度",
@@ -6216,5 +6917,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-31T00:52:10.138Z"
+ "updatedAt": "2026-12-31T07:38:42.161Z"
 }
