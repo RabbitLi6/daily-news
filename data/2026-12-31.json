@@ -2,6 +2,94 @@
  "date": "2026-12-31",
  "tech": [
   {
+   "title": "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元",
+   "link": "https://www.ithome.com/1/050/681.htm",
+   "source": "IT之家",
+   "time": "2026-12-31T23:57:28.000Z",
+   "summary": "IT之家 1 月 1 日消息，在与播客主持人 Aakash Gupta 的对话中， 微软 Office 负责人苏米特 · 乔汉（Sumit Chauhan）坦言，Excel 中的 Copilot 在刚推出时，产品表现“并不出色”。 在此之前…",
+   "regions": []
+  },
+  {
+   "title": "网络攻击一个月内“攻陷”美国五州，弗吉尼亚州宣布进入紧急状态",
+   "link": "https://www.ithome.com/1/050/680.htm",
+   "source": "IT之家",
+   "time": "2026-12-31T23:45:46.000Z",
+   "summary": "IT之家 1 月 1 日消息，据彭博社报道，美国弗吉尼亚州社会服务部门和野生动物管理部门遭到网络攻击，州长阿比盖尔 · 斯潘伯格随即宣布 全州进入紧急状态 。此前，已有另外 4 个州在 12 月宣布进入紧急状态。 当地时间 12 月 31 …",
+   "regions": []
+  },
+  {
+   "title": "IT早报 0101：腾讯客服回应微信聊天云存储 iOS 正测试同步 iCloud ；多手机厂商集体降价；原“死了么”App 获近千万融资 ...",
+   "link": "https://www.ithome.com/1/050/679.htm",
+   "source": "IT之家",
+   "time": "2026-12-31T23:37:53.000Z",
+   "summary": "“IT早报”时间，大家好，现在是 2027 年 1 月 1 日星期五，今天的重要科技资讯有： 1. 腾讯客服：微信暂无聊天记录付费云存储功能，iOS 版正小范围测试同步到本人 iCloud IT之家就有关该功能询问腾讯客服并得到回应称，目前…",
+   "regions": []
+  },
+  {
+   "title": "时隔 3 年：三星 Galaxy Z Fold9 折叠手机拟复活 S Pen 手写笔",
+   "link": "https://www.ithome.com/1/050/678.htm",
+   "source": "IT之家",
+   "time": "2026-12-31T23:34:35.000Z",
+   "summary": "IT之家 1 月 1 日消息，韩国媒体 ZDNet Korea 昨日（2026 年 12 月 31 日）发布博文，报道称 继三星笔记（Samsung Notes）应用代码变动线索外 ，还从供应链渠道获悉 Galaxy Z Fold9 系列手…",
+   "regions": []
+  },
+  {
+   "title": "法国国家安全证件局官网遭黑客入侵，护照、驾照办理等服务全面暂停",
+   "link": "https://www.ithome.com/1/050/677.htm",
+   "source": "IT之家",
+   "time": "2026-12-31T23:31:29.000Z",
+   "summary": "IT之家 1 月 1 日消息，据彭博社报道，当地时间 2026 年 12 月 31 日，负责管理护照、驾驶证等证件办理系统的法国国家安全证件局（France Titres – ANTS）官网遭到黑客入侵，法国内政部随即 暂停该网站的全部服务…",
+   "regions": []
+  },
+  {
+   "title": "苹果最后一代 15 英寸 MacBook Pro 谢幕，2019 款机型进入“停产产品”名单",
+   "link": "https://www.ithome.com/1/050/676.htm",
+   "source": "IT之家",
+   "time": "2026-12-31T23:23:46.000Z",
+   "summary": "IT之家 1 月 1 日消息，赶在岁末年初之际，苹果又送走了一款老产品。当地时间 2026 年 12 月 31 日，苹果更新了官网支持页面，正式将 2019 款 15 英寸 MacBook Pro 列入全球“停产产品”名单。 按照苹果的规定…",
+   "regions": []
+  },
+  {
+   "title": "AI 训练条款成导火索：微软与声优谈崩，《神鬼寓言》游戏痛失多语种配音",
+   "link": "https://www.ithome.com/1/050/675.htm",
+   "source": "IT之家",
+   "time": "2026-12-31T23:20:45.000Z",
+   "summary": "IT之家 1 月 1 日消息，科技媒体 Notebookcheck 昨日（2026 年 12 月 31 日）发布博文，报道称由于配音演员（声优）和微软在 AI 训练条款上存在分歧， 《神鬼寓言》（Fable）游戏上线后不会提供法语、卡斯蒂利…",
+   "regions": []
+  },
+  {
+   "title": "黑客加紧开发漏洞利用工具，研究人员警告全球 3.5 亿部 iPhone 恐面临安全威胁",
+   "link": "https://www.ithome.com/1/050/674.htm",
+   "source": "IT之家",
+   "time": "2026-12-31T23:10:46.000Z",
+   "summary": "IT之家 1 月 1 日消息，据路透社报道，当地时间 12 月 31 日，移动安全公司 iVerify 和浏览器安全公司 Report URI 的研究人员警告，黑客正加紧开发一套漏洞利用工具，全球数亿部 iPhone 的安全或将受到威胁。 …",
+   "regions": []
+  },
+  {
+   "title": "44/48/64 CU 三箭齐发：AMD RDNA 5 样卡被曝披“马甲”测试，故意锁死 1GHz 隐藏实力",
+   "link": "https://www.ithome.com/1/050/673.htm",
+   "source": "IT之家",
+   "time": "2026-12-31T23:06:05.000Z",
+   "summary": "IT之家 1 月 1 日消息，科技媒体 Wccftech 昨日（2026 年 12 月 31 日）发布博文， 报道称 AMD 正在秘密研发代号为 AlphaTrion2（简称 AT2）的新一代 GPU。 为避免外界提前窥探进度，部分早期工程…",
+   "regions": []
+  },
+  {
+   "title": "三星 3 款新品渲染图曝光：首款耳挂式耳机、十余年来首款头戴耳机与高尔夫版手表亮相",
+   "link": "https://www.ithome.com/1/050/672.htm",
+   "source": "IT之家",
+   "time": "2026-12-31T22:53:12.000Z",
+   "summary": "IT之家 1 月 1 日消息，科技媒体 SamMobile 昨日（2026 年 12 月 31 日）发布博文，分享了一组新的渲染图片， 展示了 Galaxy Buds Active、Galaxy Studio 头戴式耳机，以及 Galaxy…",
+   "regions": []
+  },
+  {
+   "title": "暴跌 30.7%：信通院报告 2026 年 11 月国内手机出货量遇冷，厂商集体按下“减速键”",
+   "link": "https://www.ithome.com/1/050/670.htm",
+   "source": "IT之家",
+   "time": "2026-12-31T16:00:48.000Z",
+   "summary": "IT之家 1 月 1 日消息，中国信通院发布 2026 年 11 月国内手机市场运行分析报告： 出货量 2090.3 万部，同比下降 30.7%，其中，5G 手机 1927.0 万部，同比下降 30.2% ，占同期手机出货量的 92.2%。…",
+   "regions": []
+  },
+  {
    "title": "Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官",
    "link": "https://www.ithome.com/1/050/669.htm",
    "source": "IT之家",
@@ -1180,6 +1268,103 @@
  ],
  "world": [
   {
+   "title": "媒体：哈马斯将在加沙停火两周后开始解除武装",
+   "link": "https://sputniknews.cn/20270101/1074908835.html",
+   "source": "卫星社中文",
+   "time": "2026-12-31T23:58:49.000Z",
+   "summary": "据《以色列今日报》报道，以色列必须先在加沙地带停止定点清除两周，此后巴勒斯坦运动哈马斯将开始逐步解除武装。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "2026年小船偷渡抵英人数降至六年新低",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758295.shtml",
+   "source": "中新网国际",
+   "time": "2026-12-31T23:55:49.000Z",
+   "summary": "中新社伦敦12月31日电 (记者 欧阳开宇)英国政府12月31日发布数据显示，2026年经英吉利海峡搭乘小型船只偷渡抵达英国的非法移民共计25636人，全年人数有望创下六年来新低。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "金正恩期望古巴领导层捍卫国家主权",
+   "link": "https://sputniknews.cn/20270101/1074908718.html",
+   "source": "卫星社中文",
+   "time": "2026-12-31T23:52:05.000Z",
+   "summary": "据朝中社报道，朝鲜领导人金正恩期望古巴领导层捍卫国家主权。",
+   "regions": [
+    "朝鲜半岛",
+    "拉美"
+   ]
+  },
+  {
+   "title": "古巴主席：古美矛盾可对话解决",
+   "link": "https://sputniknews.cn/20270101/1074908605.html",
+   "source": "卫星社中文",
+   "time": "2026-12-31T23:51:08.000Z",
+   "summary": "俄罗斯卫星通讯社布宜诺斯艾利斯1月1日电 古巴国家主席迪亚斯-卡内尔12月31日表示，古巴与美国的矛盾可以通过平等对话加以解决。",
+   "regions": [
+    "俄乌",
+    "美洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M4.3】48 km SE of Kastrí, Greece",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9pg",
+   "source": "USGS地震台网",
+   "time": "2026-12-31T23:48:33.061Z",
+   "summary": "美国地质调查局官方监测：48 km SE of Kastrí, Greece发生 4.3 级地震，震源深度 未知。",
+   "regions": [
+    "希腊",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "印控克什米尔地区雪崩已致超65人死亡",
+   "link": "https://sputniknews.cn/20270101/1074908497.html",
+   "source": "卫星社中文",
+   "time": "2026-12-31T23:20:49.000Z",
+   "summary": "据新华社援引印度媒体12月31日报道，印度国务部长辛格当天表示，印控克什米尔北部本迪博拉地区发生的大规模雪崩已造成超过65人死亡。",
+   "regions": [
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M4.8】92 km SSE of Lakatoro, Vanuatu",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8",
+   "source": "USGS地震台网",
+   "time": "2026-12-31T22:47:42.370Z",
+   "summary": "美国地质调查局官方监测：92 km SSE of Lakatoro, Vanuatu发生 4.8 级地震，震源深度 未知。",
+   "regions": [
+    "瓦努阿图",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】0 km SW of Guayanilla, Puerto Rico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542693",
+   "source": "USGS地震台网",
+   "time": "2026-12-31T22:45:40.870Z",
+   "summary": "美国地质调查局官方监测：0 km SW of Guayanilla, Puerto Rico发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "波多黎各",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M3.1】73 km NW of San Antonio, Puerto Rico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542688",
+   "source": "USGS地震台网",
+   "time": "2026-12-31T22:12:07.690Z",
+   "summary": "美国地质调查局官方监测：73 km NW of San Antonio, Puerto Rico发生 3.1 级地震，震源深度 未知。",
+   "regions": [
+    "波多黎各",
+    "拉美"
+   ]
+  },
+  {
    "title": "美国30年期贷款利率升至7.25% 创6周来最高值",
    "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml",
    "source": "中新网国际",
@@ -1723,6 +1908,19 @@
    "summary": "在持续推进改革和面临财政限制的背景下，联合国大会于周三深夜通过了一项33.9亿美元的2027年精简预算，此前其预算委员会经过多次通宵达旦的“艰苦谈判”后达成了共识。",
    "regions": [
     "美洲"
+   ]
+  },
+  {
+   "title": "【世界进行时】2026年12月31日",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143441",
+   "source": "联合国新闻",
+   "time": "2026-12-31T12:00:00.000Z",
+   "summary": "本期要点：联合国安理会紧急审议美国对古巴发动军事打击；古特雷斯秘书长结束十年任期，正式告别联合国；乌克兰、苏丹等地冲突持续，联合国就平民保护、人道主义危机和全球公共卫生问题发出警告。",
+   "regions": [
+    "俄乌",
+    "美洲",
+    "非洲",
+    "拉美"
    ]
   },
   {
@@ -2891,6 +3089,16 @@
   }
  ],
  "tw": [
+  {
+   "title": "2026年小船偷渡抵英人数降至六年新低",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758295.shtml",
+   "source": "中新网滚动",
+   "time": "2026-12-31T23:55:49.000Z",
+   "summary": "中新社伦敦12月31日电 (记者 欧阳开宇)英国政府12月31日发布数据显示，2026年经英吉利海峡搭乘小型船只偷渡抵达英国的非法移民共计25636人，全年人数有望创下六年来新低。",
+   "regions": [
+    "欧洲"
+   ]
+  },
   {
    "title": "特写：璀璨烟花映维港 香港跨年启新章",
    "link": "https://www.chinanews.com.cn/dwq/2027/01-01/10758290.shtml",
@@ -4934,5 +5142,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2026-12-31T21:42:24.687Z"
+ "updatedAt": "2027-01-01T02:22:15.112Z"
 }
