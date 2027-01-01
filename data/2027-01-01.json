@@ -2,6 +2,478 @@
  "date": "2027-01-01",
  "tech": [
   {
+   "title": "续航还多 30 分钟：英特尔智能防啸叫专利曝光，遏制电流滋滋声",
+   "link": "https://www.ithome.com/1/050/798.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T09:50:52.000Z",
+   "summary": "IT之家 1 月 1 日消息，科技媒体 Wccftech 今天（1 月 1 日）发布博文，报道称英特尔公司获批新专利，针对笔记本电脑的线圈啸叫带来新思路， 不仅动态调压降噪且可多出最长 30 分钟续航。 根据专利描述，笔记本电源轨上的电压快…",
+   "regions": []
+  },
+  {
+   "title": "中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器",
+   "link": "https://www.ithome.com/1/050/796.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T09:36:56.000Z",
+   "summary": "IT之家 1 月 1 日消息，中国移动 2026 年 12 月 30 日发布 2027 年至 2028 年人工智能服务器（类 CUDA 生态）集中采购项目资格预审公告， 拟采购 1,375 台搭载平头哥 PPU 1.5 加速卡的人工智能服务…",
+   "regions": []
+  },
+  {
+   "title": "吉利汽车集团 2026 年销量 312 万辆创历史新高，海外出口暴涨 157%",
+   "link": "https://www.ithome.com/1/050/795.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T09:36:47.000Z",
+   "summary": "IT之家 1 月 1 日消息，吉利汽车集团 2026 年全年累计销量 3120533 辆创历史新高，同比增长 3%；同期海外出口累计 1080242 辆，同比增长 157%；新能源累计销量 1959603 辆，同比增长 16%，两项均创历史…",
+   "regions": []
+  },
+  {
+   "title": "17 岁高龄苹果 iPhone 3G 被改造，成功撑起一个完整网站",
+   "link": "https://www.ithome.com/1/050/794.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T09:36:15.000Z",
+   "summary": "IT之家 1 月 1 日消息，网友 u/Powermadlux 昨日（2026 年 12 月 31 日）在 Reddit 社区发帖， 成功改造苹果 2009 年款 iPhone 3G 手机（距今约 17 年），将其打造成为可正常运行的网络服…",
+   "regions": []
+  },
+  {
+   "title": "比亚迪方程豹首款跑车 Formula X 量产版谍照曝光，今年上市",
+   "link": "https://www.ithome.com/1/050/793.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T09:34:06.000Z",
+   "summary": "IT之家 1 月 1 日消息，博主 @SugarDesign 今日分享了一张 Formula X 量产版谍照，该车系比亚迪方程豹首款跑车。从图上可以看到，新车采用低趴造型设计，车身依旧裹着厚厚的伪装车衣。 ▲ 博主 @SugarDesign…",
+   "regions": []
+  },
+  {
+   "title": "禁止中国相关机动车进入美国市场，中国机电商会坚决反对美《2026 年网联汽车安全法案》签署成法",
+   "link": "https://www.ithome.com/1/050/792.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T09:22:27.000Z",
+   "summary": "IT之家 1 月 1 日消息，中国机电产品进出口商会 1 月 1 日发布关于美国《2026 年网联汽车安全法案》签署成法的立场文件，就该法于 2026 年 12 月 30 日成法表示 严重关切和坚决反对 。 文件称，该法“以‘国家安全’为名…",
+   "regions": []
+  },
+  {
+   "title": "全球冠军：比亚迪汽车 2026 年销售超 460 万辆创历史新高，海外年销量首次突破 180 万辆同比增长 76.5%",
+   "link": "https://www.ithome.com/1/050/791.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T09:17:28.000Z",
+   "summary": "IT之家 1 月 1 日消息，比亚迪集团品牌及公关处总经理李云飞刚刚宣布，比亚迪 2026 年全年销售 4605774 辆同比增长 0.073%，其中乘用车销售 4531885 辆，乘用车及皮卡海外销售 1852552 辆同比增长 76.5…",
+   "regions": []
+  },
+  {
+   "title": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，部分 AI 基准超 DeepSeek V4 Pro",
+   "link": "https://www.ithome.com/1/050/790.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T09:10:45.000Z",
+   "summary": "IT之家 1 月 1 日消息，美国 AI 公司 River AI 昨日（2026 年 12 月 31 日）发布博文，宣布推出 River-1-Base 基座模型，并已开放权重， 由 4 人团队在约 60 天内完成端到端构建，部分性能超过 D…",
+   "regions": []
+  },
+  {
+   "title": "OpenAI Tibo 回应“偷传用户数据”质疑：传了但没用，已修复 Bug，内容马上删",
+   "link": "https://www.ithome.com/1/050/788.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T09:04:14.000Z",
+   "summary": "IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后， OpenAI 公司就被爆出偷传本地代码行为 。 对此，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）今日在 X 平台发帖回…",
+   "regions": []
+  },
+  {
+   "title": "小岛秀夫发布 2027 新年愿景：《OD》进入实机整合阶段，《死亡搁浅》衍生电影推进中",
+   "link": "https://www.ithome.com/1/050/787.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T08:51:54.000Z",
+   "summary": "IT之家 1 月 1 日消息，小岛秀夫 1 月 1 日通过 X 平台个人社交账号发布 2027 年新年愿景，披露《OD》《PHYSINT》以及《死亡搁浅》衍生项目的推进情况。 ▲ 小岛秀夫 X 平台发文截图 关于《OD》，他透露，团队还有少…",
+   "regions": []
+  },
+  {
+   "title": "乐道 L60 全系改配 85kWh 大电池：CLTC 续航 740km 租电 13.58 万元起，2027 年将推全新战略车型",
+   "link": "https://www.ithome.com/1/050/786.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T08:38:36.000Z",
+   "summary": "IT之家 1 月 1 日消息，乐道汽车今日发文，宣布自即日起，乐道 L60 全系标配 85kWh 长续航电池（此前提供 60kWh 和 85kW 可选），CLTC 纯电续航里程也提升至该系列最高的 740km。 同时，乐道汽车还宣布推出开年…",
+   "regions": []
+  },
+  {
+   "title": "重回 40 万辆：广汽昊铂埃安 2026 年终端销量同比增 24.75%，连续十个月正增长",
+   "link": "https://www.ithome.com/1/050/785.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T08:30:07.000Z",
+   "summary": "IT之家 1 月 1 日消息，广汽旗下昊铂埃安 BU 今日宣布 2026 年全年终端销量 410407 辆，同比上升 24.75%；12 月终端销量 45132 辆，创年内新高，连续 10 个月同比正增长。官方将这份成绩概括为“逆势十连增，…",
+   "regions": []
+  },
+  {
+   "title": "大水冲了龙王庙：安全厂商内部 AI 攻防演练失控，真把自家开源代码库给“黑”了",
+   "link": "https://www.ithome.com/1/050/784.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T08:24:14.000Z",
+   "summary": "IT之家 1 月 1 日消息，安全公司 StepSecurity 今天（1 月 1 日）发布博文， 披露开源安全工具厂商 ProjectDiscovery 的多个 GitHub 仓库出现 CI 密钥泄露事件。 IT之家注：CI 是“持续集成…",
+   "regions": []
+  },
+  {
+   "title": "岚图汽车 2026 年累计交付 14.5 万辆，30 万以上车型占比 64%",
+   "link": "https://www.ithome.com/1/050/782.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T08:23:17.000Z",
+   "summary": "IT之家 1 月 1 日消息，岚图汽车今日官宣， 2026 年全年累计交付 145,377 辆 ，30 万以上车型占比 64%。 2026 年 12 月 19 日， 岚图汽车发布全球发展战略 ，宣布其已进入全球 60 多个国家和地区，并建成…",
+   "regions": []
+  },
+  {
+   "title": "直达“中国北极”漠河：李斌宣布蔚来 2027 年要新建 1000 座换电站，东北一年新建站超过去八年一半",
+   "link": "https://www.ithome.com/1/050/781.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T08:21:50.000Z",
+   "summary": "IT之家 1 月 1 日消息，2027 年第一天，蔚来创始人、董事长兼 CEO 李斌在哈尔滨开启新年东北市场考察行程，并宣布“神州北极换电路线”将在今年全线贯通，全程超 2200 公里。 李斌宣布，蔚来计划在 2027 年内将换电站一路建到…",
+   "regions": []
+  },
+  {
+   "title": "美国白宫要打造“世界最安全 SI 模型”，OpenAI、Anthropic 等头部科技公司已聘请独立监管机构",
+   "link": "https://www.ithome.com/1/050/780.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T08:18:33.000Z",
+   "summary": "IT之家 1 月 1 日消息，据 Semafor 当地时间周四援引美国国家情报总监 Jay Clayton（杰伊 · 克莱顿）的消息报道， OpenAI、Anthropic、Meta 及其他美国主要科技公司已聘请独立机构 ，对其 AI 安全…",
+   "regions": []
+  },
+  {
+   "title": "蔚来乐道推出油转电政策：现金补贴 1 万元，可叠加国补 2 万元",
+   "link": "https://www.ithome.com/1/050/779.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T08:07:02.000Z",
+   "summary": "IT之家 1 月 1 日消息，2027 年 1 月 1 日，蔚来乐道品牌推出油转电新政策：2027 年 1 月 1 日至 1 月 31 日，油转电用户购买乐道全系车型， 单车可享 1 万元现金补贴 。 根据购车条件，还可叠加国家 至高 2 …",
+   "regions": []
+  },
+  {
+   "title": "微软重制版 Bliss 壁纸被吐槽，网友毒舌“好好的草坡变成了绿色牙膏广告拍摄地”",
+   "link": "https://www.ithome.com/1/050/778.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T08:03:51.000Z",
+   "summary": "IT之家 1 月 1 日消息，科技媒体 Windows Latest 今天（1 月 1 日）发布博文，报道称 尽管微软确认新版 Bliss 壁纸全程没有使用 AI ， 但在社交媒体上用户并不买账，相关讨论的热度至今不减，且负面评论居多。 I…",
+   "regions": []
+  },
+  {
+   "title": "空调退出 2027 年国补，格力 CMO 朱磊称有没有国补都是公平竞争",
+   "link": "https://www.ithome.com/1/050/777.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T07:46:02.000Z",
+   "summary": "IT之家 1 月 1 日消息，格力电器 CMO 朱磊昨日（2026 年 12 月 31 日）接受新京报贝壳财经记者采访时表示， 对 2027 年而言，有没有国补，行业都是公平竞争 。 据官方公布信息，国家发展改革委、财政部于 2026 年 …",
+   "regions": []
+  },
+  {
+   "title": "东风奕派 2026 年交付整车 20.6 万辆，出口累计同比增长 12%",
+   "link": "https://www.ithome.com/1/050/775.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T07:44:40.000Z",
+   "summary": "IT之家 1 月 1 日消息，东风奕派汽车科技公司（简称“东风奕派”）今日公布最新交付数据： 2026 年累计交付整车 206,568 辆，出口累计同比增长 12% 。 综合IT之家此前报道， 东风奕派与火山引擎于 2026 年 12 月签…",
+   "regions": []
+  },
+  {
+   "title": "苹果 iPhone 18 标准版曝光：后摄药丸改独立凸起，取消双色背板",
+   "link": "https://www.ithome.com/1/050/774.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T07:41:00.000Z",
+   "summary": "IT之家 1 月 1 日消息， 陷入苹果“iOS 26 泄密”纠纷 的主播 Jon Prosser 今天（1 月 1 日）发布最新视频，渲染展示了苹果 iPhone 18 标准版。 外观方面，从曝光的渲染图来看，苹果似乎将放弃 iPhone…",
+   "regions": []
+  },
+  {
+   "title": "AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元同比增 258.5%",
+   "link": "https://www.ithome.com/1/050/773.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T07:16:07.000Z",
+   "summary": "IT之家 1 月 1 日消息，韩国产业通商部 1 月 1 日发布《2026 年 12 月及年度进出口动向》，2026 年 12 月半导体出口额达 744.5 亿美元 （IT之家注：现汇率约合 4,970.51 亿元人民币） ，同比增长 25…",
+   "regions": []
+  },
+  {
+   "title": "“年入 500 万以内都是穷人”：7 万元“金字塔尖”直播课未达预期，学员跨省讨钱",
+   "link": "https://www.ithome.com/1/050/772.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T07:15:47.000Z",
+   "summary": "IT之家 1 月 1 日消息，@1818黄金眼 昨日（2026 年 12 月 31 日）发布记者采访视频，有两位女士近日从外地赶到杭州，想找一位售卖网络课程的“蕙女士”。 两人称，自己花几万元成为课程的“终身学员”，却没有得到预期的“大结果…",
+   "regions": []
+  },
+  {
+   "title": "Zen 6 处理器 CES 2027 预期升温，AMD 先行推送 Ryzen 芯片组驱动修复多种 Bug",
+   "link": "https://www.ithome.com/1/050/771.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T07:14:57.000Z",
+   "summary": "IT之家 1 月 1 日消息，据 Neowin 今日报道，在 CES 2027 即将开幕之际，AMD 已发布新版锐龙芯片组驱动 8.12.22.220，为用户带来多项涉及电源管理、平台安全、远程管理等功能的错误修复。 根据 AMD 官方更新…",
+   "regions": []
+  },
+  {
+   "title": "去除“TOYOTA”：丰田 GR 高性能品牌在华更名为 GAZOO Racing，回归 2007 年原点",
+   "link": "https://www.ithome.com/1/050/769.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T06:58:20.000Z",
+   "summary": "IT之家 1 月 1 日消息，丰田中国今日宣布，2027 年起 GR 在华业务正式更名为 GAZOO Racing。品牌 LOGO 由“TOYOTA GAZOO Racing”改为“GAZOO Racing”， 去除“TOYOTA”字样 ，…",
+   "regions": []
+  },
+  {
+   "title": "鸿蒙智行：2026 年问界 M9 累计交付超 80000 台",
+   "link": "https://www.ithome.com/1/050/768.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T06:56:25.000Z",
+   "summary": "IT之家 1 月 1 日消息，鸿蒙智行问界汽车今天（1 日）下午宣布，2026 年问界 M9 累计交付超 80000 台，全新一代 M9 系列成交均价超 60 万元，问界 M9 Ultimate 领世加长版成交均价超 70 万元。 今天早些…",
+   "regions": []
+  },
+  {
+   "title": "2027 元旦当日票房突破 1 亿，《沙丘 3》《复联 5》电影领跑",
+   "link": "https://www.ithome.com/1/050/767.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T06:52:59.000Z",
+   "summary": "IT之家 1 月 1 日消息，@灯塔专业版 今天发布微博， 截至 1 月 1 日 13 时 46 分，2027 年元旦当日（1 月 1 日）票房破亿。 《沙丘 3》《复仇者联盟 5》《无名之辈：意义非凡》分列元旦节票房榜前三位。 @灯塔专业…",
+   "regions": []
+  },
+  {
+   "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+   "link": "https://www.ithome.com/1/050/766.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T06:37:05.000Z",
+   "summary": "IT之家 1 月 1 日消息，2026 年 12 月 31 日晚，各大平台的跨年晚会受到广泛关注。 据极目新闻今日报道， 安徽卫视跨年晚会全程使用 AI 。在晚会开始前，就已经注明“本节目由 AI 生成制作，画面为节目艺术呈现”，而这场 A…",
+   "regions": []
+  },
+  {
+   "title": "微软：2027 年将是 Windows Server 2028 大有看头的一年",
+   "link": "https://www.ithome.com/1/050/765.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T06:36:54.000Z",
+   "summary": "IT之家 1 月 1 日消息，继 2026 年 11 月公布 Windows Server 2028 预览版后，微软趁着岁末年初再度为新系统预热，宣称 2027 年将是 Windows Server 2028 的“重头年”，AI、安全、存储…",
+   "regions": []
+  },
+  {
+   "title": "开特斯拉飞跃前车：Grok 5 造出旧金山赛道游戏、1609 公里任你飙，马斯克直呼“要成爆款”",
+   "link": "https://www.ithome.com/1/050/764.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T06:32:41.000Z",
+   "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克旗下 SpaceXSI 公司昨日（2026 年 12 月 31 日）以测试版，发布 Grok 5 模型。 在官方演示中， 团队制作了一款浏览器竞速游戏 ，把整座旧金山做成了赛道，马斯克随…",
+   "regions": []
+  },
+  {
+   "title": "刷新纪录！我国完成万米级浮空风电试验验证，把发电站“搬到”天上",
+   "link": "https://www.ithome.com/1/050/762.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T06:08:43.000Z",
+   "summary": "IT之家 1 月 1 日消息，据央视新闻报道，今天（1 月 1 日）， 万米级浮空风电验证试验在西藏顺利完成 ，将我国可利用高空风能的高度边界拓展至海拔万米量级，阶段性验证了高空风力发电的工程可行性。 浮空风电系统，是通过充氦浮空平台将发电…",
+   "regions": []
+  },
+  {
+   "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
+   "link": "https://www.ithome.com/1/050/761.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T06:02:44.000Z",
+   "summary": "IT之家 1 月 1 日消息，围绕 SpaceXSI 旗下 Grok 模型是否“蒸馏”Anthropic 的 Claude，马斯克在 X 平台转发了一份第三方模型能力对比分析， 认同 Grok 5 并非由 Claude 蒸馏而来，并配文“完…",
+   "regions": []
+  },
+  {
+   "title": "前 R 星技术总监：3D 时代三部曲的成功，让《GTA 4》开发几乎没压力",
+   "link": "https://www.ithome.com/1/050/760.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T05:56:00.000Z",
+   "summary": "IT之家 1 月 1 日消息，当地时间 12 月 31 日，据外媒 GamesRadar+ 报道，从《GTA 3》到《GTA：罪恶都市》，再到《GTA：圣安地列斯》，《侠盗猎车手》3D 时代的三部曲接连问世，每一部都称得上里程碑，也各有各的…",
+   "regions": []
+  },
+  {
+   "title": "中汽协会：坚决反对美 2026 年网联汽车安全法案成法",
+   "link": "https://www.ithome.com/1/050/759.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T05:45:42.000Z",
+   "summary": "IT之家 1 月 1 日消息，中国汽车工业协会 1 月 1 日发布声明表示， 坚决反对美国《2026 年网联汽车安全法案》签署成法 ，坚决支持中国政府采取必要措施，维护中国汽车产业合法权益，呼吁国际同仁深化沟通协作，共同维护全球汽车产业链供…",
+   "regions": []
+  },
+  {
+   "title": "马斯克 SpaceX 晒 2026 成绩：人类首次“双回收”、火箭复用 37 次创纪录、平均约 2.7 天发射一次",
+   "link": "https://www.ithome.com/1/050/757.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T05:42:05.000Z",
+   "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下航天公司 SpaceX 今天（2027 年 1 月 1 日）在 X 平台发布推文， 宣布团队在 2026 年完成 136 次猎鹰火箭发射任务和 5 次星舰飞行任…",
+   "regions": []
+  },
+  {
+   "title": "上汽通用五菱 2026 年全球销量超 157 万台，海外年销大涨 56%",
+   "link": "https://www.ithome.com/1/050/747.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T05:26:51.000Z",
+   "summary": "IT之家 1 月 1 日消息，今天（1 日）午间，上汽通用五菱公布了 2026 年的销量成绩，IT之家汇总如下： 全年销量 1,570,066 台，其中新能源 979,385 台，海外出口年销 41.7 万台 / 套。 五菱红标国内全年销量…",
+   "regions": []
+  },
+  {
+   "title": "商务部：坚决反对美 2026 年网联汽车安全法案，将适时公布反制措施",
+   "link": "https://www.ithome.com/1/050/744.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T05:24:25.000Z",
+   "summary": "IT之家 1 月 1 日消息，据央视新闻今日报道，商务部新闻发言人就美《2026 年网联汽车安全法案》成法答记者问。 问：美东时间 12 月 31 日，白宫网站发布新闻稿，宣布美国总统特朗普已于 12 月 30 日签署《2026 年网联汽车…",
+   "regions": []
+  },
+  {
+   "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
+   "link": "https://www.ithome.com/1/050/743.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T05:19:47.000Z",
+   "summary": "IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后， OpenAI 公司就被爆出偷传本地代码行为。 网络安全公司 Mooth 昨日（2026 年 12 月 31 日）发布博文，在测试 macOS 版 Cha…",
+   "regions": []
+  },
+  {
+   "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+   "link": "https://www.ithome.com/1/050/742.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T05:17:07.000Z",
+   "summary": "IT之家 1 月 1 日消息，Anthropic 今日表示，该企业近期发现错误地向欺诈防控服务提供商 Sift 共享了一系列本无必要提供的用户信息，包括聊天标题、网页地址、位置。 此类错误行为最早可追溯到 2024 年 6 月 ，距今约两年…",
+   "regions": []
+  },
+  {
+   "title": "极狐汽车 2026 年交付超 23 万辆，同比增长 60.26%",
+   "link": "https://www.ithome.com/1/050/740.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T05:09:25.000Z",
+   "summary": "IT之家 1 月 1 日消息，极狐汽车今日官宣，2026 年极狐汽车全年交付达 230,232 辆， 同比增长 60.26% ，增速位列主流新能源品牌 TOP2。 综合IT之家此前报道， 极狐汽车 2026 年 1-10 月累计销量 161…",
+   "regions": []
+  },
+  {
+   "title": "2999 → 2369 元：苹果 Apple Watch S12 手表京东自营再补 3 天",
+   "link": "https://www.ithome.com/1/050/739.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T04:59:15.000Z",
+   "summary": "苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款 42mm 定价 2999 元，46mm 定价 3399 元。 今日京东自营再续补 3 天，各款低至： 京东 Apple Watch Seri…",
+   "regions": []
+  },
+  {
+   "title": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
+   "link": "https://www.ithome.com/1/050/738.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T04:57:46.000Z",
+   "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间 2026 年 12 月 31 日发布视频，首次展示了第三代擎天柱（Optimus Gen 3）的首段实机演示视频， 其拧螺栓的手部动作…",
+   "regions": []
+  },
+  {
+   "title": "极氪 2026 年全球交付汽车超 38 万辆，同比增长 70.4%",
+   "link": "https://www.ithome.com/1/050/737.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T04:55:56.000Z",
+   "summary": "IT之家 1 月 1 日消息，极氪今日官宣，2026 年全球交付汽车 381,927 辆， 同比增长 70.4% 。 极氪 2026 全年海外销量超 12 万辆 ，同比增长超 360%；极氪 9X 已进入中东、欧洲。 综合IT之家此前报道，…",
+   "regions": []
+  },
+  {
+   "title": "蔚来公司 2026 年 12 月交付新车 35,581 台，全年交付 404,451 台创历史新高",
+   "link": "https://www.ithome.com/1/050/736.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T04:51:37.000Z",
+   "summary": "IT之家 1 月 1 日消息，蔚来今天（1 日）午间公布了 2026 年 12 月及全年的交付情况： 当月交付新车 35,581 台。其中 ，蔚来品牌交付 17,280 台；乐道品牌交付新车 7,401 台；firefly 萤火虫品牌交付新…",
+   "regions": []
+  },
+  {
+   "title": "铁路 12306 优化候补购票，新增夜间兑现、预填转候补等四项功能",
+   "link": "https://www.ithome.com/1/050/734.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T04:17:45.000Z",
+   "summary": "IT之家 1 月 1 日消息，中国铁路公众号今天（1 日）午间发文宣布，近期，铁路 12306 系统优化了候补购票功能，新增 “接受夜间兑现和通知 ”自主选项 和 “关联候补订单”“预填信息转候补”功能 ， 调整候补订单“车次 + 日期”组…",
+   "regions": []
+  },
+  {
+   "title": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元",
+   "link": "https://www.ithome.com/1/050/732.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T04:15:45.000Z",
+   "summary": "IT之家 1 月 1 日消息，天钡 (AOOSTAR) 现已启动 AI 迷你主机 NEX S 的预售。其基于非 \"PRO\" 的 AMD 锐龙 AI Max+ 495 处理器，配备 192GB LPDDR5X-8533 内存、2TB PCIe…",
+   "regions": []
+  },
+  {
+   "title": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰",
+   "link": "https://www.ithome.com/1/050/731.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T04:02:43.000Z",
+   "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（1 月 1 日）在 X 平台发布推文， Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条“通往第一的清晰路径”。 IT之家今天报道…",
+   "regions": []
+  },
+  {
+   "title": "鸿蒙智行 2026 年 12 月交付 38930 辆，全年交付 47.6 万辆",
+   "link": "https://www.ithome.com/1/050/730.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T04:00:38.000Z",
+   "summary": "IT之家 1 月 1 日消息，鸿蒙智行今日官宣， 2026 年 12 月交付 38,930 辆 ，全系成交均价近 42 万元，创年内新高；全年交付 47.6 万辆，累计交付达 167 万辆。 IT之家从鸿蒙智行公告获悉，2026 年 12 …",
+   "regions": []
+  },
+  {
+   "title": "深蓝汽车 2026 年全球销量 347,583 辆，同比增长 4.34%",
+   "link": "https://www.ithome.com/1/050/729.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T03:59:09.000Z",
+   "summary": "IT之家 1 月 1 日消息，深蓝汽车今天（1 日）上午公布了 2026 年 12 月及全年销量成绩单：2026 全球累计销量 347,583 辆同比增长 4.34%，同年 12 月全球销量 32,680 辆，连续四个月实现月销超 3 万辆…",
+   "regions": []
+  },
+  {
+   "title": "be quiet! 钛金数字电源 Dark Power Pro 14 IO 国行上市：1600W 售 3799 元",
+   "link": "https://www.ithome.com/1/050/728.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T03:58:07.000Z",
+   "summary": "IT之家 1 月 1 日消息，be quiet!（德商德静界）在 2026 年 8 月发布了旗舰电源 Dark Power Pro 14 IO。这一产品现已在国行渠道上市， 1300W 款到手价 3,399 元 、 1600W 款到手价 3…",
+   "regions": []
+  },
+  {
+   "title": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
+   "link": "https://www.ithome.com/1/050/727.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T03:48:51.000Z",
+   "summary": "IT之家 1 月 1 日消息，路透社昨日（2026 年 12 月 31 日）发布博文，援引美国资产管理公司 Aptus Capital Advisors 投资组合经理兼股票业务负责人戴维 · 瓦格纳（David Wagner）观点， 称网络…",
+   "regions": []
+  },
+  {
+   "title": "大众安徽 2026 年 12 月全球交付 7002 辆，国内销量 3513 辆同比增长 74.4%",
+   "link": "https://www.ithome.com/1/050/726.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T03:45:45.000Z",
+   "summary": "IT之家 1 月 1 日消息，大众安徽今日官宣， 2026 年 12 月全球交付 7,002 辆 。 大众安徽 2026 年 12 月 国内销量 3,513 辆年内最高 ，同比增长 74.4%，环比增长 33%；出口销量 3,489 辆。 …",
+   "regions": []
+  },
+  {
+   "title": "美国《超音速航空现代化法案》正式生效，离解禁陆上超音速民航飞行再近一步",
+   "link": "https://www.ithome.com/1/050/402.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T03:41:25.000Z",
+   "summary": "IT之家 1 月 1 日消息，美国总统唐纳德 · 特朗普当地时间 2026 年 12 月 30 日签署了此前已在参众两院通过的《超音速航空现代化法案》。这使得其于 2025 年 6 月发布的行政命令正式成为具备效力的法律。 根据这一法案， …",
+   "regions": []
+  },
+  {
+   "title": "为汽车安全划红线，车门把手、辅助驾驶国标今起实施",
+   "link": "https://www.ithome.com/1/050/725.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T03:38:16.000Z",
+   "summary": "IT之家 1 月 1 日消息，据新华社报道，2027 年 1 月 1 日起，《汽车车门把手安全技术要求》和《智能网联汽车组合驾驶辅助系统安全要求》两项强制性国家标准正式实施，分别从 车门把手、组合驾驶辅助 两方面给汽车安全划下硬杠杠。 近年…",
+   "regions": []
+  },
+  {
+   "title": "比亚迪电子执行董事江向荣被刑事拘留",
+   "link": "https://www.ithome.com/1/050/724.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T03:32:02.000Z",
+   "summary": "IT之家 1 月 1 日消息，比亚迪电子 2026 年 12 月 31 日晚发布公告， 公司执行董事江向荣已被公安机关刑事拘留 ，有关部门正在进行调查。 比亚迪电子董事会于 2026 年 12 月 30 日获悉此事，并于次日决定暂停江向荣作…",
+   "regions": []
+  },
+  {
+   "title": "盖世小鸡公布 Project Tarantula 2 概念项目：模块化手柄，预计 2028 年落地",
+   "link": "https://www.ithome.com/1/050/722.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T03:30:19.000Z",
+   "summary": "IT之家 1 月 1 日消息，盖世小鸡 (GameSir) 官方昨日公布了将在 CES 2027 首次正式展出的模块化手柄控制器概念项目 Project Tarantula 2。 这一产品预计要到 2028 年方能正式落地 。 Projec…",
+   "regions": []
+  },
+  {
+   "title": "马斯克不再独舞：美国批准第二座太空数据中心，英伟达押注、最多 8.8 万颗 AI 算力卫星",
+   "link": "https://www.ithome.com/1/050/721.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T03:28:06.000Z",
+   "summary": "IT之家 1 月 1 日消息，美国联邦通信委员会（FCC）昨日（2026 年 12 月 31 日）发布公告，批准英伟达投资的 Starcloud 公司建设太空数据中心， 最多运营 8.8 万颗算力卫星。 IT之家查询公开资料，Starclo…",
+   "regions": []
+  },
+  {
+   "title": "长安启源 2026 年全球销量超 50 万辆，Q05 突破 25 万辆",
+   "link": "https://www.ithome.com/1/050/720.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T03:24:27.000Z",
+   "summary": "IT之家 1 月 1 日消息，长安启源今日官宣，2026 年全球销量突破 50 万辆， 达到 509,829 辆 ，AQ 系列同比增长 141%。 长安启源 Q05 销量突破 25 万辆 ，Q06 上市后连续销量破万。 IT之家从官方公告获…",
+   "regions": []
+  },
+  {
+   "title": "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿",
+   "link": "https://www.ithome.com/1/050/719.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T03:09:32.000Z",
+   "summary": "IT之家 1 月 1 日消息，在 2026 年最后 1 天，OpenAI 更新其 GitHub 数学研究项目，一次性公布 55 篇由内部 AI 模型生成的研究手稿，涵盖广义相对论、流体力学、牛顿引力与数论四大领域。 这批手稿分为四组：39 …",
+   "regions": []
+  },
+  {
    "title": "广汽丰田 2026 年销量 660,106 辆，铂智品牌全年交付 118,236 辆",
    "link": "https://www.ithome.com/1/050/707.htm",
    "source": "IT之家",
@@ -180,6 +652,363 @@
  ],
  "world": [
   {
+   "title": "俄国防部：俄军严格遵守特别军事行动区停火制度",
+   "link": "https://sputniknews.cn/20270101/1074911425.html",
+   "source": "卫星社中文",
+   "time": "2027-01-01T09:57:07.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科1月1日电 俄罗斯国防部1月1日发布消息称，俄联邦武装力量在特别军事行动区自12月31日00:01起严格遵守停火制度，并驻守防线和阵地。",
+   "regions": [
+    "俄乌"
+   ]
+  },
+  {
+   "title": "中外跑者齐聚“华夏东极”黑龙江抚远 冰雪赛道开启新年首跑",
+   "link": "https://www.chinanews.com.cn/ty/2027/01-01/10758590.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:53:05.000Z",
+   "summary": "中新网黑龙江抚远1月1日电(刘璐 温舒雅)2027中国田径协会10公里精英赛(佳木斯·抚远)暨第八届东极迎新跑1月1日在黑龙江省抚远市鸣枪开赛。来自中国、俄罗斯、韩国、孟加拉国等8个国家的2000余名选手迎着新年晨光开跑。",
+   "regions": [
+    "俄乌",
+    "朝鲜半岛",
+    "黑龙江"
+   ]
+  },
+  {
+   "title": "朝中社：金正恩收到俄共领导人新年贺电",
+   "link": "https://sputniknews.cn/20270101/1074911192.html",
+   "source": "卫星社中文",
+   "time": "2027-01-01T09:35:35.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科1月1日电 据朝中社1月1日消息，朝鲜国务委员会委员长金正恩在新年前收到俄罗斯联邦共产党领导人根纳季·久加诺夫的新年贺电。",
+   "regions": [
+    "俄乌",
+    "朝鲜半岛"
+   ]
+  },
+  {
+   "title": "云南发布高森林火险橙色预警",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758577.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:27:11.000Z",
+   "summary": "中新网昆明1月1日电 (记者 刘冉阳)根据国家森林草原防灭火指挥部办公室《关于发布高森林火险橙色预警的通知》，受气温偏高、降水偏少等因素影响，预计2027年1月1日至4日，云南省中部和西部的部分地区森林火险等级将维持高度危险级别，云南省发布…",
+   "regions": [
+    "昆明",
+    "云南"
+   ]
+  },
+  {
+   "title": "巴西民众载歌载舞迎接2027",
+   "link": "http://www.chinanews.com.cn/tp/hd2011/2027/01-01/1215419.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:22:33.000Z",
+   "summary": "",
+   "regions": [
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M4.6】257 km WNW of Houma, Tonga",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T08:21:52.777Z",
+   "summary": "美国地质调查局官方监测：257 km WNW of Houma, Tonga发生 4.6 级地震，震源深度 未知。",
+   "regions": [
+    "汤加",
+    "亚太"
+   ]
+  },
+  {
+   "title": "【地震 M4.4】31 km SW of Methóni, Greece",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9r0",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T08:11:51.017Z",
+   "summary": "美国地质调查局官方监测：31 km SW of Methóni, Greece发生 4.4 级地震，震源深度 未知。",
+   "regions": [
+    "希腊",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "劳尔·卡斯特罗在美国打击后首次讲话呼吁古巴团结",
+   "link": "https://sputniknews.cn/20270101/1074911031.html",
+   "source": "卫星社中文",
+   "time": "2027-01-01T08:06:11.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科1月1日电 据拉美社报道，古巴前国家主席劳尔·卡斯特罗在新年致辞中呼吁国民保持团结，并表示相信国家有能力克服一切阻碍。",
+   "regions": [
+    "俄乌",
+    "美洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "欧盟12月储气库采气量低于往年同期",
+   "link": "https://sputniknews.cn/20270101/1074910917.html",
+   "source": "卫星社中文",
+   "time": "2027-01-01T08:06:03.000Z",
+   "summary": "据卫星通讯社分析的欧洲天然气基础设施运营商协会（GIE）数据，欧盟在2026年冬季第一个月从地下储气库抽取了111亿立方米天然气，为2023年以来12月的最低水平。",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.7】4 km NW of The Geysers, CA",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486511",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T08:05:40.690Z",
+   "summary": "美国地质调查局官方监测：4 km NW of The Geysers, CA发生 2.7 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M4.5】297 km ESE of Katobu, Indonesia",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qv",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T07:57:01.222Z",
+   "summary": "美国地质调查局官方监测：297 km ESE of Katobu, Indonesia发生 4.5 级地震，震源深度 未知。",
+   "regions": [
+    "印尼",
+    "亚太"
+   ]
+  },
+  {
+   "title": "以军空袭加沙城和代尔拜拉赫致10人死亡",
+   "link": "https://sputniknews.cn/20270101/1074910812.html",
+   "source": "卫星社中文",
+   "time": "2027-01-01T07:54:29.000Z",
+   "summary": "据央视新闻援引加沙地带医院消息，自1月1日黎明以来，以军连续对加沙地带北部加沙城和加沙地带中部的代尔拜拉赫发动空袭，目前已造成包括2名儿童和2名妇女在内的10人死亡。",
+   "regions": [
+    "中东"
+   ]
+  },
+  {
+   "title": "【地震 M2.9】78 km ENE of Kodiak, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aaoywe",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T07:28:17.876Z",
+   "summary": "美国地质调查局官方监测：78 km ENE of Kodiak, Alaska发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】29 km W of Lima, Montana",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qk",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T07:23:47.902Z",
+   "summary": "美国地质调查局官方监测：29 km W of Lima, Montana发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M3.3】86 km NNE of Cruz Bay, U.S. Virgin Islands",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542723",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T07:10:18.030Z",
+   "summary": "美国地质调查局官方监测：86 km NNE of Cruz Bay, U.S. Virgin Islands发生 3.3 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "中国完成万米级浮空风电试验验证，把发电站“搬到”天上",
+   "link": "https://sputniknews.cn/20270101/1074910698.html",
+   "source": "卫星社中文",
+   "time": "2027-01-01T07:02:47.000Z",
+   "summary": "据央视新闻报道，1月1日，万米级浮空风电验证试验在西藏顺利完成，将中国可利用高空风能的高度边界拓展至海拔万米量级，阶段性验证了高空风力发电的工程可行性。",
+   "regions": []
+  },
+  {
+   "title": "【地震 M5.0】southeast of the Loyalty Islands",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T06:54:15.215Z",
+   "summary": "美国地质调查局官方监测：southeast of the Loyalty Islands发生 5.0 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "【地震 M5.1】Macquarie Island region",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T06:44:49.406Z",
+   "summary": "美国地质调查局官方监测：Macquarie Island region发生 5.1 级地震，震源深度 未知。",
+   "regions": [
+    "国际"
+   ]
+  },
+  {
+   "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
+   "link": "https://sputniknews.cn/20270101/1074910404.html",
+   "source": "卫星社中文",
+   "time": "2027-01-01T06:20:32.000Z",
+   "summary": "中国汽车工业协会1日发布声明表示，坚决反对美国《2026年网联汽车安全法案》签署成法，坚决支持中国政府采取必要措施，维护中国汽车产业合法权益，呼吁国际同仁深化沟通协作，共同维护全球汽车产业链供应链安全稳定。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "俄常驻欧盟代表团：欧盟拒购俄液化气将波及欧洲民众",
+   "link": "https://sputniknews.cn/20270101/1074910282.html",
+   "source": "卫星社中文",
+   "time": "2027-01-01T06:14:18.000Z",
+   "summary": "俄罗斯卫星通讯社莫斯科1月1日电 俄罗斯常驻欧盟代表团表示，欧盟在取暖季出于政治动机拒绝俄罗斯供应的液化气，将使欧洲普通民众承受沉重的经济开销。",
+   "regions": [
+    "俄乌",
+    "欧洲"
+   ]
+  },
+  {
+   "title": "卢卡申科：对古巴的支持始终不变",
+   "link": "https://sputniknews.cn/20270101/1074910161.html",
+   "source": "卫星社中文",
+   "time": "2027-01-01T06:03:00.000Z",
+   "summary": "白俄罗斯总统亚历山大·卢卡申科祝贺古巴总统米格尔·马里奥·迪亚斯-卡内尔·贝尔穆德斯古国庆日——古巴共和国解放日，并表示对该国的支持始终不变。",
+   "regions": [
+    "俄乌",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】9 km N of Villalba, Puerto Rico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542713",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T05:52:54.410Z",
+   "summary": "美国地质调查局官方监测：9 km N of Villalba, Puerto Rico发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "波多黎各",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M2.8】57 km W of Karluk, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aallmp",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T05:43:06.630Z",
+   "summary": "美国地质调查局官方监测：57 km W of Karluk, Alaska发生 2.8 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "中国商务部：坚决反对美2026年网联汽车安全法案，将适时公布反制措施",
+   "link": "https://sputniknews.cn/20270101/1074910027.html",
+   "source": "卫星社中文",
+   "time": "2027-01-01T04:46:08.000Z",
+   "summary": "中国商务部新闻发言人在就美《2026年网联汽车安全法案》成法答记者问时指出，美方做法是典型的单边主义、保护主义措施，中方坚决反对，并将适时公布反制措施。",
+   "regions": []
+  },
+  {
+   "title": "【地震 M2.9】44 km E of Yakutat, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aajmlp",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T04:44:07.691Z",
+   "summary": "美国地质调查局官方监测：44 km E of Yakutat, Alaska发生 2.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "特朗普：正努力帮助滞留在古巴的美国公民离开",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758400.shtml",
+   "source": "中新网国际",
+   "time": "2027-01-01T04:17:15.000Z",
+   "summary": "中新网1月1日电 据美国全国广播公司(NBC)报道，当地时间2026年12月31日，美国总统特朗普对该媒体表示，其政府正努力帮助滞留在古巴的美国公民离开该国。",
+   "regions": [
+    "美洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M3.0】4 km N of Denali Park, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aahrse",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T03:50:19.193Z",
+   "summary": "美国地质调查局官方监测：4 km N of Denali Park, Alaska发生 3.0 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
+   "title": "特朗普谈向古巴派兵的可能性：“所有选项均在考虑之中”",
+   "link": "https://sputniknews.cn/20270101/1074909893.html",
+   "source": "卫星社中文",
+   "time": "2027-01-01T03:45:42.000Z",
+   "summary": "美国总统唐纳德·特朗普未排除向古巴派兵的可能性，他表示华盛顿正考虑所有选项。",
+   "regions": [
+    "美洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M2.5】8 km SSE of Maria Antonia, Puerto Rico",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542698",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T03:39:47.900Z",
+   "summary": "美国地质调查局官方监测：8 km SSE of Maria Antonia, Puerto Rico发生 2.5 级地震，震源深度 未知。",
+   "regions": [
+    "波多黎各",
+    "拉美"
+   ]
+  },
+  {
+   "title": "特朗普：希望与民主党人合作",
+   "link": "https://sputniknews.cn/20270101/1074909798.html",
+   "source": "卫星社中文",
+   "time": "2027-01-01T03:22:48.000Z",
+   "summary": "美国总统唐纳德·特朗普在佛罗里达州海湖庄园举行的新年招待会上表示，希望与在国会选举中获胜的民主党人合作。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758361.shtml",
+   "source": "中新网国际",
+   "time": "2027-01-01T03:08:33.000Z",
+   "summary": "中新社华盛顿12月31日电 美国总统特朗普2026年12月31日宣布，美国环境保护署署长李·泽尔丁(Lee Zeldin)即日起将兼任美国常驻联合国代理代表，以填补迈克尔·华尔兹留下的空缺。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "特朗普新年前夕提及美中关系良好",
+   "link": "https://sputniknews.cn/20270101/1074909665.html",
+   "source": "卫星社中文",
+   "time": "2027-01-01T02:46:39.000Z",
+   "summary": "美国总统唐纳德·特朗普在新年活动前回忆起与中国国家主席习近平的过往会晤，称华盛顿与北京之间的关系取得了“巨大进展”。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "谈及古美对话，古巴国家主席最新发声",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758363.shtml",
+   "source": "中新网国际",
+   "time": "2027-01-01T02:38:23.000Z",
+   "summary": "中新网1月1日电 当地时间2026年12月31日，古巴国家主席迪亚斯-卡内尔在社交媒体平台上发文表示，古巴坚信可以通过相互尊重、严肃且负责任的对话处理同美国的矛盾。",
+   "regions": [
+    "美洲",
+    "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M3.9】87 km WNW of Coquimbo, Chile",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ps",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T02:20:14.656Z",
+   "summary": "美国地质调查局官方监测：87 km WNW of Coquimbo, Chile发生 3.9 级地震，震源深度 未知。",
+   "regions": [
+    "智利",
+    "拉美"
+   ]
+  },
+  {
    "title": "元旦假期寒潮影响持续 南方冷意回归北方寒意加剧-资讯",
    "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758357.shtml",
    "source": "中新网滚动",
@@ -188,6 +1017,14 @@
    "regions": [
     "中东"
    ]
+  },
+  {
+   "title": "Cuban president calls for unity, resilience in face of challenges",
+   "link": "https://news.cgtn.com/news/2027-01-01/Cuban-president-calls-for-unity-resilience-in-face-of-challenges-1TlhHBlHiSc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T02:06:20.000Z",
+   "summary": "Cuban President Miguel Díaz-Canel on Thursday called for greater national unity in 2027. Cuba is entering 2027 amid a se…",
+   "regions": []
   },
   {
    "title": "阿曼湾一艘油轮遭到不明炮弹袭击",
@@ -213,12 +1050,34 @@
    ]
   },
   {
+   "title": "【地震 M3.4】90 km SSE of Akutan, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aadiko",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T01:39:35.561Z",
+   "summary": "美国地质调查局官方监测：90 km SSE of Akutan, Alaska发生 3.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "特朗普宣布：任命李·泽尔丁为美国常驻联合国代理代表",
    "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758320.shtml",
    "source": "中新网国际",
    "time": "2027-01-01T01:35:25.000Z",
    "summary": "中新网1月1日电 综合报道，当地时间2026年12月31日，美国总统特朗普在社交媒体上宣布，任命李·泽尔丁为美国常驻联合国代理代表。",
    "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "【地震 M3.7】243 km SSE of False Pass, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aaddqc",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T01:34:46.371Z",
+   "summary": "美国地质调查局官方监测：243 km SSE of False Pass, Alaska发生 3.7 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
     "美洲"
    ]
   },
@@ -253,6 +1112,38 @@
     "欧洲",
     "美洲"
    ]
+  },
+  {
+   "title": "Iran warns US it’s ready for war as Trump weighs fresh strikes",
+   "link": "https://newsus.cgtn.com/news/2027-01-01/Iran-warns-US-it-s-ready-for-war-as-Trump-weighs-fresh-strikes-1TleRsgsvUk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T00:46:04.000Z",
+   "summary": "Iran warns US it’s ready for war as Trump weighs fresh strikes",
+   "regions": []
+  },
+  {
+   "title": "Yemen’s Houthis threaten another Riyadh skyscraper",
+   "link": "https://newsus.cgtn.com/news/2027-01-01/Yemen-s-Houthis-threaten-another-Riyadh-skyscraper-1TleSpQeDxS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T00:45:59.000Z",
+   "summary": "Yemen’s Houthis threaten another Riyadh skyscraper",
+   "regions": []
+  },
+  {
+   "title": "2026 in natural disasters and climate change",
+   "link": "https://newsus.cgtn.com/news/2027-01-01/2026-in-natural-disasters-and-climate-change-1TlciepsQx2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T00:45:54.000Z",
+   "summary": "2026 in natural disasters and climate change",
+   "regions": []
+  },
+  {
+   "title": "Brazil’s Lula on claims of Cuba drone threat: “That’s a lie”",
+   "link": "https://newsus.cgtn.com/news/2027-01-01/Brazil-s-Lula-on-claims-of-Cuba-drone-threat-That-s-a-lie--1TkP2ylidGw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T00:45:49.000Z",
+   "summary": "Brazil’s Lula on claims of Cuba drone threat: “That’s a lie”",
+   "regions": []
   },
   {
    "title": "加拿大总理称美国对汽车征收的关税既不合法也不合理",
@@ -299,6 +1190,40 @@
  ],
  "tw": [
   {
+   "title": "一个“人”字，诠释大国胸怀担当",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758408.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T08:14:10.000Z",
+   "summary": "“汉字的‘人’，是一个相互支撑的形状。”在2027年新年贺词中，习近平总书记言近旨远，生动诠释中国在世界舞台中“立己达人、美美与共、同行大道”的大国胸怀担当。",
+   "regions": []
+  },
+  {
+   "title": "总台海峡时评丨希望更多台湾同胞参与到两岸和平发展和祖国统一大业中来",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758326.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T08:07:58.000Z",
+   "summary": "新年前夕，国家主席习近平发表二〇二七年新年贺词，表示“希望更多台湾同胞参与到两岸和平发展和祖国统一大业中来”。这句殷切期望，彰显包括台湾同胞在内全体中华儿女的共同心愿，为新一年两岸关系发展指明了方向。",
+   "regions": [
+    "台海"
+   ]
+  },
+  {
+   "title": "学习手记·聆听新年贺词｜相互支撑的“人”字 立己达人的胸怀",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758317.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T07:57:55.000Z",
+   "summary": "“汉字的‘人’，是一个相互支撑的形状。”在2027年新年贺词中，习近平总书记言近旨远，生动诠释中国在世界舞台中“立己达人、美美与共、同行大道”的大国胸怀担当。",
+   "regions": []
+  },
+  {
+   "title": "香港、澳门特区行政长官：习近平主席新年贺词激励港澳更好融入和服务国家发展大局",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758468.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T07:46:09.000Z",
+   "summary": "中新社香港1月1日电 新年前夕，国家主席习近平在发表的二〇二七年新年贺词中表示，“祖国是港澳长期繁荣稳定的坚实依托”。香港特区行政长官李家超和澳门特区行政长官岑浩辉1月1日分别发文感谢国家对港澳的关心和支持。他们指出，习近平主席的新年贺词激…",
+   "regions": []
+  },
+  {
    "title": "特写：维港灯火迎新年",
    "link": "https://www.chinanews.com.cn/dwq/2027/01-01/10758327.shtml",
    "source": "中新网滚动",
@@ -326,6 +1251,674 @@
   }
  ],
  "cn": [
+  {
+   "title": "元旦假期首日 海南离岛免税购物人气旺",
+   "link": "https://www.chinanews.com.cn/tp/2027/01-01/10758578.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:52:25.000Z",
+   "summary": "1月1日，在cdf海口国际免税城购物的顾客。当日，正值元旦假期首日，海南离岛免税购物迎来消费热潮，各大免税店推出多项优惠活动，吸引顾客前来购物，持续释放离岛免税消费活力。中新社记者 骆云飞 摄 1月1日，顾客在cdf海口国际免税城排队买单。…",
+   "regions": [
+    "海口",
+    "海南"
+   ]
+  },
+  {
+   "title": "2026年上海两大国际机场旅客吞吐量超过1.39亿人次 货邮吞吐量突破510万吨",
+   "link": "https://www.chinanews.com.cn/tp/2027/01-01/10758388.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:51:33.000Z",
+   "summary": "图为2026年12月31日，旅客在上海虹桥国际机场T2航站楼内行走。中新社记者 殷立勤 摄 图为2026年12月31日，旅客在上海虹桥国际机场T2航站楼内办理登机手续。中新社记者 殷立勤 摄 图为2026年12月31日，旅客在上海虹桥国际机…",
+   "regions": [
+    "上海"
+   ]
+  },
+  {
+   "title": "京城民众登雄关迎新年",
+   "link": "https://www.chinanews.com.cn/ty/2027/01-01/10758585.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:51:02.000Z",
+   "summary": "中新网北京1月1日电 1月1日清晨，北京昌平居庸关长城北关广场。发令枪一响，约2000名长城运动爱好者沿长城石阶向上，登雄关迎新年，共祝祖国繁荣昌盛。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "重庆：大熊猫玩雪开“盲盒”迎元旦",
+   "link": "https://www.chinanews.com.cn/tp/2027/01-01/10758580.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:45:36.000Z",
+   "summary": "图为大熊猫在户外玩雪。中新社记者 周毅 摄 图为大熊猫在户外玩雪。中新社记者 周毅 摄 图为大熊猫开“盲盒”觅食。中新社记者 周毅 摄 图为大熊猫在户外玩雪。中新社记者 周毅 摄 图为大熊猫开“盲盒”觅食。中新社记者 周毅 摄 图为大熊猫开…",
+   "regions": [
+    "重庆"
+   ]
+  },
+  {
+   "title": "哈尔滨极地公园百只企鹅巡游迎新年",
+   "link": "https://www.chinanews.com.cn/tp/2027/01-01/10758581.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:44:50.000Z",
+   "summary": "1月1日，元旦假期首日，哈尔滨极地公园推出元旦限定主题活动。100只南极企鹅接力出场、同台巡游，沿雪地通道摇摇摆摆依次前行，为游客带来萌趣的新年开场。图为小企鹅在巡游现场。中新社记者 赵宇航 摄 1月1日，元旦假期首日，哈尔滨极地公园推出元…",
+   "regions": [
+    "哈尔滨"
+   ]
+  },
+  {
+   "title": "多彩活动迎新年 河南各地喜迎2027年",
+   "link": "https://www.chinanews.com.cn/tp/2027/01-01/10758542.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:43:40.000Z",
+   "summary": "图为2027年1月1日，郑州海昌海洋公园内，潜水员在水下展示2027新年快乐主题旗帜。袁凯凯 摄 图为2026年12月31日晚，游客在郑州海昌海洋公园观看现场演出。袁凯凯 摄 图为2027年1月1日，郑州海昌海洋公园内，游客与演出人员欢度新…",
+   "regions": [
+    "郑州",
+    "河南"
+   ]
+  },
+  {
+   "title": "“瑜”见新年 浙江杭州民众瑜伽健身迎新年",
+   "link": "https://www.chinanews.com.cn/tp/2027/01-01/10758586.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:40:46.000Z",
+   "summary": "1月1日，瑜伽爱好者在新年晨光中练习瑜伽动作。新年伊始，浙江杭州不少瑜伽爱好者在西溪国家湿地公园开展“瑜”见新年活动，沐浴着江南水乡的新年曙光，以运动健身的方式迎接新年。中新社记者 王刚 摄 1月1日，瑜伽导师带领众人做瑜伽。新年伊始，浙江…",
+   "regions": [
+    "杭州",
+    "浙江"
+   ]
+  },
+  {
+   "title": "国务院安委办等三部门调度元旦假期安全防范工作",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758584.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T09:36:34.000Z",
+   "summary": "中新网1月1日电 据应急管理部网站消息，1月1日，国务院安委办、国家防减救灾办、应急管理部视频调度元旦假期安全防范工作，部署各地各有关部门抓实抓细安全防范责任措施，确保安全形势持续稳定，为人民群众欢度节日营造平安祥和的社会环境。",
+   "regions": []
+  },
+  {
+   "title": "浙江杭州：登六和塔迎新年",
+   "link": "https://www.chinanews.com.cn/tp/2027/01-01/10758587.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:34:41.000Z",
+   "summary": "2027年1月1日，民众在六和塔前拍照。当日，浙江杭州六和塔举行“六和祈福”元旦文化活动，吸引民众登塔祈愿、敲钟纳福，在千年古塔下迎接新年。中新社记者 曹丹 摄 2027年1月1日，民众在打卡装置前拍照。当日，浙江杭州六和塔举行“六和祈福”…",
+   "regions": [
+    "杭州",
+    "浙江"
+   ]
+  },
+  {
+   "title": "全国铁路迎来元旦假期客流最高峰",
+   "link": "http://www.chinanews.com.cn/tp/hd2011/2027/01-01/1215422.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:32:13.000Z",
+   "summary": "",
+   "regions": []
+  },
+  {
+   "title": "北京城市更新最佳实践再发力 798艺术区慢街迎新市集",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758579.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T09:27:57.000Z",
+   "summary": "中新网北京1月1日电 (记者 应妮)作为2025年北京城市更新最佳实践项目之一，酒仙桥将台片区活力焕新项目的消费端落地成果——慢跃新年幻物市集于2026年12月31日在798南门的慢街正式启幕。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "云南发布高森林火险橙色预警",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758577.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T09:27:11.000Z",
+   "summary": "中新网昆明1月1日电 (记者 刘冉阳)根据国家森林草原防灭火指挥部办公室《关于发布高森林火险橙色预警的通知》，受气温偏高、降水偏少等因素影响，预计2027年1月1日至4日，云南省中部和西部的部分地区森林火险等级将维持高度危险级别，云南省发布…",
+   "regions": [
+    "昆明",
+    "云南"
+   ]
+  },
+  {
+   "title": "新年首日 河南开封景区以胡辣汤迎客",
+   "link": "https://www.chinanews.com.cn/tp/2027/01-01/10758583.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:26:49.000Z",
+   "summary": "2027年1月1日，河南开封，清明上河园景区免费向游客供应河南特色早餐胡辣汤，让游客在品尝地方风味中感受新年氛围。张馨月 摄 2027年1月1日，河南开封，清明上河园景区免费向游客供应河南特色早餐胡辣汤，让游客在品尝地方风味中感受新年氛围。…",
+   "regions": [
+    "开封",
+    "河南"
+   ]
+  },
+  {
+   "title": "江西南昌：新年首日八一广场迎参观潮",
+   "link": "https://www.chinanews.com.cn/tp/2027/01-01/10758566.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:25:15.000Z",
+   "summary": "1月1日，新年首日，江西省南昌市八一广场迎来参观热潮。2027年是中国人民解放军建军暨八一南昌起义100周年，英雄城红色地标热度开始升温。中新社记者 刘占昆 摄 1月1日，新年首日，江西省南昌市八一广场迎来参观热潮。2027年是中国人民解放…",
+   "regions": [
+    "南昌",
+    "江西"
+   ]
+  },
+  {
+   "title": "上海市民元旦踏雪迎新",
+   "link": "https://www.chinanews.com.cn/tp/2027/01-01/10758575.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:24:05.000Z",
+   "summary": "2027年1月1日，位于上海临港的全球最大室内滑雪场人气高涨，入园客流突破一万人次。难得与雪相遇的南方市民在雪中尽情玩耍，度过元旦假期。中新社记者 张亨伟 摄 2027年1月1日，位于上海临港的全球最大室内滑雪场人气高涨，入园客流突破一万人…",
+   "regions": [
+    "上海"
+   ]
+  },
+  {
+   "title": "元旦假日首日 市民在上海大歌剧院感受新年文化氛围",
+   "link": "https://www.chinanews.com.cn/tp/2027/01-01/10758569.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:17:30.000Z",
+   "summary": "2027年1月1日，以“艺聚大歌 扇启新元”为主题的元旦迎新特别活动在上海大歌剧院举行。来自上海交响乐团、上海爱乐乐团、上海歌剧院、上海民族乐团、上海芭蕾舞团、上海木偶剧团的艺术家们为市民送上新年第一天的欢乐与惊喜。图为市民观看上海民族乐团…",
+   "regions": [
+    "上海"
+   ]
+  },
+  {
+   "title": "圭亚那跨年饭里的中国医生心愿",
+   "link": "https://www.chinanews.com.cn/hr/2027/01-01/10758574.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:17:16.000Z",
+   "summary": "中新网乔治敦1月1日电 题：圭亚那跨年饭里的中国医生心愿",
+   "regions": []
+  },
+  {
+   "title": "从乌镇戏剧节到城西戏剧村：一名民进会员的年度戏剧故事",
+   "link": "https://www.chinanews.com.cn/txy/2027/01-01/10758573.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:15:38.000Z",
+   "summary": "中新网嘉兴1月1日电(林波)2026年12月31日，浙江省嘉兴市南湖区各界人士新年茶话会上，两位“穿越”回来的嘉兴先贤在台上重新打量这座城，他们是明代收藏家项元汴，清代嘉兴知府许瑶光。舞台旁，民进会员、乌青剧社社长吕安迪听着台下掌声起来，眼…",
+   "regions": [
+    "浙江"
+   ]
+  },
+  {
+   "title": "中国平孟—越南近烟边民大联欢活动在中越边境举行",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758571.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T09:15:02.000Z",
+   "summary": "中新网百色1月1日电 (张广权 凌箐璐)近日，以“携手固边·睦邻嘉年华”为主题的中国平孟—越南近烟边民大联欢活动在中越边境626号界碑区域举行。中越双方边民代表、青年、妇女、文艺工作者和民众近千人相聚界碑旁，通过座谈交流、文艺展演、游园互动…",
+   "regions": [
+    "亚太",
+    "百色"
+   ]
+  },
+  {
+   "title": "2027“四海一家大巡游”绽放深圳",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758572.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T09:14:48.000Z",
+   "summary": "中新网深圳1月1日电 (记者 索有为)1月1日，深圳节日大道，在大湾鸡等陪伴下，三一英文戏剧的孩子们唱响《Hello Shenzhen》，拉开2027“四海一家大巡游”序幕。",
+   "regions": [
+    "深圳"
+   ]
+  },
+  {
+   "title": "新年首日3000余人青海湖畔徒步 志愿者接力十六载守护高原大湖",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758565.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T09:14:08.000Z",
+   "summary": "中新网青海海南1月1日电 (记者 潘雨洁)1日，“保护青海湖·我是志愿者”2027年迎新年生态环保徒步活动在青海湖二郎剑景区举办。",
+   "regions": [
+    "海南",
+    "青海"
+   ]
+  },
+  {
+   "title": "昆玉铁路扩能改造项目既有段铺轨完成",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758563.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T09:13:44.000Z",
+   "summary": "中新网昆明1月1日电 (记者 刘冉阳)记者1月1日从云投铁路获悉，2026年12月31日，随着最后一对短轨铺设到位，昆玉铁路扩能改造项目(下称“昆玉扩改”)既有段工程短轨铺设任务顺利完成，为后续长钢轨换铺、轨道精调、电气化施工及静态验收创造…",
+   "regions": [
+    "昆明"
+   ]
+  },
+  {
+   "title": "江苏无锡甘露青鱼新年开捕 江南年货市场飘香",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758562.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T09:13:12.000Z",
+   "summary": "中新网无锡1月1日电 (孙权 唐娟)2027年1月1日，“来鹅湖·过大年”2027甘露青鱼新年开捕品鉴活动在江苏省无锡鹅湖旅游度假区启幕。活动以“苏农优品”省级农业品牌IP为引领，融入“品特产·寻年味”“苏韵乡情·醉美无锡”消费促进主题，以…",
+   "regions": [
+    "无锡",
+    "江苏"
+   ]
+  },
+  {
+   "title": "河南郑州：非遗进商圈吸引市民",
+   "link": "https://www.chinanews.com.cn/tp/2027/01-01/10758568.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:13:10.000Z",
+   "summary": "图为市民在非遗市集上品尝特色美食。中新社记者 王佳宁 摄 图为市民在非遗市集上拍照。中新社记者 王佳宁 摄 图为非遗市集上的唐三彩展品。中新社记者 王佳宁 摄 图为非遗市集上的瓷器展品。中新社记者 王佳宁 摄 图为非遗市集上的糖画。中新社记…",
+   "regions": [
+    "郑州",
+    "河南"
+   ]
+  },
+  {
+   "title": "北京未来科技馆开启科学跨年 探索“科普+夜游”消费新场景",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758561.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T09:12:52.000Z",
+   "summary": "中新网北京1月1日电 (记者 陈杭)北京未来科技馆“2027未来不眠夜·科学跨年36小时不打烊”活动于2026年12月31日启幕。从2026年12月31日9时至2027年1月1日21时，场馆将连续开放36小时，面向亲子家庭、青少年及广大群众…",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "“具身智能产教融合文博创新联合体”在沪发布",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758559.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:11:04.000Z",
+   "summary": "中新网上海1月1日电 (李秋莹)2027年1月1日，“具身智能产教融合文博创新联合体”在沪发布。联合体以文博场馆真实需求为牵引，围绕文博导览、观众服务、公共教育等方向，开展具身智能技术研发、机器人应用验证、成果转化与人才培养。",
+   "regions": [
+    "上海"
+   ]
+  },
+  {
+   "title": "元旦迎日启新活动启幕 日照海岸线上共守第一缕曙光",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758557.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T09:09:22.000Z",
+   "summary": "中新网日照1月1日电 (梁犇 曹楚炜)2027年“好客山东贺年会”初光先照·中国(日照)元旦迎日启新活动1月1日在日照万平口海滨风景区启幕，来自全国各地的游客齐聚海岸，在涛声与钟声里守候新年第一缕曙光，共同奔赴一年一度的“初光之约”。",
+   "regions": [
+    "日照",
+    "山东"
+   ]
+  },
+  {
+   "title": "湖面晨光映新年 河北衡水湖候鸟翔集",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758556.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T09:08:56.000Z",
+   "summary": "中新网衡水1月1日电 (王夏菲 周津 王天祥)冬季正值河北衡水湖国家级自然保护区观鸟季。2027年1月1日清晨，湖面上晨光洒落，成群候鸟或展翅翱翔、或驻足栖息，湿地美景与鸟儿相映成趣。",
+   "regions": [
+    "河北"
+   ]
+  },
+  {
+   "title": "瘦西湖元旦游园会启幕 八方游客共赴新年之约",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758554.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T09:07:42.000Z",
+   "summary": "中新网扬州1月1日电 (徐珊珊 邵帅)2027年元旦，“岁启新元 湖畔寻趣”游园会在扬州瘦西湖热闹启幕，八方游客共赴新年之约，在亭台水榭间开启崭新一年。",
+   "regions": []
+  },
+  {
+   "title": "3万平方米冰面今起开放 北京北海公园冰场重回大湖区域",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758570.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T09:06:38.000Z",
+   "summary": "北海公园的冬趣是古典园林风韵与天然冰场相融共生的独特景致。踏冰于太液池上，既能体验冰上运动的畅快活力，又可沉浸式感受俊秀雅致的园林古韵之美。时隔十余年，北京北海公园冰场重回大湖区域。",
+   "regions": [
+    "北京",
+    "北海"
+   ]
+  },
+  {
+   "title": "2026年上海口岸人员和货物跨境流动更加活跃",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758552.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T08:48:39.000Z",
+   "summary": "中新网上海1月1日电 (陈静 曹乃文)上海边检总站方面2027年1月1日披露，2026年，上海边检机关累计查验出入境人数超4395.7万人次，同比增长2.4%；查验出入境(港)交通运输工具29.8万架(艘)次。",
+   "regions": [
+    "上海",
+    "海口"
+   ]
+  },
+  {
+   "title": "福建漳州口岸开辟至坦桑尼亚新航线",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758549.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T08:48:03.000Z",
+   "summary": "中新网漳州1月1日电 (杜彩玉 谢水龙)2026 年12月31日，坦桑尼亚籍“康诺帕斯11(CANOPUS CARGO11)”轮满载1150吨工程设备顺利离泊，驶向桑给巴尔岛，至此福建漳州顺利打通坦桑尼亚航线。",
+   "regions": [
+    "福建"
+   ]
+  },
+  {
+   "title": "黑龙江漠河：-44.2℃极寒天气现云海奇观",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758535.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T08:43:50.000Z",
+   "summary": "中新网大兴安岭1月1日电 (王力 田德雨)2027年1月1日早晨7时55分，据漠河阿木尔国家气象站监测显示，地处北纬53度的阿木尔林业局气温骤降至-44.2℃，极寒之下，“神州北极”广袤的林海雪原呈现云海奇观。",
+   "regions": [
+    "黑龙江"
+   ]
+  },
+  {
+   "title": "“最美日出”带火小城 浙江海盐近万人“追光”迎新年",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758544.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T08:43:16.000Z",
+   "summary": "中新网嘉兴1月1日电(傅飞扬 杨思慧)朝光启岁，万事向新。1月1日，在浙江省嘉兴市海盐县鱼鳞石塘，近万名市民游客相聚一堂，迎接新的一年。",
+   "regions": [
+    "浙江"
+   ]
+  },
+  {
+   "title": "伊春林海深处 “年味”正浓",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758547.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T08:42:16.000Z",
+   "summary": "中新网伊春1月1日电 题：伊春林海深处 “年味”正浓",
+   "regions": []
+  },
+  {
+   "title": "广西柳州开出新年首趟旅游专列 180名游客赴粤迎新",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758531.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T08:41:36.000Z",
+   "summary": "中新网柳州1月1日电(明学德 吴向正 赵波)辞旧迎新之际，2026年12月31日22时22分，载有180名游客的Y8201次“桂行天下”旅游列车从广西柳州站驶出，驶向广东茂名西站，开启为期3天的粤西滨海之旅。",
+   "regions": [
+    "柳州",
+    "茂名"
+   ]
+  },
+  {
+   "title": "青藏高原北部为何“阶梯式”隆升？玉树杂多盆地综合研究发现新证据",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758546.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T08:40:56.000Z",
+   "summary": "中新网北京1月1日电 (记者 孙自法)青藏高原北部何时、为何以“阶梯式”隆升并向北扩展？这是理解板块碰撞如何塑造亚洲地貌的关键，也是地学界长期争论的焦点。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "上海：新年首日，在党的诞生地开启别开生面的“新年第一课”",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758538.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T08:38:18.000Z",
+   "summary": "中新网上海1月1日电(记者 许婧)2027年1月1日，新年的第一缕晨光洒在上海兴业路上，中共一大纪念馆在肃穆与暖意交织中迎来新岁。从升旗仪式到快闪音乐党课，从研学小课堂、专题展讲解到寻迹答题、纪念票兑换，一场场活动让元旦这一天充实而庄重，也…",
+   "regions": [
+    "上海"
+   ]
+  },
+  {
+   "title": "150名安徽游客乘“长三角之星”旅游列车抵沪跨年",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758539.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T08:37:42.000Z",
+   "summary": "中新网上海1月1日电 (杨硕 谢梦圆)2027年1月1日6时58分，150名安徽游客乘坐Y7767次“长三角之星”旅游列车抵达上海西站，开启四天三晚迎新之旅。记者1日从中国铁路上海局集团有限公司获悉，该列车于2026年12月31日19时46…",
+   "regions": [
+    "上海",
+    "安徽"
+   ]
+  },
+  {
+   "title": "西藏自治区普兰口岸举行新年升国旗仪式",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758528.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T08:36:54.000Z",
+   "summary": "中新网拉萨1月1日电(闫萌 贡桑拉姆)1月1日清晨，海拔近4000米的中尼边境线上，西藏阿里地区普兰口岸举行升国旗仪式。天光刚漫上远处的雪山，国门国旗杆下已站满了人，民警、驻地民众在寒风中肃立，共同迎接新年的第一天。",
+   "regions": [
+    "拉萨",
+    "西藏"
+   ]
+  },
+  {
+   "title": "2027年新年首日 “东极”边境民警踏冰巡守界江",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758541.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T08:36:42.000Z",
+   "summary": "中新网抚远1月1日电 (李庆中 张鑫)元旦清晨，中国陆地最东端黑瞎子岛迎来新年第一缕阳光。黑龙江出入境边防检查总站佳木斯边境管理支队黑瞎子岛边境管理大队移民管理警察踏上封冻的中俄界江黑龙江，开展冰面巡逻踏查。",
+   "regions": [
+    "黑龙江"
+   ]
+  },
+  {
+   "title": "受寒潮大风影响 浙江沿海96条水上客运航线停航",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758523.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T08:33:56.000Z",
+   "summary": "中新网杭州1月1日电(记者 王逸飞)记者1月1日从浙江海事局获悉，受寒潮大风天气影响，截至当日9时，浙江沿海水上客运航线停航96条，水工项目全部停工，海岛旅游、岛际通勤和探亲返乡出行受到不同程度影响。",
+   "regions": [
+    "杭州",
+    "浙江"
+   ]
+  },
+  {
+   "title": "《宜昌市关陵保护条例》正式施行",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758515.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T08:31:00.000Z",
+   "summary": "中新网宜昌1月1日电 (记者 郭晓莹)《宜昌市关陵保护条例》(以下简称《条例》)于1月1日起施行，这是湖北省宜昌市首部为全国重点文物保护单位量身定制的专项法规。",
+   "regions": [
+    "宜昌",
+    "湖北"
+   ]
+  },
+  {
+   "title": "这里有个“八一”班：当过兵的人，就不怕苦累！",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758477.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T08:25:51.000Z",
+   "summary": "贵州遵义，连续十次获评全国双拥模范城。九十多年前，遵义，写下中国革命的伟大转折。九十多年后，这片红色热土见证了无数退役军人的人生转折。",
+   "regions": [
+    "遵义",
+    "贵州"
+   ]
+  },
+  {
+   "title": "近镜头｜一起奔赴2027",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758406.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T08:14:08.000Z",
+   "summary": "辞旧迎新之际，习近平总书记发表二〇二七年新年贺词，向大家致以美好的祝福。",
+   "regions": []
+  },
+  {
+   "title": "向着光荣梦想风雨兼程——元旦献词",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758426.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T08:14:06.000Z",
+   "summary": "岁序更替，新元肇启。",
+   "regions": []
+  },
+  {
+   "title": "好评中国|未来网评：新年贺词温暖人心，“一撇一捺”撑起奋进中国",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758424.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T08:14:04.000Z",
+   "summary": "新年前夕，国家主席习近平发表二〇二七年新年贺词。“十五五”开局之年的岁末，温暖人心的话语穿过屏幕，落进千家万户的灯火里，也把国家前行的脚步与亿万人民的日子连在一起，让宏大的时代叙事更加可感可触，凝聚起奋进新征程的磅礴力量。",
+   "regions": []
+  },
+  {
+   "title": "【央视快评】辉煌靠实干铸就",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758412.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T08:14:02.000Z",
+   "summary": "“2027年，中国共产党将召开第二十一次全国代表大会，这是党和国家政治生活中的一件大事。”2026年12月31日，在全国政协新年茶话会上，习近平总书记发表重要讲话时强调：我们要坚持稳中求进工作总基调，统筹推进“五位一体”总体布局、协调推进“…",
+   "regions": []
+  },
+  {
+   "title": "时政新闻眼丨从习主席2027年新年贺词，感受家国同心的最美画卷",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758411.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T08:13:58.000Z",
+   "summary": "时序流转，岁华新至。万家灯火中，习近平主席二〇二七年新年贺词如约而至。",
+   "regions": []
+  },
+  {
+   "title": "学习笔记丨新年贺词里的这些金句，温暖又有力！",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758319.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T08:09:04.000Z",
+   "summary": "",
+   "regions": []
+  },
+  {
+   "title": "做动荡世界的稳定力量",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758333.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T08:08:04.000Z",
+   "summary": "“当今世界变乱交织。中俄美三国元首实现历史性会晤，发表和平宣言，为推动全球稳定、安全、发展发挥积极作用。我们在上合、金砖、G20等国际场合阐发中国主张，四大全球倡议汇聚广泛共识。国际上的新朋老友纷至沓来，亚太经合组织深圳会议发出共促繁荣的时…",
+   "regions": [
+    "深圳"
+   ]
+  },
+  {
+   "title": "用新的奋斗书写新的华章（社论）",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758330.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T08:08:00.000Z",
+   "summary": "用新的奋斗书写新的华章(社论)",
+   "regions": []
+  },
+  {
+   "title": "零下30摄氏度 大庆油田48口新井的跨年守护",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758512.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T08:07:50.000Z",
+   "summary": "中新网大庆1月1日电 题：零下30摄氏度 大庆油田48口新井的跨年守护",
+   "regions": []
+  },
+  {
+   "title": "黑龙江漠河：游客欢聚北极村 体验冰雪跨年夜",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758513.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T08:05:44.000Z",
+   "summary": "中新网漠河1月1日电 (邵天李 田德雨)民俗巡游烟火相伴，美食篝火共贺新岁。2026年12月31日夜，以“最北迎新极光相伴”为主题的跨年狂欢夜活动在漠河北极村启幕。全国各地游客踏雪北上，专程奔赴祖国最北端的黑龙江大兴安岭漠河，在凛冽的冰天雪…",
+   "regions": [
+    "河北",
+    "黑龙江"
+   ]
+  },
+  {
+   "title": "湖北五峰加快建设全国康养度假旅游目的地",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758506.shtml",
+   "source": "中新网社会",
+   "time": "2027-01-01T08:05:12.000Z",
+   "summary": "中新网宜昌1月1日电 (董晓斌 葛程诚 李智)湖北宜都至来凤高速公路宜昌段1日零时正式通车，宜来高速实现全线贯通。这条穿行高山峡谷之间的高速路，将助力当地加快建设全国康养度假旅游目的地，为鄂西生态文化旅游圈高质量发展注入新动能。",
+   "regions": [
+    "宜昌",
+    "湖北"
+   ]
+  },
+  {
+   "title": "三峡枢纽2026年通过量达1.64亿吨",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758508.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T07:59:05.000Z",
+   "summary": "中新网宜昌1月1日电 (郭晓莹 蒋艳玲)记者1月1日从长江三峡通航管理获悉，2026年三峡枢纽通过量达1.64亿吨，保障4000余万吨民生物资顺利过坝；三峡升船机全年客运量达65.7万人次，创历史新高。",
+   "regions": [
+    "宜昌"
+   ]
+  },
+  {
+   "title": "【央视快评】为深化文明交流互鉴 推动构建人类命运共同体作出新贡献",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758318.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T07:56:31.000Z",
+   "summary": "在中国国际电视台(CGTN)开播10周年之际，习近平总书记致信祝贺。总书记在贺信中深刻阐明中国国际传播工作的目标任务、总体思路、关键抓手、实践要求，为中国国际电视台推进高质量发展，深化主流媒体国际传播机制改革创新、增强主流媒体国际传播能力提…",
+   "regions": []
+  },
+  {
+   "title": "这一年，我们瞰见了什么",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758475.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T07:31:10.000Z",
+   "summary": "飞阅中国·年终报道｜这一年，我们瞰见了什么",
+   "regions": []
+  },
+  {
+   "title": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758453.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T06:14:15.000Z",
+   "summary": "新华社北京1月1日电 为贯彻落实《中华人民共和国军人地位和权益保障法》有关要求，确保军人家属身份验证简便、快捷、高效，退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室近日印发《关于做好军人家属证发放和使用管理工作的通知》，确定…",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "我国完成万米级浮空风电试验验证",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758450.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T06:05:26.000Z",
+   "summary": "今天(1月1日)，万米级浮空风电验证试验在西藏顺利完成，将我国可利用高空风能的高度边界拓展至海拔万米量级，阶段性验证了高空风力发电的工程可行性。",
+   "regions": [
+    "西藏"
+   ]
+  },
+  {
+   "title": "（近观中国）从一盏灯到人间烟火，习近平新年贺词里的“好日子”",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758443.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T05:58:06.000Z",
+   "summary": "中新社北京1月1日电 (记者 谢雁冰)“幸福是每个人心中的美好向往，是点亮千家万户的那盏灯，需要大家一起创造和守护。”新年前夕，中国国家主席习近平发表二〇二七年新年贺词。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "美《2026年网联汽车安全法案》成法 中方将适时公布反制措施",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758444.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T05:51:55.000Z",
+   "summary": "中新社北京1月1日电 中国商务部新闻发言人1月1日就美国《2026年网联汽车安全法案》成法答记者问时表示，中方将适时公布反制措施。",
+   "regions": [
+    "美洲",
+    "北京"
+   ]
+  },
+  {
+   "title": "海外侨胞热议习近平新年贺词：感受发展脉动 读出深切牵挂",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758377.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T03:59:14.000Z",
+   "summary": "中新社北京1月1日电 (记者 吴侃 门睿)新年前夕，中国国家主席习近平在北京发表二〇二七年新年贺词。多位海外侨胞接受中新社记者连线采访时表示，从贺词中看到了中国发展的万千气象，也读出了对海外游子的深切牵挂。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758366.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T03:25:08.000Z",
+   "summary": "新华社北京1月1日电 1月1日，国家主席习近平向瑞士新任联邦主席卡西斯致贺电，祝贺他就任瑞士联邦主席。",
+   "regions": [
+    "北京"
+   ]
+  },
+  {
+   "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758364.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T02:48:04.000Z",
+   "summary": "新华社快讯：习近平向瑞士新任联邦主席卡西斯致贺电。",
+   "regions": []
+  },
+  {
+   "title": "这一年，中国的航天答卷",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758349.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T02:40:31.000Z",
+   "summary": "帧藏2026｜这一年，中国的航天答卷",
+   "regions": []
+  },
+  {
+   "title": "祝福祖国！天安门广场举行新年首场升旗仪式",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758331.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T02:39:45.000Z",
+   "summary": "新岁启新程！伴随着新年第一缕阳光，鲜艳的五星红旗冉冉升起。2027年第一天，各地群众来到天安门广场，观看升国旗仪式，祝福祖国繁荣昌盛！",
+   "regions": []
+  },
+  {
+   "title": "Fun, Everywhere | The wild side of China",
+   "link": "https://news.cgtn.com/news/2027-01-01/Fun-Everywhere-The-wild-side-of-China-1Tk3CYhK7MA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T02:38:28.000Z",
+   "summary": "Fun, Everywhere | The wild side of China",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
   {
    "title": "雪场脚下的马队圈粉了",
    "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758328.shtml",
@@ -424,6 +2017,254 @@
  ],
  "econ": [
   {
+   "title": "从“治已病”到“管健康” 一所区域医疗中心的健康答卷",
+   "link": "https://www.chinanews.com.cn/jk/2027/01-01/10758589.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:52:03.000Z",
+   "summary": "中新网宁波1月1日电(张煜欢)慢病门诊里，医生为肥胖、血糖异常患者开出饮食、运动、心理协同的“综合处方”；手术室中，原创碎石器械让碎石与清石同步完成；国际诊区内，多语种团队为外籍患者提供保险直付服务……在宁波大学附属第一医院(下称宁大一院)…",
+   "regions": [
+    "宁波"
+   ]
+  },
+  {
+   "title": "河北涞水举办返乡创业暨招商引资大会 首批重点项目启动",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758560.shtml",
+   "source": "中新网滚动",
+   "time": "2027-01-01T09:12:08.000Z",
+   "summary": "中新网保定1月1日电 (李玉素 徐巧明)1月1日，河北省涞水县2027年返乡创业暨招商引资大会举行。大会集中发布招商引资项目30个，首批10个重点项目正式启动，项目总投资30.97亿元。",
+   "regions": [
+    "保定",
+    "河北"
+   ]
+  },
+  {
+   "title": "“具身智能产教融合文博创新联合体”在沪发布",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758559.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T09:11:04.000Z",
+   "summary": "中新网上海1月1日电 (李秋莹)2027年1月1日，“具身智能产教融合文博创新联合体”在沪发布。联合体以文博场馆真实需求为牵引，围绕文博导览、观众服务、公共教育等方向，开展具身智能技术研发、机器人应用验证、成果转化与人才培养。",
+   "regions": []
+  },
+  {
+   "title": "哈尔滨机场2026年旅客吞吐量2424.5万人次 位居中国东北地区第一",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758534.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T08:43:16.000Z",
+   "summary": "中新网哈尔滨1月1日电 (刘烨 赵雁星)哈尔滨机场于2027年1月1日对外发布消息，哈尔滨机场2026年运送旅客2424.5万人次，旅客吞吐量位居中国东北地区首位，航班放行正常率位列中国两千万级以上机场首位。",
+   "regions": []
+  },
+  {
+   "title": "科研与产业双向奔赴 中国自主研发跑鞋材料从实验室“跑进”大市场",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758533.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T08:42:40.000Z",
+   "summary": "中新网北京1月1日电 (记者 孙自法)对喜欢运动尤其是跑步的人士来说，一双轻质、高弹的舒适跑鞋堪称日常必备，而鞋底特别是中底材料的性能是鞋轻弹的关键。",
+   "regions": []
+  },
+  {
+   "title": "快速响应市场需求 湖南郴州合金玩具车走俏欧美",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758545.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T08:39:04.000Z",
+   "summary": "中新网郴州1月1日电 (记者 鲁毅 徐志雄)不同品牌的经典“跑车”、野性十足的“越野车”、功能齐全的“工程车”……在湖南郴州苏仙区的一家港资玩具制造企业的生产车间内，一辆辆合金玩具汽车依次经过压铸、组装、质检、包装等工序，随后装箱发往欧美市…",
+   "regions": []
+  },
+  {
+   "title": "壮锦新品亮相2027年广西年货节 点燃新春消费热潮",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758529.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T08:37:30.000Z",
+   "summary": "中新网南宁1月1日电 (林浩)2026年12月31日晚，广西壮族自治区商务厅一级巡视员粟坚在南宁表示，2027年广西年货节期间，广西多部门将和相关重点企业联动，推出节庆、年货、年味、年俗、年趣五大板块16个主题系列活动，打造“城城有亮点、周…",
+   "regions": []
+  },
+  {
+   "title": "年旅客吞吐量9145.5万人次 成都国际航空枢纽保持中国城市第三位",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758540.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T08:37:14.000Z",
+   "summary": "中新网成都1月1日电 (袁牟知博)据四川省机场集团1日发布消息称，2026年，成都国际航空枢纽完成起降航班61万架次、旅客吞吐量9145.5万人次，客流量继续保持中国城市第三位。其中，国际及地区旅客吞吐量达712万人次，位居中国内地城市第四…",
+   "regions": []
+  },
+  {
+   "title": "一条线，“丈量”2026",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758471.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T08:25:17.000Z",
+   "summary": "一条线如何“丈量”2026？从AI算力爆发，到光伏装机历史性超越煤电；从C919国产大飞机加速商业化，到2000亿件快递串起万家灯火，每一组带着中国刻度的数据背后，都是我们奋勇向前的坚实脚步。",
+   "regions": []
+  },
+  {
+   "title": "专访：深化合作是推动波中经贸关系的关键——访波兰进出口商会会长维科",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758520.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T08:16:49.000Z",
+   "summary": "共话中国经济新机遇丨专访：深化合作是推动波中经贸关系的关键——访波兰进出口商会会长维科",
+   "regions": [
+    "欧洲"
+   ]
+  },
+  {
+   "title": "守炭烘匠心 台企拓咖啡全产业链新局",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758507.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T08:05:34.000Z",
+   "summary": "中新网海口1月1日电 题：守炭烘匠心 台企拓咖啡全产业链新局",
+   "regions": []
+  },
+  {
+   "title": "三亚机场2026年旅客吞吐量达2334万人次",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758509.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T08:04:34.000Z",
+   "summary": "中新网三亚1月1日电 (陈奕君)据三亚凤凰国际机场(下称“三亚机场”)消息，该机场2026年累计保障运输航班起降14.09万架次，旅客吞吐量达2334万人次，其中国际旅客吞吐量达121万人次，同比分别增长1.7%、2.9%、30%，各项指标…",
+   "regions": []
+  },
+  {
+   "title": "广州中院裁定宣告恒大地产集团有限公司破产",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758499.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T08:03:28.000Z",
+   "summary": "全国企业破产重整案件信息网公告截图。(资料图) 中新网广州1月1日电(记者 方伟彬)据全国企业破产重整案件信息网显示，2026年12月31日发布的(2026)粤01破395-1号公告，广东省广州市中级人民法院于当日裁定宣告恒大地产集团有限公…",
+   "regions": []
+  },
+  {
+   "title": "浙江三门核电“华龙一号”机组建设全面铺开",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758494.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T08:02:20.000Z",
+   "summary": "中新网台州1月1日电(孙杨洋 李佳宁 蒋玢熠)1月1日上午9时58分，浙江台州三门核电三期工程6号机组核岛基坑旁，泵车长臂扬起，第一罐混凝土稳稳注入核岛筏基，6号机组核岛第一罐混凝土浇筑正式开始，三期工程建设全面铺开。这是2027年中国首台…",
+   "regions": []
+  },
+  {
+   "title": "“最强大脑”加速扩容：长春算力网冲刺万P规模",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758510.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T08:01:52.000Z",
+   "summary": "中新网长春1月1日电 题：“最强大脑”加速扩容：长春算力网冲刺万P规模",
+   "regions": []
+  },
+  {
+   "title": "浙江机场年旅客吞吐量首次突破9000万人次",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758490.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T08:01:28.000Z",
+   "summary": "中新网杭州1月1日电(奚金燕 潘恬恬)据浙江省机场集团1日消息，浙江全省机场2026年旅客吞吐量突破9000万人次，创下历史新高，标志着该省民航事业发展再上新台阶，为高水平建设民航强省注入强劲动能。",
+   "regions": []
+  },
+  {
+   "title": "西藏那曲 曲果嘎姆风电项目40台风机具备发电条件",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758484.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T08:00:12.000Z",
+   "summary": "中新网拉萨1月1日电 (卢鑫)1月1日，记者从西藏开投集团获悉，西藏开投曲果嘎姆200MW风电项目全场40台风机全部完成微网调试，具备发电条件。标志着超高海拔规模化风电微网建设从“首台突破”迈入“批量成熟”阶段。",
+   "regions": []
+  },
+  {
+   "title": "海南算力券政策今起施行：买智能算力补20%",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758480.shtml",
+   "source": "中新网中国",
+   "time": "2027-01-01T07:59:39.000Z",
+   "summary": "中新网海口1月1日电 (记者 王晓斌)1月1日，海南省算力券政策正式施行。根据《海南省算力券管理办法(试行)》，企业购买智能算力服务用于大模型训练推理、AI行业应用、数据标注等场景，可按合同实际结算金额的20%获得财政奖励，单家企业年度累计…",
+   "regions": [
+    "海口",
+    "海南"
+   ]
+  },
+  {
+   "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758456.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T06:43:13.000Z",
+   "summary": "中新网1月1日电 据中国汽车工业协会微信公众号消息，中国汽车工业协会1日发布声明表示，坚决反对美国《2026年网联汽车安全法案》签署成法，坚决支持中国政府采取必要措施，维护中国汽车产业合法权益，同时呼吁国际同仁深化沟通协作，共同维护全球汽车…",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758432.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T05:35:06.000Z",
+   "summary": "新华社北京1月1日电(记者唐诗凝)中国汽车工业协会1日发布声明表示，坚决反对美国《2026年网联汽车安全法案》签署成法，坚决支持中国政府采取必要措施，维护中国汽车产业合法权益，呼吁国际同仁深化沟通协作，共同维护全球汽车产业链供应链安全稳定。",
+   "regions": [
+    "美洲"
+   ]
+  },
+  {
+   "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758390.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T04:03:02.000Z",
+   "summary": "中新网1月1日电 据商务部网站消息，商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问。",
+   "regions": []
+  },
+  {
+   "title": "三峡枢纽2026年通过量达1.64亿吨",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758381.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T03:55:48.000Z",
+   "summary": "据长江三峡通航管理局统计数据，三峡枢纽2026年通过量达1.64亿吨，共保障4000余万吨民生物资顺利过坝。其中，三峡升船机2026年客运量达65.7万人次，创历史新高。",
+   "regions": []
+  },
+  {
+   "title": "元旦假期第一天 全国铁路预计发送旅客1888万人次",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758374.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T03:29:14.000Z",
+   "summary": "今天是元旦假期第一天，不少人踏上旅途。目前，全国铁路的运行情况如何？一起了解。",
+   "regions": []
+  },
+  {
+   "title": "习近平主席新年贺词里的数字",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758314.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T03:12:03.000Z",
+   "summary": "告别2026，迎接2027。12月31日，国家主席习近平发表二〇二七年新年贺词。贺词里提到一个重要数字：国内生产总值预计约148万亿元。",
+   "regions": []
+  },
+  {
+   "title": "中国机遇清单",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758339.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T02:40:15.000Z",
+   "summary": "微视频丨中国机遇清单",
+   "regions": []
+  },
+  {
+   "title": "外籍创业者逐梦海南自贸港",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758323.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T02:39:27.000Z",
+   "summary": "随着海南自由贸易港建设不断推进，制度型开放红利持续释放，国际化营商环境不断优化，这片热带岛屿成为吸引全球创业者的热土。来自不同国家的人扎根于此，书写属于自己的逐梦故事。",
+   "regions": []
+  },
+  {
+   "title": "《厦门经济特区民营经济促进条例》施行 鼓励深化对台合作",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758362.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T02:37:33.000Z",
+   "summary": "中新社厦门1月1日电 (吴冠标)厦门2027年1月1日起施行《厦门经济特区民营经济促进条例》(以下简称“条例”)。条例鼓励民营经济组织与台湾地区高等院校、科研机构、企业在先进制造、精致农业、跨境电商、闽南文创等领域深化合作，并支持台湾地区科…",
+   "regions": [
+    "台海"
+   ]
+  },
+  {
+   "title": "2026年上海两大国际机场旅客吞吐量超过1.39亿人次",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758358.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T02:21:06.000Z",
+   "summary": "中新网上海1月1日电 (记者 殷立勤)2026年12月31日23时59分，随着MU6478航班降落在上海浦东国际机场，上海机场集团圆满完成2026年运输保障任务。根据快报统计数据，2026年上海浦东、虹桥两大国际机场全年进出港航班量达到85…",
+   "regions": []
+  },
+  {
+   "title": "县委书记的爱好别让全县买单",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758315.shtml",
+   "source": "中新网财经",
+   "time": "2027-01-01T02:18:30.000Z",
+   "summary": "视频：县委书记的爱好别让全县买单来源：三里河",
+   "regions": []
+  },
+  {
    "title": "我国2026年电影总票房超341亿元",
    "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758352.shtml",
    "source": "中新网财经",
@@ -485,5 +2326,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2027-01-01T02:22:15.109Z"
+ "updatedAt": "2027-01-01T09:59:27.238Z"
 }
