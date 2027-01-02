@@ -2,6 +2,22 @@
  "date": "2027-01-01",
  "tech": [
   {
+   "title": "一代拉力神车落幕！斯巴鲁翼豹将在日本停产停售，35 年历史画上句号",
+   "link": "https://www.ithome.com/1/050/854.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T23:53:53.000Z",
+   "summary": "IT之家 1 月 2 日消息，据日经亚洲报道，当地时间 1 月 1 日，斯巴鲁宣布，旗下两厢车翼豹（Impreza）计划于今年夏季前后在日本停产，待库存售罄后正式退出日本市场，结束长达 35 年的本土销售历史，美国市场则会继续销售。 随着 …",
+   "regions": []
+  },
+  {
+   "title": "纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报州政府",
+   "link": "https://www.ithome.com/1/050/853.htm",
+   "source": "IT之家",
+   "time": "2027-01-01T23:40:07.000Z",
+   "summary": "IT之家 1 月 2 日消息，据路透社报道，当地时间 1 月 1 日，美国纽约州州长凯茜 · 霍楚尔宣布，在纽约州开展业务的前沿 AI 开发商一旦发生重大安全事件， 必须在 72 小时内上报州政府主管部门 。发布全新模型或对现有模型作出重大…",
+   "regions": []
+  },
+  {
    "title": "消息称三星淘汰旧款 P-Die DDR5 内存产品：最后一批样品 3 月完成出货、新一代 Q-Die 接棒",
    "link": "https://www.ithome.com/1/050/852.htm",
    "source": "IT之家",
@@ -996,6 +1012,17 @@
  ],
  "world": [
   {
+   "title": "【地震 M4.9】19 km NNE of Nanxi, China",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tz",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T23:45:11.201Z",
+   "summary": "美国地质调查局官方监测：19 km NNE of Nanxi, China发生 4.9 级地震，震源深度 未知。",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "多连发外链：伊朗战事最新进展",
    "link": "https://www.chinanews.com.cn/iframe/2027/01-02/10758811.shtml",
    "source": "中新网滚动",
@@ -1016,6 +1043,14 @@
    ]
   },
   {
+   "title": "CGTN correspondent reports on explosions in Tehran and Mashhad",
+   "link": "https://news.cgtn.com/news/2027-01-02/CGTN-correspondent-reports-on-explosions-in-Iran-s-Mashhad-1TmPGXJCmzK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T23:42:39.000Z",
+   "summary": "CGTN correspondent reports on explosions in Tehran and Mashhad",
+   "regions": []
+  },
+  {
    "title": "特朗普称重启对伊军事行动，威胁摧毁伊能源基础设施",
    "link": "https://sputniknews.cn/20270102/1074915211.html",
    "source": "卫星社中文",
@@ -1025,6 +1060,14 @@
     "中东",
     "美洲"
    ]
+  },
+  {
+   "title": "Trump announces new US military strikes against Iran",
+   "link": "https://news.cgtn.com/news/2027-01-02/Trump-announces-new-US-military-strikes-against-Iran-1TmPtpSOsCI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T23:38:53.000Z",
+   "summary": "Trump announces new US military strikes against Iran",
+   "regions": []
   },
   {
    "title": "乌克兰特别军事行动区停火结束",
@@ -1046,6 +1089,14 @@
     "美国阿拉斯加",
     "美洲"
    ]
+  },
+  {
+   "title": "US Donald Trump Saturday post a statement on Truth Social:",
+   "link": "https://news.cgtn.com/news/2027-01-02/US-Donald-Trump-Saturday-post-a-statement-on-Truth-Social--1TmP0ySdAhq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T23:32:25.000Z",
+   "summary": "US Donald Trump Saturday post a statement on Truth Social:",
+   "regions": []
   },
   {
    "title": "特朗普证实对伊朗发动新一轮军事打击",
@@ -1117,6 +1168,14 @@
    "regions": [
     "美洲"
    ]
+  },
+  {
+   "title": "US and Israel launch new strikes on Iran",
+   "link": "https://news.cgtn.com/news/2027-01-02/news-1TmMHESnrCU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T23:00:07.000Z",
+   "summary": "US President Donald Trump says the attack on Iran is not finished by a long shot.",
+   "regions": []
   },
   {
    "title": "法国遭遇冬季风暴袭击 导致交通受阻40万户家庭停电",
@@ -1213,6 +1272,17 @@
    ]
   },
   {
+   "title": "【地震 M3.3】193 km SE of Chignik, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027abscgk",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T22:01:56.440Z",
+   "summary": "美国地质调查局官方监测：193 km SE of Chignik, Alaska发生 3.3 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "【地震 M4.9】202 km NW of Oula Xiuma, China",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td",
    "source": "USGS地震台网",
@@ -1235,6 +1305,17 @@
    ]
   },
   {
+   "title": "【地震 M3.9】Rat Islands, Aleutian Islands, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027abrhlz",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T21:38:02.239Z",
+   "summary": "美国地质调查局官方监测：Rat Islands, Aleutian Islands, Alaska发生 3.9 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
+   ]
+  },
+  {
    "title": "【地震 M2.7】54 km W of Nanwalek, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027abrbuj",
    "source": "USGS地震台网",
@@ -1254,6 +1335,17 @@
    "regions": [
     "哥伦比亚",
     "拉美"
+   ]
+  },
+  {
+   "title": "【地震 M3.4】98 km S of King Cove, Alaska",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027abqlbf",
+   "source": "USGS地震台网",
+   "time": "2027-01-01T21:12:11.879Z",
+   "summary": "美国地质调查局官方监测：98 km S of King Cove, Alaska发生 3.4 级地震，震源深度 未知。",
+   "regions": [
+    "美国阿拉斯加",
+    "美洲"
    ]
   },
   {
@@ -1472,6 +1564,14 @@
    ]
   },
   {
+   "title": "Nigeria recalls UN ambassador over remarks on US strikes on Cuba",
+   "link": "https://newsaf.cgtn.com/news/2027-01-01/Nigeria-recalls-UN-ambassador-over-remarks-on-US-strikes-on-Cuba-1Tm2diCiWZ2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T15:27:26.000Z",
+   "summary": "Information Minister Mohammed Idris announced the decision in a statement on Thursday, saying Nigeria’s official positio…",
+   "regions": []
+  },
+  {
    "title": "法国总理：下届总统任期或面临第五共和国史上最严峻执政环境",
    "link": "https://sputniknews.cn/20270101/1074912793.html",
    "source": "卫星社中文",
@@ -1599,6 +1699,22 @@
    ]
   },
   {
+   "title": "China-US ties turn 48. What I see lasting from the Xi-Trump diplomacy",
+   "link": "https://news.cgtn.com/news/2027-01-01/China-US-ties-turn-48-What-I-see-lasting-from-the-Xi-Trump-diplomacy-1TlWwDZfiSI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T13:31:12.000Z",
+   "summary": "January 1, 2027 marks 48 years since China and the United States established diplomatic relations. Looking ahead, both c…",
+   "regions": []
+  },
+  {
+   "title": "The year that put China on the travel map and off the beaten track",
+   "link": "https://news.cgtn.com/news/2027-01-01/The-year-that-put-China-on-the-travel-map-and-off-the-beaten-track-1TlPbdT5FvO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T13:21:50.000Z",
+   "summary": "For the first time ever, Shanghai passed 10 million international visits in 2026, signaling a wave of international curi…",
+   "regions": []
+  },
+  {
    "title": "俄国防部：俄防空部队一周内击落2111架乌军无人机",
    "link": "https://sputniknews.cn/20270101/1074912317.html",
    "source": "卫星社中文",
@@ -1625,6 +1741,22 @@
    "regions": [
     "俄乌"
    ]
+  },
+  {
+   "title": "China auto association voices opposition to US ban on Chinese vehicles",
+   "link": "https://news.cgtn.com/news/2027-01-01/China-auto-association-voices-opposition-to-US-ban-on-Chinese-vehicles-1TlYxyH8c2A/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T12:35:44.000Z",
+   "summary": "China's auto industry association on Friday voiced strong opposition to a US legislation restricting Chinese connected v…",
+   "regions": []
+  },
+  {
+   "title": "South Africa pledges support for exporters following AGOA termination",
+   "link": "https://newsaf.cgtn.com/news/2027-01-01/South-Africa-pledges-support-for-exporters-following-AGOA-termination-1TlUkgIh3QA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T12:32:13.000Z",
+   "summary": "South Africa said that it would support businesses affected by the termination of its benefits under the African Growth …",
+   "regions": []
   },
   {
    "title": "挪威外交大臣：拟将乌克兰问题继续列为欧安组织核心议题",
@@ -1688,6 +1820,22 @@
    ]
   },
   {
+   "title": "CGTN poll: The world anticipates creating a better future with China",
+   "link": "https://news.cgtn.com/news/2027-01-01/CGTN-poll-The-world-anticipates-creating-a-better-future-with-China-1TlGi2EnQGY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T10:33:13.000Z",
+   "summary": "The Chinese character for \"human\" is made up of two strokes supporting each other. In his 2027 New Year Message, Chinese…",
+   "regions": []
+  },
+  {
+   "title": "China unveils landmark AI law draft",
+   "link": "https://news.cgtn.com/news/2027-01-01/China-unveils-landmark-AI-law-draft-1Tlp8sZKAcE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T10:09:56.000Z",
+   "summary": "China unveils landmark AI law draft",
+   "regions": []
+  },
+  {
    "title": "罗马尼亚警方用催泪瓦斯驱散传统对阵式斗殴",
    "link": "https://sputniknews.cn/20270101/1074911303.html",
    "source": "卫星社中文",
@@ -1720,6 +1868,22 @@
    ]
   },
   {
+   "title": "DR Congo government, FRN rebels agree to month-long humanitarian pause",
+   "link": "https://newsaf.cgtn.com/news/2027-01-01/DR-Congo-government-FRN-rebels-agree-to-month-long-humanitarian-pause-1TlG45f72KY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T09:47:36.000Z",
+   "summary": "Under the agreement, the two sides will facilitate humanitarian access and the free movement of people and goods across …",
+   "regions": []
+  },
+  {
+   "title": "Ethiopia shelters over 1.1 million refugees from 34 countries",
+   "link": "https://newsaf.cgtn.com/news/2027-01-01/Ethiopia-shelters-over-1-1-million-refugees-from-34-countries-1TlEpj6i1lS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T09:43:47.000Z",
+   "summary": "As recurrent natural and man-made disasters continue to affect the region, about 97% of the refugees sheltered in Ethiop…",
+   "regions": []
+  },
+  {
    "title": "朝中社：金正恩收到俄共领导人新年贺电",
    "link": "https://sputniknews.cn/20270101/1074911192.html",
    "source": "卫星社中文",
@@ -1750,6 +1914,22 @@
    "regions": [
     "拉美"
    ]
+  },
+  {
+   "title": "MOFCOM report stresses bolstering WTO amid global trade uncertainties",
+   "link": "https://news.cgtn.com/news/2027-01-01/MOFCOM-report-stresses-bolstering-WTO-amid-global-trade-uncertainties-1T8IkIvtupO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T09:00:13.000Z",
+   "summary": "MOFCOM report stresses bolstering WTO amid global trade uncertainties",
+   "regions": []
+  },
+  {
+   "title": "Crowds gather at Tiananmen Square for 2027's first flag-raising",
+   "link": "https://news.cgtn.com/news/2027-01-01/Crowds-gather-at-Tiananmen-Square-for-2027-s-first-flag-raising-1TlBANUtJeM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T08:41:54.000Z",
+   "summary": "Crowds gather at Tiananmen Square for 2027's first flag-raising",
+   "regions": []
   },
   {
    "title": "【地震 M4.6】257 km WNW of Houma, Tonga",
@@ -1866,6 +2046,14 @@
    "regions": []
   },
   {
+   "title": "Experts praise Xi's New Year message, China's development priorities",
+   "link": "https://news.cgtn.com/news/2027-01-01/Experts-praise-Xi-s-New-Year-message-China-s-development-priorities-1TlnDEmZr0s/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T07:01:00.000Z",
+   "summary": "Experts praise Xi's New Year message, China's development priorities",
+   "regions": []
+  },
+  {
    "title": "【地震 M5.0】southeast of the Loyalty Islands",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi",
    "source": "USGS地震台网",
@@ -1884,6 +2072,14 @@
    "regions": [
     "国际"
    ]
+  },
+  {
+   "title": "China voices opposition to US vehicle security act, vows response",
+   "link": "https://news.cgtn.com/news/2027-01-01/China-voices-opposition-to-US-vehicle-security-act-vows-response-1TlAyNxIxmo/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T06:28:50.000Z",
+   "summary": "China's Ministry of Commerce (MOFCOM) on Friday voiced firm opposition as US President Donald Trump signed the Connected…",
+   "regions": []
   },
   {
    "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
@@ -1940,6 +2136,14 @@
    ]
   },
   {
+   "title": "Winter Universiade flame travels through Changchun and Jilin City",
+   "link": "https://news.cgtn.com/news/2027-01-01/Winter-Universiade-flame-travels-through-Changchun-and-Jilin-City-1Tlll7RSHZe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T05:25:56.000Z",
+   "summary": "Winter Universiade flame travels through Changchun and Jilin City",
+   "regions": []
+  },
+  {
    "title": "【地震 M2.7】66 km SSE of Akutan, Alaska",
    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aakwmf",
    "source": "USGS地震台网",
@@ -1968,6 +2172,14 @@
     "美国阿拉斯加",
     "美洲"
    ]
+  },
+  {
+   "title": "President Xi congratulates Cassis on assuming Swiss presidency",
+   "link": "https://news.cgtn.com/news/2027-01-01/President-Xi-congratulates-Cassis-on-assuming-Swiss-presidency-1TlouCJzVQc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T04:21:26.000Z",
+   "summary": "Chinese President Xi Jinping on Friday sent a congratulatory message to Ignazio Cassis on his assumption of the presiden…",
+   "regions": []
   },
   {
    "title": "特朗普：正努力帮助滞留在古巴的美国公民离开",
@@ -2025,6 +2237,14 @@
    ]
   },
   {
+   "title": "China urges firm action to deter Japan's 'new militarism'",
+   "link": "https://news.cgtn.com/news/2027-01-01/China-urges-firm-action-to-deter-Japan-s-new-militarism--1TlhHGI5AbK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T03:29:53.000Z",
+   "summary": "China urges firm action to deter Japan's 'new militarism'",
+   "regions": []
+  },
+  {
    "title": "特朗普：希望与民主党人合作",
    "link": "https://sputniknews.cn/20270101/1074909798.html",
    "source": "卫星社中文",
@@ -2033,6 +2253,14 @@
    "regions": [
     "美洲"
    ]
+  },
+  {
+   "title": "Iran dismantles Mossad-linked arms distribution network: state media",
+   "link": "https://news.cgtn.com/news/2027-01-01/Iran-dismantles-Mossad-linked-arms-distribution-network-state-media-1Tlb1iv1F3W/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN国际",
+   "time": "2027-01-01T03:09:14.000Z",
+   "summary": "Iran dismantles Mossad-linked arms distribution network: state media",
+   "regions": []
   },
   {
    "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表",
@@ -2422,6 +2650,17 @@
    ]
   },
   {
+   "title": "From innovation to shared well-being: China's priorities for 2027",
+   "link": "https://news.cgtn.com/news/2027-01-01/From-innovation-to-shared-well-being-China-s-priorities-for-2027-1TlNDY1fMpq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T14:11:30.000Z",
+   "summary": "From server lights glowing on the steppe to lamplights in renovated lanes, China's progress is ultimately written in the…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "加强国际传播能力建设 为深化文明交流互鉴 推动构建人类命运共同体作出新贡献——习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响",
    "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758756.shtml",
    "source": "中新网中国",
@@ -2556,6 +2795,19 @@
    ]
   },
   {
+   "title": "China-US ties turn 48. What I see lasting from the Xi-Trump diplomacy",
+   "link": "https://news.cgtn.com/news/2027-01-01/China-US-ties-turn-48-What-I-see-lasting-from-the-Xi-Trump-diplomacy-1TlWwDZfiSI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T13:31:12.000Z",
+   "summary": "January 1, 2027 marks 48 years since China and the United States established diplomatic relations. Looking ahead, both c…",
+   "regions": [
+    "中国",
+    "亚太",
+    "美国",
+    "美洲"
+   ]
+  },
+  {
    "title": "五中全会精神在基层丨集市“摆摊”听民声 合力化解心头难",
    "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758773.shtml",
    "source": "中新网中国",
@@ -2619,6 +2871,17 @@
    ]
   },
   {
+   "title": "The year that put China on the travel map and off the beaten track",
+   "link": "https://news.cgtn.com/news/2027-01-01/The-year-that-put-China-on-the-travel-map-and-off-the-beaten-track-1TlPbdT5FvO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T13:21:50.000Z",
+   "summary": "For the first time ever, Shanghai passed 10 million international visits in 2026, signaling a wave of international curi…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "中国卓越工程热物理学家徐建中院士逝世",
    "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758739.shtml",
    "source": "中新网中国",
@@ -2673,6 +2936,17 @@
    "summary": "中新社福建南平1月1日电 (记者 张丽君)全球已知保存侏罗纪鸟翼类化石的地点仅有三处，福建省政和县是其中之一。该县杨源乡大溪村相继出土的“奇异福建龙”“政和八闽鸟”“不虞政和鸟”“杨源鸑鷟”四种化石，均登上国际期刊，被称作史前“F4”。",
    "regions": [
     "福建"
+   ]
+  },
+  {
+   "title": "China auto association voices opposition to US ban on Chinese vehicles",
+   "link": "https://news.cgtn.com/news/2027-01-01/China-auto-association-voices-opposition-to-US-ban-on-Chinese-vehicles-1TlYxyH8c2A/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T12:35:44.000Z",
+   "summary": "China's auto industry association on Friday voiced strong opposition to a US legislation restricting Chinese connected v…",
+   "regions": [
+    "中国",
+    "亚太"
    ]
   },
   {
@@ -2888,6 +3162,18 @@
    ]
   },
   {
+   "title": "China's 2026 AI didn't just go bigger – but better synced to the grid",
+   "link": "https://news.cgtn.com/news/2027-01-01/China-s-2026-AI-didn-t-just-go-bigger-but-better-synced-to-the-grid-1TlOKeq5wOI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T10:56:16.000Z",
+   "summary": "Ulanqab, in north China's Inner Mongolia Autonomous Region, is the setting for a major data-center hub. It's one piece o…",
+   "regions": [
+    "中国",
+    "亚太",
+    "蒙古"
+   ]
+  },
+  {
    "title": "中国汽车工业协会：坚决反对美《2026年网联汽车安全法案》成法",
    "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758616.shtml",
    "source": "中新网中国",
@@ -2905,6 +3191,39 @@
    "time": "2027-01-01T10:47:34.000Z",
    "summary": "编者按：",
    "regions": []
+  },
+  {
+   "title": "CGTN poll: The world anticipates creating a better future with China",
+   "link": "https://news.cgtn.com/news/2027-01-01/CGTN-poll-The-world-anticipates-creating-a-better-future-with-China-1TlGi2EnQGY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T10:33:13.000Z",
+   "summary": "The Chinese character for \"human\" is made up of two strokes supporting each other. In his 2027 New Year Message, Chinese…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Camera traps reveal rich wildlife diversity in China's alpine deserts",
+   "link": "https://news.cgtn.com/news/2027-01-01/Camera-traps-reveal-rich-wildlife-diversity-in-China-s-alpine-deserts--1TlNISVQFji/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T10:12:28.000Z",
+   "summary": "Camera traps reveal rich wildlife diversity in China's alpine deserts",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "China unveils landmark AI law draft",
+   "link": "https://news.cgtn.com/news/2027-01-01/China-unveils-landmark-AI-law-draft-1Tlp8sZKAcE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T10:09:56.000Z",
+   "summary": "China unveils landmark AI law draft",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "元旦假期首日 海南离岛免税购物人气旺",
@@ -3209,6 +3528,14 @@
    ]
   },
   {
+   "title": "A nightout art adventure at Beijing's 798",
+   "link": "https://news.cgtn.com/news/2027-01-01/A-nightout-art-adventure-at-Beijing-s-798-1TlNbYatpi8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T09:07:52.000Z",
+   "summary": "Live music, street performances, art installations, dazzling light shows, and creative experiences—these are what fill t…",
+   "regions": []
+  },
+  {
    "title": "瘦西湖元旦游园会启幕 八方游客共赴新年之约",
    "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758554.shtml",
    "source": "中新网社会",
@@ -3226,6 +3553,14 @@
     "北京",
     "北海"
    ]
+  },
+  {
+   "title": "Chinese style 2026 recap: The dynasty motifs that defined the year",
+   "link": "https://news.cgtn.com/news/2027-01-01/Chinese-style-2026-recap-The-dynasty-motifs-that-defined-the-year-1TlKByzb6GA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T08:50:31.000Z",
+   "summary": "Chinese style 2026 recap: The dynasty motifs that defined the year",
+   "regions": []
   },
   {
    "title": "2026年上海口岸人员和货物跨境流动更加活跃",
@@ -3274,6 +3609,14 @@
    "source": "中新网社会",
    "time": "2027-01-01T08:42:16.000Z",
    "summary": "中新网伊春1月1日电 题：伊春林海深处 “年味”正浓",
+   "regions": []
+  },
+  {
+   "title": "Crowds gather at Tiananmen Square for 2027's first flag-raising",
+   "link": "https://news.cgtn.com/news/2027-01-01/Crowds-gather-at-Tiananmen-Square-for-2027-s-first-flag-raising-1TlBANUtJeM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T08:41:54.000Z",
+   "summary": "Crowds gather at Tiananmen Square for 2027's first flag-raising",
    "regions": []
   },
   {
@@ -3330,6 +3673,14 @@
    ]
   },
   {
+   "title": "Young tech innovators highlight research as top priority for new year",
+   "link": "https://news.cgtn.com/news/2027-01-01/Young-tech-innovators-highlight-research-as-top-priority-for-new-year-1TkpKuSXQic/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T08:36:50.000Z",
+   "summary": "Young tech innovators highlight research as top priority for new year",
+   "regions": []
+  },
+  {
    "title": "2027年新年首日 “东极”边境民警踏冰巡守界江",
    "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758541.shtml",
    "source": "中新网社会",
@@ -3351,6 +3702,17 @@
    ]
   },
   {
+   "title": "China's top legislator urges preparations for upcoming annual session",
+   "link": "https://news.cgtn.com/news/2027-01-01/China-s-top-legislator-urges-preparations-for-upcoming-annual-session-1TlDdk0OrZu/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T08:32:28.000Z",
+   "summary": "Zhao Leji, chairman of the National People's Congress (NPC) Standing Committee, on Thursday urged thorough preparations …",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "《宜昌市关陵保护条例》正式施行",
    "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758515.shtml",
    "source": "中新网社会",
@@ -3360,6 +3722,14 @@
     "宜昌",
     "湖北"
    ]
+  },
+  {
+   "title": "Snow day in the life of a wild giant panda",
+   "link": "https://news.cgtn.com/news/2027-01-01/Snow-day-in-the-life-of-a-wild-giant-panda-1TlvZ09naak/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T08:30:02.000Z",
+   "summary": "Snow day in the life of a wild giant panda",
+   "regions": []
   },
   {
    "title": "这里有个“八一”班：当过兵的人，就不怕苦累！",
@@ -3469,6 +3839,17 @@
    ]
   },
   {
+   "title": "A transformative year: Discovering China beyond the headlines",
+   "link": "https://news.cgtn.com/news/2027-01-01/A-transformative-year-Discovering-China-beyond-the-headlines-1TlvviCZdT2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T08:01:14.000Z",
+   "summary": "A transformative year: Discovering China beyond the headlines",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "三峡枢纽2026年通过量达1.64亿吨",
    "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758508.shtml",
    "source": "中新网中国",
@@ -3487,12 +3868,48 @@
    "regions": []
   },
   {
+   "title": "Visitors from China, Russia and Mongolia welcome 2027 in Manzhouli",
+   "link": "https://news.cgtn.com/news/2027-01-01/Visitors-from-China-Russia-and-Mongolia-welcome-2027-in-Manzhouli-1TlHDz0jmrm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T07:36:27.000Z",
+   "summary": "Visitors from China, Russia and Mongolia gathered in Manzhouli, Inner Mongolia, on New Year's Eve to welcome 2027.",
+   "regions": [
+    "中国",
+    "亚太",
+    "俄罗斯",
+    "俄乌",
+    "蒙古"
+   ]
+  },
+  {
    "title": "这一年，我们瞰见了什么",
    "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758475.shtml",
    "source": "中新网中国",
    "time": "2027-01-01T07:31:10.000Z",
    "summary": "飞阅中国·年终报道｜这一年，我们瞰见了什么",
    "regions": []
+  },
+  {
+   "title": "Experts praise Xi's New Year message, China's development priorities",
+   "link": "https://news.cgtn.com/news/2027-01-01/Experts-praise-Xi-s-New-Year-message-China-s-development-priorities-1TlnDEmZr0s/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T07:01:00.000Z",
+   "summary": "Experts praise Xi's New Year message, China's development priorities",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "China voices opposition to US vehicle security act, vows response",
+   "link": "https://news.cgtn.com/news/2027-01-01/China-voices-opposition-to-US-vehicle-security-act-vows-response-1TlAyNxIxmo/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T06:28:50.000Z",
+   "summary": "China's Ministry of Commerce (MOFCOM) on Friday voiced firm opposition as US President Donald Trump signed the Connected…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》",
@@ -3536,6 +3953,49 @@
    ]
   },
   {
+   "title": "Winter Universiade flame travels through Changchun and Jilin City",
+   "link": "https://news.cgtn.com/news/2027-01-01/Winter-Universiade-flame-travels-through-Changchun-and-Jilin-City-1Tlll7RSHZe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T05:25:56.000Z",
+   "summary": "Winter Universiade flame travels through Changchun and Jilin City",
+   "regions": []
+  },
+  {
+   "title": "A whirlwind year: Following in her grandfather's footsteps to China",
+   "link": "https://news.cgtn.com/news/2027-01-01/A-whirlwind-year-Following-in-her-grandfather-s-footsteps-to-China-1TlwHoc7ciI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T05:13:42.000Z",
+   "summary": "A whirlwind year: Following in her grandfather's footsteps to China",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
+   "title": "Chinese astronauts welcome 2027 in space station",
+   "link": "https://news.cgtn.com/news/2027-01-01/Chinese-astronauts-welcome-2027-in-space-station-1TlqAXna45W/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T05:02:11.000Z",
+   "summary": "About 400 kilometers above Earth, Chinese astronauts aboard the country's space station have welcomed 2027, reflecting o…",
+   "regions": []
+  },
+  {
+   "title": "Graphics: Key takeaways from Xi Jinping's 2027 New Year message",
+   "link": "https://news.cgtn.com/news/2027-01-01/Graphics-Key-takeaways-from-Xi-Jinping-s-2027-New-Year-message-1TksUiM4ny8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T04:27:43.000Z",
+   "summary": "Graphics: Key takeaways from Xi Jinping's 2027 New Year message",
+   "regions": []
+  },
+  {
+   "title": "President Xi congratulates Cassis on assuming Swiss presidency",
+   "link": "https://news.cgtn.com/news/2027-01-01/President-Xi-congratulates-Cassis-on-assuming-Swiss-presidency-1TlouCJzVQc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T04:21:26.000Z",
+   "summary": "Chinese President Xi Jinping on Friday sent a congratulatory message to Ignazio Cassis on his assumption of the presiden…",
+   "regions": []
+  },
+  {
    "title": "海外侨胞热议习近平新年贺词：感受发展脉动 读出深切牵挂",
    "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758377.shtml",
    "source": "中新网中国",
@@ -3543,6 +4003,18 @@
    "summary": "中新社北京1月1日电 (记者 吴侃 门睿)新年前夕，中国国家主席习近平在北京发表二〇二七年新年贺词。多位海外侨胞接受中新社记者连线采访时表示，从贺词中看到了中国发展的万千气象，也读出了对海外游子的深切牵挂。",
    "regions": [
     "北京"
+   ]
+  },
+  {
+   "title": "China urges firm action to deter Japan's 'new militarism'",
+   "link": "https://news.cgtn.com/news/2027-01-01/China-urges-firm-action-to-deter-Japan-s-new-militarism--1TlhHGI5AbK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T03:29:53.000Z",
+   "summary": "China urges firm action to deter Japan's 'new militarism'",
+   "regions": [
+    "日本",
+    "亚太",
+    "中国"
    ]
   },
   {
@@ -3554,6 +4026,14 @@
    "regions": [
     "北京"
    ]
+  },
+  {
+   "title": "My 2026: Making the robot shuttler's next shot even better",
+   "link": "https://news.cgtn.com/news/2027-01-01/My-2026-Making-the-robot-shuttler-s-next-shot-even-better-1TjVcaRdzHy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T03:01:01.000Z",
+   "summary": "My 2026: Making the robot shuttler's next shot even better",
+   "regions": []
   },
   {
    "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
@@ -4019,6 +4499,17 @@
    "regions": []
   },
   {
+   "title": "China's New Year box office tops 300 million yuan",
+   "link": "https://news.cgtn.com/news/2027-01-01/China-s-New-Year-box-office-tops-300-million-yuan-1TlOppb6qsM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T09:12:25.000Z",
+   "summary": "China's 2027 New Year holiday box office surpassed 300 million yuan (about $43 million) as of 2:27 p.m. on January 1, ac…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "河北涞水举办返乡创业暨招商引资大会 首批重点项目启动",
    "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758560.shtml",
    "source": "中新网滚动",
@@ -4035,6 +4526,14 @@
    "source": "中新网财经",
    "time": "2027-01-01T09:11:04.000Z",
    "summary": "中新网上海1月1日电 (李秋莹)2027年1月1日，“具身智能产教融合文博创新联合体”在沪发布。联合体以文博场馆真实需求为牵引，围绕文博导览、观众服务、公共教育等方向，开展具身智能技术研发、机器人应用验证、成果转化与人才培养。",
+   "regions": []
+  },
+  {
+   "title": "MOFCOM report stresses bolstering WTO amid global trade uncertainties",
+   "link": "https://news.cgtn.com/news/2027-01-01/MOFCOM-report-stresses-bolstering-WTO-amid-global-trade-uncertainties-1T8IkIvtupO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T09:00:13.000Z",
+   "summary": "MOFCOM report stresses bolstering WTO amid global trade uncertainties",
    "regions": []
   },
   {
@@ -4076,6 +4575,17 @@
    "time": "2027-01-01T08:37:14.000Z",
    "summary": "中新网成都1月1日电 (袁牟知博)据四川省机场集团1日发布消息称，2026年，成都国际航空枢纽完成起降航班61万架次、旅客吞吐量9145.5万人次，客流量继续保持中国城市第三位。其中，国际及地区旅客吞吐量达712万人次，位居中国内地城市第四…",
    "regions": []
+  },
+  {
+   "title": "Why China's landmark financial legislation matter to global markets",
+   "link": "https://news.cgtn.com/news/2027-01-01/Why-China-s-landmark-financial-legislation-matter-to-global-markets-1TlsMRvpugw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T08:28:15.000Z",
+   "summary": "Why China's landmark financial legislation matter to global markets",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
   },
   {
    "title": "一条线，“丈量”2026",
@@ -4215,6 +4725,17 @@
    "regions": []
   },
   {
+   "title": "China's box office hits 34.11 billion yuan in 2026",
+   "link": "https://news.cgtn.com/news/2027-01-01/China-s-box-office-hits-34-11-billion-yuan-in-2026-1TlmKJ1Slb2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+   "source": "CGTN中国",
+   "time": "2027-01-01T03:01:49.000Z",
+   "summary": "China's box office revenue reached 34.11 billion yuan (around $5.1 billion) in 2026, according to data released by the C…",
+   "regions": [
+    "中国",
+    "亚太"
+   ]
+  },
+  {
    "title": "中国机遇清单",
    "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758339.shtml",
    "source": "中新网财经",
@@ -4318,5 +4839,5 @@
    "regions": []
   }
  ],
- "updatedAt": "2027-01-01T23:56:12.723Z"
+ "updatedAt": "2027-01-02T04:48:28.217Z"
 }
